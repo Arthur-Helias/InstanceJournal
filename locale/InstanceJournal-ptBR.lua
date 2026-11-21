@@ -2058,33 +2058,108 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_WC_BOSS_NAME_3669 = "Senhor Cobrahn"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3669 =
         "A habilidade de Jarlaxla em dominar formas animais lhe rendeu renome entre os druidas do Círculo Cenariano. No entanto, a corrupção das Wailing Caverns distorceu suas habilidades únicas. Agora, Jarlaxla aperfeiçoou uma forma serpentina mortal, renomeando-se Cobrahn para refletir seu novo poder vicioso."
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_9532 = "Raio"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_9532 =
+        "Atinge um inimigo com um raio, causando dano de Natureza."
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_8040 = "Torpor do Druida"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_8040 =
+        "Faz um inimigo dormir por até 15 s. Ações hostis despertam o alvo. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_7965 = "Forma de Serpente de Cobrahn"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_7965 =
+        "Transforma-se em uma serpente, aumentando o dano dos ataques, mas atacando mais lentamente."
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_17330 = "Veneno"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_17330 =
+        "Causa dano de Natureza a cada 2 s por 20 s. Remova este efeito de veneno."
     IJ_DB_DUNGEON_WC_BOSS_NAME_5912 = "Dragão das Fadas Desviado"
     IJ_DB_DUNGEON_WC_BOSS_STORY_5912 =
         "Um esquivo dragão das fadas, raramente visto entre os habitantes das Cavernas das Lamentações. Diz-se que possui muitos itens cobiçados que muitos gostariam de poder colocar as mãos, se ao menos pudessem encontrá-los em primeiro lugar..."
     IJ_DB_DUNGEON_WC_BOSS_NAME_61968 = "Zandara Casco De Vento"
     IJ_DB_DUNGEON_WC_BOSS_STORY_61968 =
         "Tão escorregadio quanto as próprias sombras, o centauro Kolkar encontrou o caminho para um ramo oculto do Abismo Sinuoso através da mais estreita das fendas. Liderando esta invasão está a zelosa Zandara Windhoof, que audaciosamente reivindicou as Cavernas das Lamentações como seu direito de nascença. Sua presença é um insulto direto à Mãe Terra, trazendo nada além de destruição para um lugar que já sofre sob o peso do sonho fracassado de Naralex."
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_15659 = "Cadeia de Raios"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_15659 =
+        "Causa dano de Natureza com raios que saltam entre até 3 alvos."
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_6982 = "Rajada de Vento"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_6982 =
+        "Atordoa os inimigos próximos por 4 s."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3670 = "Senhor Pythas"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3670 =
         "Amigo de infância de Naralex, o guerreiro Aryn estudou rapidamente o druidismo. Apesar de seu treinamento, o acólito estava indefeso contra a corrupção que acabaria com sua sanidade. Aryn assumiu o nome de Pythas, combinando sua impressionante habilidade corpo a corpo com seu arsenal druídico para derrotar intrusos."
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_9532 = "Raio"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_9532 =
+        "Atinge um inimigo com um raio, causando dano de Natureza."
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_5187 = "Toque de Cura"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_5187 =
+        "Cura um alvo aliado."
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_700 = "Sono"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_700 =
+        "Faz um inimigo dormir por até 20 s. Dano desperta o alvo. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_8147 = "Trovoada"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_8147 =
+        "Causa dano de Natureza aos inimigos próximos e reduz a velocidade de ataque e movimento deles por 10 s. Dissipe este efeito mágico."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3674 = "Escuma"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3674 =
         "Skum primeiro viajou para as Wailing Caverns para se aliviar do ambiente hostil dos Barrens. Como muitos outros habitantes das cavernas, ele rapidamente sucumbiu à corrupção. Suas veias agora pulsam com energias sombrias que o transformaram em uma fera poderosa e implacável, além da redenção."
+    IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_NAME_6254 = "Raio Encadeado"
+    IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_EFFECT_6254 =
+        "Causa dano de Natureza com raios que saltam entre até 3 alvos."
     IJ_DB_DUNGEON_WC_BOSS_NAME_61965 = "Vangros"
     IJ_DB_DUNGEON_WC_BOSS_STORY_61965 =
         "A tentativa de Naralex de restaurar Barrens inadvertidamente deu origem a um pesadelo, causando danos irreparáveis ​​ao equilíbrio de Kalimdor. Vangros é uma prova da volatilidade destes poderes involuntários; uma manifestação dos crescimentos desenfreados e violentos que começaram a se mover por conta própria dentro do labirinto de pedra. Esta criatura irradia uma magia druídica corrompida, servindo como uma contramedida perigosa contra qualquer um que tente navegar pelo labirinto amaldiçoado e libertar o Dreamer de seu sono eterno."
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_18670 = "Repelir"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_18670 =
+        "Causa dano Físico a um inimigo e o repele."
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_21055 = "Esmagar Armadura"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_21055 =
+        "Reduz a armadura do alvo por 30 s. Acumula até 5 vezes."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3673 = "Senhor Serpentis"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3673 =
         "O líder dos Druidas da Presa já foi o melhor aluno de Naralex. Sua trágica queda resultou de seu desejo de se tornar um shan'do, ou professor honrado como Naralex. À medida que a insanidade se enraizou, Serpentis reuniu seus irmãos ao seu lado e formou os Druidas da Presa."
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_9532 = "Raio"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_9532 =
+        "Atinge um inimigo com um raio, causando dano de Natureza."
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_6778 = "Toque de Cura"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_6778 =
+        "Cura um alvo aliado."
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_700 = "Sono"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_700 =
+        "Faz um inimigo dormir por até 20 s. Dano desperta o alvo. Dissipe este efeito mágico."
     IJ_DB_DUNGEON_WC_BOSS_NAME_5775 = "Verdan, o Eterno Vivo"
     IJ_DB_DUNGEON_WC_BOSS_STORY_5775 =
         "Pouco se sabe sobre esta criatura antes da chegada de Naralex às Wailing Caverns. Considerado o guardião original das cavernas, Verdan, o Eterno Vivo, não conseguiu escapar da corrupção que se abateu sobre seu lar. Verdan é aliado dos druidas insanos e mantém sua vigília contra aqueles que invadem seus domínios."
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_8142 = "Vinhas Agarradoras"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_8142 =
+        "Causa dano Físico aos inimigos próximos, derruba-os e os enraíza por 10 s. Dissipe o enraizamento mágico."
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_5164 = "Derrubar"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_5164 =
+        "Vinhas Agarradoras também atordoa os inimigos afetados por 2 s."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3671 = "Senhora Anacondra"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3671 =
         "Scarletleaf foi a primeira a se voluntariar para a missão autodesignada de Naralex nos Sertões. Depois que o pesadelo de seu mestre destruiu sua mente, a jovem acólita deixou seu nome de lado, agora imaginando um sinistro futuro reptiliano para Azeroth."
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_9532 = "Raio"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_9532 =
+        "Atinge um inimigo com um raio, causando dano de Natureza."
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_5187 = "Toque de Cura"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_5187 =
+        "Cura um alvo aliado."
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_700 = "Sono"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_700 =
+        "Faz um inimigo dormir por até 20 s. Dano desperta o alvo. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_8148 = "Aura de Espinhos"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_8148 =
+        "Envolve os aliados próximos em espinhos que causam dano de Natureza aos atacantes corpo a corpo."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3654 = "Mutanus, o Devorador"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3654 =
         "Dos cantos mais sombrios da mente distorcida de Naralex, a corrupção que assola o Sonho Esmeralda se manifestou na forma do pior inimigo do druida: os murlocs. A aberração conhecida como Mutanus chegou ao mundo desperto para devorar qualquer um que tente libertar Naralex das garras do Pesadelo."
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_8150 = "Estrondo Trovejante"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_8150 =
+        "Causa dano de Natureza aos inimigos próximos e os atordoa."
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7399 = "Aterrorizar"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7399 =
+        "Faz um inimigo fugir de medo por 4 s. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7967 = "Pesadelo de Naralex"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7967 =
+        "Faz um inimigo dormir por até 15 s. Ações hostis despertam o alvo. Dissipe este efeito mágico."
 
     -- MARA
     IJ_DB_DUNGEON_MARA_NAME = "Maraudon"

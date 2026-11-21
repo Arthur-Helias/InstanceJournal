@@ -2060,33 +2060,108 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_WC_BOSS_NAME_3669 = "Seigneur Cobrahn"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3669 =
         "L'habileté de Jarlaxla à maîtriser les formes animales lui a valu une renommée parmi les druides du Cercle Cénarien. Cependant, la corruption des Wailing Caverns a altéré ses capacités uniques. Maintenant, Jarlaxla a perfectionné une forme serpentine mortelle, se rebaptisant Cobrahn pour refléter son nouveau pouvoir vicieux."
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_9532 = "Éclair"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_9532 =
+        "Frappe un ennemi avec un éclair qui inflige des dégâts de Nature."
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_8040 = "Léthargie du druide"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_8040 =
+        "Endort un ennemi pendant 15 s au maximum. Les actions hostiles réveillent la cible. Dissipez cet effet magique."
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_7965 = "Forme de serpent de Cobrahn"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_7965 =
+        "Se transforme en serpent, augmentant les dégâts de ses attaques, mais attaquant plus lentement."
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_17330 = "Poison"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_17330 =
+        "Inflige des dégâts de Nature toutes les 2 s pendant 20 s. Dissipez cet effet de poison."
     IJ_DB_DUNGEON_WC_BOSS_NAME_5912 = "Dragon féerique déviant"
     IJ_DB_DUNGEON_WC_BOSS_STORY_5912 =
         "Un dragon féerique insaisissable, rarement vu parmi les habitants des Wailing Caverns. On dit qu'il possède de nombreux objets convoités sur lesquels beaucoup souhaiteraient pouvoir mettre la main, si seulement ils pouvaient les trouver en premier lieu..."
     IJ_DB_DUNGEON_WC_BOSS_NAME_61968 = "Zandara Sabot-vent"
     IJ_DB_DUNGEON_WC_BOSS_STORY_61968 =
         "Aussi glissant que les ombres elles-mêmes, le centaure Kolkar a trouvé son chemin dans une branche cachée du Gouffre sinueux à travers les fissures les plus étroites. À la tête de cette invasion se trouve la zélée Zandara Windhoof, qui a audacieusement revendiqué les Grottes des Lamentations comme son propre droit de naissance. Sa présence est une insulte directe à la Terre-Mère, n'apportant que la destruction à un endroit qui souffre déjà sous le poids du rêve raté de Naralex."
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_15659 = "Chaîne d’éclairs"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_15659 =
+        "Inflige des dégâts de Nature avec un éclair qui rebondit entre 3 cibles au maximum."
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_6982 = "Coup de vent"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_6982 =
+        "Étourdit les ennemis proches pendant 4 s."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3670 = "Seigneur Pythas"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3670 =
         "Ami d'enfance de Naralex, le guerrier Aryn a rapidement étudié le druidisme. Malgré sa formation, l'acolyte était sans défense contre la corruption qui lui ôterait la raison. Aryn a pris le nom de Pythas, combinant ses impressionnantes prouesses au corps à corps avec son arsenal druidique pour vaincre les intrus."
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_9532 = "Éclair"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_9532 =
+        "Frappe un ennemi avec un éclair qui inflige des dégâts de Nature."
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_5187 = "Toucher guérisseur"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_5187 =
+        "Soigne une cible alliée."
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_700 = "Sommeil"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_700 =
+        "Endort un ennemi pendant 20 s au maximum. Les dégâts réveillent la cible. Dissipez cet effet magique."
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_8147 = "Coup de tonnerre"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_8147 =
+        "Inflige des dégâts de Nature aux ennemis proches et ralentit leurs attaques et leurs déplacements pendant 10 s. Dissipez cet effet magique."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3674 = "Skum"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3674 =
         "Skum s'est d'abord rendu aux Wailing Caverns pour se soulager de l'environnement hostile des Tarides. Comme beaucoup d’autres habitants des grottes, il a rapidement succombé à la corruption. Ses veines palpitent désormais d'énergies sombres qui l'ont transformé en une bête puissante et impitoyable au-delà de la rédemption."
+    IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_NAME_6254 = "Éclair en chaîne"
+    IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_EFFECT_6254 =
+        "Inflige des dégâts de Nature avec un éclair qui rebondit entre 3 cibles au maximum."
     IJ_DB_DUNGEON_WC_BOSS_NAME_61965 = "Vangros"
     IJ_DB_DUNGEON_WC_BOSS_STORY_61965 =
         "La tentative de Naralex de restaurer les Tarides a donné naissance par inadvertance à un cauchemar éveillé, causant des dommages irréparables à l'équilibre de Kalimdor. Vangros témoigne de la volatilité de ces pouvoirs involontaires ; une manifestation des proliférations rampantes et violentes qui ont commencé à se déplacer d’elles-mêmes dans le labyrinthe de pierre. Cette créature dégage une magie druidique corrompue, servant de contre-mesure dangereuse contre quiconque cherche à naviguer dans le labyrinthe maudit et à libérer le Rêveur de son sommeil éternel."
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_18670 = "Repousser"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_18670 =
+        "Inflige des dégâts physiques à un ennemi et le repousse."
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_21055 = "Fracasser armure"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_21055 =
+        "Réduit l’armure de la cible pendant 30 s. Cumulable jusqu’à 5 fois."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3673 = "Seigneur Serpentis"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3673 =
         "Le chef des Druides du Croc était autrefois le meilleur élève de Naralex. Sa chute tragique découle de son désir de devenir un shan'do, ou un professeur honoré comme Naralex. Alors que la folie prenait racine, Serpentis rallia ses frères à ses côtés et forma les Druides du Croc."
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_9532 = "Éclair"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_9532 =
+        "Frappe un ennemi avec un éclair qui inflige des dégâts de Nature."
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_6778 = "Toucher guérisseur"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_6778 =
+        "Soigne une cible alliée."
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_700 = "Sommeil"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_700 =
+        "Endort un ennemi pendant 20 s au maximum. Les dégâts réveillent la cible. Dissipez cet effet magique."
     IJ_DB_DUNGEON_WC_BOSS_NAME_5775 = "Verdan l'Éternel"
     IJ_DB_DUNGEON_WC_BOSS_STORY_5775 =
         "On sait peu de choses sur cette créature avant l'arrivée de Naralex aux Grottes des Lamentations. Considéré comme le gardien originel des grottes, Verdan l'Eternel ne pouvait pas échapper à la corruption qui s'abattait sur sa demeure. Verdan est allié aux druides fous et maintient sa vigilance contre ceux qui pénètrent dans son domaine."
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_8142 = "Lianes agrippantes"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_8142 =
+        "Inflige des dégâts physiques aux ennemis proches, les renverse et les immobilise pendant 10 s. Dissipez l’immobilisation magique."
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_5164 = "Renversement"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_5164 =
+        "Lianes agrippantes étourdit également les ennemis affectés pendant 2 s."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3671 = "Dame Anacondra"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3671 =
         "Scarletleaf fut la première à se porter volontaire pour la mission autoproclamée de Naralex dans les Tarides. Après que le cauchemar de son maître lui ait brisé l'esprit, la jeune acolyte a mis son nom de côté, envisageant désormais un sinistre avenir reptilien pour Azeroth."
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_9532 = "Éclair"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_9532 =
+        "Frappe un ennemi avec un éclair qui inflige des dégâts de Nature."
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_5187 = "Toucher guérisseur"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_5187 =
+        "Soigne une cible alliée."
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_700 = "Sommeil"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_700 =
+        "Endort un ennemi pendant 20 s au maximum. Les dégâts réveillent la cible. Dissipez cet effet magique."
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_8148 = "Aura d’épines"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_8148 =
+        "Entoure les alliés proches d’épines qui infligent des dégâts de Nature aux attaquants en mêlée."
     IJ_DB_DUNGEON_WC_BOSS_NAME_3654 = "Mutanus le Dévoreur"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3654 =
         "Depuis les recoins les plus sombres de l'esprit tordu de Naralex, la corruption qui sévit dans le Rêve d'Émeraude s'est manifestée sous la forme du pire ennemi du druide : les murlocs. L'aberration connue sous le nom de Mutanus est venue dans le monde éveillé pour dévorer tous ceux qui cherchent à libérer Naralex des griffes du Cauchemar."
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_8150 = "Fracas du tonnerre"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_8150 =
+        "Inflige des dégâts de Nature aux ennemis proches et les étourdit."
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7399 = "Terrifier"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7399 =
+        "Fait fuir un ennemi de peur pendant 4 s. Dissipez cet effet magique."
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7967 = "Cauchemar de Naralex"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7967 =
+        "Endort un ennemi pendant 15 s au maximum. Les actions hostiles réveillent la cible. Dissipez cet effet magique."
 
     -- MARA
     IJ_DB_DUNGEON_MARA_NAME = "Maraudon"

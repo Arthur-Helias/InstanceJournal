@@ -2837,33 +2837,108 @@ IJ_DB_DUNGEON_WC_BOSS_STORY_3653 =
 IJ_DB_DUNGEON_WC_BOSS_NAME_3669 = "Lord Cobrahn"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3669 =
     "Jarlaxla's skill at harnessing animal forms earned him renown among the druids of the Cenarion Circle. However, the Wailing Caverns' corruption twisted his unique abilities. Now, Jarlaxla has perfected a deadly serpentine form, renaming himself Cobrahn to reflect his vicious new found power."
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_9532 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_8040 = "Druid's Slumber"
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_8040 =
+    "Puts an enemy to sleep for up to 15 sec. Hostile actions awaken the target. Dispel this Magic effect."
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_7965 = "Cobrahn Serpent Form"
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_7965 =
+    "Transforms into a serpent, increasing attack damage but attacking more slowly."
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_17330 = "Poison"
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_17330 =
+    "Deals Nature damage every 2 sec. for 20 sec. Remove this Poison effect."
 IJ_DB_DUNGEON_WC_BOSS_NAME_5912 = "Deviate Faerie Dragon"
 IJ_DB_DUNGEON_WC_BOSS_STORY_5912 =
     "An elusive faerie dragon, rarely seen among the denizens of Wailing Caverns. It is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter it in the first place..."
 IJ_DB_DUNGEON_WC_BOSS_NAME_61968 = "Zandara Windhoof"
 IJ_DB_DUNGEON_WC_BOSS_STORY_61968 =
     "As slippery as the shadows themselves, the Kolkar centaur found their way into a hidden branch of the Winding Chasm through the narrowest of cracks. Leading this invasion is the zealous Zandara Windhoof, who has audaciously claimed the Wailing Caverns as her own birthright. Her presence is a direct insult to the Earthmother, bringing nothing but destruction to a place already suffering under the weight of Naralex's failed dream."
+IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_15659 = "Chain Lightning"
+IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_15659 =
+    "Deals Nature damage with lightning that arcs between up to 3 targets."
+IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_6982 = "Gust of Wind"
+IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_6982 =
+    "Stuns nearby enemies for 4 sec."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3670 = "Lord Pythas"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3670 =
     "A childhood friend of Naralex, the warrior Aryn was a quick study in druidism. Despite his training, the acolyte was defenseless against the corruption that would strip away his sanity. Aryn has taken on the name Pythas, combining his impressive melee prowess with his druidic arsenal to vanquish intruders."
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_9532 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_5187 = "Healing Touch"
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_5187 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_700 = "Sleep"
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_700 =
+    "Puts an enemy to sleep for up to 20 sec. Damage awakens the target. Dispel this Magic effect."
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_8147 = "Thunderclap"
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_8147 =
+    "Deals Nature damage to nearby enemies and slows their attacks and movement for 10 sec. Dispel this Magic effect."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3674 = "Skum"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3674 =
     "Skum first journeyed to the Wailing Caverns for relief from the Barrens' hostile environment. Like many of the caves' other inhabitants, he quickly succumbed to corruption. His veins now pulse with dark energies that have transformed him into a mighty and ruthless beast beyond redemption."
+IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_NAME_6254 = "Chained Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_EFFECT_6254 =
+    "Deals Nature damage with lightning that arcs between up to 3 targets."
 IJ_DB_DUNGEON_WC_BOSS_NAME_61965 = "Vangros"
 IJ_DB_DUNGEON_WC_BOSS_STORY_61965 =
     "Naralex's attempt to restore the Barrens inadvertently birthed a waking nightmare, causing irreparable damage to the balance of Kalimdor. Vangros is a testament to the volatility of these involuntary powers; a manifestation of the rampant, violent overgrowths that have begun to move of their own accord within the stone labyrinth. This creature radiates a corrupted druidic magic, serving as a dangerous countermeasure against any who seek to navigate the cursed maze and free the Dreamer from his eternal slumber."
+IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_18670 = "Knock Away"
+IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_18670 =
+    "Deals Physical damage to an enemy and knocks it back."
+IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_21055 = "Crush Armor"
+IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_21055 =
+    "Reduces the target’s armor for 30 sec. Stacks up to 5 times."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3673 = "Lord Serpentis"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3673 =
     "The Druids of the Fang's leader was once Naralex's finest student. His tragic downfall stemmed from his desire to become a shan'do, or honored teacher like Naralex. As insanity took root, Serpentis rallied his brethren to his side and formed the Druids of the Fang."
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_9532 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_6778 = "Healing Touch"
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_6778 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_700 = "Sleep"
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_700 =
+    "Puts an enemy to sleep for up to 20 sec. Damage awakens the target. Dispel this Magic effect."
 IJ_DB_DUNGEON_WC_BOSS_NAME_5775 = "Verdan the Everliving"
 IJ_DB_DUNGEON_WC_BOSS_STORY_5775 =
     "Little is known about this creature prior to Naralex's arrival at the Wailing Caverns. Thought to be the caves' original guardian, Verdan the Everliving could not escape the corruption that befell its home. Verdan is allied with the insane druids and maintains its vigil against those who trespass into its domain."
+IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_8142 = "Grasping Vines"
+IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_8142 =
+    "Deals Physical damage to nearby enemies, knocks them down and roots them for 10 sec. Dispel the Magic root."
+IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_5164 = "Knockdown"
+IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_5164 =
+    "Grasping Vines also stuns affected enemies for 2 sec."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3671 = "Lady Anacondra"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3671 =
     "Scarletleaf was the first to volunteer for Naralex's self-appointed mission to the Barrens. After her master's nightmare shattered her mind, the young acolyte cast aside her name, now envisioning a sinister reptilian future for Azeroth."
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_9532 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_5187 = "Healing Touch"
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_5187 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_700 = "Sleep"
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_700 =
+    "Puts an enemy to sleep for up to 20 sec. Damage awakens the target. Dispel this Magic effect."
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_8148 = "Thorns Aura"
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_8148 =
+    "Surrounds nearby allies with thorns that deal Nature damage to melee attackers."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3654 = "Mutanus the Devourer"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3654 =
     "From the darkest corners of Naralex's twisted mind, the corruption plaguing the Emerald Dream has manifested in the form of the druid's worst enemy: murlocs. The aberration known as Mutanus has come to the waking world to devour any who seek to liberate Naralex from the Nightmare's clutches."
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_8150 = "Thundercrack"
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_8150 =
+    "Deals Nature damage to nearby enemies and stuns them."
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7399 = "Terrify"
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7399 =
+    "Causes an enemy to flee in fear for 4 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7967 = "Naralex's Nightmare"
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7967 =
+    "Puts an enemy to sleep for up to 15 sec. Hostile actions awaken the target. Dispel this Magic effect."
 
 -- WC Loot
 IJ_LOOT_NAME_13245 = "Kresh's Back"

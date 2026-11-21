@@ -2930,33 +2930,108 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_WC_BOSS_NAME_3669 = "考布莱恩领主"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3669 =
         "贾拉克斯拉驾驭动物形态的技巧为他在塞纳里奥议会的德鲁伊中赢得了声誉。然而，哀嚎洞穴的腐败扭曲了他独特的能力。现在，贾拉克斯拉已经完善了致命的蛇形形态，并将自己重新命名为科布拉恩，以反映他新发现的邪恶力量。"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_9532 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_8040 = "德鲁伊的睡眠"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_8040 =
+        "使一名敌人沉睡，最多持续15秒。敌对行为会将其唤醒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_7965 = "考布莱恩毒蛇形态"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_7965 =
+        "变成毒蛇，提高攻击伤害，但攻击速度降低。"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_17330 = "毒药"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_17330 =
+        "每2秒造成一次自然伤害，持续20秒。解除此中毒效果。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_5912 = "变异精灵龙"
     IJ_DB_DUNGEON_WC_BOSS_STORY_5912 =
         "一条难以捉摸的精灵龙，在哀嚎洞穴的居民中很少见到。据说它拥有许多令人垂涎的物品，很多人都希望能亲手得到它们，如果他们能一开始就遇到它就好了……"
     IJ_DB_DUNGEON_WC_BOSS_NAME_61968 = "赞达拉·风蹄"
     IJ_DB_DUNGEON_WC_BOSS_STORY_61968 =
         "就像阴影本身一样滑溜，科卡半人马通过最狭窄的裂缝进入了蜿蜒峡谷的一个隐藏分支。领导这次入侵的是热心的赞达拉·风蹄，她大胆地宣称哀嚎洞穴是她与生俱来的权利。她的存在是对大地母亲的直接侮辱，只会给这个已经因纳拉雷克斯失败的梦想而遭受重压的地方带来毁灭。"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_15659 = "闪电链"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_15659 =
+        "以闪电造成自然伤害，最多在3个目标之间跳跃。"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_6982 = "阵风"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_6982 =
+        "使附近的敌人昏迷4秒。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3670 = "皮萨斯领主"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3670 =
         "战士艾林是纳拉雷克斯儿时的朋友，他对德鲁伊教的研究很快。尽管受过训练，这位侍僧对于那些会剥夺他理智的腐败毫无防御能力。艾林化名为皮萨斯，将他令人印象深刻的近战能力与德鲁伊武库相结合，以击败入侵者。"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_9532 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_5187 = "治疗之触"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_5187 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_700 = "催眠术"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_700 =
+        "使一名敌人沉睡，最多持续20秒。受到伤害会醒来。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_8147 = "雷霆一击"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_8147 =
+        "对附近的敌人造成自然伤害，并降低其攻击和移动速度，持续10秒。驱散此魔法效果。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3674 = "斯卡姆"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3674 =
         "斯库姆第一次前往哀嚎洞穴是为了摆脱贫瘠之地的恶劣环境。和洞穴里的许多其他居民一样，他很快就陷入了腐败。他的血管现在充满了黑暗能量，这使他变成了一个强大而残酷的野兽，无法救赎。"
+    IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_NAME_6254 = "链状闪电"
+    IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_EFFECT_6254 =
+        "以闪电造成自然伤害，最多在3个目标之间跳跃。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_61965 = "范格罗斯"
     IJ_DB_DUNGEON_WC_BOSS_STORY_61965 =
         "纳拉雷克斯恢复贫瘠之地的尝试无意中引发了一场噩梦，对卡利姆多的平衡造成了无法挽回的损害。 范格罗斯 证明了这些非自愿权力的波动性。这是在石头迷宫中开始自行移动的猖獗、暴力的过度生长的表现。这种生物散发着腐化的德鲁伊魔法，对任何试图穿越被诅咒的迷宫并将梦想家从永恒的沉睡中解放出来的人来说是一种危险的对策。"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_18670 = "击飞"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_18670 =
+        "对一名敌人造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_21055 = "碾碎护甲"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_21055 =
+        "降低目标的护甲，持续30秒，最多叠加5层。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3673 = "瑟芬迪斯领主"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3673 =
         "尖牙德鲁伊的领袖曾经是纳拉雷克斯最出色的学生。他的悲剧性堕落，源于他渴望成为一位杉多，也就是像纳拉雷克斯那样受人尊敬的老师。随着疯狂蔓延，蛇王将他的兄弟们召集到自己麾下，并组建了尖牙德鲁伊。"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_9532 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_6778 = "治疗之触"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_6778 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_700 = "催眠术"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_700 =
+        "使一名敌人沉睡，最多持续20秒。受到伤害会醒来。驱散此魔法效果。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_5775 = "永生者沃尔丹"
     IJ_DB_DUNGEON_WC_BOSS_STORY_5775 =
         "在纳拉雷克斯抵达哀嚎洞穴之前，人们对这种生物知之甚少。永生者维尔丹被认为是洞穴最初的守护者，但他无法逃脱降临到其家园的腐化。维尔丹与疯狂的德鲁伊结盟，并对那些侵入其领地的人保持警惕。"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_8142 = "缠绕藤蔓"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_8142 =
+        "对附近的敌人造成物理伤害，将其击倒并定身10秒。驱散此魔法定身效果。"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_5164 = "击倒"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_5164 =
+        "缠绕藤蔓还会使受影响的敌人昏迷2秒。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3671 = "安娜科德拉女士"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3671 =
         "红叶是第一个自愿参加纳拉雷克斯自封的贫瘠之地任务的人。在主人的噩梦击碎了她的心智之后，这位年轻的学徒抛弃了自己的名字，现在正在为艾泽拉斯设想一个险恶的爬行动物未来。"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_9532 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_5187 = "治疗之触"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_5187 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_700 = "催眠术"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_700 =
+        "使一名敌人沉睡，最多持续20秒。受到伤害会醒来。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_8148 = "荆棘光环"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_8148 =
+        "使附近的友方单位被荆棘包围，对近战攻击者造成自然伤害。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3654 = "吞噬者穆坦努斯"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3654 =
         "从纳拉雷克斯扭曲心灵的最黑暗角落，困扰翡翠梦境的腐败以德鲁伊最大的敌人：鱼人的形式显现出来。被称为“穆塔努斯”的异兽来到了现实世界，吞噬了所有试图将纳拉雷克斯从梦魇魔掌中解放出来的人。"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_8150 = "雷霆震裂"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_8150 =
+        "对附近的敌人造成自然伤害并使其昏迷。"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7399 = "恐吓"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7399 =
+        "使一名敌人因恐惧而逃跑4秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7967 = "纳拉雷克斯的梦魇"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7967 =
+        "使一名敌人沉睡，最多持续15秒。敌对行为会将其唤醒。驱散此魔法效果。"
 
     -- WC Loot
     IJ_LOOT_NAME_13245 = "克雷什之背"
