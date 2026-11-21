@@ -4221,12 +4221,20 @@ if GetLocale() == "esES" then
     IJ_DB_POI_WHC_NAME = "Cavernas de Cuerno de Viento"
     IJ_DB_POI_TH_NAME = "Bastión Fauces de Madera"
     IJ_DB_POI_TT_NAME = "Túneles Fauces de Madera"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_3143 = "Rugido glacial"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_3143 =
+        "Inflige daño de Escarcha a los enemigos en un radio de 10 m y aturde a los que están a menos de 5 m durante 3 s.\n\nDisipa este efecto mágico."
     IJ_DB_DUNGEON_FH_BOSS_NAME_tansha = "Tan'sha la elegante"
-    IJ_DB_DUNGEON_FH_BOSS_STORY_tansha = "Frostmane Hollow guarda bien sus secretos: Tan'sha the Sleek entre ellos."
+    IJ_DB_DUNGEON_FH_BOSS_STORY_tansha =
+        "Tan’sha es un leopardo de las nieves que se encuentra junto a Controlador Oboka en la mazmorra Hueco Melenaescarcha. Shandlar Thethis busca su impecable pelaje blanco para un manto encargado por Astalor de la Casa Sunsworn."
     IJ_DB_DUNGEON_FH_BOSS_NAME_ubukaz = "Maestro de batalla Ubukaz"
-    IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz = "Sin crónica, sin registro, sin relato: Battlemaster Ubukaz existe más allá del alcance de la historia."
+    IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz =
+        "Ubukaz es un venerado luchador Peloescarcha que reúne a los guerreros de su tribu para la batalla. Los exploradores de Forjaz han rastreado la amenaza trol de Dun Morogh hasta su bastión en la mazmorra Hueco Melenaescarcha."
     IJ_DB_DUNGEON_FH_BOSS_NAME_kanza = "Kan'za la Vidente"
     IJ_DB_DUNGEON_FH_BOSS_STORY_kanza = "Aquellos que han entrado en Frostmane Hollow y han vivido para hablar de Kan'za the Vidente, si es que existen, guardan silencio sobre el asunto."
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_41592 = "Ritual Peloescarcha"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_41592 =
+        "Los ritualistas canalizan sanación sobre Hailar cada segundo. Mátalos para detener la sanación."
     IJ_DB_DUNGEON_FH_BOSS_NAME_hailar = "Hailar el Frígido"
     IJ_DB_DUNGEON_FH_BOSS_STORY_hailar = "Las heladas profundidades de Frostmane Hollow se han cobrado muchas vidas; Se desconoce si alguno de ellos supo alguna vez quién era realmente Hailar el Frígido."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_vortalus = "Embajador Vortalus"
@@ -4263,30 +4271,36 @@ if GetLocale() == "esES" then
     IJ_DB_RAID_ONY_BOSS_NAME_axelus = "Comandante de cría Axelus"
     IJ_DB_RAID_ONY_BOSS_STORY_axelus = "La prole no habla de sus comandantes con los forasteros, y menos aún el comandante de progenie Axelus."
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tansha = "Tan'sha la elegante"
-    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tanshaintimidatingshout = "Grito intimidante"
-    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_tanshaintimidatingshout = "Tan'sha les grita a los enemigos cercanos, lo que hace que huyan aterrorizados durante 8 segundos."
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_19134 = "Grito intimidante"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_19134 =
+        "Hace que el objetivo principal se encoja de miedo y los enemigos cercanos huyan durante 8 s."
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_oboka = "Controlador Oboka"
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_obokamendpet = "Reparar mascota"
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_obokamendpet = "Oboka deja de luchar para curar a Tan'sha."
-    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_enrage = "Enfurecer"
-    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_enrage = "Con un 20% de salud restante, Ubukaz se enfurece, lo que aumenta significativamente el daño que inflige a sus enemigos."
+    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_28131 = "Enfurecer"
+    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_28131 =
+        "Al llegar al 20% de salud, se enfurece y aumenta su velocidad de ataque un 40% y el daño infligido un 25%."
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaadds = "Agregados de Kanza"
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaadds =
         "Kan'za comienza la pelea con dos Frostmane Snowcaller que lo ayudarán. ||norte||  ||norte|| Estos agregados deben ser priorizados por los que causan daños sobre el jefe."
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaaddsfrostbolt = "Descarga de Escarcha"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt = "Frostmane Snowcaller lanza un rayo de escarcha a su objetivo, lo que le inflige daño de escarcha y lo ralentiza."
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzablizzard = "Ventisca"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzablizzard = "Kan'za lanza una tormenta de nieve escalofriante que inflige daño de escarcha en un área de efecto."
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzafrostbolt = "Descarga de Escarcha"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzafrostbolt = "Kan'za lanza un rayo de escarcha a su objetivo, lo que le inflige daño de escarcha y lo ralentiza."
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt =
+        "Inflige daño de Escarcha y reduce la velocidad de movimiento del objetivo un 40% durante 6 s.\n\nDisipa este efecto mágico."
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_6141 = "Ventisca"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_6141 =
+        "Canaliza daño de Escarcha en una zona durante 8 s.\n\nSal de la zona afectada."
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_837 = "Descarga de Escarcha"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_837 =
+        "Inflige daño de Escarcha y reduce la velocidad de movimiento del objetivo un 40% durante 6 s.\n\nDisipa este efecto mágico."
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailaradds = "Ritualistas Peloescarcha"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailaradds =
         "Hailar comienza la pelea con cinco ritualistas de Frostmane que seguirán curándolo mientras estén vivos. ||norte||  ||norte|| El grupo necesita matar a estos agregados antes de poder matar a Hailar."
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_16803 = "Congelación instantánea"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_16803 =
-        "Hailar lanza un congelamiento repentino, atacando a todos los enemigos en un radio de 10 yardas, causando 56 de daño por escarcha y congelándolos en su lugar por hasta 5 segundos."
-    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailarfrostbolt = "Descarga de Escarcha"
-    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailarfrostbolt = "Hailar lanza un rayo de escarcha a su objetivo, lo que le inflige daño de escarcha y lo ralentiza."
+        "Inflige daño de Escarcha a los enemigos en un radio de 10 m y los aturde durante un máximo de 5 s.\n\nDisipa este efecto mágico."
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_8406 = "Descarga de Escarcha"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_8406 =
+        "Inflige daño de Escarcha y reduce la velocidad de movimiento del objetivo un 40% durante 7 s.\n\nDisipa este efecto mágico."
     IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "Racha"
     IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 = "Vortalus aturde a un enemigo aleatorio, dejándolo incapaz de moverse o atacar durante 4 segundos."
     IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_vortaluschainlightning = "Cadena de relámpagos"

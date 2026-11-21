@@ -4308,37 +4308,52 @@ IJ_DB_DUNGEON_FH_STORY =
     "Nestled deep within the frozen peaks of Dun Morogh, Frostmane Hollow has been the stronghold of the Frostmane tribe since long before the dwarves carved their great halls into the mountain. Once a proud and expansive people, the Frostmane have been pushed further and further into the cold by Ironforge's relentless expansion; their hunting grounds seized, their shrines defiled. What remains of the tribe has grown feral with fury, conducting raids on dwarven settlements with a ferocity born not of savagery, but of desperation. To the Frostmane, this is not war. It is survival."
 
 -- FH Bosses
+IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_3143 = "Glacial Roar"
+IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_3143 =
+    "Deals Frost damage to enemies within 10 yards and stuns those within 5 yards for 3 sec.\n\nDispel this Magic effect."
 IJ_DB_DUNGEON_FH_BOSS_NAME_tansha = "Tan'sha the Sleek"
-IJ_DB_DUNGEON_FH_BOSS_STORY_tansha = "Frostmane Hollow keeps its secrets well - Tan'sha the Sleek among them."
+IJ_DB_DUNGEON_FH_BOSS_STORY_tansha =
+    "Tan’sha is a snow leopard found alongside Handler Oboka in Frostmane Hollow. Shandlar Thethis seeks its flawless white pelt for a mantle commissioned by Astalor of House Sunsworn."
 IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tansha = "Tan'sha the Sleek"
-IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tanshaintimidatingshout = "Intimidating Shout"
-IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_tanshaintimidatingshout = "Tan'sha shouts at nearby enemies, causing them to flee in fear for 8 seconds."
+IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_19134 = "Intimidating Shout"
+IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_19134 =
+    "Causes the primary target to cower in fear and nearby enemies to flee for 8 sec."
 IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_oboka = "Handler Oboka"
 IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_obokamendpet = "Mend Pet"
 IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_obokamendpet = "Oboka stops fighting to heal Tan'sha."
 IJ_DB_DUNGEON_FH_BOSS_NAME_ubukaz = "Battlemaster Ubukaz"
-IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz = "No chronicle, no record, no account - Battlemaster Ubukaz exists beyond the reach of history entirely."
-IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_enrage = "Enrage"
-IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_enrage = "At 20% remaining health, Ubukaz becomes enraged, increasing the damage he deals to his enemies significantly."
+IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz =
+    "Ubukaz is a revered Frostmane fighter who rallies the tribe’s warriors to battle. Ironforge’s scouts have traced the troll threat in Dun Morogh to his stronghold in Frostmane Hollow."
+IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_28131 = "Enrage"
+IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_28131 =
+    "At 20% health, becomes enraged, increasing attack speed by 40% and damage dealt by 25%."
 IJ_DB_DUNGEON_FH_BOSS_NAME_kanza = "Kan'za the Seer"
 IJ_DB_DUNGEON_FH_BOSS_STORY_kanza = "Those who have entered Frostmane Hollow and lived to speak of Kan'za the Seer are, if they exist at all, silent on the matter."
 IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaadds = "Kan'za's Adds"
 IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaadds = "Kan'za starts the fight with two Frostmane Snowcaller that will assist him.\n\nThese adds should be prioritized by the damage dealers over the boss"
 IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaaddsfrostbolt = "Frostbolt"
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt = "The Frostmane Snowcaller casts a frostbolt at his target, dealing frost damage and slowing them."
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzablizzard = "Blizzard"
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzablizzard = "Kan'za casts a chilling blizzard, dealing frost damage in an area of effect."
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzafrostbolt = "Frostbolt"
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzafrostbolt = "Kan'za casts a frostbolt at his target, dealing frost damage and slowing them."
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt =
+    "Deals Frost damage and reduces the target’s movement speed by 40% for 6 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_6141 = "Blizzard"
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_6141 =
+    "Channels Frost damage into an area for 8 sec.\n\nMove out of the affected area."
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_837 = "Frostbolt"
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_837 =
+    "Deals Frost damage and reduces the target’s movement speed by 40% for 6 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_41592 = "Frostmane Ritual"
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_41592 =
+    "The Ritualists channel healing into Hailar every second. Kill them to stop the healing."
 IJ_DB_DUNGEON_FH_BOSS_NAME_hailar = "Hailar the Frigid"
 IJ_DB_DUNGEON_FH_BOSS_STORY_hailar = "The frozen depths of Frostmane Hollow have claimed many lives; whether any of them ever learned who Hailar the Frigid truly was remains unknown."
 IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailaradds = "Frostmane Ritualists"
 IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailaradds =
     "Hailar starts the fight with five Frostmane Ritualists that will keep on healing him as long as they are alive.\n\nThe group needs to kill these adds before being able to kill Hailar."
 IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_16803 = "Flash Freeze"
-IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_16803 = "Hailar casts a flash freeze, blasting all enemies within 10 yards for 56 frost damage and freezing them in place for up to 5 seconds."
-IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailarfrostbolt = "Frostbolt"
-IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailarfrostbolt = "Hailar casts a frostbolt at his target, dealing frost damage and slowing them."
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_16803 =
+    "Deals Frost damage to enemies within 10 yards and stuns them for up to 5 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_8406 = "Frostbolt"
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_8406 =
+    "Deals Frost damage and reduces the target’s movement speed by 40% for 7 sec.\n\nDispel this Magic effect."
 
 -- FH Loot
 IJ_LOOT_NAME_213 = "Ice-Stitched Cuffs"

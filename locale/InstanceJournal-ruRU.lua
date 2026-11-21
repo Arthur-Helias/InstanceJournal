@@ -4275,14 +4275,21 @@ if GetLocale() == "ruRU" then
     IJ_DB_POI_WHC_NAME = "Пещеры Виндхорна"
     IJ_DB_POI_TH_NAME = "Крепость Древесной Пасти"
     IJ_DB_POI_TT_NAME = "Туннели Древесной Пасти"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_3143 = "Ледяной рев"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_3143 =
+        "Наносит урон от магии льда противникам в радиусе 10 м и оглушает находящихся в радиусе 5 м на 3 сек.\n\nРассеяйте этот магический эффект."
     IJ_DB_DUNGEON_FH_BOSS_NAME_tansha = "Тан'ша Блестящая"
-    IJ_DB_DUNGEON_FH_BOSS_STORY_tansha = "Лощина Морозной Гривы хорошо хранит свои секреты, в том числе и Тан'ша Блестящая."
+    IJ_DB_DUNGEON_FH_BOSS_STORY_tansha =
+        "Тан’ша — снежный барс, сражающийся вместе со своим смотрителем Обокой в подземелье «Лощина Ледяной Гривы». Шандлар Тетис разыскивает его безупречную белую шкуру для мантии, заказанной Асталором из дома Сансворн."
     IJ_DB_DUNGEON_FH_BOSS_NAME_ubukaz = "Боевой мастер Убуказ"
     IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz =
-        "Ни хроники, ни записей, ни отчетов — военачальник Убуказ полностью существует вне досягаемости истории."
+        "Убуказ — почитаемый боец племени Мерзлогривов, созывающий его воинов на битву. Разведчики Стальгорна выследили источник тролльей угрозы в Дун Мороге до его оплота в подземелье «Лощина Ледяной Гривы»."
     IJ_DB_DUNGEON_FH_BOSS_NAME_kanza = "Кан'за Провидец"
     IJ_DB_DUNGEON_FH_BOSS_STORY_kanza =
         "Те, кто вошел в Лощину Ледяной Гривы и дожил до того, чтобы говорить о Кан'зе Провидце, если они вообще существуют, хранят молчание по этому поводу."
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_41592 = "Ритуал Мерзлогривов"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_41592 =
+        "Ритуалисты каждую секунду исцеляют Хайлара поддерживаемым заклинанием. Убейте их, чтобы прекратить исцеление."
     IJ_DB_DUNGEON_FH_BOSS_NAME_hailar = "Хайлар Холодный"
     IJ_DB_DUNGEON_FH_BOSS_STORY_hailar =
         "Ледяные глубины Лощины Ледяной Гривы унесли множество жизней; Узнал ли кто-нибудь из них когда-либо, кем на самом деле был Хайлар Холодный, остается неизвестным."
@@ -4327,33 +4334,36 @@ if GetLocale() == "ruRU" then
     IJ_DB_RAID_ONY_BOSS_STORY_axelus =
         "Выводок не рассказывает о своих командирах посторонним, а командир выводка Акселус — меньше всего."
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tansha = "Тан'ша Блестящая"
-    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tanshaintimidatingshout = "Устрашающий крик"
-    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_tanshaintimidatingshout =
-        "Тан'ша кричит на ближайших врагов, заставляя их в страхе бежать в течение 8 секунд."
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_19134 = "Устрашающий крик"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_19134 =
+        "Заставляет основную цель съежиться от страха, а ближайших противников — бежать в течение 8 сек."
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_oboka = "Хэндлер Обока"
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_obokamendpet = "Починить питомца"
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_obokamendpet = "Обока прекращает борьбу за исцеление Тан'ши."
-    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_enrage = "Разгневать"
-    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_enrage =
-        "Когда у него остается 20% здоровья, Убуказ приходит в ярость, значительно увеличивая урон, который он наносит своим врагам."
+    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_28131 = "Разгневать"
+    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_28131 =
+        "При 20% здоровья впадает в исступление, повышая скорость атаки на 40%, а наносимый урон — на 25%."
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaadds = "Добавления Кан'зы"
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaadds =
         "Кан'за начинает бой с двумя ледяными призывателями снега, которые будут ему помогать. ||н||  ||н|| Эти адды должны быть приоритетными для дилеров урона, а не для босса."
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaaddsfrostbolt = "Ледяная стрела"
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt =
-        "Морозногривый призыватель снега бросает в цель ледяную стрелу, нанося ей урон от холода и замедляя ее."
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzablizzard = "Метель"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzablizzard = "Кан'за вызывает леденящую метель, нанося урон от холода в области действия."
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzafrostbolt = "Ледяная стрела"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzafrostbolt = "Кан'за бросает в цель ледяную стрелу, нанося ей урон от льда и замедляя ее."
+        "Наносит урон от магии льда и снижает скорость передвижения цели на 40% на 6 сек.\n\nРассеяйте этот магический эффект."
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_6141 = "Метель"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_6141 =
+        "В течение 8 сек. поддерживает заклинание, наносящее урон от магии льда в области действия.\n\nВыйдите из пораженной области."
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_837 = "Ледяная стрела"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_837 =
+        "Наносит урон от магии льда и снижает скорость передвижения цели на 40% на 6 сек.\n\nРассеяйте этот магический эффект."
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailaradds = "Ритуалисты Ледяной Гривы"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailaradds =
         "Хайлар начинает бой с пятью ритуалистами Ледяной Гривы, которые будут исцелять его, пока они живы. ||н||  ||н|| Группе необходимо убить этих аддов, прежде чем они смогут убить Хайлара."
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_16803 = "Мгновенное замораживание"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_16803 =
-        "Хайлар применяет мгновенное замораживание, нанося всем противникам в радиусе 10 м 56 морозного урона и замораживая их на месте на срок до 5 секунд."
-    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailarfrostbolt = "Ледяная стрела"
-    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailarfrostbolt = "Хайлар бросает в цель ледяную стрелу, нанося ей урон от льда и замедляя ее."
+        "Наносит урон от магии льда противникам в радиусе 10 м и оглушает их до 5 сек.\n\nРассеяйте этот магический эффект."
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_8406 = "Ледяная стрела"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_8406 =
+        "Наносит урон от магии льда и снижает скорость передвижения цели на 40% на 7 сек.\n\nРассеяйте этот магический эффект."
     IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "Порыв ветра"
     IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 =
         "Ворталус оглушает случайного врага, лишая его возможности двигаться или атаковать в течение 4 секунд."
