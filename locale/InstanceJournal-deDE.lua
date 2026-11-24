@@ -4467,19 +4467,86 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_FH_BOSS_NAME_hailar = "Hailar der Kalte"
     IJ_DB_DUNGEON_FH_BOSS_STORY_hailar = "Die gefrorenen Tiefen von Frostmane Hollow haben viele Menschenleben gefordert; Ob einer von ihnen jemals erfahren hat, wer Hailar der Kalte wirklich war, bleibt unbekannt."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_vortalus = "Botschafter Vortalus"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus = "Im Windhorn Canyon gibt es keine Aufzeichnungen über Botschafter Vortalus – nur den Titel und die damit verbundene Bedrohung."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus =
+        "Botschafter Vortalus steht im Mittelpunkt eines Bündnisses zwischen Luftelementaren und den Blackwind-Tauren, die den Windhorn Canyon besetzen. Ein vom Irdenen Ring untersuchter Erlass offenbart, dass die Elementare einen Angriff koordinierten, als die Verteidigung des Ordens geschwächt war. Der Zweck ihres Pakts bleibt unklar, weshalb Shovu einen Schamanen entsendet, um Vortalus zu verbannen, bevor ihre Pläne weiter voranschreiten."
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "Windstoß"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 =
+        "Betäubt nahe Gegner für 4 Sek."
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_22355 = "Kettenblitzschlag"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_22355 =
+        "Verursacht Naturschaden mit einem Blitz, der auf bis zu 3 Ziele überspringt."
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_36578 = "Verschlingender Wirbel"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_36578 =
+        "Fügt nahen Gegnern alle 3 Sek. Naturschaden zu und verringert ihre Trefferchance um 10%."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_pathun = "Pathun Duskhide"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun = "Was auch immer Pathun Duskhide in die Schlucht brachte, es wurde nicht aufgezeichnet. Was auch immer ihn dort gehalten hat, noch weniger."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun =
+        "Pathun Duskhide ist der Meister der Jagd im Windhorn Canyon. Mit Hakennetzen und der rohen Kraft eines Jägers macht er die besetzte Schlucht zu seinem Jagdrevier und streckt Eindringlinge mit zermalmenden Stampfern nieder."
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_14030 = "Hakennetz"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_14030 =
+        "Fügt einem Gegner körperlichen Schaden zu und macht ihn für 10 Sek. bewegungsunfähig."
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_11554 = "Demoralisierender Ruf"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_11554 =
+        "Verringert die Nahkampfangriffskraft naher Gegner für 30 Sek."
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_6266 = "Kodostampfen"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_6266 =
+        "Fügt nahen Gegnern körperlichen Schaden zu und betäubt sie für 3 Sek."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_ahgktos = "Ahgk'tos der Reine"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos = "Rein in welcher Hinsicht und nach wessen Maß – diejenigen, die hätten antworten können, sind schon lange aus dem Windhorn Canyon verschwunden."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos =
+        "Ahgk'tos der Reine ist eine Windnatter im Windhorn Canyon. Blitze sammeln sich um die Kreatur und bilden einen Schild gegen Angreifer sowie Sturmwolken, die den umliegenden Boden verheeren. Der Ursprung seines Titels bleibt unbekannt."
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_23105 = "Blitzwolke"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_23105 =
+        "Erzeugt eine Blitzwolke, die sofort und dann 15 Sek. lang alle 5 Sek. Naturschaden verursacht. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_12882 = "Flügelschlag"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_12882 =
+        "Stößt Gegner in einem kegelförmigen Bereich vor dem Zaubernden zurück."
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_945 = "Blitzschlagschild"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_945 =
+        "Umhüllt den Zaubernden mit 3 Blitzladungen, die Angreifern Naturschaden zufügen. Jeder Gegenschlag verbraucht eine Ladung. Bannt diesen magischen Stärkungseffekt."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_walgan = "Walgan-Blutrufer"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan = "Der Name Walgan Bloodcaller hat keine Chronik durchlaufen, keine Spuren hinterlassen – nichts als den Namen selbst."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan =
+        "Walgan-Blutrufer dient als Waffenmeister im Windhorn Canyon. Seine spaltenden Hiebe und zermalmenden Stampfer machen ihn zu einem furchteinflößenden Gegner für jeden, der die besetzte Festung durchqueren will. Wird er herausgefordert, treibt ihn seine Wut zu noch größerer Gewalt."
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16044 = "Spalten"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16044 =
+        "Fügt einem Gegner und seinen nahen Verbündeten körperlichen Schaden zu."
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16727 = "Kriegsdonner"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16727 =
+        "Fügt nahen Gegnern körperlichen Schaden zu und betäubt sie für 5 Sek."
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_28131 = "Wutanfall"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_28131 =
+        "Erhöht den verursachten Schaden und das Angriffstempo."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_narlgom = "Knochensprecher Narlgom"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom = "Zu den Grimmtotem, die die Windhornschlucht eroberten, zählt auch Knochensprecher Narlgom – und das ist alles, was bekannt ist."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom =
+        "Knochensprecher Narlgom setzt im Windhorn Canyon Knochenrüstung und zerstörerische Feuermagie ein. Seine Beschwörungen rufen Rotag an und verbinden dessen Namen mit den dunklen Riten in der besetzten Festung. Wer ihn herausfordert, muss sowohl seine schützende Zauberei als auch den Feuerregen überstehen."
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_11445 = "Knochenrüstung"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_11445 =
+        "Umhüllt den Zaubernden mit einer Knochenrüstung, die bis zu 60 Sek. lang Schaden absorbiert. Bannt diesen magischen Stärkungseffekt."
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_57747 = "Feuerregen"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_57747 =
+        "Kanalisiert einen Feuerregen, der in einem Bereich 9 Sek. lang alle 3 Sek. Feuerschaden verursacht. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_42004 = "Rotag beschwören"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_42004 =
+        "Ruft Rotag mit einer Zauberzeit von 5 Sek. an."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_stormhoof = "Prophet Sturmhuf"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof = "Propheten sprechen von zukünftigen Dingen. Wenn der Prophet Sturmhuf es jemals tat, blieb niemand übrig, der es niederschreiben konnte."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof =
+        "Prophet Sturmhuf führt die Deathtotem an, einen geheimen Zweig der Grimmtotem, der durch Bündnisse mit dunklen Mächten nach Macht strebt. Vom Windhorn Canyon aus bedrohen seine Anhänger den zerbrechlichen Frieden zwischen den Taurenstämmen. Als Cairne Bluthuf vom Kult erfährt, fordert der Oberhäuptling Sturmhufs Tod, um dessen Pläne zu beenden und die Einheit der Stämme zu bewahren."
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11672 = "Verderbnis"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11672 =
+        "Verdirbt einen zufälligen Gegner und verursacht 18 Sek. lang alle 3 Sek. Schattenschaden. Bannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11712 = "Fluch der Pein"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11712 =
+        "Verursacht über 24 Sek. Schattenschaden, der mit der Zeit zunimmt. Entfernt diesen Fluch."
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_57748 = "Klage der Seelen"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_57748 =
+        "Fügt nahen Gegnern Schattenschaden zu, verbrennt ihr Mana und stößt sie zurück."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_shalk = "Häuptling Shalk Blackwind"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk = "Er hat gesiegt. Er regiert. Darüber hinaus bietet die Schlucht nichts von Häuptling Shalk Blackwind."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk =
+        "Häuptling Shalk Blackwind herrscht über die Blackwind-Tauren, die den Windhorn Canyon besetzen, einst Heimat und Zuflucht des Windhorn-Stamms. Die Eroberung durch die Grimmtotem vertrieb die früheren Bewohner ins Exil und gefährdete ihre Ahnenrelikte. Während Abenteurer in die eroberte Festung vordringen, steht Shalk als letzter Verteidiger bereit, unterstützt von seinen treuen Blutwachen."
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_19471 = "Berserkeransturm"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_19471 =
+        "Stürmt auf einen Gegner zu, fügt ihm körperlichen Schaden zu und stößt ihn zurück."
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_41121 = "Flamme von Shalk"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_41121 =
+        "Verursacht 60 Sek. lang alle 5 Sek. Feuerschaden und verringert die erhaltene Heilung um 50%."
     IJ_DB_RAID_BWL_BOSS_11983_ABILITY_NAME_22539 = "Schattenflamme"
     IJ_DB_RAID_BWL_BOSS_11983_ABILITY_EFFECT_22539 = "Fügt Gegnern in einem frontalen Kegel Schattenschaden zu.\n\nDreht Feuerschwinge vom Schlachtzug weg."
     IJ_DB_RAID_BWL_BOSS_11983_ABILITY_NAME_22682 = "Schattenflammenschaden"
@@ -4530,12 +4597,6 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_8406 = "Frostblitz"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_8406 =
         "Verursacht Frostschaden und verringert das Bewegungstempo des Ziels 7 Sek. lang um 40%.\n\nBannt diesen magischen Effekt."
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "Windstoß"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 = "Vortalus betäubt einen zufälligen Feind und macht ihn 4 Sekunden lang bewegungs- oder angreifbar."
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_vortaluschainlightning = "Kettenblitz"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_vortaluschainlightning = "Vortalus erzeugt einen Blitz, der alle Feinde miteinander verbindet."
-    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_stormhoofcorruption = "Korruption"
-    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_stormhoofcorruption = "Sturmhuf verdirbt einen zufälligen Feind und verursacht im Laufe der Zeit Schattenschaden."
     IJ_SPELL_NAME_5503 = "Untote spüren"
     IJ_QUEST_NAME_1654 = "Der Test der Gerechtigkeit"
     IJ_QUEST_OBJECTIVE_1654 =

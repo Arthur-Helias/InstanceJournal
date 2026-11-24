@@ -4457,19 +4457,86 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_FH_BOSS_NAME_hailar = "Hailar, o Frígido"
     IJ_DB_DUNGEON_FH_BOSS_STORY_hailar = "As profundezas congeladas de Frostmane Hollow ceifaram muitas vidas; se algum deles descobriu quem realmente era Hailar, o Frígido, permanece desconhecido."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_vortalus = "Embaixador Vortalus"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus = "Windhorn Canyon não possui nenhum registro do Embaixador Vortalus - apenas o título e a ameaça que isso implica."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus =
+        "Embaixador Vortalus está no centro de uma aliança entre os elementais do ar e os taurens Vento Negro que ocupam o Desfiladeiro Chifre do Vento. Um édito investigado pelo Earthen Ring revela que os elementais coordenaram um ataque enquanto as defesas da ordem estavam enfraquecidas. O propósito do pacto permanece incerto, levando Shovu a enviar um xamã para banir Vortalus antes que seus planos avancem."
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "Rajada de Vento"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 =
+        "Atordoa os inimigos próximos por 4 s."
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_22355 = "Cadeia de Raios"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_22355 =
+        "Causa dano de Natureza com raios que saltam entre até 3 alvos."
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_36578 = "Vórtice Envolvente"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_36578 =
+        "Causa dano de Natureza aos inimigos próximos a cada 3 s e reduz a chance de acerto deles em 10%."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_pathun = "Pathun Couro do Crepúsculo"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun = "O que quer que tenha trazido Pathun Duskhide ao cânion não foi registrado. O que quer que o tenha mantido ali, menos ainda."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun =
+        "Pathun Couro do Crepúsculo é o Mestre da Caça no Desfiladeiro Chifre do Vento. Armado com redes farpadas e a força brutal de um caçador, ele transforma o cânion ocupado em seu território de caça e derruba os intrusos com pisadas esmagadoras."
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_14030 = "Rede Farpada"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_14030 =
+        "Causa dano Físico a um inimigo e o enraíza por 10 s."
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_11554 = "Brado Desmoralizador"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_11554 =
+        "Reduz o poder de ataque corpo a corpo dos inimigos próximos por 30 s."
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_6266 = "Pisada do Kodo"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_6266 =
+        "Causa dano Físico aos inimigos próximos e os atordoa por 3 s."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_ahgktos = "Ahgk'tos, o Puro"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos = "Puro em que aspecto e em que medida - aqueles que poderiam ter respondido já se foram há muito tempo do Windhorn Canyon."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos =
+        "Ahgk'tos, o Puro é uma serpente alada encontrada no Desfiladeiro Chifre do Vento. Raios se acumulam ao redor da criatura, formando um escudo contra os atacantes e nuvens de tempestade que castigam o solo ao redor. A origem de seu título permanece desconhecida."
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_23105 = "Nuvem de Raios"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_23105 =
+        "Cria uma nuvem de raios que causa dano de Natureza imediatamente e a cada 5 s por 15 s. Saia da área afetada."
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_12882 = "Bater de Asas"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_12882 =
+        "Repele os inimigos em um cone à frente do lançador."
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_945 = "Escudo de Raios"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_945 =
+        "Envolve o lançador em 3 cargas de raios que causam dano de Natureza aos atacantes. Cada retaliação consome uma carga. Dissipe este benefício mágico."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_walgan = "Walgan Invocador de Sangue"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan = "O nome Walgan Bloodcaller não passou por nenhuma crônica, não deixou nenhuma marca – nada além do próprio nome."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan =
+        "Walgan Invocador de Sangue atua como Mestre de Armas no Desfiladeiro Chifre do Vento. Seus golpes de clivagem e pisadas esmagadoras o tornam um adversário formidável para qualquer um que busque passagem pela fortaleza ocupada, enquanto sua fúria o leva a uma violência ainda maior quando desafiado."
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16044 = "Cutilada"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16044 =
+        "Causa dano Físico a um inimigo e aos aliados próximos dele."
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16727 = "Pisada de Guerra"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16727 =
+        "Causa dano Físico aos inimigos próximos e os atordoa por 5 s."
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_28131 = "Enfurecer"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_28131 =
+        "Aumenta o dano causado e a velocidade de ataque."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_narlgom = "Orador de Ossos Narlgom"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom = "Entre os Temível Totem que tomaram o Cânion Chifre de Vento, o Orador dos Ossos Narlgom é contado – e essa é, na íntegra, a extensão do que se sabe."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom =
+        "Orador de Ossos Narlgom empunha uma armadura de ossos e magia de fogo destrutiva no Desfiladeiro Chifre do Vento. Suas invocações chamam por Rotag, ligando seu nome aos ritos sombrios praticados na fortaleza ocupada. Aqueles que o enfrentam precisam lidar tanto com sua feitiçaria protetora quanto com o fogo que faz chover sobre eles."
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_11445 = "Armadura de Ossos"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_11445 =
+        "Envolve o lançador em uma armadura de ossos que absorve dano por até 60 s. Dissipe este benefício mágico."
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_57747 = "Chuva de Fogo"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_57747 =
+        "Canaliza uma chuva de fogo que causa dano de Fogo em uma área a cada 3 s por 9 s. Saia da área afetada."
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_42004 = "Invocar Rotag"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_42004 =
+        "Chama por Rotag com um lançamento de 5 s."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_stormhoof = "Profeta Casco Tempestuoso"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof = "Os profetas falam de coisas que virão. Se o Profeta Casco Tempestuoso alguma vez o fez, não sobrou ninguém para anotá-lo."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof =
+        "Profeta Casco Tempestuoso lidera os Deathtotem, um ramo secreto dos Grimtotem que busca poder por meio de acordos com forças sombrias. A partir do Desfiladeiro Chifre do Vento, seus seguidores ameaçam a frágil paz entre as tribos taurens. Quando os relatos sobre o culto chegam a Cairne Bloodhoof, o Grande Chefe ordena a morte de Casco Tempestuoso para pôr fim aos seus planos e preservar a união das tribos."
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11672 = "Corrupção"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11672 =
+        "Corrompe um inimigo aleatório, causando dano de Sombra a cada 3 s por 18 s. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11712 = "Maldição da Agonia"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11712 =
+        "Causa dano de Sombra ao longo de 24 s, com dano crescente ao longo do tempo. Remova esta maldição."
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_57748 = "Lamento das Almas"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_57748 =
+        "Causa dano de Sombra aos inimigos próximos, queima a mana deles e os repele."
     IJ_DB_DUNGEON_WHC_BOSS_NAME_shalk = "Chefe Shalk Vento Negro"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk = "Ele conquistou. Ele governa. Além disso, o cânion não oferece nada do Chefe Shalk Blackwind."
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk =
+        "Chefe Shalk Vento Negro governa os taurens Vento Negro que ocupam o Desfiladeiro Chifre do Vento, outrora lar e refúgio da tribo Chifre do Vento. A conquista dos Grimtotem levou os antigos habitantes ao exílio e colocou suas relíquias ancestrais em risco. Enquanto os aventureiros avançam pela fortaleza tomada, Shalk permanece como seu último defensor, apoiado por seus leais guardas de sangue."
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_19471 = "Investida do Berserker"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_19471 =
+        "Investe contra um inimigo, causando dano Físico e o repelindo."
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_41121 = "Chama de Shalk"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_41121 =
+        "Causa dano de Fogo a cada 5 s e reduz a cura recebida em 50% por 60 s."
     IJ_DB_RAID_BWL_BOSS_11983_ABILITY_NAME_22539 = "Chama Sombria"
     IJ_DB_RAID_BWL_BOSS_11983_ABILITY_EFFECT_22539 = "Causa dano de Sombra aos inimigos em um cone frontal.\n\nMantenha Firemaw virado para longe da raid."
     IJ_DB_RAID_BWL_BOSS_11983_ABILITY_NAME_22682 = "Dano de Chama Sombria"
@@ -4519,12 +4586,6 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_8406 = "Seta de Gelo"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_8406 =
         "Causa dano de Gelo e reduz a velocidade de movimento do alvo em 40% por 7 s.\n\nDissipe este efeito mágico."
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "Rajada de Vento"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 = "Vortalus atordoa um inimigo aleatório, impossibilitando-o de se mover ou atacar por 4 segundos."
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_vortaluschainlightning = "Cadeia de Relâmpagos"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_vortaluschainlightning = "Vortalus cria um raio que se conecta a todos os inimigos."
-    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_stormhoofcorruption = "Corrupção"
-    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_stormhoofcorruption = "Stormhoof corrompe um inimigo aleatório, causando dano de sombra ao longo do tempo."
     IJ_SPELL_NAME_5503 = "Sentir mortos-vivos"
     IJ_QUEST_NAME_1654 = "O Teste da Justiça"
     IJ_QUEST_OBJECTIVE_1654 =

@@ -4729,25 +4729,86 @@ if GetLocale() == "zhCN" then
 
     -- WHC Bosses
     IJ_DB_DUNGEON_WHC_BOSS_NAME_vortalus = "沃尔塔卢斯大使"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus = "风角峡谷没有沃塔罗斯大使的记录——只有头衔和它所暗示的威胁。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus =
+        "沃尔塔卢斯大使是空气元素与占据风角峡谷的黑风牛头人联盟的核心人物。大地之环追查到的一份敕令揭示，元素趁组织防御薄弱之际策划了协同攻击。盟约的目的仍不明确，舒沃因此派遣一名萨满祭司前去放逐沃塔鲁斯，以阻止他们进一步推进计划。"
     IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "阵风"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 = "沃塔洛斯随机击晕一名敌人，使其在 4 秒内无法移动或攻击。"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_vortaluschainlightning = "闪电链"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_vortaluschainlightning = "沃塔勒斯制造出一道闪电，将所有敌人束缚在一起。"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 =
+        "使附近的敌人昏迷4秒。"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_22355 = "闪电链"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_22355 =
+        "以闪电造成自然伤害，最多在3个目标之间跳跃。"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_36578 = "吞噬漩涡"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_36578 =
+        "每3秒对附近的敌人造成一次自然伤害，并使其命中几率降低10%。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_pathun = "帕斯恩・暮皮"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun = "到底是什么让巴吞·暮色来到了峡谷，却没有被记录下来。无论是什么让他留在那里，甚至更不如此。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun =
+        "帕斯恩・暮皮是风角峡谷的狩猎大师。他以钩网和猎人的蛮力为武器，将被占领的峡谷化作自己的猎场，用沉重的践踏击倒闯入者。"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_14030 = "钩网"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_14030 =
+        "对一名敌人造成物理伤害并使其定身10秒。"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_11554 = "挫志怒吼"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_11554 =
+        "降低附近敌人的近战攻击强度，持续30秒。"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_6266 = "科多兽践踏"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_6266 =
+        "对附近的敌人造成物理伤害并使其昏迷3秒。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_ahgktos = "纯洁者阿格图斯"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos = "纯粹在什么方面，以及以谁的标准来衡量——那些可能回答的人早已从风角峡谷消失了。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos =
+        "纯洁者阿格图斯是一条栖息在风角峡谷的风蛇。闪电在它周围聚集，形成抵御攻击者的护盾，以及肆虐附近地面的雷云。其称号的由来仍不为人知。"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_23105 = "闪电之云"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_23105 =
+        "制造闪电之云，立即造成自然伤害，此后每5秒造成一次自然伤害，持续15秒。离开受影响区域。"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_12882 = "振翅"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_12882 =
+        "击退施法者前方锥形区域内的敌人。"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_945 = "闪电之盾"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_945 =
+        "使施法者被3层闪电护盾包围，对攻击者造成自然伤害。每次反击消耗一层。驱散此魔法增益效果。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_walgan = "瓦尔根・唤血者"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan = "沃尔根·唤血者这个名字没有出现在编年史中，没有留下任何痕迹——除了名字本身，什么也没有。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan =
+        "瓦尔根・唤血者担任风角峡谷的武器大师。他的顺劈攻击和沉重践踏使他成为穿越这座被占领要塞者的强敌。当受到挑战时，愤怒会驱使他施展更加凶暴的攻击。"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16044 = "顺劈斩"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16044 =
+        "对一名敌人及其附近的友方单位造成物理伤害。"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16727 = "战争践踏"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16727 =
+        "对附近的敌人造成物理伤害并使其昏迷5秒。"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_28131 = "激怒"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_28131 =
+        "提高造成的伤害和攻击速度。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_narlgom = "骨语者纳尔格姆"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom = "在占领风角峡谷的恐怖图腾中，骨语者纳尔戈姆也被算在内——这就是我们所知的全部范围。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom =
+        "骨语者纳尔格姆在风角峡谷施展白骨护甲和毁灭性的火焰魔法。他的咒语呼唤罗塔格，将这个名字与被占领要塞中的黑暗仪式联系起来。挑战他的人既要应对他的防护法术，也要躲避从天而降的火雨。"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_11445 = "白骨护甲"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_11445 =
+        "使施法者被白骨护甲包围，吸收伤害，最多持续60秒。驱散此魔法增益效果。"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_57747 = "火焰之雨"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_57747 =
+        "引导火焰之雨，每3秒对区域内的敌人造成一次火焰伤害，持续9秒。离开受影响区域。"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_42004 = "召唤罗塔格"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_42004 =
+        "施法5秒，呼唤罗塔格。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_stormhoof = "雷角"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof = "先知谈论将要发生的事情。如果先知暴蹄真的这么做了，也没有人会把它写下来。"
-    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_stormhoofcorruption = "腐蚀术"
-    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_stormhoofcorruption = "暴蹄会腐化一名随机敌人，随着时间的推移造成暗影伤害。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof =
+        "雷角领导着死亡图腾，这是恐怖图腾中一个通过与黑暗势力交易来追求力量的秘密分支。他的追随者从风角峡谷出发，威胁着牛头人部族之间脆弱的和平。当凯恩·血蹄得知这个教派的消息后，大酋长要求消灭风暴蹄，以终结其阴谋并维护部族的团结。"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11672 = "腐蚀术"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11672 =
+        "腐蚀一名随机敌人，每3秒造成一次暗影伤害，持续18秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11712 = "痛苦诅咒"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11712 =
+        "在24秒内造成暗影伤害，伤害随时间增加。解除此诅咒。"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_57748 = "灵魂哀嚎"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_57748 =
+        "对附近的敌人造成暗影伤害，燃烧其法力值并将其击退。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_shalk = "酋长沙尔克・黑风"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk = "他征服了。他统治。除此之外，峡谷中没有任何酋长沙克·黑风的踪影。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk =
+        "酋长沙尔克・黑风统治着占据风角峡谷的黑风牛头人，这里曾是风角部族的家园和避难所。恐怖图腾的征服迫使原住民流亡，也使其祖传遗物面临危险。当冒险者深入这座被夺取的要塞时，沙尔克在忠诚血卫的支持下，成为其最后的守卫。"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_19471 = "狂暴冲锋"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_19471 =
+        "向一名敌人冲锋，造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_41121 = "沙尔克之焰"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_41121 =
+        "每5秒造成一次火焰伤害，并使受到的治疗效果降低50%，持续60秒。"
     IJ_LOOT_NAME_33048 = "风角之心"
     IJ_LOOT_NAME_70243 = "图样：恐怖图腾护腕"
     IJ_LOOT_NAME_70242 = "图鉴：科多之心项链"

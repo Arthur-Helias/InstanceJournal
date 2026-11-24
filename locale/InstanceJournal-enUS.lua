@@ -4604,25 +4604,86 @@ IJ_DB_DUNGEON_WHC_STORY =
 
 -- WHC Bosses
 IJ_DB_DUNGEON_WHC_BOSS_NAME_vortalus = "Ambassador Vortalus"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus = "Windhorn Canyon holds no record of Ambassador Vortalus - only the title, and the threat it implies."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus =
+    "Ambassador Vortalus stands at the center of an alliance between air elementals and the Blackwind tauren occupying Windhorn Canyon. An edict traced by the Earthen Ring reveals that the elementals coordinated an attack while the order’s defenses were weakened. The purpose of their pact remains uncertain, prompting Shovu to send a shaman to banish Vortalus before their designs can advance."
 IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "Gust of Wind"
-IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 = "Vortalus stuns a random enemy, rendering them unable to move or attack for 4 seconds."
-IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_vortaluschainlightning = "Chain Lightning"
-IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_vortaluschainlightning = "Vortalus creates a lightning bolt that chains between all enemies."
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 =
+    "Stuns nearby enemies for 4 sec."
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_22355 = "Chain Lightning"
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_22355 =
+    "Deals Nature damage with lightning that arcs between up to 3 targets."
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_36578 = "Engulfing Vortex"
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_36578 =
+    "Deals Nature damage to nearby enemies every 3 sec. and reduces their chance to hit by 10%."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_pathun = "Pathun Duskhide"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun = "Whatever brought Pathun Duskhide to the canyon, it was not recorded. Whatever kept him there, even less so."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun =
+    "Pathun Duskhide is the Master of Hunt within Windhorn Canyon. Armed with hooked nets and a hunter’s brutal strength, he turns the occupied canyon into his hunting ground and brings down intruders with crushing stomps."
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_14030 = "Hooked Net"
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_14030 =
+    "Deals Physical damage to an enemy and roots them for 10 sec."
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_11554 = "Demoralizing Shout"
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_11554 =
+    "Reduces the melee attack power of nearby enemies for 30 sec."
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_6266 = "Kodo Stomp"
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_6266 =
+    "Deals Physical damage to nearby enemies and stuns them for 3 sec."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_ahgktos = "Ahgk'tos the Pure"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos = "Pure in what regard, and by whose measure - those who might have answered are long gone from Windhorn Canyon."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos =
+    "Ahgk’tos the Pure is a wind serpent found within Windhorn Canyon. Lightning gathers around the creature, forming a shield against attackers and storm clouds that scour the surrounding ground. The origin of its title remains unknown."
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_23105 = "Lightning Cloud"
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_23105 =
+    "Creates a lightning cloud that deals Nature damage immediately and every 5 sec. for 15 sec. Move out of the affected area."
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a cone in front of the caster."
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_945 = "Lightning Shield"
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_945 =
+    "Surrounds the caster with 3 charges of lightning that deal Nature damage to attackers. Each retaliation consumes a charge. Dispel this Magic buff."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_walgan = "Walgan Bloodcaller"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan = "The name Walgan Bloodcaller has passed through no chronicle, left no mark - nothing but the name itself."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan =
+    "Walgan Bloodcaller serves as the Master of Arms within Windhorn Canyon. His cleaving strikes and crushing stomps make him a formidable opponent for anyone seeking passage through the occupied stronghold, while his fury drives him to even greater violence when challenged."
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16044 = "Cleave"
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16044 =
+    "Deals Physical damage to an enemy and nearby allies."
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16727 = "War Stomp"
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16727 =
+    "Deals Physical damage to nearby enemies and stuns them for 5 sec."
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_28131 = "Enrage"
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_28131 =
+    "Increases damage dealt and attack speed."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_narlgom = "Bonespeaker Narlgom"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom = "Among the Grimtotem who seized Windhorn Canyon, Bonespeaker Narlgom is counted - and that is, in full, the extent of what is known."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom =
+    "Bonespeaker Narlgom wields bone armor and destructive fire magic within Windhorn Canyon. His incantations call upon Rotag, binding his name to the dark rites practiced in the occupied stronghold. Those who confront him must contend with both his protective sorcery and the fire he rains upon them."
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_11445 = "Bone Armor"
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_11445 =
+    "Surrounds the caster with bone armor that absorbs damage for up to 60 sec. Dispel this Magic buff."
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_57747 = "Rain of Fire"
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_57747 =
+    "Channels a rain of fire that deals Fire damage in an area every 3 sec. for 9 sec. Move out of the affected area."
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_42004 = "Summon Rotag"
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_42004 =
+    "Calls upon Rotag with a 5 sec. cast."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_stormhoof = "Prophet Stormhoof"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof = "Prophets speak of things to come. If Prophet Stormhoof ever did, no one was left to write it down."
-IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_stormhoofcorruption = "Corruption"
-IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_stormhoofcorruption = "Stormhoof corrupts a random enemy, dealing shadow damage over time."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof =
+    "Prophet Stormhoof leads the Deathtotem, a secretive branch of the Grimtotem that seeks power through dealings with dark forces. From Windhorn Canyon, his followers threaten the fragile peace between the tauren tribes. When reports of the cult reach Cairne Bloodhoof, the High Chieftain calls for Stormhoof’s death to end its schemes and preserve the tribes’ unity."
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11672 = "Corruption"
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11672 =
+    "Corrupts a random enemy, dealing Shadow damage every 3 sec. for 18 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11712 = "Curse of Agony"
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11712 =
+    "Deals Shadow damage over 24 sec., with damage increasing over time. Remove this Curse."
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_57748 = "Wail of Souls"
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_57748 =
+    "Deals Shadow damage to nearby enemies, burns their mana and knocks them back."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_shalk = "Chieftain Shalk Blackwind"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk = "He conquered. He rules. Beyond that, the canyon offers nothing of Chieftain Shalk Blackwind."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk =
+    "Chieftain Shalk Blackwind rules the Blackwind tauren occupying Windhorn Canyon, once a home and sanctuary of the Windhorn tribe. The Grimtotem conquest drove the former inhabitants into exile and left their ancestral relics at risk. As adventurers push into the seized stronghold, Shalk stands as its final defender, backed by his loyal bloodguards."
+IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_19471 = "Berserker Charge"
+IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_19471 =
+    "Charges at an enemy, dealing Physical damage and knocking them back."
+IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_41121 = "Flame of Shalk"
+IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_41121 =
+    "Deals Fire damage every 5 sec. and reduces healing received by 50% for 60 sec."
 
 -- WHC Loot
 IJ_LOOT_NAME_33048 = "Heart of Windhorn"
