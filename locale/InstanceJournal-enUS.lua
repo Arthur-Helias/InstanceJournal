@@ -797,6 +797,9 @@ IJ_DB_DUNGEON_SMGY_STORY =
 IJ_DB_DUNGEON_SMGY_BOSS_NAME_3983 = "Interrogator Vishas"
 IJ_DB_DUNGEON_SMGY_BOSS_STORY_3983 =
     "James Vishas is the Scarlet Crusade's lead interrogator at the Scarlet Monastery. He enjoys torturing any captured undead and takes great pride in his work. Vishas is known for his unrelenting sadism, cruel expertise, and high pitched voice."
+IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_NAME_2767 = "Shadow Word: Pain"
+IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_EFFECT_2767 =
+    "Deals Shadow damage every 3 sec. for 18 sec. Dispel this Magic effect."
 IJ_DB_DUNGEON_SMGY_BOSS_NAME_61972 = "Duke Dreadmoore"
 IJ_DB_DUNGEON_SMGY_BOSS_STORY_61972 =
     "Not much is known about Duke Dreadmoore, a death knight believed to be a harbinger of Naxxramas. Recently captured by the Scarlet Crusade, he lies imprisoned within the monastery’s underground cells beneath the torture chambers, where he is subjected to relentless experimentation. Though bound and studied, Dreadmoore remains far from broken, biding his time and awaiting the moment to unleash the full extent of his dark power upon his captors."
@@ -812,6 +815,18 @@ IJ_DB_DUNGEON_SMGY_BOSS_STORY_6488 =
 IJ_DB_DUNGEON_SMGY_BOSS_NAME_4543 = "Bloodmage Thalnos"
 IJ_DB_DUNGEON_SMGY_BOSS_STORY_4543 =
     "Thalnos earned repute in the Scarlet Crusade for the brutal torture methods he used to \"purify\" new recruits. Ultimately the sadistic mage contracted the plague of undeath and arose as a fearsome skeletal being. The vengeful Thalnos prowled the monastery's graveyard commanding apparitions and zombified creatures to attack anyone who trespasses on his unholy domain."
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8053 = "Flame Shock"
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8053 =
+    "Deals Fire damage immediately and every 3 sec. for 12 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8814 = "Flame Spike"
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8814 =
+    "Burns enemies in a selected area immediately and every 3 sec. for 9 sec. Move out of the affected area."
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_9613 = "Shadow Bolt"
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_9613 =
+    "Deals Shadow damage to an enemy."
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_12470 = "Fire Nova"
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_12470 =
+    "Deals Fire damage to nearby enemies."
 
 -- SMGY Loot
 IJ_LOOT_NAME_7682 = "Torturing Poker"
@@ -844,12 +859,42 @@ IJ_DB_DUNGEON_SMLIB_STORY =
 IJ_DB_DUNGEON_SMLIB_BOSS_NAME_3974 = "Houndmaster Loksey"
 IJ_DB_DUNGEON_SMLIB_BOSS_STORY_3974 =
     "Houndmaster Loksey is one of the four leaders of the Scarlet Monastery, and the captain in charge of training the hounds that the Scarlet Crusade uses to track down their enemies. Loksey commands the loyalty of fearsome dogs that can tear their victims apart limb by limb within minutes."
+IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_6742 = "Bloodlust"
+IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_6742 =
+    "Increases an ally’s attack speed by 30% for 30 sec. Dispel this Magic buff."
+IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_trackinghounds = "Scarlet Tracking Hounds"
+IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_trackinghounds =
+    "Loksey is accompanied by Scarlet Tracking Hounds."
 IJ_DB_DUNGEON_SMLIB_BOSS_NAME_61983 = "Brother Wystan"
 IJ_DB_DUNGEON_SMLIB_BOSS_STORY_61983 =
     "Brother Wystan serves as a gatekeeper of the Monastery's archives, fanatically protecting the 'heretical' objects the Crusade has seized from the outside world. Among his collection is a Thorium Tuned Servo, a complex piece of engineering he considers an affront to the Light. While many mages like Elias have fled the order after witnessing the elite's descent into madness and necromancy, Wystan remains a stalwart shield, ensuring no 'unnatural' influence leaves the Library's walls."
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_8402 = "Fireball"
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_8402 =
+    "Deals Fire damage immediately and every 2 sec. for 8 sec."
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_15618 = "Snap Kick"
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_15618 =
+    "Deals Physical damage and stuns the target for 2 sec."
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_22916 = "Uppercut"
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_22916 =
+    "Deals Physical damage to an enemy and knocks them back."
 IJ_DB_DUNGEON_SMLIB_BOSS_NAME_6487 = "Arcanist Doan"
 IJ_DB_DUNGEON_SMLIB_BOSS_STORY_6487 =
     "Doan acts as the keeper of the Scarlet Monastery's library; a guardian of the arcane that the Scarlet Crusade is rumored to distrust. Yet he is indeed a trusted official of the Crusade, keeping a vital key that granted access to Scarlet operations across the Plaguelands. Arcanist Doan believes that arcane magic is the only way to rid Lordaeron of the Scourge."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_8988 = "Silence"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_8988 =
+    "Silences nearby enemies for 10 sec., preventing spellcasting. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9433 = "Arcane Explosion"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9433 =
+    "Deals Arcane damage to nearby enemies."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_13323 = "Polymorph"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_13323 =
+    "Transforms an enemy into a sheep for up to 20 sec., preventing attacks and spellcasting while rapidly restoring health. Damage breaks the effect. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9438 = "Arcane Bubble"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9438 =
+    "Becomes immune to Physical and magical damage for 8 sec. Doan casts Detonation during this protection."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9435 = "Detonation"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9435 =
+    "After a 5 sec. cast, deals Fire damage to enemies within 30 yards. Move out of range before the cast finishes."
 
 -- SMLIB Loot
 IJ_LOOT_NAME_7710 = "Loksey's Training Stick"
@@ -873,8 +918,32 @@ IJ_DB_DUNGEON_SMARM_STORY =
 IJ_DB_DUNGEON_SMARM_BOSS_NAME_61982 = "Armory Quartermaster Daghelm"
 IJ_DB_DUNGEON_SMARM_BOSS_STORY_61982 =
     "Once a promising apprentice to the master blacksmith Basil Frye, Daghelm chose to stay at the Monastery when the Scourge hit, while his mentor fled to the muck of the Undercity. The years of isolation and fanaticism have turned him into a psychotic zealot, obsessed with forging armor within the 'blessings' of the Light. He still carries his mentor's journal on Lightforge ingots, refusing to relinquish the precious notes even as the Crusade he serves crumbles into corruption around him."
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_8380 = "Sunder Armor"
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_8380 =
+    "Reduces the target’s armor for 30 sec. Stacks up to 5 times."
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_15588 = "Thunderclap"
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_15588 =
+    "Deals Nature damage to nearby enemies and slows their attacks and movement for 10 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_28810 = "Armor of Faith"
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_28810 =
+    "Absorbs damage for up to 30 sec. Dispel this Magic buff."
 IJ_DB_DUNGEON_SMARM_BOSS_NAME_3975 = "Herod"
 IJ_DB_DUNGEON_SMARM_BOSS_STORY_3975 = "Herod is one of the four Scarlet Crusade leaders in the Scarlet Monastery. A champion of the Scarlet Crusade, he is known for his brutish reputation."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8260 = "Rushing Charge"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8260 =
+    "Increases movement speed for 4 sec. and the damage of the first attack."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8269 =
+    "Increases Physical damage dealt and attack speed for 2 min."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15496 = "Cleave"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15496 =
+    "Deals Physical damage to an enemy and their nearest ally."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8989 = "Whirlwind"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8989 =
+    "Channels a whirlwind for 10 sec., becoming immune to Magic damage and striking nearby enemies. Move away during the channel."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15578 = "Whirlwind"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15578 =
+    "Deals Physical damage to nearby enemies every 2 sec. while Whirlwind is channeled."
 
 -- SMARM Loot
 IJ_LOOT_NAME_55474 = "Balanced Razor Shivs"
@@ -895,11 +964,53 @@ IJ_DB_DUNGEON_SMCATH_STORY =
 IJ_DB_DUNGEON_SMCATH_BOSS_NAME_4542 = "High Inquisitor Fairbanks"
 IJ_DB_DUNGEON_SMCATH_BOSS_STORY_4542 =
     "Once a priest and member of the Knights of the Silver Hand, as the closest advisor to Highlord Mograine, he was also the former High Inquisitor of the Scarlet Crusade. Executed by the crusaders for his blasphemous accusations against Saidan Dathrohan and Renault Mograine, he eventually became an undead."
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_8282 = "Curse of Blood"
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_8282 =
+    "Increases Physical damage taken for 10 min. Remove this Curse."
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_11647 = "Power Word: Shield"
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_11647 =
+    "Absorbs Physical and magical damage for up to 30 sec."
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_12039 = "Heal"
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_12039 =
+    "Heals a friendly target."
 IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3976 = "Scarlet Commander Mograine"
 IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3976 =
     "In his youth, Renault was a member of the Knights of the Silver Hand and the son of their leader, Highlord Alexandros Mograine. Manipulated by Balnazzar through the possessed corpse of Saidan Dathrohan, and jealous of the attention given to his brother Darion Mograine, Renault accepted the offer of the Grand Crusader and led his father into an ambush before murdering him with the Ashbringer. As promised, Renault became the Scarlet Commander of the Scarlet Monastery."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_14518 = "Crusader Strike"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_14518 =
+    "Deals Physical damage and increases Holy damage taken for 30 sec. Stacks up to 5 times. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_5589 = "Hammer of Justice"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_5589 =
+    "Stuns the target for 5 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_8990 = "Retribution Aura"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_8990 =
+    "Surrounds nearby allies with an aura that deals Holy damage to melee attackers."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_1020 = "Divine Shield"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_1020 =
+    "Becomes immune to Physical and magical damage for 12 sec., but attacks more slowly."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_9257 = "Lay on Hands"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_9257 =
+    "Heals Whitemane after she revives Mograine."
 IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3977 = "High Inquisitor Whitemane"
 IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3977 = "Sally Whitemane is a priestess of the Light and the High Inquisitor of the Scarlet Crusade. She directs their activities from within the Scarlet Monastery's Cathedral."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9481 = "Holy Smite"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9481 =
+    "Deals Holy damage to an enemy."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_12039 = "Heal"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_12039 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_22187 = "Power Word: Shield"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_22187 =
+    "Absorbs Physical and magical damage for up to 30 sec. Dispel this Magic buff."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9256 = "Deep Sleep"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9256 =
+    "Puts nearby enemies to sleep for up to 10 sec. Damage awakens them. Whitemane then casts Scarlet Resurrection."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9232 = "Scarlet Resurrection"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9232 =
+    "Revives Mograine, returning him to combat alongside Whitemane."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_14515 = "Dominate Mind"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_14515 =
+    "Takes control of an enemy for up to 15 sec. Dispel this Magic effect."
 
 -- SMCATH Loot
 IJ_LOOT_NAME_19507 = "Inquisitor's Shawl"

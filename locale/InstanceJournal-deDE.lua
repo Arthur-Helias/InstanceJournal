@@ -664,6 +664,9 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_3983 = "Vernehmer Vishas"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_3983 =
         "James Vishas ist der leitende Vernehmer des Scharlachroten Kreuzzugs im Scharlachroten Kloster. Er genießt es, gefangene Untote zu foltern und ist sehr stolz auf seine Arbeit. Vishas ist bekannt für seinen unerbittlichen Sadismus, sein grausames Fachwissen und seine hohe Stimme."
+    IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_NAME_2767 = "Schattenwort: Schmerz"
+    IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_EFFECT_2767 =
+        "Verursacht 18 Sek. lang alle 3 Sek. Schattenschaden. Bannt diesen magischen Effekt."
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_61972 = "Herzog Dreadmoore"
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_6489 = "Ironspine"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_6489 =
@@ -677,6 +680,18 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_4543 = "Blutmagier Thalnos"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_4543 =
         "Thalnos erwarb sich im Scharlachroten Kreuzzug einen guten Ruf durch die brutalen Foltermethoden, die er zur „Reinigung“ neuer Rekruten einsetzte. Letztendlich erkrankte der sadistische Magier an der Plage des Untodes und verwandelte sich in ein furchterregendes Skelettwesen. Der rachsüchtige Thalnos streifte über den Friedhof des Klosters und befahl Erscheinungen und zombifizierten Kreaturen, jeden anzugreifen, der in sein unheiliges Reich eindringt."
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8053 = "Flammenschock"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8053 =
+        "Verursacht sofort und dann 12 Sek. lang alle 3 Sek. Feuerschaden. Bannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8814 = "Flammensäule"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8814 =
+        "Verbrennt Gegner in einem ausgewählten Bereich sofort und dann 9 Sek. lang alle 3 Sek. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_9613 = "Schattenblitz"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_9613 =
+        "Fügt einem Gegner Schattenschaden zu."
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_12470 = "Feuernova"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_12470 =
+        "Fügt nahen Gegnern Feuerschaden zu."
 
     -- SMLIB
     IJ_DB_DUNGEON_SMLIB_NAME = "Scharlachrotes Kloster (Bibliothek)"
@@ -687,12 +702,42 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_3974 = "Hundemeister Loksey"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_3974 =
         "Hundemeister Loksey ist einer der vier Anführer des Scharlachroten Klosters und der Kapitän, der für die Ausbildung der Hunde verantwortlich ist, mit denen der Scharlachrote Kreuzzug seine Feinde aufspürt. Loksey verfügt über die Loyalität furchterregender Hunde, die ihre Opfer innerhalb von Minuten Stück für Stück auseinanderreißen können."
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_6742 = "Kampfrausch"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_6742 =
+        "Erhöht das Angriffstempo eines Verbündeten 30 Sek. lang um 30%. Bannt diesen magischen Stärkungseffekt."
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_trackinghounds = "Scharlachrote Fährtenleserhunde"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_trackinghounds =
+        "Loksey wird von Scharlachroten Fährtenleserhunden begleitet."
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_61983 = "Bruder Wystan"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_61983 =
         "Bruder Wystan fungiert als Pförtner der Klosterarchive und schützt fanatisch die „ketzerischen“ Objekte, die der Kreuzzug beschlagnahmt hat, vor der Außenwelt. Zu seiner Sammlung gehört ein Thorium Tuned Servo, ein komplexes Stück Technik, das er als Affront gegen das Licht betrachtet. Während viele Magier wie Elias aus dem Orden geflohen sind, nachdem sie den Abstieg der Elite in Wahnsinn und Nekromantie miterlebt haben, bleibt Wystan ein treuer Schutzschild, der dafür sorgt, dass kein „unnatürlicher“ Einfluss die Mauern der Bibliothek verlässt."
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_8402 = "Feuerball"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_8402 =
+        "Verursacht sofort und dann 8 Sek. lang alle 2 Sek. Feuerschaden."
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_15618 = "Schneller Tritt"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_15618 =
+        "Verursacht körperlichen Schaden und betäubt das Ziel für 2 Sek."
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_22916 = "Aufwärtshaken"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_22916 =
+        "Fügt einem Gegner körperlichen Schaden zu und stößt ihn zurück."
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_6487 = "Arkanist Doan"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_6487 =
         "Doan fungiert als Verwalter der Bibliothek des Scharlachroten Klosters; ein Hüter des Arkanen, dem der Scharlachrote Kreuzzug angeblich misstraut. Dennoch ist er in der Tat ein vertrauenswürdiger Beamter des Kreuzzugs und verfügt über einen wichtigen Schlüssel, der den Zugang zu Scharlachroten Operationen in den Pestländern ermöglicht. Arkanist Doan glaubt, dass arkane Magie die einzige Möglichkeit ist, Lordaeron von der Geißel zu befreien."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_8988 = "Stille"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_8988 =
+        "Bringt nahe Gegner für 10 Sek. zum Schweigen und verhindert das Wirken von Zaubern. Bannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9433 = "Arkane Explosion"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9433 =
+        "Fügt nahen Gegnern Arkanschaden zu."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_13323 = "Verwandlung"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_13323 =
+        "Verwandelt einen Gegner bis zu 20 Sek. lang in ein Schaf, das weder angreifen noch zaubern kann und schnell Gesundheit regeneriert. Schaden beendet den Effekt. Bannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9438 = "Arkane Blase"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9438 =
+        "Wird 8 Sek. lang gegen körperlichen und magischen Schaden immun. Doan wirkt während dieses Schutzes Detonation."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9435 = "Detonation"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9435 =
+        "Fügt Gegnern im Umkreis von 30 Metern nach einer Zauberzeit von 5 Sek. Feuerschaden zu. Verlasst die Reichweite, bevor der Zauber abgeschlossen wird."
 
     -- SMARM
     IJ_DB_DUNGEON_SMARM_NAME = "Scharlachrotes Kloster (Waffenkammer)"
@@ -703,8 +748,32 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SMARM_BOSS_NAME_61982 = "Rüstmeister der Waffenkammer Daghelm"
     IJ_DB_DUNGEON_SMARM_BOSS_STORY_61982 =
         "Daghelm war einst ein vielversprechender Lehrling des Meisterschmieds Basil Frye und entschied sich, im Kloster zu bleiben, als die Geißel zuschlug, während sein Mentor in den Dreck der Unterstadt floh. Die Jahre der Isolation und des Fanatismus haben ihn zu einem psychotischen Eiferer gemacht, der davon besessen ist, im Rahmen der „Segen“ des Lichts eine Rüstung zu schmieden. Er trägt immer noch das Tagebuch seines Mentors in Form von Lightforge-Barren bei sich und weigert sich, die kostbaren Notizen herzugeben, selbst als der Kreuzzug, dem er dient, um ihn herum in Korruption zerfällt."
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_8380 = "Rüstung zerreißen"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_8380 =
+        "Verringert die Rüstung des Ziels für 30 Sek. Bis zu 5-mal stapelbar."
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_15588 = "Donnerknall"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_15588 =
+        "Fügt nahen Gegnern Naturschaden zu und verlangsamt ihre Angriffe und Bewegung für 10 Sek. Bannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_28810 = "Rüstung des Glaubens"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_28810 =
+        "Absorbiert bis zu 30 Sek. lang Schaden. Bannt diesen magischen Stärkungseffekt."
     IJ_DB_DUNGEON_SMARM_BOSS_NAME_3975 = "Herodes"
     IJ_DB_DUNGEON_SMARM_BOSS_STORY_3975 = "Herodes ist einer der vier Anführer des Scharlachroten Kreuzzugs im Scharlachroten Kloster. Als Champion des Scharlachroten Kreuzzugs ist er für seinen brutalen Ruf bekannt."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8260 = "Sturmangriff"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8260 =
+        "Erhöht die Bewegungsgeschwindigkeit für 4 Sek. und den Schaden des ersten Angriffs."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8269 =
+        "Erhöht den verursachten körperlichen Schaden und das Angriffstempo für 2 Min."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15496 = "Spalten"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15496 =
+        "Fügt einem Gegner und seinem nächsten Verbündeten körperlichen Schaden zu."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8989 = "Wirbelwind"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8989 =
+        "Kanalisiert 10 Sek. lang einen Wirbelwind, wird gegen magischen Schaden immun und trifft nahe Gegner. Haltet während der Kanalisierung Abstand."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15578 = "Wirbelwind"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15578 =
+        "Fügt nahen Gegnern während der Kanalisierung von Wirbelwind alle 2 Sek. körperlichen Schaden zu."
 
     -- SMCATH
     IJ_DB_DUNGEON_SMCATH_NAME = "Scharlachrotes Kloster (Kathedrale)"
@@ -715,12 +784,54 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_4542 = "Hochinquisitor Fairbanks"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_4542 =
         "Einst Priester und Mitglied der Ritter der Silbernen Hand, war er als engster Berater von Hochlord Mograine auch der ehemalige Hochinquisitor des Scharlachroten Kreuzzugs. Er wurde von den Kreuzfahrern wegen seiner blasphemischen Anschuldigungen gegen Saidan Dathrohan und Renault Mograine hingerichtet und wurde schließlich ein Untoter."
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_8282 = "Fluch des Blutes"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_8282 =
+        "Erhöht den erlittenen körperlichen Schaden für 10 Min. Entfernt diesen Fluch."
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_11647 = "Machtwort: Schild"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_11647 =
+        "Absorbiert bis zu 30 Sek. lang körperlichen und magischen Schaden."
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_12039 = "Heilen"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_12039 =
+        "Heilt ein verbündetes Ziel."
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3976 = "Scharlachroter Kommandant Mograine"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3976 =
         "In seiner Jugend war Renault Mitglied der Ritter der Silbernen Hand und der Sohn ihres Anführers, Hochlord Alexandros Mograine. Renault wurde von Balnazzar durch die besessene Leiche von Saidan Dathrohan manipuliert und war eifersüchtig auf die Aufmerksamkeit, die er seinem Bruder Darion Mograine schenkte. Er nahm das Angebot des Großen Kreuzfahrers an und führte seinen Vater in einen Hinterhalt, bevor er ihn mit dem Aschenbringer ermordete. Wie versprochen wurde Renault der Scharlachrote Kommandant des Scharlachroten Klosters."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_14518 = "Kreuzfahrerstoß"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_14518 =
+        "Verursacht körperlichen Schaden und erhöht den erlittenen Heiligschaden für 30 Sek. Bis zu 5-mal stapelbar. Bannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_5589 = "Hammer der Gerechtigkeit"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_5589 =
+        "Betäubt das Ziel für 5 Sek. Bannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_8990 = "Aura der Vergeltung"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_8990 =
+        "Umhüllt nahe Verbündete mit einer Aura, die Nahkampfangreifern Heiligschaden zufügt."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_1020 = "Gottesschild"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_1020 =
+        "Wird 12 Sek. lang gegen körperlichen und magischen Schaden immun, greift aber langsamer an."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_9257 = "Handauflegung"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_9257 =
+        "Heilt Weißmähne, nachdem sie Mograine wiederbelebt hat."
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3977 = "Hochinquisitor Weißmähne"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3977 =
         "Sally Whitemane ist eine Priesterin des Lichts und die Hohe Inquisitorin des Scharlachroten Kreuzzugs. Sie leitet ihre Aktivitäten von der Kathedrale des Scharlachroten Klosters aus."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9481 = "Heilige Pein"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9481 =
+        "Fügt einem Gegner Heiligschaden zu."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_12039 = "Heilen"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_12039 =
+        "Heilt ein verbündetes Ziel."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_22187 = "Machtwort: Schild"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_22187 =
+        "Absorbiert bis zu 30 Sek. lang körperlichen und magischen Schaden. Bannt diesen magischen Stärkungseffekt."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9256 = "Tiefschlaf"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9256 =
+        "Versetzt nahe Gegner bis zu 10 Sek. lang in Schlaf. Schaden weckt sie auf. Weißmähne wirkt anschließend Scharlachrote Auferstehung."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9232 = "Scharlachrote Auferstehung"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9232 =
+        "Belebt Mograine wieder, der anschließend an Weißmähnes Seite weiterkämpft."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_14515 = "Gedankenkontrolle"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_14515 =
+        "Übernimmt bis zu 15 Sek. lang die Kontrolle über einen Gegner. Bannt diesen magischen Effekt."
 
     -- ZF
     IJ_DB_DUNGEON_ZF_NAME = "Zul'Farrak"

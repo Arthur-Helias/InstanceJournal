@@ -661,6 +661,9 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_3983 = "Interrogador Vishas"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_3983 =
         "James Vishas é o principal interrogador da Cruzada Escarlate no Monastério Escarlate. Ele gosta de torturar qualquer morto-vivo capturado e tem muito orgulho de seu trabalho. Vishas é conhecido por seu sadismo implacável, perícia cruel e voz estridente."
+    IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_NAME_2767 = "Palavra Sombria: Dor"
+    IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_EFFECT_2767 =
+        "Causa dano de Sombra a cada 3 s por 18 s. Dissipe este efeito mágico."
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_61972 = "Duque Dreadmore"
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_6489 = "Espinha de Ferro"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_6489 =
@@ -674,6 +677,18 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_4543 = "Mago Sangrento Thalnos"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_4543 =
         "Thalnos ganhou reputação na Cruzada Escarlate pelos métodos brutais de tortura que usou para “purificar” novos recrutas. No final das contas, o mago sádico contraiu a praga dos mortos-vivos e surgiu como um temível ser esquelético. O vingativo Thalnos rondava o cemitério do mosteiro comandando aparições e criaturas zumbificadas para atacar qualquer um que invadisse seu domínio profano."
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8053 = "Choque Flamejante"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8053 =
+        "Causa dano de Fogo imediatamente e a cada 3 s por 12 s. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8814 = "Espeto de Chamas"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8814 =
+        "Queima os inimigos em uma área escolhida imediatamente e a cada 3 s por 9 s. Saia da área afetada."
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_9613 = "Seta Sombria"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_9613 =
+        "Causa dano de Sombra a um inimigo."
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_12470 = "Nova de Fogo"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_12470 =
+        "Causa dano de Fogo aos inimigos próximos."
 
     -- SMLIB
     IJ_DB_DUNGEON_SMLIB_NAME = "Mosteiro Escarlate (Biblioteca)"
@@ -684,12 +699,42 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_3974 = "Mestre de Caça Loksey"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_3974 =
         "Houndmaster Loksey é um dos quatro líderes do Monastério Escarlate e o capitão encarregado de treinar os cães que a Cruzada Escarlate usa para rastrear seus inimigos. Loksey comanda a lealdade de cães temíveis que podem despedaçar suas vítimas membro por membro em poucos minutos."
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_6742 = "Sede de Sangue"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_6742 =
+        "Aumenta a velocidade de ataque de um aliado em 30% por 30 s. Dissipe este benefício mágico."
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_trackinghounds = "Cães Farejadores Escarlates"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_trackinghounds =
+        "Loksey é acompanhado por Cães Farejadores Escarlates."
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_61983 = "Irmão Wystan"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_61983 =
         "O irmão Wystan serve como guardião dos arquivos do Mosteiro, protegendo fanaticamente os objetos “heréticos” que a Cruzada apreendeu do mundo exterior. Entre sua coleção está um Thorium Tuned Servo, uma complexa peça de engenharia que ele considera uma afronta à Luz. Embora muitos magos como Elias tenham fugido da ordem depois de testemunhar a queda da elite na loucura e na necromancia, Wystan continua sendo um escudo robusto, garantindo que nenhuma influência “não natural” saia das paredes da Biblioteca."
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_8402 = "Bola de Fogo"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_8402 =
+        "Causa dano de Fogo imediatamente e a cada 2 s por 8 s."
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_15618 = "Chute Rápido"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_15618 =
+        "Causa dano Físico e atordoa o alvo por 2 s."
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_22916 = "Gancho"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_22916 =
+        "Causa dano Físico a um inimigo e o repele."
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_6487 = "Arcanista Doan"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_6487 =
         "Doan atua como guardião da biblioteca do Mosteiro Escarlate; um guardião do arcano de quem há rumores de que a Cruzada Escarlate desconfia. No entanto, ele é de fato um oficial de confiança da Cruzada, mantendo uma chave vital que concedeu acesso às operações Escarlate nas Terras Pestilentas. O Arcanista Doan acredita que a magia arcana é a única maneira de livrar Lordaeron do Flagelo."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_8988 = "Silêncio"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_8988 =
+        "Silencia os inimigos próximos por 10 s, impedindo o lançamento de feitiços. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9433 = "Explosão Arcana"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9433 =
+        "Causa dano Arcano aos inimigos próximos."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_13323 = "Polimorfia"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_13323 =
+        "Transforma um inimigo em ovelha por até 20 s, impedindo ataques e feitiços enquanto restaura vida rapidamente. Dano encerra o efeito. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9438 = "Bolha Arcana"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9438 =
+        "Torna-se imune a dano Físico e mágico por 8 s. Doan lança Detonação durante essa proteção."
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9435 = "Detonação"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9435 =
+        "Após um lançamento de 5 s, causa dano de Fogo aos inimigos em um raio de 30 metros. Saia do alcance antes que o lançamento termine."
 
     -- SMARM
     IJ_DB_DUNGEON_SMARM_NAME = "Mosteiro Escarlate (Arsenal)"
@@ -700,8 +745,32 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SMARM_BOSS_NAME_61982 = "Intendente do Arsenal Daghelm"
     IJ_DB_DUNGEON_SMARM_BOSS_STORY_61982 =
         "Outrora um promissor aprendiz do mestre ferreiro Basil Frye, Daghelm escolheu ficar no Monastério quando o Flagelo o atingiu, enquanto seu mentor fugia para a lama da Cidade Baixa. Os anos de isolamento e fanatismo transformaram-no num fanático psicótico, obcecado em forjar uma armadura dentro das “bênçãos” da Luz. Ele ainda carrega o diário de seu mentor em lingotes de Lightforge, recusando-se a abrir mão das notas preciosas, mesmo quando a Cruzada que ele serve desmorona em corrupção ao seu redor."
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_8380 = "Fender Armadura"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_8380 =
+        "Reduz a armadura do alvo por 30 s. Acumula até 5 vezes."
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_15588 = "Trovoada"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_15588 =
+        "Causa dano de Natureza aos inimigos próximos e reduz a velocidade de ataque e movimento deles por 10 s. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_28810 = "Armadura da Fé"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_28810 =
+        "Absorve dano por até 30 s. Dissipe este benefício mágico."
     IJ_DB_DUNGEON_SMARM_BOSS_NAME_3975 = "Herodes"
     IJ_DB_DUNGEON_SMARM_BOSS_STORY_3975 = "Herodes é um dos quatro líderes da Cruzada Escarlate no Mosteiro Escarlate. Campeão da Cruzada Escarlate, ele é conhecido por sua reputação brutal."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8260 = "Investida Impetuosa"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8260 =
+        "Aumenta a velocidade de movimento por 4 s e o dano do primeiro ataque."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8269 = "Enfurecer"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8269 =
+        "Aumenta o dano Físico causado e a velocidade de ataque por 2 min."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15496 = "Cutilada"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15496 =
+        "Causa dano Físico a um inimigo e ao aliado mais próximo dele."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8989 = "Redemoinho"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8989 =
+        "Canaliza um redemoinho por 10 s, tornando-se imune a dano mágico e atingindo os inimigos próximos. Afaste-se durante a canalização."
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15578 = "Redemoinho"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15578 =
+        "Causa dano Físico aos inimigos próximos a cada 2 s enquanto Redemoinho é canalizado."
 
     -- SMCATH
     IJ_DB_DUNGEON_SMCATH_NAME = "Mosteiro Escarlate (Catedral)"
@@ -712,11 +781,53 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_4542 = "Alto Inquisidor Fairbanks"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_4542 =
         "Outrora sacerdote e membro dos Cavaleiros da Mão de Prata, como o conselheiro mais próximo do Grão-lorde Mograine, ele também foi o ex-Alto Inquisidor da Cruzada Escarlate. Executado pelos cruzados por suas acusações blasfemas contra Saidan Dathrohan e Renault Mograine, ele acabou se tornando um morto-vivo."
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_8282 = "Maldição do Sangue"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_8282 =
+        "Aumenta o dano Físico recebido por 10 min. Remova esta maldição."
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_11647 = "Palavra de Poder: Escudo"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_11647 =
+        "Absorve dano Físico e mágico por até 30 s."
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_12039 = "Curar"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_12039 =
+        "Cura um alvo aliado."
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3976 = "Comandante Escarlate Mograine"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3976 =
         "Em sua juventude, Renault foi membro dos Cavaleiros da Mão de Prata e filho de seu líder, o Grão-lorde Alexandros Mograine. Manipulado por Balnazzar através do cadáver possuído de Saidan Dathrohan, e com ciúmes da atenção dada a seu irmão Darion Mograine, Renault aceitou a oferta do Grande Cruzado e conduziu seu pai para uma emboscada antes de assassiná-lo com o Ashbringer. Como prometido, Renault tornou-se o Comandante Escarlate do Mosteiro Escarlate."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_14518 = "Golpe do Cruzado"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_14518 =
+        "Causa dano Físico e aumenta o dano Sagrado recebido por 30 s. Acumula até 5 vezes. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_5589 = "Martelo da Justiça"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_5589 =
+        "Atordoa o alvo por 5 s. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_8990 = "Aura de Retribuição"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_8990 =
+        "Envolve os aliados próximos em uma aura que causa dano Sagrado aos atacantes corpo a corpo."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_1020 = "Escudo Divino"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_1020 =
+        "Torna-se imune a dano Físico e mágico por 12 s, mas ataca mais lentamente."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_9257 = "Imposição de Mãos"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_9257 =
+        "Cura Juba Branca após ela reviver Mograine."
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3977 = "Alto Inquisidor Juba Branca"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3977 = "Sally Whitemane é uma sacerdotisa da Luz e Alta Inquisidora da Cruzada Escarlate. Ela dirige suas atividades de dentro da Catedral do Mosteiro Escarlate."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9481 = "Punição Sagrada"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9481 =
+        "Causa dano Sagrado a um inimigo."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_12039 = "Curar"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_12039 =
+        "Cura um alvo aliado."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_22187 = "Palavra de Poder: Escudo"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_22187 =
+        "Absorve dano Físico e mágico por até 30 s. Dissipe este benefício mágico."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9256 = "Sono Profundo"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9256 =
+        "Faz os inimigos próximos dormirem por até 10 s. Dano os desperta. Em seguida, Juba Branca lança Ressurreição Escarlate."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9232 = "Ressurreição Escarlate"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9232 =
+        "Revive Mograine, fazendo-o retornar ao combate ao lado de Juba Branca."
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_14515 = "Dominar Mente"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_14515 =
+        "Assume o controle de um inimigo por até 15 s. Dissipe este efeito mágico."
 
     -- ZF
     IJ_DB_DUNGEON_ZF_NAME = "Zul'Farrak"

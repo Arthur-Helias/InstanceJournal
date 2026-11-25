@@ -894,6 +894,9 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_3983 = "审讯员韦沙斯"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_3983 =
         "詹姆斯·维沙斯是血色十字军在血色修道院的首席审讯官。他喜欢折磨任何被捕获的不死生物，并对自己的工作感到非常自豪。维沙斯以其无情的虐待狂、残酷的专业知识和高亢的声音而闻名。"
+    IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_NAME_2767 = "暗言术：痛"
+    IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_EFFECT_2767 =
+        "每3秒造成一次暗影伤害，持续18秒。驱散此魔法效果。"
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_61972 = "达德摩尔公爵"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_61972 = "关于德雷德摩尔公爵，人们知之甚少。他是来自纳克萨玛斯的死亡骑士，最近被血色十字军俘虏并被囚禁在修道院的监狱里。"
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_6489 = "铁脊死灵"
@@ -908,6 +911,18 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_4543 = "血法师萨尔诺斯"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_4543 =
         "萨尔诺斯因用残酷的酷刑方法“净化”新兵而在血色十字军中赢得了声誉。最终，这位虐待狂法师感染了亡灵瘟疫，并成为了可怕的骷髅生物。复仇心切的萨尔诺斯在修道院的墓地中徘徊，指挥幽灵和僵尸生物攻击任何侵入他邪恶领地的人。"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8053 = "烈焰震击"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8053 =
+        "立即造成火焰伤害，此后每3秒造成一次火焰伤害，持续12秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8814 = "烈焰之刺"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8814 =
+        "立即灼烧选定区域内的敌人，此后每3秒灼烧一次，持续9秒。离开受影响区域。"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_9613 = "暗影箭"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_9613 =
+        "对一名敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_12470 = "火焰新星"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_12470 =
+        "对附近的敌人造成火焰伤害。"
 
     -- SMGY Loot
     IJ_LOOT_NAME_7682 = "烙铁棍"
@@ -940,12 +955,42 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_3974 = "驯犬者洛克希"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_3974 =
         "猎犬大师洛克西是血色修道院的四位领袖之一，也是负责训练血色十字军用来追踪敌人的猎犬的队长。洛克西指挥着可怕的狗的忠诚，它们可以在几分钟内将受害者肢解。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_6742 = "嗜血"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_6742 =
+        "使一个友方目标的攻击速度提高30%，持续30秒。驱散此魔法增益效果。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_trackinghounds = "血色追踪犬"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_trackinghounds =
+        "洛克希身边有血色追踪犬。"
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_61983 = "威斯坦修士"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_61983 =
         "威斯坦修士担任修道院档案的看门人，狂热地保护十字军从外界夺取的“异端”物品。他的收藏中有一个钍调谐伺服系统，这是一个复杂的工程，他认为这是对圣光的侮辱。虽然许多像埃利亚斯这样的法师在目睹了精英们陷入疯狂和死灵魔法后逃离了组织，但维斯坦仍然是一个坚定的盾牌，确保“不自然”的影响不会离开图书馆的墙壁。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_8402 = "火球术"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_8402 =
+        "立即造成火焰伤害，此后每2秒造成一次火焰伤害，持续8秒。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_15618 = "瞬发踢"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_15618 =
+        "造成物理伤害并使目标昏迷2秒。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_22916 = "上勾拳"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_22916 =
+        "对一名敌人造成物理伤害并将其击退。"
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_6487 = "秘法师杜安"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_6487 =
         "多安担任血色修道院图书馆的管理员；传闻这位奥术守护者并不受血色十字军信任。但他确实是远征军中值得信赖的官员，持有一把至关重要的钥匙，使他得以参与瘟疫之地的血色行动。奥术师多安相信，奥术魔法是消灭洛丹伦天灾军团的唯一方法。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_8988 = "沉默"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_8988 =
+        "使附近的敌人沉默10秒，无法施法。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9433 = "魔爆术"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9433 =
+        "对附近的敌人造成奥术伤害。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_13323 = "变形术"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_13323 =
+        "使一名敌人变成绵羊，最多持续20秒，无法攻击或施法，但会快速恢复生命值。受到伤害会打破效果。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9438 = "奥术气泡"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9438 =
+        "免疫物理和魔法伤害，持续8秒。杜安在此保护下施放爆炸。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9435 = "爆炸"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9435 =
+        "施法5秒后，对30码内的敌人造成火焰伤害。在施法结束前离开范围。"
 
     -- SMLIB Loot
     IJ_LOOT_NAME_7710 = "洛克希的教鞭"
@@ -969,8 +1014,32 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMARM_BOSS_NAME_61982 = "军械库军需官达格海姆"
     IJ_DB_DUNGEON_SMARM_BOSS_STORY_61982 =
         "达海姆曾经是铁匠大师巴兹尔·弗莱的一名很有前途的学徒，当天灾袭击时，达海姆选择留在修道院，而他的导师则逃到了幽暗城的淤泥中。多年的孤立和狂热让他变成了一个疯狂的狂热分子，痴迷于在圣光的“祝福”下锻造盔甲。他仍然带着导师用光铸锭写的日记，拒绝放弃这些珍贵的笔记，即使他所服务的远征在他周围陷入腐败。"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_8380 = "破甲攻击"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_8380 =
+        "降低目标的护甲，持续30秒，最多叠加5层。"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_15588 = "雷霆一击"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_15588 =
+        "对附近的敌人造成自然伤害，并降低其攻击和移动速度，持续10秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_28810 = "信仰护甲"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_28810 =
+        "吸收伤害，最多持续30秒。驱散此魔法增益效果。"
     IJ_DB_DUNGEON_SMARM_BOSS_NAME_3975 = "赫洛德"
     IJ_DB_DUNGEON_SMARM_BOSS_STORY_3975 = "希律是血色修道院的四位血色十字军领袖之一。作为血色十字军的冠军，他以野蛮的名声而闻名。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8260 = "急速冲锋"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8260 =
+        "提高移动速度，持续4秒，并提高首次攻击的伤害。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8269 =
+        "提高造成的物理伤害和攻击速度，持续2分钟。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15496 = "顺劈斩"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15496 =
+        "对一名敌人及其最近的友方单位造成物理伤害。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8989 = "旋风斩"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8989 =
+        "引导旋风斩10秒，免疫魔法伤害并攻击附近的敌人。引导期间远离首领。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15578 = "旋风斩"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15578 =
+        "引导旋风斩期间，每2秒对附近的敌人造成一次物理伤害。"
 
     -- SMARM Loot
     IJ_LOOT_NAME_55474 = "平衡锋利飞刀"
@@ -991,11 +1060,53 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_4542 = "大检察官法尔班克斯"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_4542 =
         "他曾经是一名牧师和白银之手骑士团成员，是莫格莱尼大领主最亲密的顾问，也是前血色十字军的高级审判官。他因对赛丹·达索汉和雷诺·莫格莱尼的亵渎指控而被十字军处决，最终成为不死族。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_8282 = "血之诅咒"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_8282 =
+        "使受到的物理伤害提高，持续10分钟。解除此诅咒。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_11647 = "真言术：盾"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_11647 =
+        "吸收物理和魔法伤害，最多持续30秒。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_12039 = "治疗术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_12039 =
+        "治疗一个友方目标。"
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3976 = "血色十字军指挥官莫格莱尼"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3976 =
         "年轻时，雷诺是白银之手骑士团的成员，也是他们的领袖亚历山德罗斯·莫格莱尼大领主的儿子。雷诺被巴纳扎尔通过赛丹·达索汉附身的尸体操纵，并嫉妒他的兄弟达里安·莫格莱尼受到的关注，他接受了大十字军的提议，并带领他的父亲陷入伏击，然后用灰烬使者谋杀了他。雷诺按照约定，成为了血色修道院的血色指挥官。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_14518 = "十字军打击"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_14518 =
+        "造成物理伤害，并使受到的神圣伤害提高，持续30秒，最多叠加5层。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_5589 = "制裁之锤"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_5589 =
+        "使目标昏迷5秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_8990 = "惩戒光环"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_8990 =
+        "使附近的友方单位被光环包围，对近战攻击者造成神圣伤害。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_1020 = "圣盾术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_1020 =
+        "免疫物理和魔法伤害，持续12秒，但攻击速度降低。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_9257 = "圣疗术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_9257 =
+        "在怀特迈恩复活莫格莱尼后治疗她。"
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3977 = "大检察官怀特迈恩"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3977 = "莎莉·怀特迈恩是一名圣光女祭司，也是血色十字军的高级审判官。她在血色修道院大教堂内指挥他们的活动。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9481 = "神圣惩击"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9481 =
+        "对一名敌人造成神圣伤害。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_12039 = "治疗术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_12039 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_22187 = "真言术：盾"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_22187 =
+        "吸收物理和魔法伤害，最多持续30秒。驱散此魔法增益效果。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9256 = "沉睡"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9256 =
+        "使附近的敌人沉睡，最多持续10秒。受到伤害会醒来。怀特迈恩随后施放血色复活术。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9232 = "血色复活术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9232 =
+        "复活莫格莱尼，使其重新加入战斗，与怀特迈恩并肩作战。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_14515 = "支配心智"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_14515 =
+        "控制一名敌人，最多持续15秒。驱散此魔法效果。"
 
     -- SMCATH Loot
     IJ_LOOT_NAME_19507 = "审讯者披肩"
