@@ -799,26 +799,65 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4887 = "Ghamoo-ra"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4887 =
         "Quando o culto do Martelo do Crepúsculo chegou, seus seguidores despertaram e aprisionaram uma das últimas criaturas pacíficas que viviam no templo de Eluna. O culto teve prazer em atormentar a tartaruga gigante durante anos, esfolando sua mente e corpo até que ela sucumbisse à loucura. Chamando a besta de Ghamoo-Ra, os cultistas a treinaram para atacar estranhos e defender o santuário dos Deuses Antigos."
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_NAME_5568 = "Atropelar"
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_EFFECT_5568 =
+        "Causa dano Físico aos inimigos próximos."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4831 = "Senhora Sarevess"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4831 =
         "O Martelo do Crepúsculo concedeu a Lady Sarevess sua própria enseada particular dentro das Profundezas Negras, enviando-lhe continuamente novos sacrifícios. Os cultistas esperam que seus rituais e pesquisas resultem em proteção mágica que lhes permitirá adorar a terrível hidra no centro das profundezas sem medo de se tornar sua próxima refeição."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_8435 = "Raio Bifurcado"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_8435 =
+        "Causa dano de Natureza aos inimigos em um cone à frente do lançador."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_246 = "Lentidão"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_246 =
+        "Reduz a velocidade de ataque e movimento do alvo por 10 s. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_865 = "Nova Congelante"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_865 =
+        "Causa dano de Gelo aos inimigos próximos e os enraíza por até 8 s. Dano pode quebrar o enraizamento. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_6660 = "Disparar"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_6660 =
+        "Dispara contra um inimigo, causando dano Físico."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_6243 = "Gelihast"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_6243 =
         "Os Deuses Antigos chamaram e Gelihast respondeu, forçando sua entrada nas Profundezas Negras e massacrando quase uma dúzia de cultistas surpresos do Martelo do Crepúsculo com suas espadas gêmeas. Impressionado com sua ferocidade e brutalidade, o culto permitiu que ele ficasse, e ele construiu seu próprio santuário para oferecer sacrifícios e receber bênçãos da presença sinistra nas ruínas do templo."
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_NAME_12024 = "Rede"
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_EFFECT_12024 =
+        "Imobiliza um inimigo por 5 s."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_12902 = "Lordus Jett"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_12902 =
         "Um membro misterioso do Martelo do Crepúsculo, que diz possuir habilidades xamânicas apesar de ser humano. Rumores dizem que ele era membro do Cavaleiro da Mão de Prata antes de desertar e se juntar ao Martelo do Crepúsculo."
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12167 = "Raio"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12167 =
+        "Atinge um inimigo com um raio, causando dano de Natureza."
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12550 = "Escudo de Raios"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550 =
+        "Envolve o lançador em 3 cargas de raios que podem causar dano de Natureza aos atacantes. Cada retaliação consome uma carga. Dissipe este efeito mágico."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx, o Profanador"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "Um antigo sátiro, escondido no antigo templo de Eluna."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Velho Serra'kis"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "Muitas das criaturas que nadavam sob as Ruínas do Santuário Lunar foram mortas para comer depois que o culto do Martelo do Crepúsculo fixou residência, mas o maior debulhador na água provou ser incapturável, e aqueles que persistiram em caçá-lo inevitavelmente morreram na tentativa."
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_NAME_8433 = "Pulso Drenante"
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_EFFECT_8433 =
+        "Drena periodicamente a vida dos inimigos próximos, causando dano de Sombra e curando o lançador."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4832 = "Senhor do Crepúsculo Kelris"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4832 =
         "Quando os cultistas encontraram uma estranha criatura de três cabeças no ventre das Profundezas Negras, Lorde do Crepúsculo Kelris se convenceu de que a hidra era um arauto do retorno dos Deuses Antigos a Azeroth... e sua passagem para a imortalidade. Kelris supervisiona pessoalmente o crescimento do monstro, até mesmo alimentando-o com seus próprios súditos para satisfazer sua fome selvagem."
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_15587 = "Impacto Mental"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_15587 =
+        "Causa dano de Sombra a um inimigo."
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_8399 = "Sono"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_8399 =
+        "Faz os inimigos próximos dormirem por até 10 s. Dano os desperta. Dissipe este efeito mágico."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4829 = "Aku'mai"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4829 =
         "Aku'mai, um mal antigo, carrega consigo uma pequena medida do poder dos Deuses Antigos. Esta hidra de três cabeças é muito temida por sua selvageria estúpida e sua fome insaciável por carne viva, mas o Martelo do Crepúsculo a adora como um sinal divino de que os Deuses Antigos retornarão em breve."
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815 = "Nuvem Venenosa"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815 =
+        "Causa dano de Natureza aos inimigos próximos a cada 5 s por 45 s. Remova este efeito de veneno."
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "Fúria Frenética"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
+        "Aumenta a velocidade de ataque em 75% por 5 s, mas reduz o dano Físico causado."
 
     -- Gnomeregan
     IJ_DB_DUNGEON_GNOMEREGAN_NAME = "Gnomeregan"

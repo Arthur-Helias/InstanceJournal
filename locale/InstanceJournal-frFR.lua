@@ -801,26 +801,65 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4887 = "Ghamoo-ra"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4887 =
         "Lorsque le culte du Marteau du Crépuscule est arrivé, ses adeptes ont réveillé et emprisonné l'une des dernières créatures paisibles vivant dans le temple d'Elune. La secte aimait tourmenter la tortue géante pendant des années, écorchant son esprit et son corps jusqu'à ce qu'elle succombe à la folie. Nommant la bête Ghamoo-Ra, les cultistes l'ont entraînée à attaquer les étrangers et à défendre le sanctuaire des Dieux très anciens."
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_NAME_5568 = "Piétinement"
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_EFFECT_5568 =
+        "Inflige des dégâts physiques aux ennemis proches."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4831 = "Dame Sarevess"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4831 =
         "Le Marteau du Crépuscule a accordé à Lady Sarevess sa propre crique privée au sein des Profondeurs de Fathom Noire, lui envoyant continuellement de nouveaux sacrifices. Les cultistes espèrent que ses rituels et ses recherches aboutiront à une protection magique qui leur permettra d'adorer la terrifiante hydre au cœur des profondeurs sans craindre de devenir son prochain repas."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_8435 = "Éclair multiple"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_8435 =
+        "Inflige des dégâts de Nature aux ennemis dans un cône devant le lanceur."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_246 = "Lenteur"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_246 =
+        "Ralentit les attaques et les déplacements de la cible pendant 10 s. Dissipez cet effet magique."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_865 = "Nova de givre"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_865 =
+        "Inflige des dégâts de Givre aux ennemis proches et les immobilise pendant 8 s au maximum. Les dégâts peuvent briser l’immobilisation. Dissipez cet effet magique."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_6660 = "Tir"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_6660 =
+        "Tire sur un ennemi et lui inflige des dégâts physiques."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_6243 = "Gelihast"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_6243 =
         "Les Dieux très anciens ont appelé, et Gelihast a répondu, se frayant un chemin dans les Profondeurs de Fathom Noire et massacrant près d'une douzaine de cultistes surpris du Marteau du Crépuscule avec ses épées jumelles. Impressionné par sa férocité et sa brutalité, le culte lui permit de rester et il construisit son propre sanctuaire pour offrir des sacrifices et recevoir les bénédictions de la présence inquiétante dans les ruines du temple."
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_NAME_12024 = "Filet"
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_EFFECT_12024 =
+        "Immobilise un ennemi pendant 5 s."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_12902 = "Lorgus Jett"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_12902 =
         "Un membre mystérieux du Twilight's Hammer, censé posséder des capacités chamaniques bien qu'il soit humain. Les rumeurs disent qu'il était membre du Chevalier de la Main d'Argent avant de déserter et de rejoindre le Marteau du Crépuscule."
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12167 = "Éclair"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12167 =
+        "Frappe un ennemi avec un éclair qui inflige des dégâts de Nature."
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12550 = "Bouclier de foudre"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550 =
+        "Entoure le lanceur de 3 charges de foudre pouvant infliger des dégâts de Nature aux attaquants. Chaque riposte consomme une charge. Dissipez cet effet magique."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx le Profanateur"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "Un ancien satyre, rôdant dans l'ancien temple d'Élune."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Vieux Serra'kis"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "De nombreuses créatures nageant sous les ruines du sanctuaire lunaire ont été tuées pour se nourrir après que le culte du Marteau du Crépuscule ait élu domicile, mais le plus gros renard de l'eau s'est avéré inattrapable, et ceux qui ont persisté à le chasser sont inévitablement morts dans cette tentative."
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_NAME_8433 = "Pulsation drainante"
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_EFFECT_8433 =
+        "Draine périodiquement la vie des ennemis proches, infligeant des dégâts d’Ombre et soignant le lanceur."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4832 = "Seigneur du Crépuscule Kelris"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4832 =
         "Lorsque les cultistes trouvèrent une étrange créature à trois têtes dans le ventre des Profondeurs de Fathom Noire, le Seigneur du Crépuscule Kelris fut convaincu que l'hydre était un héraut du retour des Dieux très anciens en Azeroth... et de son ticket pour l'immortalité. Kelris supervise personnellement la croissance du monstre, lui donnant même ses propres sujets pour satisfaire sa faim sauvage."
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_15587 = "Attaque mentale"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_15587 =
+        "Inflige des dégâts d’Ombre à un ennemi."
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_8399 = "Sommeil"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_8399 =
+        "Endort les ennemis proches pendant 10 s au maximum. Les dégâts les réveillent. Dissipez cet effet magique."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4829 = "Akumai"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4829 =
         "Aku'mai, un mal ancien, porte en elle une petite mesure du pouvoir des Dieux très anciens. Cette hydre à trois têtes est très crainte pour sa sauvagerie insensée et sa faim insatiable de chair vivante, mais le Marteau du Crépuscule la vénère comme un signe divin du retour bientôt des Dieux très anciens."
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815 = "Nuage empoisonné"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815 =
+        "Inflige des dégâts de Nature aux ennemis proches toutes les 5 s pendant 45 s. Dissipez cet effet de poison."
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "Rage frénétique"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
+        "Augmente la vitesse d’attaque de 75% pendant 5 s, mais réduit les dégâts physiques infligés."
 
     -- Gnomeregan
     IJ_DB_DUNGEON_GNOMEREGAN_NAME = "Gnomeregan"

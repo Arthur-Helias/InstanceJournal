@@ -801,26 +801,65 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4887 = "Ghamoo-ra"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4887 =
         "Cuando llegó el culto del Martillo Crepuscular, sus seguidores despertaron y encarcelaron a una de las últimas criaturas pacíficas que vivían en el templo de Elune. El culto se deleitaba en atormentar a la tortuga gigante durante años, desollando su mente y su cuerpo hasta que sucumbió a la locura. Llamando a la bestia Ghamoo-Ra, los cultistas la entrenaron para atacar a los forasteros y defender el santuario de los Dioses Antiguos."
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_NAME_5568 = "Pisotear"
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_EFFECT_5568 =
+        "Inflige daño físico a los enemigos cercanos."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4831 = "señora sareves"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4831 =
         "El Martillo Crepuscular le concedió a Lady Sarevess su propia cala privada dentro de Blackfathom Deeps, enviándole continuamente nuevos sacrificios. Los cultistas esperan que sus rituales e investigaciones resulten en una protección mágica que les permita adorar a la aterradora hidra en el centro de las profundidades sin temor a convertirse en su próxima comida."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_8435 = "Relámpago bifurcado"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_8435 =
+        "Inflige daño de Naturaleza a los enemigos en un cono frente al taumaturgo."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_246 = "Ralentizar"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_246 =
+        "Ralentiza los ataques y el movimiento del objetivo durante 10 s. Disipa este efecto mágico."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_865 = "Nova de Escarcha"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_865 =
+        "Inflige daño de Escarcha a los enemigos cercanos y los inmoviliza hasta 8 s. El daño puede romper la inmovilización. Disipa este efecto mágico."
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_6660 = "Disparar"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_6660 =
+        "Dispara a un enemigo y le inflige daño físico."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_6243 = "Gelihast"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_6243 =
         "Los Dioses Antiguos llamaron, y Gelihast respondió, abriéndose camino hacia las Abismos de Brazanegra y masacrando a casi una docena de sorprendidos cultistas del Martillo Crepuscular con sus espadas gemelas. Impresionado por su ferocidad y brutalidad, el culto le permitió quedarse y construyó su propio santuario para ofrecer sacrificios y recibir bendiciones de la siniestra presencia en las ruinas del templo."
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_NAME_12024 = "Red"
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_EFFECT_12024 =
+        "Inmoviliza a un enemigo durante 5 s."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_12902 = "Lorgus Jett"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_12902 =
         "Un miembro misterioso del Martillo Crepuscular, del que se dice que posee habilidades chamánicas a pesar de ser humano. Los rumores dicen que fue miembro del Caballero de la Mano de Plata antes de desertar y unirse al Martillo Crepuscular."
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12167 = "Descarga de relámpagos"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12167 =
+        "Golpea a un enemigo con un rayo que inflige daño de Naturaleza."
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12550 = "Escudo de relámpagos"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550 =
+        "Rodea al taumaturgo con 3 cargas de relámpagos que pueden infligir daño de Naturaleza a los atacantes. Cada represalia consume una carga. Disipa este efecto mágico."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx el Profanador"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "Un antiguo sátiro, merodeando en el antiguo templo de Elune."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Viejo Serra'kis"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "Muchas de las criaturas que nadaban bajo las Ruinas del Santuario Lunar fueron asesinadas para alimentarse después de que el culto del Martillo Crepuscular se estableciera, pero el trillador más grande en el agua resultó ser imposible de capturar, y aquellos que persistieron en cazarlo inevitablemente murieron en el intento."
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_NAME_8433 = "Pulso de succión"
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_EFFECT_8433 =
+        "Drena periódicamente la salud de los enemigos cercanos, infligiendo daño de las Sombras y sanando al taumaturgo."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4832 = "Señor del Crepúsculo Kelris"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4832 =
         "Cuando los cultistas encontraron una extraña criatura de tres cabezas en el vientre de Blackfathom Deeps, Twilight Lord Kelris estaba convencido de que la hidra era un heraldo del regreso de los Dioses Antiguos a Azeroth... y su boleto a la inmortalidad. Kelris supervisa personalmente el crecimiento del monstruo, incluso alimentándolo con sus propios súbditos para satisfacer su hambre salvaje."
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_15587 = "Explosión mental"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_15587 =
+        "Inflige daño de las Sombras a un enemigo."
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_8399 = "Dormir"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_8399 =
+        "Duerme a los enemigos cercanos hasta 10 s. El daño los despierta. Disipa este efecto mágico."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4829 = "Aku'mai"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4829 =
         "Aku'mai, un antiguo mal, lleva dentro de ella una pequeña medida del poder de los Dioses Antiguos. Esta hidra de tres cabezas es muy temida por su salvajismo sin sentido y su hambre insaciable de carne viva, pero el Martillo Crepuscular la adora como una señal divina de que los Dioses Antiguos pronto regresarán."
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815 = "Nube de veneno"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815 =
+        "Inflige daño de Naturaleza a los enemigos cercanos cada 5 s durante 45 s. Elimina este efecto de veneno."
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "Ira frenética"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
+        "Aumenta la velocidad de ataque un 75% durante 5 s, pero reduce el daño físico infligido."
 
     -- Gnomeregan
     IJ_DB_DUNGEON_GNOMEREGAN_NAME = "Gnomeregan"

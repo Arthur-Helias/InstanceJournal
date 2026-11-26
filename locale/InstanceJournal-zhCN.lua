@@ -1163,25 +1163,64 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4887 = "加摩拉"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4887 =
         "当暮光之锤邪教到来时，它的追随者唤醒并囚禁了艾露恩神殿中最后的和平生物之一。该邪教多年来以折磨这只巨龟为乐，剥削它的思想和身体，直到它陷入疯狂。邪教徒将这只野兽命名为加穆拉，训练它攻击外来者并保卫上古之神的神殿。"
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_NAME_5568 = "践踏"
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_EFFECT_5568 =
+        "对附近的敌人造成物理伤害。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4831 = "萨利维丝女士"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4831 =
         "暮光之锤授予萨瑞维斯女士位于黑暗深渊的私人海湾，不断为她送来新鲜的祭品。信徒们希望她的仪式和研究能够带来魔法保护，让他们能够崇拜深渊核心的可怕九头蛇，而不必担心成为他的下一顿美餐。"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_8435 = "叉状闪电"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_8435 =
+        "对施法者前方锥形区域内的敌人造成自然伤害。"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_246 = "减速术"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_246 =
+        "降低目标的攻击和移动速度，持续10秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_865 = "冰霜新星"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_865 =
+        "对附近的敌人造成冰霜伤害并使其定身，最多持续8秒。伤害可能打破定身效果。驱散此魔法效果。"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_6660 = "射击"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_6660 =
+        "射击一名敌人，造成物理伤害。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_6243 = "格里哈斯特"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_6243 =
         "上古之神呼唤，吉利哈斯特回应，强行闯入黑暗深渊，用他的双剑屠杀了近十几名令暮光之锤信徒大吃一惊的人。邪教对他的凶残和残暴印象深刻，允许他留下来，并建造了自己的神殿来祭祀并接受寺庙废墟中不祥之物的祝福。"
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_NAME_12024 = "投网"
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_EFFECT_12024 =
+        "使一名敌人无法移动，持续5秒。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_12902 = "洛古斯·杰特"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_12902 = "暮光之锤的神秘成员，据说虽然是人类却拥有萨满能力。有传言说他在加入暮光之锤之前曾是白银之手骑士的成员。"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12167 = "闪电箭"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12167 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12550 = "闪电之盾"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550 =
+        "使施法者被3层闪电护盾包围，可能对攻击者造成自然伤害。每次反击消耗一层。驱散此魔法效果。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "污染者维尔塞拉克斯"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "一位远古萨特，潜伏在艾露恩的古老神殿中。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "老瑟拉吉斯"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "在暮光之锤邪教定居后，许多在月神殿废墟下游泳的生物都被杀死作为食物，但事实证明水中最大的长尾鲨是无法捕获的，那些坚持狩猎它的人不可避免地会在尝试中死亡。"
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_NAME_8433 = "吸血脉冲"
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_EFFECT_8433 =
+        "周期性吸取附近敌人的生命值，造成暗影伤害并治疗施法者。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4832 = "梦游者克尔里斯"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4832 =
         "当信徒们在黑暗深渊的腹地发现了一种奇怪的三头生物时，暮光领主凯里斯确信这只九头蛇是上古之神重返艾泽拉斯的先驱……也是他永生的门票。凯里斯亲自监督怪物的成长，甚至喂养他自己的臣民来满足他的疯狂饥饿。"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_15587 = "心灵震爆"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_15587 =
+        "对一名敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_8399 = "催眠术"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_8399 =
+        "使附近的敌人沉睡，最多持续10秒。受到伤害会醒来。驱散此魔法效果。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4829 = "阿库麦尔"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4829 =
         "阿库麦是一种古老的邪恶力量，她体内携带着一小部分上古之神的力量。这种三头九头蛇因其无意识的野蛮行为和对活生生的贪得无厌而令人恐惧，但暮光之锤崇拜她，将其视为上古之神即将回归的神圣标志。"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815 = "毒云"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815 =
+        "每5秒对附近的敌人造成一次自然伤害，持续45秒。解除此中毒效果。"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "狂暴之怒"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
+        "攻击速度提高75%，持续5秒，但造成的物理伤害降低。"
 
     -- BFD Loot
     IJ_LOOT_NAME_6907 = "海龟护甲"

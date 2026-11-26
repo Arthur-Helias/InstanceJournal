@@ -1067,26 +1067,65 @@ IJ_DB_DUNGEON_BFD_STORY =
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4887 = "Ghamoo-ra"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4887 =
     "When the Twilight's Hammer cult arrived, its followers roused and imprisoned one of the last peaceful creatures living in Elune's temple. The cult delighted in tormenting the giant turtle for years, flaying its mind and body until it succumbed to madness. Naming the beast Ghamoo-Ra, the cultists trained it to attack outsiders and defend the Old Gods' shrine."
+IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_NAME_5568 = "Trample"
+IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_EFFECT_5568 =
+    "Deals Physical damage to nearby enemies."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4831 = "Lady Sarevess"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4831 =
     "The Twilight's Hammer granted Lady Sarevess her own private cove within Blackfathom Deeps, continuously sending her fresh sacrifices. The cultists hope that her rituals and research will result in magical protection that will allow them to worship the terrifying hydra at the deeps' core without fear of becoming his next meal."
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_8435 = "Forked Lightning"
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_8435 =
+    "Deals Nature damage to enemies in a cone in front of the caster."
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_246 = "Slow"
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_246 =
+    "Slows the target’s attacks and movement for 10 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_865 = "Frost Nova"
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_865 =
+    "Deals Frost damage to nearby enemies and roots them for up to 8 sec. Damage may break the root. Dispel this Magic effect."
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_6660 = "Shoot"
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_6660 =
+    "Shoots an enemy, dealing Physical damage."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_6243 = "Gelihast"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_6243 =
     "The Old Gods called, and Gelihast answered, forcing his way into Blackfathom Deeps and slaughtering nearly a dozen surprised Twilight's Hammer cultists with his twin swords. Impressed by his ferocity and brutality, the cult allowed him to stay, and he built his own shrine to offer sacrifices and receive blessings from the ominous presence in the temple ruins."
+IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_NAME_12024 = "Net"
+IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_EFFECT_12024 =
+    "Immobilizes an enemy for 5 sec."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_12902 = "Lorgus Jett"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_12902 =
     "A mysterious member of the Twilight's Hammer, said to possess shamanic abilities depsite being a human. Rumors says he was a member of the Knight of the Silver Hand before deserting and joining the Twilight's Hammer."
+IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12167 = "Lightning Bolt"
+IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12167 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12550 = "Lightning Shield"
+IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550 =
+    "Surrounds the caster with 3 charges of lightning that can deal Nature damage to attackers. Each retaliation consumes a charge. Dispel this Magic effect."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx the Defiler"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "An ancient satyr, skulking in the ancient temple to Elune."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Old Serra'kis"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
     "Many of the creatures swimming beneath the Moonshrine Ruins were killed for food after the Twilight's Hammer cult took up residence, but the largest thresher in the water proved to be uncatchable, and those who persisted in hunting it inevitably died in the attempt."
+IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_NAME_8433 = "Leech Pulse"
+IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_EFFECT_8433 =
+    "Periodically drains health from nearby enemies, dealing Shadow damage and healing the caster."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4832 = "Twilight Lord Kelris"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4832 =
     "When the cultists found a strange three-headed creature in the belly of Blackfathom Deeps, Twilight Lord Kelris was convinced the hydra was a herald of the Old Gods' return to Azeroth... and his ticket to immortality. Kelris personally supervises the growth of the monster, even feeding him his own subjects to satisfy his wild hunger."
+IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_15587 = "Mind Blast"
+IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_15587 =
+    "Deals Shadow damage to an enemy."
+IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_8399 = "Sleep"
+IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_8399 =
+    "Puts nearby enemies to sleep for up to 10 sec. Damage awakens them. Dispel this Magic effect."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4829 = "Aku'mai"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4829 =
     "Aku'mai, an ancient evil, carries within her a small measure of the Old Gods' power. This three-headed hydra is greatly feared for her mindless savagery and insatiable hunger for living flesh, but the Twilight's Hammer worships her as a divine sign that the Old Gods will soon return."
+IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815 = "Poison Cloud"
+IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815 =
+    "Deals Nature damage to nearby enemies every 5 sec. for 45 sec. Remove this Poison effect."
+IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "Frenzied Rage"
+IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
+    "Increases attack speed by 75% for 5 sec., but reduces Physical damage dealt."
 
 -- BFD Loot
 IJ_LOOT_NAME_6907 = "Tortoise Armor"

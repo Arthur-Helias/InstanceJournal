@@ -4,6 +4,11 @@ All changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- Added `Net` to `Gelihast` in `Blackfathom Deeps`
+- Added missing abilities to the bosses in `Wailing Caverns`, `Shadowfang Keep`, and `Blackfathom Deeps`
+
 ### Changed
 
 - Updated boss abilities and spell references in `The Deadmines`

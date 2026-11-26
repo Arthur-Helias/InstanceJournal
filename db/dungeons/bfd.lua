@@ -30,7 +30,7 @@ BFD.Entrances = {
     }
 }
 BFD.Bosses = {
-    [1] = { -- NOTE: Missing abilities
+    [1] = {
         Id = "4887",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "ghamoora" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "ghamoora" .. IMPF,
@@ -38,13 +38,21 @@ BFD.Bosses = {
         Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_4887,
         MapCoordinateX = 22.5,
         MapCoordinateY = 41.0,
+        Abilities = {
+            [1] = {
+                Id = "5568",
+                Icon = "Spell_Nature_NaturesWrath",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_NAME_5568,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_EFFECT_5568
+            }
+        },
         Loot = {
             [1] = {IJDB.I[6907], DropChance = 50}, 
             [2] = {IJDB.I[6908], DropChance = 50}, 
             [3] = {IJDB.I[80718], DropChance = 35}
         }
     },
-    [2] = { -- NOTE: Missing abilities
+    [2] = {
         Id = "4831",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "sarevess" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "sarevess" .. IMPF,
@@ -52,13 +60,41 @@ BFD.Bosses = {
         Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_4831,
         MapCoordinateX = 6.7,
         MapCoordinateY = 25.8,
+        Abilities = {
+            [1] = {
+                Id = "8435",
+                Icon = "Spell_Nature_ChainLightning",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_8435,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_8435
+            },
+            [2] = {
+                Id = "246",
+                Icon = "Spell_Nature_Slow",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_246,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_246,
+                Flags = {IMAF.Magic}
+            },
+            [3] = {
+                Id = "865",
+                Icon = "Spell_Frost_FrostNova",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_865,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_865,
+                Flags = {IMAF.Magic}
+            },
+            [4] = {
+                Id = "6660",
+                Icon = "Ability_Marksmanship",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_6660,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_6660
+            }
+        },
         Loot = {
             [1] = {IJDB.I[888], DropChance = 33}, 
             [2] = {IJDB.I[3078], DropChance = 33}, 
             [3] = {IJDB.I[11121], DropChance = 33}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = {
         Id = "6243",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "gelihast" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "gelihast" .. IMPF,
@@ -66,6 +102,14 @@ BFD.Bosses = {
         Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_6243,
         MapCoordinateX = 38.0,
         MapCoordinateY = 38.2,
+        Abilities = {
+            [1] = {
+                Id = "12024",
+                Icon = "Ability_Ensnare",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_NAME_12024,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_EFFECT_12024
+            }
+        },
         Loot = {
             [1] = {IJDB.I[1470], DropChance = 15}, 
             [2] = {IJDB.I[80720], DropChance = 35}, 
@@ -73,14 +117,29 @@ BFD.Bosses = {
             [4] = {IJDB.I[6905], DropChance = 50}
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [4] = {
         Id = "12902",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "jett" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "jett" .. IMPF,
         Name = IJ_DB_DUNGEON_BFD_BOSS_NAME_12902,
         Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_12902,
         MapCoordinateX = 42.3,
-        MapCoordinateY = 62.7
+        MapCoordinateY = 62.7,
+        Abilities = {
+            [1] = {
+                Id = "12167",
+                Icon = "Spell_Nature_Lightning",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12167,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12167
+            },
+            [2] = {
+                Id = "12550",
+                Icon = "Spell_Nature_LightningShield",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12550,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550,
+                Flags = {IMAF.Magic}
+            }
+        }
     },
     [5] = { -- NOTE: Missing abilities
         Id = "62530",
@@ -97,7 +156,7 @@ BFD.Bosses = {
             [4] = {IJDB.I[58123], DropChance = 25}
         }
     },
-    [6] = { -- NOTE: Missing abilities
+    [6] = {
         Id = "4830",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "serrakis" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "serrakis" .. IMPF,
@@ -105,13 +164,21 @@ BFD.Bosses = {
         Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_4830,
         MapCoordinateX = 53.4,
         MapCoordinateY = 78.3,
+        Abilities = {
+            [1] = {
+                Id = "8433",
+                Icon = "Spell_Holy_SealOfSacrifice",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_NAME_8433,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_EFFECT_8433
+            }
+        },
         Loot = {
             [1] = {IJDB.I[6904], DropChance = 33}, 
             [2] = {IJDB.I[6902], DropChance = 33}, 
             [3] = {IJDB.I[6901], DropChance = 33}
         }
     },
-    [7] = { -- NOTE: Missing abilities
+    [7] = {
         Id = "4832",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "kelris" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "kelris" .. IMPF,
@@ -119,13 +186,28 @@ BFD.Bosses = {
         Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_4832,
         MapCoordinateX = 53.5,
         MapCoordinateY = 87.5,
+        Abilities = {
+            [1] = {
+                Id = "15587",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_15587,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_15587
+            },
+            [2] = {
+                Id = "8399",
+                Icon = "Spell_Nature_Sleep",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_8399,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_8399,
+                Flags = {IMAF.Magic}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[1155], DropChance = 50}, 
             [2] = {IJDB.I[6903], DropChance = 35}, 
             [3] = {IJDB.I[80719], DropChance = 15}
         }
     },
-    [8] = { -- NOTE: Missing abilities
+    [8] = {
         Id = "4829",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "akumai" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "akumai" .. IMPF,
@@ -133,6 +215,21 @@ BFD.Bosses = {
         Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_4829,
         MapCoordinateX = 77.8,
         MapCoordinateY = 91.1,
+        Abilities = {
+            [1] = {
+                Id = "3815",
+                Icon = "Spell_Nature_Regenerate",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815,
+                Flags = {IMAF.Poison}
+            },
+            [2] = {
+                Id = "3490",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490
+            }
+        },
         Loot = {
             [1] = {IJDB.I[6909], DropChance = 33}, 
             [2] = {IJDB.I[6910], DropChance = 33}, 
