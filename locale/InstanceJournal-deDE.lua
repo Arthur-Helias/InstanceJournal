@@ -2451,31 +2451,106 @@ if GetLocale() == "deDE" then
     -- MARA Bosses
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13282 = "Noxxion"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13282 =
-        "Noxxion ist eine lebendige Verkörperung der Korruption. Theradras befahl ihrem Verbündeten Lord Vyletongue, dieses faulige Elementarwesen zu einem mächtigen Diener und treuen Haustier zu erschaffen, um die Einsamkeit der Prinzessin zu lindern. Noxxion verbreitet seine giftige Essenz in Gebieten von Maraudon, die noch nicht unter dem bösartigen Einfluss von Theradras verdorrt sind."
+        "Noxxion ist eine lebendige Verkörperung der Korruption. Theradras befahl ihrem Verbündeten Lord Vyletongue, dieses faulige Elementarwesen zu einem mächtigen Diener und treuen Haustier zu erschaffen, um die Einsamkeit der Prinzessin zu lindern. Noxxion verbreitet seine giftige Essenz in Gebieten von Maraudon, die noch nicht unter dem bösartigen Einfluss von Theradras verdorrt sind.\n\nGemeinsam mit Lord Vyletongue stahl Noxxion die beiden Hälften von Celebras' Zepter."
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21687 = "Toxische Salve"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21687 =
+        "Verursacht Naturschaden bei Gegnern in der Nähe und vergiftet sie, wodurch sie 15 Sekunden lang alle 3 Sekunden zusätzlichen Naturschaden erleiden.\n\nEntfernt das Gift."
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_22916 = "Uppercut"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_22916 =
+        "Fügt einem Ziel körperlichen Schaden zu und stößt es zurück."
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21707 = "Noxxions Brut beschwören"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21707 =
+        "Beschwört im Kampf fünf Noxxionsbrutlinge.\n\nKümmert euch um die kleineren Elementare, bevor ihr Noxxion wieder angreift."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12258 = "Razorlash"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12258 =
         "Razorlash sollte Noxxion durch Maraudon begleiten. Mit der Zeit wurde diese neue Schöpfung zu einem der am meisten geschätzten Diener der Prinzessin. Razorlash wandert ständig an der Seite von Noxxion durch die Höhlen und zerfetzt mit dornigen Ranken alle unberührten Pflanzen, die er finden kann."
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15584 = "Spalten"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15584 =
+        "Verursacht körperlichen Schaden bei einem Ziel und Verbündeten in dessen Nähe und trifft bis zu drei Ziele.\n\nHaltet Razorlash von der Gruppe abgewandt."
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15976 = "Durchbohren"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15976 =
+        "Lässt ein Ziel bluten und fügt ihm 10 Sekunden lang alle 2 Sekunden körperlichen Schaden zu."
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_3391 = "Hauen"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_3391 =
+        "Gewährt zwei zusätzliche Angriffe."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12237 = "Meshlok der Ernter"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12237 =
-        "Ein schwer fassbares Moortier, das unter den Bewohnern von Maraudon selten zu sehen ist. Es wird gesagt, dass er viele begehrte Gegenstände besitzt, von denen sich viele wünschen, sie könnten sie in die Hände bekommen, wenn sie ihnen nur überhaupt begegnen könnten ..."
+        "Meshlok der Ernter ist eine seltene Sumpfbestie in der Nähe der Giftfälle, wo die orangefarbene und die violette Route durch Maraudon zusammentreffen."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12236 = "Lord Vyletongue"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12236 =
-        "Der Satyrfürst Vyletongue reiste in die Tiefen von Maraudon, nachdem er von dessen Verderbnis erfahren hatte. Theradras war zunächst misstrauisch gegenüber dem hinterhältigen Dämon, aber Vyletongue bewies seinen Wert, indem er eine Reihe elender Diener wie Noxxion und Razorlash für die Prinzessin erschuf."
+        "Der Satyrfürst Vyletongue reiste in die Tiefen von Maraudon, nachdem er von dessen Verderbnis erfahren hatte. Theradras war zunächst misstrauisch gegenüber dem hinterhältigen Dämon, aber Vyletongue bewies seinen Wert, indem er eine Reihe elender Diener wie Noxxion und Razorlash für die Prinzessin erschuf.\n\nSeine Verderbnis vergiftet den Geist und hemmt das Wachstum der Pflanzen in Maraudon. Selbst nach der Reinigung der Vylestemranken behält er die Kontrolle über sie."
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_7964 = "Rauchbombe"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_7964 =
+        "Betäubt Gegner innerhalb von 5 Metern für 4 Sekunden.\n\nEntfernt diesen magischen Effekt."
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21655 = "Blinzeln"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21655 =
+        "Teleportiert Lord Vyletongue nach vorne und befreit ihn von bewegungsunfähig machenden Effekten."
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21390 = "Mehrfachschuss"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21390 =
+        "Schießt auf ein Ziel und dessen Verbündete in der Nähe und trifft bis zu fünf Ziele."
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_16100 = "Schießen"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_16100 =
+        "Schießt auf ein Ziel und verursacht körperlichen Schaden."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12225 = "Feiert den Verfluchten"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12225 =
-        "Als der edle Celebras vom tragischen Schicksal seines Onkels erfuhr, schwor er, Zaetars Geist zu befreien. Doch der Hüter des Hains war nicht auf die Schrecken vorbereitet, die ihn in Maraudons schattigen Korridoren erwarteten. Die dunklen Energien, die das Gebiet durchdrangen, überwältigten Celebras schnell und erfüllten sein Herz mit unkontrollierbarer Wut."
+        "Als der edle Celebras vom tragischen Schicksal seines Onkels erfuhr, schwor er, Zaetars Geist zu befreien. Doch der Hüter des Hains war nicht auf die Schrecken vorbereitet, die ihn in Maraudons schattigen Korridoren erwarteten. Die dunklen Energien, die das Gebiet durchdrangen, überwältigten Celebras schnell und erfüllten sein Herz mit unkontrollierbarer Wut.\n\nSeine Schwester Cavindra schickt Abenteurer aus, um die verstreuten Teile seines Zepters zu bergen. Von seinem Fluch befreit, hilft Celebras dabei, Stab und Diamant wieder zu vereinen und die Macht des Zepters zur Reise durch die Höhlen wiederherzustellen."
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21807 = "Zorn"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21807 =
+        "Fügt einem Ziel nach 2 Sekunden Zauberzeit Naturschaden zu.\n\nUnterbrecht diesen Zauber."
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_12747 = "Wucherwurzeln"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_12747 =
+        "Wurzelt ein Ziel bis zu 10 Sekunden lang fest und fügt ihm alle 3 Sekunden Naturschaden zu.\n\nEntfernt diesen magischen Effekt."
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21968 = "Verderbte Naturgewalten"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21968 =
+        "Beschwört drei verderbte Naturgewalten, die Celebras bis zu 60 Sekunden lang unterstützen.\n\nKontrolliert oder besiegt die beschworenen Kreaturen."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13601 = "Bastler Gizlock"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13601 =
         "Tüftler Gizlock und fünf weitere Edelsteinjäger schlichen sich nach Maraudon, um dort die hochgeschätzten Kristalle abzubauen. Ihr Plan ging furchtbar schief, als Satyrn alle Mitglieder der Gruppe bis auf Gizlock abschlachteten. Der Kobold, gefangen in den Höhlen und an den Rand des Wahnsinns getrieben, sieht sich selbst als neuer Herrscher der unterirdischen Region."
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_9143 = "Bombe"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_9143 =
+        "Wirft eine Bombe auf ein Gebiet und fügt Gegnern innerhalb von 5 Metern Feuerschaden zu."
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_16100 = "Schießen"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_16100 =
+        "Schießt auf ein Ziel und verursacht körperlichen Schaden."
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_21833 = "Goblin-Drachenwerfer"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_21833 =
+        "Kanalisiert 8 Sekunden lang jede Sekunde Feuerstöße.\n\nSteht nicht vor Gizlock, während er den Drachenwerfer benutzt."
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_29419 = "Blitzstrahlbombe"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_29419 =
+        "Versetzt Wildtiere innerhalb eines Radius von 5 Metern 10 Sekunden lang in Furcht."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12203 = "Erdrutsch"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12203 =
-        "Jahrelang kultivierte der uralte Bergriese namens Erdslide leuchtende Kristallgärten in Maraudon, doch Theradras faszinierte den Giganten, als sie sich dort niederließ. Dieser einst stoische Riese lebt jetzt nur noch, um seinem tyrannischen neuen Herrn zu dienen."
+        "Jahrelang kultivierte der uralte Bergriese namens Erdslide leuchtende Kristallgärten in Maraudon, doch Theradras faszinierte den Giganten, als sie sich dort niederließ. Dieser einst stoische Riese lebt jetzt nur noch, um seinem tyrannischen neuen Herrn zu dienen.\n\nSein Körper besteht aus Marmor, und Handwerker suchen nach Stücken davon, um mächtige Waffen zu schmieden."
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_5568 = "Trampeln"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_5568 =
+        "Fügt Gegnern im Umkreis von 10 Metern körperlichen Schaden zu."
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_18670 = "Wegschlagen"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_18670 =
+        "Fügt einem Ziel körperlichen Schaden zu und stößt es zurück."
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_21808 = "Splitterlinge beschwören"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_21808 =
+        "Betäubt Gegner in der Nähe 8 Sekunden lang und beschwört währenddessen alle 2 Sekunden Theradrimsplitterlinge.\n\nKümmert euch um die beschworenen Elementare."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13596 = "Rotgrip"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13596 =
         "Gerüchten zufolge lebt Rotgrip seit Jahrtausenden in den unterirdischen Gewässern von Maraudon. Der berühmte Zwergenjäger Hemet Nesingwary verkündete einst, dass die Bestie nicht gefunden werden könne, und eine Reihe von Amateur-Fährtenlesern nahmen die Herausforderung an, die legendäre Kreatur aufzuspüren. Keiner von ihnen kehrte jemals zurück."
+    IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_NAME_15976 = "Durchbohren"
+    IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_EFFECT_15976 =
+        "Lässt ein Ziel bluten und fügt ihm 10 Sekunden lang alle 2 Sekunden körperlichen Schaden zu."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12201 = "Prinzessin Theradras"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12201 =
         "Der Erdelementar Theradras, die einzige Tochter der Steinmutter Therazane, wohnt im Allerheiligsten von Maraudon. Unter dem Einfluss der Alten Götter verwandelte die Prinzessin ihr Zuhause in eine Höhle der Korruption und des Leids. Einige glauben, dass ihre bösen Kräfte mit dem Geist ihres toten Liebhabers Zaetar zusammenhängen. Wenn ja, könnte die Befreiung des gefallenen Hüters des Hains die einzige Hoffnung sein, Maraudon zu reinigen."
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_3391 = "Hauen"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_3391 =
+        "Gewährt zwei zusätzliche Angriffe."
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21832 = "Felsbrocken"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21832 =
+        "Wirft einen Felsbrocken auf ein Ziel, verursacht körperlichen Schaden, unterbricht dessen Zauber und betäubt es für 2 Sekunden."
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21869 = "Abstoßender Blick"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21869 =
+        "Versetzt Gegner in der Nähe für 8 Sekunden in Furcht."
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21909 = "Staubfeld"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21909 =
+        "Umhüllt Prinzessin Theradras 8 Sekunden lang mit Staub, der Gegnern innerhalb von 20 Metern jede Sekunde Naturschaden zufügt und sie zurückstößt.\n\nEntfernt euch, solange das Staubfeld aktiv ist."
 
     -- RFD
     IJ_DB_DUNGEON_RFD_NAME = "Razorfen Downs"

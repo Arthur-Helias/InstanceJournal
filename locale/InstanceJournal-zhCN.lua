@@ -3357,31 +3357,106 @@ if GetLocale() == "zhCN" then
     -- MARA Bosses
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13282 = "诺克赛恩"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13282 =
-        "诺克森是腐败的活生生的化身。瑟莱德丝命令她的盟友维尔舌领主创造这个腐烂的元素，使其成为强大的仆人和忠诚的宠物，以缓解公主的孤独。诺克西恩将其有毒精华散布到玛拉顿地区，这些地区在瑟莱德丝的邪恶影响下尚未枯萎。"
+        "诺克森是腐败的活生生的化身。瑟莱德丝命令她的盟友维尔舌领主创造这个腐烂的元素，使其成为强大的仆人和忠诚的宠物，以缓解公主的孤独。诺克西恩将其有毒精华散布到玛拉顿地区，这些地区在瑟莱德丝的邪恶影响下尚未枯萎。\n\n诺克赛恩与维利塔恩一起偷走了塞雷布拉斯节杖的两个部件。"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21687 = "毒性箭雨"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21687 =
+        "对附近的敌人造成自然伤害并施加毒药，每3秒造成额外自然伤害，持续15秒。\n\n移除此毒药。"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_22916 = "上钩拳"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_22916 =
+        "对一个目标造成物理伤害，并将其击退。"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21707 = "召唤诺克赛恩的爪牙"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21707 =
+        "在战斗中召唤五个诺克赛恩的爪牙。\n\n先处理这些小型元素生物，再继续攻击诺克赛恩。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12258 = "锐刺鞭笞者"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12258 =
         "剃刀鞭是为了陪伴诺克西恩穿越玛拉顿。随着时间的推移，这个新创造的人成为了公主最珍惜的仆人之一。剃刀鞭不断地与诺克西恩一起在洞穴中游荡，用带刺的卷须撕碎它能找到的任何未受污染的植物。"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15584 = "顺劈斩"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15584 =
+        "对一个目标及其附近的盟友造成物理伤害，最多影响三个目标。\n\n使锐刺鞭笞者背对队伍。"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15976 = "穿刺"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15976 =
+        "使一个目标流血，每2秒造成物理伤害，持续10秒。"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_3391 =
+        "获得两次额外攻击。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12237 = "收割者麦什洛克"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12237 =
-        "一种难以捉摸的沼泽野兽，在玛拉顿的居民中很少见到。据说它拥有许多令人垂涎的物品，很多人都希望能亲手得到它们，如果他们能一开始就遇到它就好了……"
+        "收割者麦什洛克是一只罕见的沼泽兽，出没于玛拉顿橙色和紫色路线交汇的毒水瀑布附近。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12236 = "维利塔恩"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12236 =
-        "萨特领主维勒舌在听说玛拉顿的腐败后，踏入了它的深处。瑟莱德拉斯一开始对这个阴险的恶魔很警惕，但维勒舌通过为公主创造了一系列可怜的爪牙（例如诺克西恩和剃刀拉什）证明了自己的价值。"
+        "萨特领主维勒舌在听说玛拉顿的腐败后，踏入了它的深处。瑟莱德拉斯一开始对这个阴险的恶魔很警惕，但维勒舌通过为公主创造了一系列可怜的爪牙（例如诺克西恩和剃刀拉什）证明了自己的价值。\n\n他的腐化侵蚀心智，阻碍玛拉顿植物的生长。即使维利藤蔓得到净化，他仍然控制着它们。"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_7964 = "烟雾弹"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_7964 =
+        "使5码内的敌人昏迷4秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21655 = "闪现术"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21655 =
+        "使维利塔恩向前传送，并解除其受到的定身效果。"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21390 = "多重射击"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21390 =
+        "射击一个目标及其附近的盟友，最多影响五个目标。"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_16100 = "射击"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_16100 =
+        "射击一个目标，造成物理伤害。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12225 = "被诅咒的塞雷布拉斯"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12225 =
-        "得知叔叔的悲惨命运后，高贵的塞勒布拉斯发誓要释放扎尔塔的灵魂。然而，树林的守护者并没有准备好面对玛拉顿阴暗走廊里等待着他的恐怖。弥漫在这片区域的黑暗能量很快就征服了塞勒布拉斯，让他心中充满了无法控制的愤怒。"
+        "得知叔叔的悲惨命运后，高贵的塞勒布拉斯发誓要释放扎尔塔的灵魂。然而，树林的守护者并没有准备好面对玛拉顿阴暗走廊里等待着他的恐怖。弥漫在这片区域的黑暗能量很快就征服了塞勒布拉斯，让他心中充满了无法控制的愤怒。\n\n他的姐妹凯雯莉派遣冒险者找回节杖散落的部件。摆脱诅咒后，塞雷布拉斯协助将杖杆和钻石重新结合，恢复节杖穿行洞穴的力量。"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21807 = "愤怒"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21807 =
+        "施法2秒后对一个目标造成自然伤害。\n\n打断此法术。"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_12747 = "纠缠根须"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_12747 =
+        "使一个目标定身，最多持续10秒，每3秒造成自然伤害。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21968 = "堕落的自然之力"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21968 =
+        "召唤三个堕落的自然之力协助塞雷布拉斯，最多持续60秒。\n\n控制或消灭召唤的生物。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13601 = "工匠吉兹洛克"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13601 =
         "修补匠吉兹洛克和其他五名宝石猎人潜入玛拉顿开采其珍贵的水晶。当萨特们屠杀了队伍中除了吉兹洛克之外的所有人时，他们的计划出了严重的错误。被困在洞穴中并被逼到疯狂边缘的妖精将自己视为地下区域的新统治者。"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_9143 = "炸弹"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_9143 =
+        "向一片区域投掷炸弹，对5码范围内的敌人造成火焰伤害。"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_16100 = "射击"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_16100 =
+        "射击一个目标，造成物理伤害。"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_21833 = "地精龙枪"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_21833 =
+        "引导火焰攻击，每秒造成火焰伤害，持续8秒。\n\n吉兹洛克使用龙枪时，避免站在他前方。"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_29419 = "闪光雷"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_29419 =
+        "使5码范围内的野兽因恐惧而逃跑，持续10秒。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12203 = "兰斯利德"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12203 =
-        "多年来，被称为“滑坡”的古老山地巨人在玛拉顿培育了辉煌的水晶花园，但当瑟莱德丝在那里定居时，她被这个庞然大物迷住了。这个曾经坚忍的巨人现在活着只是为了服务他暴虐的新主人。"
+        "多年来，被称为“滑坡”的古老山地巨人在玛拉顿培育了辉煌的水晶花园，但当瑟莱德丝在那里定居时，她被这个庞然大物迷住了。这个曾经坚忍的巨人现在活着只是为了服务他暴虐的新主人。\n\n他的身体由大理石构成，工匠们寻求取得其中的碎块，用来锻造强大的武器。"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_5568 = "践踏"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_5568 =
+        "对10码内的敌人造成物理伤害。"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_18670 = "击飞"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_18670 =
+        "对一个目标造成物理伤害，并将其击退。"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_21808 = "召唤碎片"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_21808 =
+        "使附近的敌人昏迷8秒，期间每2秒召唤一个瑟莱德丝碎片。\n\n处理召唤的元素生物。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13596 = "洛特格里普"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13596 =
         "有传言说，罗特格里普已经在玛拉顿的地下水中居住了数千年。著名的矮人猎人赫米特·奈辛瓦里曾宣称无法找到这种野兽，许多业余追踪者接受了寻找这种传奇生物的挑战。他们都没有回来。"
+    IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_NAME_15976 = "穿刺"
+    IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_EFFECT_15976 =
+        "使一个目标流血，每2秒造成物理伤害，持续10秒。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12201 = "瑟莱德丝公主"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12201 =
         "土元素瑟莱德丝是石母瑟拉赞恩的唯一女儿，居住在玛拉顿的内部圣所中。受到上古之神的影响，公主将她的家变成了腐败和痛苦的巢穴。有些人认为她的邪恶力量与她死去的爱人扎尔塔的灵魂有关。如果是这样，释放倒下的树林守护者可能是净化玛拉顿的唯一希望。"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_3391 =
+        "获得两次额外攻击。"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21832 = "投石"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21832 =
+        "向一个目标投掷巨石，造成物理伤害，打断其施法并使其昏迷2秒。"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21869 = "恐惧凝视"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21869 =
+        "使附近的敌人因恐惧而逃跑，持续8秒。"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21909 = "尘埃力场"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21909 =
+        "用尘埃包围瑟莱德丝公主8秒，每秒对20码内的敌人造成自然伤害并将其击退。\n\n尘埃力场持续期间远离公主。"
 
     -- MARA Loot
     IJ_LOOT_NAME_17746 = "诺克赛恩的镣铐"

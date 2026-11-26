@@ -2449,31 +2449,106 @@ if GetLocale() == "esES" then
     -- MARA Bosses
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13282 = "Noxxión"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13282 =
-        "Noxxion es una encarnación viva de la corrupción. Theradras ordenó a su aliado Lord Vyletongue que creara este elemental pútrido para que fuera un sirviente poderoso y una mascota leal para aliviar la soledad de la princesa. Noxxion esparce su esencia tóxica en áreas de Maraudon que aún no se han marchitado bajo la influencia maligna de Theradras."
+        "Noxxion es una encarnación viva de la corrupción. Theradras ordenó a su aliado Lord Vyletongue que creara este elemental pútrido para que fuera un sirviente poderoso y una mascota leal para aliviar la soledad de la princesa. Noxxion esparce su esencia tóxica en áreas de Maraudon que aún no se han marchitado bajo la influencia maligna de Theradras.\n\nJunto con el Señor Lengua Vyle, Noxxión robó las dos partes del cetro de Celebras."
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21687 = "Salva tóxica"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21687 =
+        "Inflige daño de Naturaleza a los enemigos cercanos y aplica un veneno que inflige daño de Naturaleza adicional cada 3 segundos durante 15 segundos.\n\nEliminad el veneno."
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_22916 = "Uppercut"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_22916 =
+        "Inflige daño físico a un objetivo y lo repele."
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21707 = "Invocar engendros de Noxxion"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21707 =
+        "Invoca cinco engendros de Noxxion durante el combate.\n\nEncargaos de los elementales menores antes de volver a atacar a Noxxion."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12258 = "Latigazo"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12258 =
         "Razorlash fue creado para acompañar a Noxxion a través de Maraudon. Con el tiempo, esta nueva creación se convirtió en uno de los sirvientes más queridos de la princesa. Razorlash deambula constantemente por las cuevas junto a Noxxion, usando zarcillos espinosos para triturar cualquier planta intacta que pueda encontrar."
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15584 = "Adherirse"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15584 =
+        "Inflige daño físico a un objetivo y a sus aliados cercanos, afectando a un máximo de tres objetivos.\n\nMantened a Latigazo de espaldas al grupo."
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15976 = "Perforación"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15976 =
+        "Hace sangrar a un objetivo, infligiéndole daño físico cada 2 segundos durante 10 segundos."
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_3391 = "Vapulear"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_3391 =
+        "Otorga dos ataques adicionales."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12237 = "Meshlok el Cosechador"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12237 =
-        "Una esquiva bestia del pantano, rara vez vista entre los habitantes de Maraudon. Se dice que posee muchos artículos codiciados que muchos desearían poder conseguir, si tan solo pudieran encontrarlos en primer lugar..."
+        "Meshlok el Cosechador es una bestia del pantano poco común que se encuentra cerca de las Cascadas Venenosas, donde convergen las rutas naranja y morada de Maraudon."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12236 = "Señor Lengua Vyle"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12236 =
-        "El señor sátiro Vyletongue viajó a las profundidades de Maraudon después de enterarse de su corrupción. Theradras desconfiaba del demonio intrigante al principio, pero Vyletongue demostró su valía creando una serie de miserables secuaces, como Noxxion y Razorlash, para la princesa."
+        "El señor sátiro Vyletongue viajó a las profundidades de Maraudon después de enterarse de su corrupción. Theradras desconfiaba del demonio intrigante al principio, pero Vyletongue demostró su valía creando una serie de miserables secuaces, como Noxxion y Razorlash, para la princesa.\n\nSu corrupción envenena las mentes y frena el crecimiento de las plantas de Maraudon. Incluso después de purificar las vides Vylestem, conserva el control sobre ellas."
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_7964 = "Bomba de humo"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_7964 =
+        "Aturde a los enemigos en un radio de 5 metros durante 4 segundos.\n\nEliminad este efecto mágico."
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21655 = "Traslación"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21655 =
+        "Teletransporta al Señor Lengua Vyle hacia delante y lo libera de los efectos de inmovilización."
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21390 = "Multidisparo"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21390 =
+        "Dispara a un objetivo y a sus aliados cercanos, afectando a un máximo de cinco objetivos."
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_16100 = "Disparar"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_16100 =
+        "Dispara a un objetivo y le inflige daño físico."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12225 = "Celebra la Maldita"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12225 =
-        "Al enterarse del trágico destino de su tío, el noble Celebras juró liberar el espíritu de Zaetar. Sin embargo, el guardián de la arboleda no estaba preparado para los horrores que le esperaban en los oscuros corredores de Maraudon. Las energías oscuras que impregnaban el área rápidamente vencieron a Celebras, llenando su corazón de ira incontrolable."
+        "Al enterarse del trágico destino de su tío, el noble Celebras juró liberar el espíritu de Zaetar. Sin embargo, el guardián de la arboleda no estaba preparado para los horrores que le esperaban en los oscuros corredores de Maraudon. Las energías oscuras que impregnaban el área rápidamente vencieron a Celebras, llenando su corazón de ira incontrolable.\n\nSu hermana Cavindra envía aventureros a recuperar las piezas dispersas de su cetro. Liberado de su maldición, Celebras ayuda a reunir la vara y el diamante, restaurando el poder del cetro para viajar por las cavernas."
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21807 = "Cólera"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21807 =
+        "Inflige daño de Naturaleza a un objetivo tras un lanzamiento de 2 segundos.\n\nInterrumpid este hechizo."
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_12747 = "Raíces enredadoras"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_12747 =
+        "Enraíza a un objetivo durante un máximo de 10 segundos, infligiéndole daño de Naturaleza cada 3 segundos.\n\nEliminad este efecto mágico."
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21968 = "Fuerzas de la Naturaleza corruptas"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21968 =
+        "Invoca tres Fuerzas de la Naturaleza corruptas que ayudan a Celebras durante un máximo de 60 segundos.\n\nControlad o derrotad a las criaturas invocadas."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13601 = "Manitas Gizlock"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13601 =
         "Tinkerer Gizlock y otros cinco cazadores de gemas se colaron en Maraudon para extraer sus preciados cristales. Su plan salió terriblemente mal cuando los sátiros masacraron a todos los miembros del grupo excepto a Gizlock. El duende, atrapado dentro de las cuevas y llevado al borde de la locura, se ve a sí mismo como el nuevo gobernante de la región subterránea."
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_9143 = "Bomba"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_9143 =
+        "Lanza una bomba sobre una zona, infligiendo daño de Fuego a los enemigos en un radio de 5 metros."
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_16100 = "Disparar"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_16100 =
+        "Dispara a un objetivo y le inflige daño físico."
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_21833 = "Escopeta dragón goblin"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_21833 =
+        "Canaliza ráfagas de daño de Fuego cada segundo durante 8 segundos.\n\nEvitad colocaros delante de Gizlock mientras utiliza el arma."
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_29419 = "Bomba cegadora"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_29419 =
+        "Hace que las bestias en un radio de 5 metros huyan aterrorizadas durante 10 segundos."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12203 = "Corrimiento de tierras"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12203 =
-        "Durante años, el antiguo gigante de las montañas conocido como Landslide cultivó brillantes jardines de cristal en Maraudon, pero Theradras cautivó al gigante cuando se instaló allí. Este gigante que alguna vez fue estoico ahora vive solo para servir a su nuevo y tiránico amo."
+        "Durante años, el antiguo gigante de las montañas conocido como Landslide cultivó brillantes jardines de cristal en Maraudon, pero Theradras cautivó al gigante cuando se instaló allí. Este gigante que alguna vez fue estoico ahora vive solo para servir a su nuevo y tiránico amo.\n\nSu cuerpo está hecho de mármol, y los artesanos buscan fragmentos de él para forjar armas poderosas."
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_5568 = "Pisotear"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_5568 =
+        "Inflige daño Físico a los enemigos en un radio de 10 metros."
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_18670 = "Repeler"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_18670 =
+        "Inflige daño físico a un objetivo y lo repele."
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_21808 = "Invocar fragmentinos"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_21808 =
+        "Aturde a los enemigos cercanos durante 8 segundos e invoca fragmentinos Theradrim cada 2 segundos durante ese tiempo.\n\nEncargaos de los elementales invocados."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13596 = "Rotgrip"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13596 =
         "Se rumorea que Rotgrip ha habitado en las aguas subterráneas de Maraudon durante milenios. El famoso cazador enano Hemet Nesingwary proclamó una vez que no se podía encontrar a la bestia, y varios rastreadores aficionados aceptaron el desafío de buscar a la criatura legendaria. Ninguno de ellos regresó jamás."
+    IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_NAME_15976 = "Perforación"
+    IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_EFFECT_15976 =
+        "Hace sangrar a un objetivo, infligiéndole daño físico cada 2 segundos durante 10 segundos."
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12201 = "Princesa Theradras"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12201 =
         "El elemental de tierra Theradras, la única hija de Therazane la Madre Pétrea, reside en el santuario interior de Maraudon. Influenciada por los dioses antiguos, la princesa transformó su hogar en una guarida de corrupción y sufrimiento. Algunos creen que sus poderes inmundos están ligados al espíritu de su amante muerto, Zaetar. Si es así, liberar al guardián caído de la arboleda podría ser la única esperanza de limpiar a Maraudon."
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_3391 = "Vapulear"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_3391 =
+        "Otorga dos ataques adicionales."
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21832 = "Roca"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21832 =
+        "Lanza una roca a un objetivo, infligiéndole daño físico, interrumpiendo su lanzamiento y aturdiéndolo durante 2 segundos."
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21869 = "Mirada repulsiva"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21869 =
+        "Hace que los enemigos cercanos huyan aterrorizados durante 8 segundos."
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21909 = "Campo de polvo"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21909 =
+        "Envuelve a la princesa Theradras en polvo durante 8 segundos, infligiendo daño de Naturaleza y repeliendo a los enemigos en un radio de 20 metros cada segundo.\n\nAlejaos mientras el Campo de polvo esté activo."
 
     -- RFD
     IJ_DB_DUNGEON_RFD_NAME = "Bajadas de Razorfen"
