@@ -878,41 +878,158 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_atalalarionsummoning =
         "Activez les six statues de serpent dans cet ordre : sud, nord, sud-ouest, sud-est, nord-ouest, nord-est. Atal’alarion apparaît dans la fosse en contrebas."
     IJ_DB_DUNGEON_ST_BOSS_NAME_8580 = "Atal’alarion"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "Atal'alarion est le protecteur juré de l'idole trouvée au niveau le plus bas du temple."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "Atal'alarion est un troll redoutable qui a juré de défendre l'Idole d'Hakkar dans les profondeurs du Temple englouti. Il garde l'idole sacrée et le trésor atal'ai dissimulé à l'intérieur."
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_12887 = "Frappe balayante"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_12887 =
+        "Inflige des dégâts physiques aux ennemis devant Atal'alarion et les repousse."
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_6524 = "Tremblement de terre"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_6524 =
+        "Étourdit les ennemis dans un rayon de 20 mètres pendant 2 secondes."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5708 = "Apparition d'Hakkar"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "L'un des nombreux rejetons d'Hakkar, errant dans les couloirs du temple englouti..."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "L’Apparition d'Hakkar est un serpent des vents qui rôde dans la salle des Serpents, dans les profondeurs du temple d'Atal'Hakkar."
+    IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_NAME_12280 = "Acide d’Hakkar"
+    IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_EFFECT_12280 =
+        "Inflige des dégâts de Nature à une cible toutes les 2 secondes pendant 60 secondes."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5713 = "Gasher"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "L'un des six trolls protecteurs, gardant le rêveur endormi..."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "Gasher est l'un des six gardiens atal'ai des balcons dont la magie combinée protège Jammal'an le Prophète. Gasher affronte les intrus à l'aide d'attaques directes au corps à corps."
+    IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_NAME_15580 = "Grève"
+    IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_EFFECT_15580 =
+        "Inflige des dégâts physiques à une cible."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5717 = "Mijan"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "L'un des six trolls protecteurs, gardant le rêveur endormi..."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "Mijan est l'un des six gardiens atal'ai des balcons dont la magie combinée protège Jammal'an le Prophète. Mijan soutient les défenseurs avec des soins magiques et des totems protecteurs."
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8362 = "Rénovation"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8362 =
+        "Soigne un allié toutes les 3 secondes pendant 20 secondes.\n\nDissipez cet effet magique."
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_12492 = "Vague de soins"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_12492 =
+        "Soigne un allié après 3 secondes d’incantation."
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_11899 = "Gardien guérisseur"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_11899 =
+        "Invoque un Gardien guérisseur qui soigne périodiquement les alliés proches.\n\nDétruisez le gardien."
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8148 = "Aura d’épines"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8148 =
+        "Entoure les alliés proches d’épines qui infligent des dégâts de Nature aux attaquants qui les frappent."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5712 = "Zolo"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "L'un des six trolls protecteurs, gardant le rêveur endormi..."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "Zolo est l'un des six gardiens atal'ai des balcons dont la magie combinée protège Jammal'an le Prophète. Zolo manie la foudre et invoque des serviteurs squelettiques grâce à un totem atal'ai."
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12058 = "Chaîne d'éclairs"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12058 =
+        "Inflige des dégâts de Nature qui se propagent entre trois ennemis proches au maximum."
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12506 = "Totem de squelettes atal'ai"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12506 =
+        "Invoque un totem qui relève périodiquement des squelettes atal'ai.\n\nDétruisez le totem pour empêcher d’autres invocations."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5716 = "Zul'Lor"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "L'un des six trolls protecteurs, gardant le rêveur endormi..."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "Zul'Lor est l'un des six gardiens atal'ai des balcons dont la magie combinée protège Jammal'an le Prophète. Zul'Lor affaiblit les intrus avec une magie débilitante."
+    IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_NAME_12530 = "Fragilité"
+    IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_EFFECT_12530 =
+        "Réduit toutes les caractéristiques des ennemis à moins de 10 mètres pendant 60 secondes.\n\nDissipez cet effet magique."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5715 = "Hukku"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "L'un des six trolls protecteurs, gardant le rêveur endormi..."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "Hukku est l'un des six gardiens atal'ai des balcons dont la magie combinée protège Jammal'an le Prophète. Hukku commande des gardiens démoniaques et manie la magie noire."
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12471 = "Trait de l’ombre"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12471 =
+        "Inflige des dégâts d'Ombre à une cible."
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_9081 = "Salve de Traits de l'ombre"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_9081 =
+        "Inflige des dégâts d'Ombre aux ennemis dans un rayon de 30 mètres."
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12279 = "Malédiction du sang"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12279 =
+        "Augmente les dégâts physiques subis par une cible pendant 10 minutes.\n\nDissipez cette malédiction."
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12790 = "Gardiens de Hukku"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12790 =
+        "Invoque un marcheur du Vide, une succube et un diablotin pour aider Hukku."
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11779 = "Fouet de la douleur"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11779 =
+        "La succube inflige des dégâts d’Ombre à une cible."
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11762 = "Éclair de feu"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11762 =
+        "Le diablotin inflige des dégâts de Feu à une cible après 2 secondes d’incantation."
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_134 = "Bouclier de feu"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_134 =
+        "Le diablotin protège un allié avec un bouclier qui inflige des dégâts de Feu aux ennemis à moins de 5 mètres toutes les 3 secondes pendant 60 secondes."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5714 = "Loro"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "L'un des six trolls protecteurs, gardant le rêveur endormi..."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "Loro est l'un des six gardiens atal'ai des balcons dont la magie combinée protège Jammal'an le Prophète. Loro combat avec un bouclier et renforce ses défenses contre les intrus."
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_3639 = "Blocage amélioré"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_3639 =
+        "Augmente les chances de blocage de 85% pendant 6 secondes."
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_8242 = "Coup de bouclier"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_8242 =
+        "Inflige des dégâts physiques à une cible et l’étourdit pendant 2 secondes."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5710 = "Jammal'an le Prophète"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5710 =
-        "Jammal'an est l'actuel chef des Atal'ai, la secte extrémiste de prêtres qui vénèrent fanatiquement le Hakkar. Alors qu'il était en profonde méditation, Jammal'an reçut des instructions sur la façon de ressusciter Hakkar en utilisant le sang de ses ennemis draconiques, le Vol draconique vert. Jammal'an et son garde du corps mort-vivant Ogom le Misérable se tiennent prêts à s'opposer à quiconque voudrait empêcher le retour d'Hakkar, même si les actions du prophète pourraient déclencher sur Azeroth une force encore plus terrible : le Cauchemar d'Émeraude."
+        "Jammal'an est l'actuel chef des Atal'ai, la secte extrémiste de prêtres qui vénèrent fanatiquement le Hakkar. Alors qu'il était en profonde méditation, Jammal'an reçut des instructions sur la façon de ressusciter Hakkar en utilisant le sang de ses ennemis draconiques, le Vol draconique vert. Jammal'an et son garde du corps mort-vivant Ogom le Misérable se tiennent prêts à s'opposer à quiconque voudrait empêcher le retour d'Hakkar, même si les actions du prophète pourraient déclencher sur Azeroth une force encore plus terrible : le Cauchemar d'Émeraude.\n\nJammal'an croit que le retour d'Hakkar accordera l'immortalité aux Atal'ai. Un exilé qui a remis cette prophétie en question cherche désormais à tuer le prophète, dans l'espoir de libérer la tribu de son influence."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12468 = "Choc de flammes"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12468 =
+        "Inflige des dégâts de Feu dans une zone ciblée, puis des dégâts de Feu supplémentaires toutes les 2 secondes pendant 8 secondes.\n\nSortez de la zone affectée."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12492 = "Vague de soins"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12492 =
+        "Soigne un allié après 3 secondes d’incantation.\n\nInterrompez l’incantation."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12479 = "Maléfice de Jammal'an"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12479 =
+        "Marque un joueur pendant 10 secondes avant de le transformer."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12480 = "Maléfice de Jammal'an"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12480 =
+        "Transforme le joueur marqué, augmente fortement ses dégâts physiques et le pousse à attaquer ses alliés pendant un maximum de 15 secondes.\n\nDissipez cette malédiction."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8376 = "Totem de poigne de terre"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8376 =
+        "Invoque un Totem de poigne de terre qui dure jusqu’à 30 secondes.\n\nDétruisez le totem."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8377 = "Emprise de la terre"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8377 =
+        "Immobilise périodiquement les ennemis à moins de 10 mètres pendant 4 secondes."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_5711 = "Ogom le Misérable"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_5711 =
+        "Accompagne Jammal'an au combat."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12471 = "Trait de l’ombre"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12471 =
+        "Inflige des dégâts d'Ombre à une cible."
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_11639 = "Mot de l’ombre : Douleur"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_11639 =
+        "Inflige des dégâts d’Ombre à une cible toutes les 3 secondes pendant 18 secondes.\n\nDissipez cet effet magique."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5721 = "Faux de rêve"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "L'un des quatre drakes sous le commandement direct d'Eranikus, le Rêveur. Ils veillent sur lui et empêchent tout intrus potentiel de le réveiller de son sommeil."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "Faux de rêve est l'un des drakes verts au service d'Eranikus. Comme les autres gardiens déchus du Temple englouti, cet ancien défenseur a été déformé par la corruption qui s'est installée pendant leur sommeil dans le Rêve d'émeraude."
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12884 = "Souffle d’acide"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12884 =
+        "Inflige des dégâts de Nature aux ennemis dans un cône frontal, puis des dégâts de Nature supplémentaires toutes les 5 secondes pendant 45 secondes.\n\nGardez le dragon dos au groupe."
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12882 = "Battement d’ailes"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12882 =
+        "Repousse les ennemis dans un cône frontal.\n\nRestez derrière le dragon, sauf si vous le tankez."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5720 = "Tisserand"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "L'un des quatre drakes sous le commandement direct d'Eranikus, le Rêveur. Ils veillent sur lui et empêchent tout intrus potentiel de le réveiller de son sommeil."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "Tisserand est l'un des drakes verts corrompus d'Eranikus. Un Éclat du Dormeur prélevé sur ce défenseur déchu peut dissimuler la présence d'un voyageur aux gardiens du Rêve, ce qui le rend précieux pour ceux qui cherchent à accéder à ce royaume."
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12884 = "Souffle d’acide"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12884 =
+        "Inflige des dégâts de Nature aux ennemis dans un cône frontal, puis des dégâts de Nature supplémentaires toutes les 5 secondes pendant 45 secondes.\n\nGardez le dragon dos au groupe."
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12882 = "Battement d’ailes"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12882 =
+        "Repousse les ennemis dans un cône frontal.\n\nRestez derrière le dragon, sauf si vous le tankez."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5719 = "Morphaz"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "L'un des quatre drakes sous le commandement direct d'Eranikus, le Rêveur. Ils veillent sur lui et empêchent tout intrus potentiel de le réveiller de son sommeil."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "Morphaz est l'un des drakes verts qui gardent le Temple englouti sous les ordres d'Eranikus. Le Cercle cénarien recherche son sang pour un remède qui aiderait à restaurer Gangrebois, invoquant sa supposée immunité aux poisons et aux maladies."
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12884 = "Souffle d’acide"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12884 =
+        "Inflige des dégâts de Nature aux ennemis dans un cône frontal, puis des dégâts de Nature supplémentaires toutes les 5 secondes pendant 45 secondes.\n\nGardez le dragon dos au groupe."
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12882 = "Battement d’ailes"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12882 =
+        "Repousse les ennemis dans un cône frontal.\n\nRestez derrière le dragon, sauf si vous le tankez."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5722 = "Hazzas"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "L'un des quatre drakes sous le commandement direct d'Eranikus, le Rêveur. Ils veillent sur lui et empêchent tout intrus potentiel de le réveiller de son sommeil."
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "Hazzas est un puissant drake vert corrompu durant le long sommeil des défenseurs dans le Rêve d'émeraude. Niremius Darkwind l'a connu il y a longtemps et demande maintenant aux aventuriers de mettre fin à son tourment et de récupérer son cœur."
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12884 = "Souffle d’acide"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12884 =
+        "Inflige des dégâts de Nature aux ennemis dans un cône frontal, puis des dégâts de Nature supplémentaires toutes les 5 secondes pendant 45 secondes.\n\nGardez le dragon dos au groupe."
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12882 = "Battement d’ailes"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12882 =
+        "Repousse les ennemis dans un cône frontal.\n\nRestez derrière le dragon, sauf si vous le tankez."
     IJ_DB_DUNGEON_ST_BOSS_NAME_5709 = "Ombre d'Eranikus"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5709 =
-        "Eranikus, ancienne épouse d'Ysera la Rêveuse, fut envoyée pour garder les ruines d'Atal'Hakkar et empêcher l'émergence de Hakkar. Une fois à l'intérieur du temple, lui et sa suite furent corrompus par ses forces obscures, et il devint une ombre, tiré entre les royaumes du Rêve d'Émeraude et le plan physique. Malgré sa corruption, Eranikus peut toujours faire appel à ses pouvoirs de dragon vert pour cracher de l'acide corrosif sur ses ennemis ou les piéger dans un profond sommeil."
+        "Eranikus, ancienne épouse d'Ysera la Rêveuse, fut envoyée pour garder les ruines d'Atal'Hakkar et empêcher l'émergence de Hakkar. Une fois à l'intérieur du temple, lui et sa suite furent corrompus par ses forces obscures, et il devint une ombre, tiré entre les royaumes du Rêve d'Émeraude et le plan physique. Malgré sa corruption, Eranikus peut toujours faire appel à ses pouvoirs de dragon vert pour cracher de l'acide corrosif sur ses ennemis ou les piéger dans un profond sommeil.\n\nMême le réceptacle d'essence de son antre a été souillé. Lorsqu'un fragment de son esprit y est déposé dans l'espoir de le purifier, la magie corrompue déchire son essence et aggrave son tourment."
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876 = "Choc martial"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876 =
+        "Inflige des dégâts physiques aux ennemis dans un rayon de 5 mètres et les étourdit pendant 5 secondes."
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_12890 = "Sommeil profond"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_12890 =
+        "Endort un joueur pendant un maximum de 15 secondes, l’empêchant d’agir et le rendant insensible aux dégâts."
     IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_NAME_avatarsummoning = "Invocation"
     IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_EFFECT_avatarsummoning =
         "Utilisez l’Œuf d’Hakkar dans le sanctuaire du Dieu déchu pour commencer le rituel. Vainquez les Gardiens du sang hakkari, récupérez leur Sang hakkari et utilisez-le pour éteindre les quatre flammes éternelles et invoquer l’Avatar d’Hakkar."
     IJ_DB_DUNGEON_ST_BOSS_NAME_8443 = "Avatar d'Hakkar"
     IJ_DB_DUNGEON_ST_BOSS_STORY_8443 =
-        "Hakkar était connu pour exiger des sacrifices de la part de ses partisans. Il y a plusieurs millénaires, il ordonna aux Atal'ai d'apporter cet avatar, en utilisant le sang rituellement drainé de victimes vivantes pour le nourrir. Les prêtres Atal'ai cherchent désormais à élever l'avatar de Hakkar avec une version modifiée de ce rituel, qui implique le sacrifice de dragons verts. Si les Atal'ai réussissent, la réémergence de l'avatar de Hakkar pourrait sonner le glas d'Azeroth."
+        "Hakkar était connu pour exiger des sacrifices de la part de ses partisans. Il y a plusieurs millénaires, il ordonna aux Atal'ai d'apporter cet avatar, en utilisant le sang rituellement drainé de victimes vivantes pour le nourrir. Les prêtres Atal'ai cherchent désormais à élever l'avatar de Hakkar avec une version modifiée de ce rituel, qui implique le sacrifice de dragons verts. Si les Atal'ai réussissent, la réémergence de l'avatar de Hakkar pourrait sonner le glas d'Azeroth.\n\nCet avatar est une manifestation d'Hakkar amenée dans le monde par des rites de sang. Son essence peut être capturée dans l'Œuf d'Hakkar."
 
     -- BFD
     IJ_DB_DUNGEON_BFD_NAME = "Profondeurs de Fondnoire"

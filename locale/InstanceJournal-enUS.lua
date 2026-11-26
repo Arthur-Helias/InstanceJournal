@@ -1102,41 +1102,158 @@ IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_atalalarionsummoning = "Summoning"
 IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_atalalarionsummoning =
     "Activate the six serpent statues in this order: south, north, southwest, southeast, northwest, northeast. Atal’alarion appears in the pit below."
 IJ_DB_DUNGEON_ST_BOSS_NAME_8580 = "Atal'alarion"
-IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "Atal'alarion is the sworn protector of the idol found on the lowest level of the temple."
+IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "Atal'alarion is a dire troll sworn to defend the Idol of Hakkar in the lowest depths of the Sunken Temple. He guards the sacred idol and the Atal'ai treasure concealed within it."
+IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_12887 = "Sweeping Slam"
+IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_12887 =
+    "Deals Physical damage to enemies in front of Atal'alarion and knocks them back."
+IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_6524 = "Ground Tremor"
+IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_6524 =
+    "Stuns enemies within 20 yards for 2 seconds."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5708 = "Spawn of Hakkar"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "One of the many spawns of Hakkar, wandering through the halls of the sunken temple..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "Spawn of Hakkar is a wind serpent that prowls the Hall of Serpents in the lower reaches of the Temple of Atal'Hakkar."
+IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_NAME_12280 = "Acid of Hakkar"
+IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_EFFECT_12280 =
+    "Deals Nature damage to a target every 2 seconds for 60 seconds."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5713 = "Gasher"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "Gasher is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Gasher confronts intruders with direct melee attacks."
+IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_NAME_15580 = "Strike"
+IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_EFFECT_15580 =
+    "Deals Physical damage to a target."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5717 = "Mijan"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "Mijan is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Mijan supports the defenders with healing magic and protective totems."
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8362 = "Renew"
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8362 =
+    "Heals an ally every 3 seconds for 20 seconds.\n\nRemove this magic effect."
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_12492 = "Healing Wave"
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_12492 =
+    "Heals an ally after a 3-second cast."
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_11899 = "Healing Ward"
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_11899 =
+    "Summons a Healing Ward that periodically heals nearby allies.\n\nDestroy the ward."
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8148 = "Thorns Aura"
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8148 =
+    "Surrounds nearby allies with thorns, dealing Nature damage to attackers who strike them."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5712 = "Zolo"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "Zolo is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Zolo wields lightning and summons skeletal servants through an Atal'ai totem."
+IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12058 = "Chain Lightning"
+IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12058 =
+    "Deals Nature damage that jumps between up to three nearby enemies."
+IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12506 = "Atal'ai Skeleton Totem"
+IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12506 =
+    "Summons a totem that periodically raises Atal'ai Skeletons.\n\nDestroy the totem to stop further summons."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5716 = "Zul'Lor"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "Zul'Lor is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Zul'Lor weakens intruders with debilitating magic."
+IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_NAME_12530 = "Frailty"
+IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_EFFECT_12530 =
+    "Reduces all attributes of enemies within 10 yards for 60 seconds.\n\nDispel this magic effect."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5715 = "Hukku"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "Hukku is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Hukku commands demonic guardians and dark magic."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12471 = "Shadow Bolt"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12471 =
+    "Deals Shadow damage to a target."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_9081 = "Shadow Bolt Volley"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_9081 =
+    "Deals Shadow damage to enemies within 30 yards."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12279 = "Curse of Blood"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12279 =
+    "Increases Physical damage taken by a target for 10 minutes.\n\nRemove this curse."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12790 = "Hukku's Guardians"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12790 =
+    "Summons a voidwalker, a succubus, and an imp to assist Hukku."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11779 = "Lash of Pain"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11779 =
+    "The succubus deals Shadow damage to a target."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11762 = "Firebolt"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11762 =
+    "The imp deals Fire damage to a target after a 2-second cast."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_134 = "Fire Shield"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_134 =
+    "The imp shields an ally, dealing Fire damage to enemies within 5 yards every 3 seconds for 60 seconds."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5714 = "Loro"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "Loro is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Loro fights with a shield and strengthens his defenses against intruders."
+IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_3639 = "Improved Blocking"
+IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_3639 =
+    "Increases block chance by 85% for 6 seconds."
+IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_8242 = "Shield Slam"
+IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_8242 =
+    "Deals Physical damage to a target and stuns it for 2 seconds."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5710 = "Jammal'an the Prophet"
 IJ_DB_DUNGEON_ST_BOSS_STORY_5710 =
-    "Jammal'an is the current leader of the Atal'ai, the extremist sect of priests who fanatically worship Hakkar. While in deep meditation, Jammal'an received instructions on how to resurrect Hakkar by using the blood of his draconic foes, the green dragonflight. Jammal'an and his undead bodyguard Ogom the Wretched stand ready to oppose any who would prevent Hakkar's return, though the prophet's actions may unleash upon Azeroth an even more terrible force: the Emerald Nightmare."
+    "Jammal'an is the current leader of the Atal'ai, the extremist sect of priests who fanatically worship Hakkar. While in deep meditation, Jammal'an received instructions on how to resurrect Hakkar by using the blood of his draconic foes, the green dragonflight. Jammal'an and his undead bodyguard Ogom the Wretched stand ready to oppose any who would prevent Hakkar's return, though the prophet's actions may unleash upon Azeroth an even more terrible force: the Emerald Nightmare.\n\nJammal'an believes that Hakkar's return will grant immortality to the Atal'ai. An exile who questioned this prophecy now seeks the prophet's death, hoping to free the tribe from his influence."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12468 = "Flamestrike"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12468 =
+    "Deals Fire damage in a selected area, followed by additional Fire damage every 2 seconds for 8 seconds. Move out of the affected area."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12492 = "Healing Wave"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12492 =
+    "Heals an ally after a 3-second cast.\n\nInterrupt the cast."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12479 = "Hex of Jammal'an"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12479 =
+    "Marks a player for 10 seconds before transforming them."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12480 = "Hex of Jammal'an"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12480 =
+    "Transforms the marked player, greatly increasing their Physical damage and turning them against their allies for up to 15 seconds.\n\nRemove this curse."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8376 = "Earthgrab Totem"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8376 =
+    "Summons an Earthgrab Totem that lasts up to 30 seconds.\n\nDestroy the totem."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8377 = "Earthgrab"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8377 =
+    "Periodically immobilizes enemies within 10 yards for 4 seconds."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_5711 = "Ogom the Wretched"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_5711 =
+    "Accompanies Jammal'an in battle."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12471 = "Shadow Bolt"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12471 =
+    "Deals Shadow damage to a target."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_11639 = "Shadow Word: Pain"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_11639 =
+    "Deals Shadow damage to a target every 3 seconds for 18 seconds.\n\nDispel this magic effect."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5721 = "Dreamscythe"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "One of the four drake under the direct command of Eranikus, the Dreamer. They are watching over him and prevent any potential intruder from waking him from his slumber."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "Dreamscythe is one of the green drakes serving under Eranikus. Like the other fallen wardens of the Sunken Temple, this former defender has been twisted by the corruption that took hold during their slumber in the Emerald Dream."
+IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12884 = "Acid Breath"
+IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12884 =
+    "Deals Nature damage to enemies in a frontal cone, followed by additional Nature damage every 5 seconds for 45 seconds.\n\nKeep the dragon facing away from the group."
+IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a frontal cone.\n\nStay behind the dragon unless you are tanking it."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5720 = "Weaver"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "One of the four drake under the direct command of Eranikus, the Dreamer. They are watching over him and prevent any potential intruder from waking him from his slumber."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "Weaver is one of Eranikus's corrupted green drakes. A Slumberer's Shard taken from this fallen defender can conceal a traveler's presence from the guardians of the Dream, making it valuable to those seeking passage into that realm."
+IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12884 = "Acid Breath"
+IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12884 =
+    "Deals Nature damage to enemies in a frontal cone, followed by additional Nature damage every 5 seconds for 45 seconds.\n\nKeep the dragon facing away from the group."
+IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a frontal cone.\n\nStay behind the dragon unless you are tanking it."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5719 = "Morphaz"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "One of the four drake under the direct command of Eranikus, the Dreamer. They are watching over him and prevent any potential intruder from waking him from his slumber."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "Morphaz is one of the green drakes guarding the Sunken Temple under Eranikus. The Cenarion Circle seeks his blood for a cure to help restore Felwood, citing his reputed immunity to poisons and diseases."
+IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12884 = "Acid Breath"
+IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12884 =
+    "Deals Nature damage to enemies in a frontal cone, followed by additional Nature damage every 5 seconds for 45 seconds.\n\nKeep the dragon facing away from the group."
+IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a frontal cone.\n\nStay behind the dragon unless you are tanking it."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5722 = "Hazzas"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "One of the four drake under the direct command of Eranikus, the Dreamer. They are watching over him and prevent any potential intruder from waking him from his slumber."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "Hazzas is a powerful green drake corrupted during the defenders' long slumber in the Emerald Dream. Niremius Darkwind knew him long ago and now asks adventurers to end his torment and recover his heart."
+IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12884 = "Acid Breath"
+IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12884 =
+    "Deals Nature damage to enemies in a frontal cone, followed by additional Nature damage every 5 seconds for 45 seconds.\n\nKeep the dragon facing away from the group."
+IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a frontal cone.\n\nStay behind the dragon unless you are tanking it."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5709 = "Shade of Eranikus"
 IJ_DB_DUNGEON_ST_BOSS_STORY_5709 =
-    "Eranikus, former consort to Ysera the Dreamer, was sent to guard the ruins of Atal'Hakkar and prevent Hakkar's emergence. Once within the temple, he and his retinue were corrupted by its dark forces, and he became a shade, pulled between the realms of the Emerald Dream and the physical plane. Despite his corruption, Eranikus may still call upon his powers as a green dragon to spew corrosive acid at his enemies or trap them in a deep slumber."
+    "Eranikus, former consort to Ysera the Dreamer, was sent to guard the ruins of Atal'Hakkar and prevent Hakkar's emergence. Once within the temple, he and his retinue were corrupted by its dark forces, and he became a shade, pulled between the realms of the Emerald Dream and the physical plane. Despite his corruption, Eranikus may still call upon his powers as a green dragon to spew corrosive acid at his enemies or trap them in a deep slumber.\n\nEven the essence font in his lair has been tainted. When a fragment of his spirit is placed within it in the hope of purification, the corrupted magic instead tears at his essence and deepens his torment."
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876 = "War Stomp"
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876 =
+    "Deals Physical damage to enemies within 5 yards and stuns them for 5 seconds."
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_12890 = "Deep Slumber"
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_12890 =
+    "Puts a player to sleep for up to 15 seconds, preventing them from acting and making them immune to damage."
 IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_NAME_avatarsummoning = "Summoning"
 IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_EFFECT_avatarsummoning =
     "Use the Egg of Hakkar in the Sanctum of the Fallen God to begin the ritual. Defeat the Hakkari Bloodkeepers, collect their Hakkari Blood, and use it to extinguish all four eternal flames to summon the Avatar of Hakkar."
 IJ_DB_DUNGEON_ST_BOSS_NAME_8443 = "Avatar of Hakkar"
 IJ_DB_DUNGEON_ST_BOSS_STORY_8443 =
-    "Hakkar was notorious for demanding sacrifices from his followers. Many millennia ago, he instructed the Atal'ai to bring for this avatar, using blood ritually drained from living victims to feed him. The Atal'ai priests now seek to raise Hakkar's avatar with a modified version of this ritual, one that involves sacrificing green dragons. If the Atal'ai succeed, the re-emergence of Hakkar's avatar could spell doom for Azeroth."
+    "Hakkar was notorious for demanding sacrifices from his followers. Many millennia ago, he instructed the Atal'ai to bring for this avatar, using blood ritually drained from living victims to feed him. The Atal'ai priests now seek to raise Hakkar's avatar with a modified version of this ritual, one that involves sacrificing green dragons. If the Atal'ai succeed, the re-emergence of Hakkar's avatar could spell doom for Azeroth.\n\nThis avatar is a manifestation of Hakkar brought into the world through blood rites. Its essence can be captured within the Egg of Hakkar."
 
 -- ST Loot
 IJ_LOOT_NAME_10798 = "Atal'alarion's Tusk Ring"

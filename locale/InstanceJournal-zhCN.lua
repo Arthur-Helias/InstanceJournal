@@ -1198,41 +1198,158 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_atalalarionsummoning =
         "按以下顺序激活六座蛇形雕像：南、北、西南、东南、西北、东北。阿塔拉利恩随后会出现在下方的深坑中。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_8580 = "阿塔拉利恩"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "阿塔拉里昂是神殿最底层神像的宣誓保护者。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "阿塔拉利恩是一名巨型巨魔，誓死守护沉没的神庙最深处的哈卡神像。他看守着这座神圣的雕像，以及藏在其中的阿塔莱宝藏。"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_12887 = "横扫猛击"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_12887 =
+        "对阿塔拉利恩前方的敌人造成物理伤害，并将其击退。"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_6524 = "大地震颤"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_6524 =
+        "使20码范围内的敌人昏迷2秒。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5708 = "哈卡的后代"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "哈卡的众多重生之一，在沉没神庙的大厅里徘徊……"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "哈卡的后代是一条风蛇，在阿塔哈卡神庙下层的毒蛇大厅中游荡。"
+    IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_NAME_12280 = "哈卡酸液"
+    IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_EFFECT_12280 =
+        "每2秒对一个目标造成自然伤害，持续60秒。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5713 = "加什尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "加什尔是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。加什尔以直接的近战攻击迎战入侵者。"
+    IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_NAME_15580 = "打击"
+    IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_EFFECT_15580 =
+        "对一个目标造成物理伤害。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5717 = "米杉"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "米杉是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。米杉以治疗魔法和防护图腾支援守卫。"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8362 = "恢复"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8362 =
+        "每3秒治疗一名盟友，持续20秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_12492 = "治疗波"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_12492 =
+        "施法3秒后治疗一名盟友。"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_11899 = "治疗结界"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_11899 =
+        "召唤一个治疗结界，周期性治疗附近的盟友。\n\n摧毁结界。"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8148 = "荆棘光环"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8148 =
+        "使附近盟友被荆棘环绕，对击中他们的攻击者造成自然伤害。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5712 = "祖罗"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "祖罗是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。祖罗运用闪电，并通过阿塔莱图腾召唤骷髅仆从。"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12058 = "闪电链"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12058 =
+        "造成自然伤害，并在最多三名附近敌人之间跳跃。"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12506 = "阿塔莱骷髅图腾"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12506 =
+        "召唤一个图腾，周期性唤起阿塔莱骷髅。\n\n摧毁图腾以阻止继续召唤。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5716 = "祖罗尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "祖罗尔是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。祖罗尔以衰弱魔法削弱入侵者。"
+    IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_NAME_12530 = "虚弱"
+    IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_EFFECT_12530 =
+        "降低10码内敌人的所有属性，持续60秒。\n\n驱散此魔法效果。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5715 = "胡库"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "胡库是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。胡库统御恶魔守卫并运用黑暗魔法。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12471 = "暗影箭"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12471 =
+        "对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_9081 = "暗影箭雨"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_9081 =
+        "对30码内的敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12279 = "血之诅咒"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12279 =
+        "提高一个目标受到的物理伤害，持续10分钟。\n\n移除此诅咒。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12790 = "胡库的卫士"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12790 =
+        "召唤一名虚空行者、一名魅魔和一名小鬼协助胡库。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11779 = "剧痛鞭笞"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11779 =
+        "魅魔对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11762 = "火焰箭"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11762 =
+        "小鬼施法2秒后对一个目标造成火焰伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_134 = "火焰之盾"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_134 =
+        "小鬼为一名盟友施加护盾，每3秒对其周围5码内的敌人造成火焰伤害，持续60秒。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5714 = "洛若尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "洛若尔是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。洛若尔持盾作战，强化自身防御以抵御入侵者。"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_3639 = "强化格挡"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_3639 =
+        "使格挡几率提高85%，持续6秒。"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_8242 = "盾牌猛击"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_8242 =
+        "对一个目标造成物理伤害，并使其昏迷2秒。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5710 = "预言者迦玛兰"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5710 =
-        "贾玛兰是阿塔莱派的现任领袖，阿塔莱派是一个由狂热崇拜哈卡的祭司组成的极端教派。在深度冥想中，迦玛兰收到了如何使用他的龙族敌人绿龙军团的鲜血复活哈卡的指示。迦玛兰和他的亡灵保镖悲惨者奥戈姆随时准备对抗任何阻止哈卡回归的人，尽管先知的行为可能会向艾泽拉斯释放出更可怕的力量：翡翠梦魇。"
+        "贾玛兰是阿塔莱派的现任领袖，阿塔莱派是一个由狂热崇拜哈卡的祭司组成的极端教派。在深度冥想中，迦玛兰收到了如何使用他的龙族敌人绿龙军团的鲜血复活哈卡的指示。迦玛兰和他的亡灵保镖悲惨者奥戈姆随时准备对抗任何阻止哈卡回归的人，尽管先知的行为可能会向艾泽拉斯释放出更可怕的力量：翡翠梦魇。\n\n迦玛兰相信哈卡归来将赐予阿塔莱永生。一名曾质疑这则预言的流放者如今寻求杀死预言者，希望让部族摆脱他的影响。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12468 = "烈焰风暴"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12468 =
+        "对选定区域造成火焰伤害，随后每2秒造成额外火焰伤害，持续8秒。\n\n离开受影响区域。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12492 = "治疗波"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12492 =
+        "施法3秒后治疗一名盟友。\n\n打断施法。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12479 = "迦玛兰的妖术"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12479 =
+        "标记一名玩家，10秒后使其变形。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12480 = "迦玛兰的妖术"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12480 =
+        "使被标记的玩家变形，大幅提高其物理伤害，并使其攻击盟友，最多持续15秒。\n\n移除此诅咒。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8376 = "陷地图腾"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8376 =
+        "召唤一个陷地图腾，最多持续30秒。\n\n摧毁图腾。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8377 = "陷地"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8377 =
+        "周期性使10码内的敌人无法移动，持续4秒。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_5711 = "悲惨者奥戈姆"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_5711 =
+        "与迦玛兰一同作战。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12471 = "暗影箭"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12471 =
+        "对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_11639 = "暗言术：痛"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_11639 =
+        "每3秒对一个目标造成暗影伤害，持续18秒。\n\n驱散此魔法效果。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5721 = "德姆塞卡尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "梦想家伊兰尼库斯直接麾下的四龙之一。他们监视着他，防止任何潜在的入侵者把他从睡梦中吵醒。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "德姆塞卡尔是效命于伊兰尼库斯的绿龙之一。与沉没的神庙中其他堕落的守卫一样，这位昔日的保卫者在翡翠梦境沉睡期间遭到腐化，变得扭曲。"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12884 = "酸性吐息"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12884 =
+        "对正面锥形区域内的敌人造成自然伤害，随后每5秒造成额外自然伤害，持续45秒。\n\n使巨龙背对队伍。"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12882 =
+        "击退正面锥形区域内的敌人。\n\n除坦克外，其他玩家应站在巨龙身后。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5720 = "德拉维沃尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "梦想家伊兰尼库斯直接麾下的四龙之一。他们监视着他，防止任何潜在的入侵者把他从睡梦中吵醒。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "德拉维沃尔是伊兰尼库斯麾下被腐化的绿龙之一。从这位堕落守卫身上取得的沉睡者碎片，能够向梦境的守卫隐藏旅人的踪迹，因此对寻求进入那个领域的人十分珍贵。"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12884 = "酸性吐息"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12884 =
+        "对正面锥形区域内的敌人造成自然伤害，随后每5秒造成额外自然伤害，持续45秒。\n\n使巨龙背对队伍。"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12882 =
+        "击退正面锥形区域内的敌人。\n\n除坦克外，其他玩家应站在巨龙身后。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5719 = "摩弗拉斯"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "梦想家伊兰尼库斯直接麾下的四龙之一。他们监视着他，防止任何潜在的入侵者把他从睡梦中吵醒。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "摩弗拉斯是伊兰尼库斯麾下守卫沉没的神庙的绿龙之一。塞纳里奥议会希望用他的血液制作帮助费伍德森林恢复生机的药剂，因为据说他能免疫毒药和疾病。"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12884 = "酸性吐息"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12884 =
+        "对正面锥形区域内的敌人造成自然伤害，随后每5秒造成额外自然伤害，持续45秒。\n\n使巨龙背对队伍。"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12882 =
+        "击退正面锥形区域内的敌人。\n\n除坦克外，其他玩家应站在巨龙身后。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5722 = "哈扎斯"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "梦想家伊兰尼库斯直接麾下的四龙之一。他们监视着他，防止任何潜在的入侵者把他从睡梦中吵醒。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "哈扎斯是一条强大的绿龙，在守卫们于翡翠梦境中漫长沉睡期间遭到腐化。尼雷米乌斯·暗风很久以前就认识他，如今请求冒险者结束他的痛苦并取回他的心脏。"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12884 = "酸性吐息"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12884 =
+        "对正面锥形区域内的敌人造成自然伤害，随后每5秒造成额外自然伤害，持续45秒。\n\n使巨龙背对队伍。"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12882 =
+        "击退正面锥形区域内的敌人。\n\n除坦克外，其他玩家应站在巨龙身后。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5709 = "伊兰尼库斯的阴影"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5709 =
-        "伊瑟拉的前配偶伊兰尼库斯被派去守卫阿塔哈卡的废墟并阻止哈卡的出现。一旦进入圣殿，他和他的随从就被黑暗力量所腐蚀，他变成了一个阴影，被拉扯在翡翠梦境和物理位面之间。尽管被腐化，伊兰尼库斯仍然可以召唤他作为绿龙的力量向他的敌人喷出腐蚀性酸液或将他们困在深度睡眠中。"
+        "伊瑟拉的前配偶伊兰尼库斯被派去守卫阿塔哈卡的废墟并阻止哈卡的出现。一旦进入圣殿，他和他的随从就被黑暗力量所腐蚀，他变成了一个阴影，被拉扯在翡翠梦境和物理位面之间。尽管被腐化，伊兰尼库斯仍然可以召唤他作为绿龙的力量向他的敌人喷出腐蚀性酸液或将他们困在深度睡眠中。\n\n就连他巢穴中的精华之泉也遭到了污染。当人们怀着净化的希望将他的灵魂碎片放入其中时，腐化的魔法却撕裂了他的精华，使他承受更深的痛苦。"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876 = "战争践踏"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876 =
+        "对5码内的敌人造成物理伤害，并使其昏迷5秒。"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_12890 = "深度睡眠"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_12890 =
+        "使一名玩家沉睡，最多持续15秒，期间无法行动且免疫伤害。"
     IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_NAME_avatarsummoning = "召唤"
     IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_EFFECT_avatarsummoning =
         "在堕落之神的圣地使用哈卡之卵开始仪式。击败哈卡莱护血者，收集哈卡莱之血，并用其熄灭全部四处永恒之火，以召唤哈卡的化身。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_8443 = "哈卡的化身"
     IJ_DB_DUNGEON_ST_BOSS_STORY_8443 =
-        "哈卡因要求追随者做出牺牲而臭名昭著。几千年前，他指示阿塔莱带来这个化身，用仪式上从活体受害者身上抽取的血液来喂养他。阿塔莱祭司现在寻求通过这一仪式的修改版本来提升哈卡的化身，其中包括牺牲绿龙。如果阿塔莱成功，哈卡化身的重新出现可能会给艾泽拉斯带来毁灭。"
+        "哈卡因要求追随者做出牺牲而臭名昭著。几千年前，他指示阿塔莱带来这个化身，用仪式上从活体受害者身上抽取的血液来喂养他。阿塔莱祭司现在寻求通过这一仪式的修改版本来提升哈卡的化身，其中包括牺牲绿龙。如果阿塔莱成功，哈卡化身的重新出现可能会给艾泽拉斯带来毁灭。\n\n这个化身是通过鲜血仪式降临世间的哈卡显现。它的精华可以被封存在哈卡之卵中。"
 
     -- ST Loot
     IJ_LOOT_NAME_10798 = "阿塔拉利恩的牙环"
