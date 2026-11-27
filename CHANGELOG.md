@@ -7,6 +7,7 @@ All changes to this project will be documented in this file.
 ### Added
 
 - Added missing `Level One Lunatic` loot to `Ragefire Chasm`, `The Deadmines`, `Wailing Caverns`, `Shadowfang Keep`, and `Gnomeregan`
+- Added missing loot to selected dungeon and raid encounters
 - Added missing abilities to the bosses in `Zul'Farrak`
 - Added `Hydromancer Velratha`, `Sandarr Dunereaver`, and `Dustwraith` to `Zul'Farrak`
 - Added missing abilities to the bosses in `Maraudon`
