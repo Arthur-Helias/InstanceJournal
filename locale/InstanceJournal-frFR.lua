@@ -2558,32 +2558,91 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3914 = "Réthilgore"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3914 =
         "Rethilgore est l'un des worgens les plus vicieux, chargé par l'archimage Arugal de garder les prisonniers qui ont été surpris par effraction dans le Donjon d'Ombrecroc. Ceux-ci incluent Deathstalker Adamant, le sorcier Ashcrombe et Landen Stilwell."
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_NAME_7295 = "Drain d’âme"
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_EFFECT_7295 =
+        "Draine la vie d’un ennemi au profit du lanceur et immobilise la cible pendant 10 s. Dissipez cet effet magique."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3886 = "Griffe de Rasoir le Boucher"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3886 =
         "Griffe de Rasoir habite l'ancienne cuisine du Donjon d'Ombrecroc. Il a massacré de nombreux humains innocents dans le donjon d'Ombrecroc lorsqu'il a été amené par son maître Arugal, d'où son surnom."
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_NAME_7485 = "Drain du boucher"
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_EFFECT_7485 =
+        "Draine la ressource de la cible."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3887 = "Baron Silverlaine"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3887 =
         "Silverlaine était l'ancien seigneur du donjon d'Ombrecroc, mais il fut tué lorsque l'archimage Arugal et ses worgens prirent possession du donjon pour leurs propres plans sinistres. Il hante désormais la salle à manger avec certains de ses domestiques."
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_NAME_7068 = "Voile de l’ombre"
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_EFFECT_7068 =
+        "Réduit les soins reçus de 75% pendant 15 s. Dissipez rapidement cette malédiction."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_61969 = "Prélat Crin-de-fer"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_61969 =
         "Autrefois homme d'une foi sans égal, le prélat Ironmane était réputé pour ses sermons si émouvants qu'ils remuaient le cœur même des saints hommes les plus pieux. Alors que son ami le père Brightcopf a réussi à retrouver son libre arbitre après le déclin de l'influence du roi-liche, Ironmane n'a pas eu cette chance. Consumé par les ténèbres du Donjon d'Ombrecroc et la magie du sang d'Arugal, il reste un fidèle serviteur de la folie qui règne à l'intérieur des murs. Il se dresse comme un monument tragique à la grâce déchue, brandissant la Lumière qu'il prêchait autrefois comme une arme de terreur contre tous ceux qui cherchent à mettre fin à la malédiction du Donjon."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6060 = "Châtiment"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6060 =
+        "Inflige des dégâts du Sacré à un ennemi."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6226 = "Drain de mana"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6226 =
+        "Canalise pendant 5 s, transférant chaque seconde du mana de la cible au lanceur. Dissipez cet effet magique."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_11711 = "Malédiction d’agonie"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_11711 =
+        "Inflige des dégâts d’Ombre pendant 24 s, qui augmentent avec le temps. Dissipez cette malédiction."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4278 = "Commandant Springvale"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4278 = "Soldat fidèle, le fantôme du commandant Springvale hante la salle du conseil, utilisant des frappes impies pour venger son seigneur, le baron Silverlaine."
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_1026 = "Lumière sacrée"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_1026 =
+        "Soigne une cible alliée."
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_498 = "Protection divine"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_498 =
+        "Devient insensible aux dégâts physiques et magiques pendant 6 s, mais ne peut ni attaquer ni utiliser de capacités physiques pendant ce temps."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4279 = "Odo le Veilleur Aveugle"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4279 =
         "Odo vit dans la structure en bois délabrée suspendue de manière précaire au côté du donjon avec deux chauves-souris de compagnie, un chercheur de sang et une chauve-souris vile. Bien qu’il ait perdu la vue depuis longtemps (d’où son surnom), il s’est adapté à l’utilisation de ses autres sens, tout comme ses animaux de compagnie."
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_NAME_7483 = "Rage hurlante"
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_EFFECT_7483 =
+        "Augmente les dégâts physiques infligés et la taille, les versions plus puissantes renforçant ces effets."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3872 = "Capitaine assermenté par la mort"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3872 =
         "Un fantôme humain insaisissable, rarement vu parmi la population générale du Donjon d'Ombrecroc. On dit qu'il possède de nombreux objets convoités sur lesquels beaucoup souhaiteraient pouvoir mettre la main, si seulement ils pouvaient le rencontrer en premier lieu..."
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_15584 = "Enchaînement"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_15584 =
+        "Inflige des dégâts physiques à un ennemi et à ses alliés proches, touchant jusqu’à 3 cibles."
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_9080 = "Brise-genou"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_9080 =
+        "Inflige des dégâts physiques et réduit la vitesse de déplacement de la cible de 60% pendant 10 s."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4274 = "Fenrus le Dévoreur"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4274 =
         "Fenrus est l'animal de compagnie d'Arugal, archimage de Shadowfang Keep. Fenrus rôde dans l'étude principale des chambres d'Arugal. Il est incroyablement grand et il est possible que le worg ait été soumis à la magie noire de la part d'Arugal ou des worgens."
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_NAME_7125 = "Salive toxique"
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_EFFECT_7125 =
+        "Inflige des dégâts de Nature et transfère du mana de la cible au lanceur toutes les 6 s pendant 2 min. Dissipez cet effet de poison."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3927 = "Maître des loups Nandos"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3927 =
         "Il est le maître worgen des worgs inférieurs et possède sa propre meute qui combattra les héros avant qu'ils ne l'engagent. Il est le dernier homme de main d'Arugal à obstruer le chemin."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7487 = "Appel du worg pâle"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7487 =
+        "Invoque un worg pâle pour l’aider au combat."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7488 = "Appel du worg écumant"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7488 =
+        "Invoque un worg écumant pour l’aider au combat."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7489 = "Appel de l’horreur lupine"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7489 =
+        "Invoque une horreur lupine pour l’aider au combat."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4275 = "Archimage Arugal"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4275 =
         "L'archimage Arugal est un ancien mage de Dalaran qui vivait dans les ruines du Donjon d'Ombrecroc et qui fut ensuite ressuscité des morts au service du Fléau. Il est surtout connu pour avoir libéré les worgens une fois de plus dans le monde en les libérant du Rêve d'Émeraude."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7588 = "Éclair du Vide"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7588 =
+        "Inflige des dégâts d’Ombre à un ennemi."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7621 = "Malédiction d’Arugal"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7621 =
+        "Transforme un ennemi en glouton Ombrecroc et contrôle la cible pendant 10 s. Dissipez cette malédiction."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7803 = "Choc de tonnerre"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7803 =
+        "Inflige des dégâts de Nature aux ennemis proches et les étourdit pendant 5 s."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7586 = "Téléportation de l’ombre"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7586 =
+        "Se téléporte à un autre endroit."
+
+    IJ_LOOT_NAME_5254 = "Spallières robustes"
 
     -- STRAT
     IJ_DB_DUNGEON_STRAT_NAME = "Stratholme"

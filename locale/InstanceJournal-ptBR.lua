@@ -2556,31 +2556,90 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3914 = "Rethilgore"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3914 =
         "Rethilgore é um dos worgens mais cruéis, confiado pelo Arquimago Arugal para proteger os prisioneiros que foram pegos invadindo a Fortaleza Presa Negra. Estes incluem Deathstalker Adamant, Sorcerer Ashcrombe e Landen Stilwell."
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_NAME_7295 = "Drenar Alma"
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_EFFECT_7295 =
+        "Drena vida de um inimigo para o lançador e imobiliza o alvo por 10 s. Dissipe este efeito mágico."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3886 = "Garra Navalha, o Açougueiro"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3886 = "Razorclaw habita a antiga cozinha do Shadowfang Keep. Ele massacrou muitos humanos inocentes em Shadowfang Keep quando trazido por seu mestre Arugal, daí seu apelido."
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_NAME_7485 = "Drenagem do Açougueiro"
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_EFFECT_7485 =
+        "Drena o recurso do alvo."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3887 = "Barão Silverlaine"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3887 =
         "Silverlaine era o antigo senhor da Fortaleza Presa Negra, mas foi morto quando o Arquimago Arugal e seus worgens assumiram o controle da fortaleza para seus próprios planos sinistros. Ele agora frequenta a sala de jantar com alguns de seus criados."
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_NAME_7068 = "Véu de Sombra"
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_EFFECT_7068 =
+        "Reduz a cura recebida em 75% por 15 s. Remova esta maldição rapidamente."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_61969 = "Prelado Juba de Ferro"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_61969 =
         "Outrora um homem de fé incomparável, o Prelado Ironmane era conhecido por sermões tão comoventes que emocionavam até mesmo os homens santos mais devotos. Embora seu amigo Padre Brightcopf tenha conseguido recuperar seu livre arbítrio depois que a influência do Lich King diminuiu, Ironmane não teve tanta sorte. Consumido pela escuridão da Fortaleza Presa Negra e pela magia do sangue de Arugal, ele permanece um servo leal à loucura dentro das muralhas. Ele permanece como um monumento trágico à graça caída, empunhando a Luz que uma vez pregou como uma arma de terror contra qualquer um que procure acabar com a maldição da Fortaleza."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6060 = "Punição"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6060 =
+        "Causa dano Sagrado a um inimigo."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6226 = "Drenar Mana"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6226 =
+        "Canaliza por 5 s, transferindo mana do alvo para o lançador a cada segundo. Dissipe este efeito mágico."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_11711 = "Maldição da Agonia"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_11711 =
+        "Causa dano de Sombra ao longo de 24 s, com dano crescente ao longo do tempo. Remova esta maldição."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4278 = "Comandante Springvale"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4278 = "Soldado leal, o fantasma do Comandante Springvale assombra a sala do conselho, usando ataques profanos para vingar seu senhor, o Barão Silverlaine."
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_1026 = "Luz Sagrada"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_1026 =
+        "Cura um alvo aliado."
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_498 = "Proteção Divina"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_498 =
+        "Torna-se imune a dano Físico e mágico por 6 s, mas não pode atacar nem usar habilidades físicas durante esse período."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4279 = "Odo, o Observador Cego"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4279 =
         "Odo vive na estrutura de madeira em ruínas pendurada precariamente na lateral da fortaleza com dois morcegos de estimação, um Blood Seeker e um Vile Bat. Embora tenha perdido a visão há muito tempo (daí seu apelido), ele se adaptou a usar os outros sentidos, assim como seus animais de estimação."
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_NAME_7483 = "Fúria Uivante"
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_EFFECT_7483 =
+        "Aumenta o dano Físico causado e o tamanho, com versões mais fortes ampliando esses efeitos."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3872 = "Capitão Morto"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3872 =
         "Um fantasma humano indescritível, raramente visto entre a população em geral da Fortaleza Presa Negra. Diz-se que ele possui muitos itens cobiçados que muitos gostariam de poder colocar em suas mãos, se ao menos pudessem encontrá-lo em primeiro lugar..."
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_15584 = "Cutilada"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_15584 =
+        "Causa dano Físico a um inimigo e aos aliados próximos dele, atingindo até 3 alvos."
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_9080 = "Cortar Tendão"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_9080 =
+        "Causa dano Físico e reduz a velocidade de movimento do alvo em 60% por 10 s."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4274 = "Fenrus, o Devorador"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4274 =
         "Fenrus é o animal de estimação de Arugal, Arquimago da Fortaleza Presa Negra. Fenrus ronda o escritório principal dos aposentos de Arugal. Ele é inacreditavelmente grande, e é possível que o worg tenha sido submetido à magia negra pelas mãos de Arugal ou dos worgens."
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_NAME_7125 = "Saliva Tóxica"
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_EFFECT_7125 =
+        "Causa dano de Natureza e transfere mana do alvo para o lançador a cada 6 s por 2 min. Remova este efeito de veneno."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3927 = "Mestre Lobo Nandos"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3927 =
         "Ele é o mestre worgen dos worgs inferiores e tem sua própria matilha que lutará contra os heróis antes que eles o enfrentem. Ele é o último capanga de Arugal a obstruir o caminho."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7487 = "Chamar Worg Pálido"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7487 =
+        "Invoca um Worg Pálido para ajudar na batalha."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7488 = "Chamar Worg Salivante"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7488 =
+        "Invoca um Worg Salivante para ajudar na batalha."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7489 = "Chamar Horror Lupino"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7489 =
+        "Invoca um Horror Lupino para ajudar na batalha."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4275 = "Arquimago Arugal"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4275 =
         "O Arquimago Arugal é um ex-mago de Dalaran que viveu nas ruínas da Fortaleza Presa Negra e mais tarde foi ressuscitado dos mortos a serviço do Flagelo. Ele é mais famoso por ter libertado os worgens mais uma vez para o mundo, libertando-os do Sonho Esmeralda."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7588 = "Seta do Vazio"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7588 =
+        "Causa dano de Sombra a um inimigo."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7621 = "Maldição de Arugal"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7621 =
+        "Transforma um inimigo em um Glutão de Presa Negra e controla o alvo por 10 s. Remova esta maldição."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7803 = "Choque Trovejante"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7803 =
+        "Causa dano de Natureza aos inimigos próximos e os atordoa por 5 s."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7586 = "Teleporte Sombrio"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7586 =
+        "Teleporta-se para outro local."
+
+    IJ_LOOT_NAME_5254 = "Espaldares Rugosos"
 
     -- STRAT
     IJ_DB_DUNGEON_STRAT_NAME = "Stratholme"

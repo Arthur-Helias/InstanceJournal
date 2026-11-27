@@ -3665,30 +3665,87 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3914 = "雷希戈尔"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3914 =
         "雷斯戈尔是最凶恶的狼人之一，受大法师阿鲁高委托看守闯入影牙城堡的囚犯。其中包括死亡猎手阿达曼特、巫师阿什克罗姆和兰登·史迪威。"
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_NAME_7295 = "灵魂吸取"
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_EFFECT_7295 =
+        "吸取一名敌人的生命值并转移给施法者，使目标定身10秒。驱散此魔法效果。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3886 = "屠夫拉佐克劳"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3886 = "利爪栖息在影牙城堡的前厨房里。当他被主人阿鲁高带入影牙城堡时，他屠杀了许多无辜的人类，因此获得了他的绰号。"
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_NAME_7485 = "屠夫吸取"
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_EFFECT_7485 =
+        "吸取目标的能量。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3887 = "席瓦莱恩男爵"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3887 =
         "西尔弗莱恩是影牙城堡的前任领主，但在大法师阿鲁高和他的狼人为了他们自己的邪恶计划而占领要塞时被杀。他现在和他的一些仆人一起在餐厅里出没。"
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_NAME_7068 = "暗影迷雾"
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_EFFECT_7068 =
+        "使受到的治疗效果降低75%，持续15秒。尽快解除此诅咒。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_61969 = "艾隆迈恩主教"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_61969 =
         "铁鬃主教曾经是一位信仰无与伦比的人，他以布道而闻名，他的布道如此感人，即使是最虔诚的圣人也能感动不已。虽然他的朋友布莱特科普夫神父在巫妖王的影响力减弱后设法恢复了自由意志，但铁鬃就没那么幸运了。被影牙城堡的黑暗和阿鲁高的血魔法所吞噬，他仍然是墙内疯狂的忠实仆人。他是堕落恩典的悲剧纪念碑，挥舞着他曾经宣扬的圣光作为恐怖武器来对付任何试图结束城堡诅咒的人。"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6060 = "惩击"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6060 =
+        "对一名敌人造成神圣伤害。"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6226 = "吸取法力"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6226 =
+        "引导5秒，每秒将目标的法力值转移给施法者。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_11711 = "痛苦诅咒"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_11711 =
+        "在24秒内造成暗影伤害，伤害随时间增加。解除此诅咒。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4278 = "指挥官斯普林瓦尔"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4278 = "斯普林维尔指挥官的鬼魂是一位忠诚的士兵，他的鬼魂出没于议事厅，使用邪恶的攻击为他的领主西尔弗莱恩男爵报仇。"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_1026 = "圣光术"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_1026 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_498 = "圣佑术"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_498 =
+        "免疫物理和魔法伤害，持续6秒，但在此期间无法攻击或使用物理技能。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4279 = "盲眼守卫奥杜"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4279 =
         "奥多和两只宠物蝙蝠（一只寻血者和一只邪恶蝙蝠）住在摇摇欲坠地悬挂在城堡一侧的破旧木结构里。尽管他很久以前就失去了视力（因此有了他的绰号），但他已经适应了使用他的其他感官，就像他的宠物一样。"
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_NAME_7483 = "嚎叫之怒"
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_EFFECT_7483 =
+        "提高造成的物理伤害并增大体型，更强的版本会进一步增强这些效果。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3872 = "死亡之誓队长"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3872 =
         "难以捉摸的人类幽灵，在影牙城堡的普通居民中很少见到。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_15584 = "顺劈斩"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_15584 =
+        "对一名敌人及其附近的友方单位造成物理伤害，最多影响3个目标。"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_9080 = "断筋"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_9080 =
+        "造成物理伤害，并使目标的移动速度降低60%，持续10秒。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4274 = "吞噬者芬鲁斯"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4274 =
         "芬鲁斯是影牙城堡大法师阿鲁高的宠物。芬鲁斯在阿鲁高房间的主要书房里徘徊。他的体型大得令人难以置信，而且这只座狼很可能受到了阿鲁高或狼人手中的黑魔法的影响。"
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_NAME_7125 = "毒性唾液"
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_EFFECT_7125 =
+        "每6秒造成一次自然伤害并将目标的法力值转移给施法者，持续2分钟。解除此中毒效果。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3927 = "狼王南杜斯"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3927 = "他是小狼的狼人主人，并且拥有自己的狼群，可以在英雄与他交战之前与他们战斗。他是阿鲁高最后一个阻碍道路的追随者。"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7487 = "召唤灰色座狼"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7487 =
+        "召唤一只灰色座狼协助战斗。"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7488 = "召唤血牙座狼"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7488 =
+        "召唤一只血牙座狼协助战斗。"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7489 = "召唤狼型恐魔"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7489 =
+        "召唤一只狼型恐魔协助战斗。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4275 = "大法师阿鲁高"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4275 =
         "大法师阿鲁高是达拉然的前法师，住在影牙城堡的废墟中，后来为天灾军团复活。他最为臭名昭著的是他将狼人从翡翠梦境中解放出来，再次将他们释放到了世界上。"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7588 = "虚空箭"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7588 =
+        "对一名敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7621 = "阿鲁高的诅咒"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7621 =
+        "将一名敌人变成影牙暴食者并控制目标10秒。解除此诅咒。"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7803 = "雷霆震击"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7803 =
+        "对附近的敌人造成自然伤害并使其昏迷5秒。"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7586 = "暗影传送"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7586 =
+        "传送到另一个位置。"
 
     -- SFK Quests
     IJ_QUEST_NAME_1654 = "正义的考验"
@@ -3732,6 +3789,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_9607 = "暴风壁垒"
     IJ_LOOT_NAME_80713 = "保护守卫软甲"
     IJ_LOOT_NAME_80714 = "束缚之链"
+    IJ_LOOT_NAME_5254 = "皱褶肩甲"
     IJ_LOOT_NAME_1292 = "屠夫的切肉刀"
     IJ_LOOT_NAME_6226 = "鲜血围裙"
     IJ_LOOT_NAME_6633 = "屠夫的剔骨刀"

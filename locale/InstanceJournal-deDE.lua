@@ -2560,32 +2560,91 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3914 = "Rethilgore"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3914 =
         "Rethilgore ist einer der bösartigsten Worgen, den Erzmagier Arugal damit beauftragt hat, die Gefangenen zu bewachen, die beim Einbruch in die Burg Schattenfang ertappt wurden. Dazu gehören Deathstalker Adamant, Sorcerer Ashcrombe und Landen Stilwell."
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_NAME_7295 = "Seelenentzug"
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_EFFECT_7295 =
+        "Entzieht einem Gegner Gesundheit und überträgt sie auf den Zaubernden. Macht das Ziel für 10 Sek. bewegungsunfähig. Bannt diesen magischen Effekt."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3886 = "Razorclaw der Schlächter"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3886 =
         "Razorclaw bewohnt die ehemalige Küche der Festung Shadowfang. Als er von seinem Meister Arugal hereingebracht wurde, schlachtete er viele unschuldige Menschen in der Burg Schattenfang ab, daher sein Spitzname."
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_NAME_7485 = "Metzgerentzug"
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_EFFECT_7485 =
+        "Entzieht dem Ziel Ressourcen."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3887 = "Baron Silverlaine"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3887 =
         "Silverlaine war der ehemalige Herr der Festung Schattenfang, wurde jedoch getötet, als Erzmagier Arugal und seine Worgen die Festung für ihre eigenen finsteren Pläne übernahmen. Er spukt jetzt mit einigen seiner Diener durch das Esszimmer."
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_NAME_7068 = "Schattenschleier"
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_EFFECT_7068 =
+        "Verringert die erhaltene Heilung 15 Sek. lang um 75%. Entfernt diesen Fluch umgehend."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_61969 = "Prälat Ironmane"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_61969 =
         "Einst ein Mann von unvergleichlichem Glauben, war Prälat Ironmane für seine Predigten bekannt, die so bewegend waren, dass sie selbst die Herzen der gläubigsten heiligen Männer berührten. Während es seinem Freund Pater Brightcopf gelang, seinen freien Willen zurückzugewinnen, nachdem der Einfluss des Lichkönigs nachließ, hatte Ironmane nicht so viel Glück. Verzehrt von der Dunkelheit der Burg Schattenfang und der Blutmagie von Arugal bleibt er ein treuer Diener des Wahnsinns innerhalb der Mauern. Er steht als tragisches Denkmal der gefallenen Gnade da und schwingt das Licht, das er einst predigte, als Schreckenswaffe gegen alle, die den Fluch der Festung brechen wollen."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6060 = "Göttliche Pein"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6060 =
+        "Fügt einem Gegner Heiligschaden zu."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6226 = "Mana entziehen"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6226 =
+        "Kanalisiert 5 Sek. lang und überträgt jede Sekunde Mana vom Ziel auf den Zaubernden. Bannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_11711 = "Fluch der Pein"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_11711 =
+        "Verursacht über 24 Sek. Schattenschaden, der mit der Zeit zunimmt. Entfernt diesen Fluch."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4278 = "Kommandant Springvale"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4278 = "Als treuer Soldat spukt der Geist von Commander Springvale durch den Ratssaal und setzt unheilige Schläge ein, um seinen Herrn, Baron Silverlaine, zu rächen."
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_1026 = "Heiliges Licht"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_1026 =
+        "Heilt ein verbündetes Ziel."
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_498 = "Göttlicher Schutz"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_498 =
+        "Wird 6 Sek. lang gegen körperlichen und magischen Schaden immun, kann dabei aber weder angreifen noch körperliche Fähigkeiten einsetzen."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4279 = "Odo der Blindwächter"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4279 =
         "Odo lebt in der heruntergekommenen Holzkonstruktion, die gefährlich an der Seite des Bergfrieds hängt, zusammen mit zwei Haustierfledermäusen, einem Blutsucher und einer Gemeinen Fledermaus. Obwohl er vor langer Zeit sein Augenlicht verloren hat (daher sein Spitzname), hat er sich daran gewöhnt, seine anderen Sinne zu nutzen, ähnlich wie seine Haustiere."
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_NAME_7483 = "Heulende Wut"
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_EFFECT_7483 =
+        "Erhöht den verursachten körperlichen Schaden und die Größe. Stärkere Varianten verstärken diese Effekte weiter."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3872 = "Todesgeschworener Kapitän"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3872 =
         "Ein schwer fassbarer menschlicher Geist, der in der allgemeinen Bevölkerung der Burg Schattenfang selten zu sehen ist. Es wird gesagt, dass er viele begehrte Gegenstände besitzt, von denen sich viele wünschen, sie könnten sie in die Hände bekommen, wenn sie ihm nur überhaupt begegnen könnten ..."
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_15584 = "Spalten"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_15584 =
+        "Fügt einem Gegner und nahen Verbündeten körperlichen Schaden zu und trifft bis zu 3 Ziele."
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_9080 = "Kniesehne"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_9080 =
+        "Verursacht körperlichen Schaden und verringert die Bewegungsgeschwindigkeit des Ziels 10 Sek. lang um 60%."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4274 = "Fenrus der Verschlinger"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4274 =
         "Fenrus ist das Haustier von Arugal, dem Erzmagier der Burg Schattenfang. Fenrus durchstreift die Hauptstudie von Arugals Gemächern. Er ist unglaublich groß und es ist möglich, dass der Worg der dunklen Magie durch Arugal oder die Worgen ausgesetzt war."
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_NAME_7125 = "Giftiger Speichel"
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_EFFECT_7125 =
+        "Verursacht 2 Min. lang alle 6 Sek. Naturschaden und überträgt Mana vom Ziel auf den Zaubernden. Entfernt diesen Gifteffekt."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3927 = "Wolfsmeister Nandos"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3927 =
         "Er ist der Worgen-Meister der niederen Worgs und hat sein eigenes Rudel, das gegen Helden kämpft, bevor sie ihn angreifen. Er ist der letzte Handlanger von Arugal, der ihm den Weg versperrt."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7487 = "Bleichen Worg rufen"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7487 =
+        "Ruft einen Bleichen Worg zur Unterstützung im Kampf."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7488 = "Geifernden Worg rufen"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7488 =
+        "Ruft einen Geifernden Worg zur Unterstützung im Kampf."
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7489 = "Lupinen Horror rufen"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7489 =
+        "Ruft einen Lupinen Horror zur Unterstützung im Kampf."
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4275 = "Erzmagier Arugal"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4275 =
         "Erzmagier Arugal ist ein ehemaliger Magier von Dalaran, der in den Ruinen der Burg Schattenfang lebte und später im Dienste der Geißel von den Toten auferweckt wurde. Er ist vor allem dafür bekannt, dass er die Worgen erneut auf die Welt losgelassen hat, indem er sie aus dem Smaragdgrünen Traum befreit hat."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7588 = "Leerenblitz"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7588 =
+        "Fügt einem Gegner Schattenschaden zu."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7621 = "Arugals Fluch"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7621 =
+        "Verwandelt einen Gegner in einen Schattenfangfresser und kontrolliert das Ziel für 10 Sek. Entfernt diesen Fluch."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7803 = "Donnerschock"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7803 =
+        "Fügt nahen Gegnern Naturschaden zu und betäubt sie für 5 Sek."
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7586 = "Schattenteleport"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7586 =
+        "Teleportiert sich an einen anderen Ort."
+
+    IJ_LOOT_NAME_5254 = "Unverwüstliche Schiftung"
 
     -- STRAT
     IJ_DB_DUNGEON_STRAT_NAME = "Stratholme"

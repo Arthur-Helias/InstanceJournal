@@ -3572,36 +3572,94 @@ IJ_DB_DUNGEON_SFK_STORY =
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3914 = "Rethilgore"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3914 =
     "Rethilgore is one of the most vicious worgen, entrusted by Archmage Arugal to guard the prisoners who have been caught breaking into Shadowfang Keep. These include Deathstalker Adamant, Sorcerer Ashcrombe and Landen Stilwell."
+IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_NAME_7295 = "Soul Drain"
+IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_EFFECT_7295 =
+    "Drains health from an enemy to the caster and immobilizes the target for 10 sec. Dispel this Magic effect."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3886 = "Razorclaw the Butcher"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3886 = "Razorclaw inhabits the former kitchen of Shadowfang Keep. He slaughtered many innocent humans in Shadowfang Keep when brought in by his master Arugal, hence his nickname."
+IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_NAME_7485 = "Butcher Drain"
+IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_EFFECT_7485 =
+    "Drains the target’s power."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3887 = "Baron Silverlaine"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3887 =
     "Silverlaine was the former lord of Shadowfang Keep, but was killed when Archmage Arugal and his worgen took over the keep for their own sinister plans. He now haunts the dining room with some of his servants."
+IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_NAME_7068 = "Veil of Shadow"
+IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_EFFECT_7068 =
+    "Reduces healing received by 75% for 15 sec. Remove this Curse promptly."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_61969 = "Prelate Ironmane"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_61969 =
     "Once a man of peerless faith, Prelate Ironmane was renowned for sermons so moving they stirred the hearts of even the most devout holy men. While his friend Father Brightcopf managed to regain his free will after the Lich King's influence waned, Ironmane was not so fortunate. Consumed by the darkness of Shadowfang Keep and the blood magic of Arugal, he remains a loyal servant to the madness within the walls. He stands as a tragic monument to fallen grace, wielding the Light he once preached as a weapon of terror against any who seek to end the Keep's curse."
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6060 = "Smite"
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6060 =
+    "Deals Holy damage to an enemy."
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6226 = "Drain Mana"
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6226 =
+    "Channels for 5 sec., transferring mana from the target to the caster every second. Dispel this Magic effect."
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_11711 = "Curse of Agony"
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_11711 =
+    "Deals Shadow damage over 24 sec., with damage increasing over time. Remove this Curse."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_4278 = "Commander Springvale"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_4278 = "A loyal soldier, the ghost of Commander Springvale haunts the council room, using unholy strikes to avenge his lord, Baron Silverlaine."
+IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_1026 = "Holy Light"
+IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_1026 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_498 = "Divine Protection"
+IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_498 =
+    "Becomes immune to Physical and magical damage for 6 sec., but cannot attack or use Physical abilities during this time."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_4279 = "Odo the Blindwatcher"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_4279 =
     "Odo lives in the dilapidated wooden structure hanging precariously off the side of the keep with two pet bats, a Blood Seeker and a Vile Bat. Although he lost his eyesight long ago (hence his nickname), he has adapted to using his other senses, much like his pets."
+IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_NAME_7483 = "Howling Rage"
+IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_EFFECT_7483 =
+    "Increases Physical damage dealt and grows in size, with stronger versions increasing these effects further."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3872 = "Deathsworn Captain"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3872 =
     "An elusive human ghost, rarely seen among the general population of Shadowfang Keep. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
+IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_15584 = "Cleave"
+IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_15584 =
+    "Deals Physical damage to an enemy and nearby allies, affecting up to 3 targets."
+IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_9080 = "Hamstring"
+IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_9080 =
+    "Deals Physical damage and reduces the target’s movement speed by 60% for 10 sec."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_4274 = "Fenrus the Devourer"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_4274 =
     "Fenrus is the pet of Arugal, Archmage of Shadowfang Keep. Fenrus prowls the main study of Arugal's chambers. He is unbelievably large, and it is possible the worg was subject to dark magic at the hands of Arugal or the worgen."
+IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_NAME_7125 = "Toxic Saliva"
+IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_EFFECT_7125 =
+    "Deals Nature damage and transfers mana from the target to the caster every 6 sec. for 2 min. Remove this Poison effect."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3927 = "Wolf Master Nandos"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3927 = "He is the worgen master of the lesser worgs, and has his own pack which will fight heroes before they engage him. He is the last henchman of Arugal to obstruct the path."
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7487 = "Call Bleak Worg"
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7487 =
+    "Summons a Bleak Worg to aid in battle."
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7488 = "Call Slavering Worg"
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7488 =
+    "Summons a Slavering Worg to aid in battle."
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7489 = "Call Lupine Horror"
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7489 =
+    "Summons a Lupine Horror to aid in battle."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_4275 = "Archmage Arugal"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_4275 =
     "Archmage Arugal is a former mage of Dalaran who lived within the ruins of Shadowfang Keep and was later raised from the dead in the service of the Scourge. He is most notorious for having unleashed the worgen once more unto the world by freeing them from the Emerald Dream."
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7588 = "Void Bolt"
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7588 =
+    "Deals Shadow damage to an enemy."
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7621 = "Arugal's Curse"
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7621 =
+    "Transforms an enemy into a Shadowfang Glutton and controls the target for 10 sec. Remove this Curse."
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7803 = "Thundershock"
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7803 =
+    "Deals Nature damage to nearby enemies and stuns them for 5 sec."
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7586 = "Shadow Port"
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7586 =
+    "Teleports to another location."
 
 -- SFK Loot
 IJ_LOOT_NAME_6953 = "Verigan's Fist"
 IJ_LOOT_NAME_6776 = "Tome of Valor"
 IJ_LOOT_NAME_80713 = "Padded Keeper Tunic"
 IJ_LOOT_NAME_80714 = "Binding Chain"
+IJ_LOOT_NAME_5254 = "Rugged Spaulders"
 IJ_LOOT_NAME_1292 = "Butcher's Cleaver"
 IJ_LOOT_NAME_6226 = "Bloody Apron"
 IJ_LOOT_NAME_6633 = "Butcher's Slicer"
