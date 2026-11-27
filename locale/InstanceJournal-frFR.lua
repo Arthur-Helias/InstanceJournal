@@ -427,6 +427,36 @@ if GetLocale() == "frFR" then
         "Autrefois le plus grand centre de production d'or des terres humaines, les Mortemines ont été abandonnées lorsque la Horde a rasé la ville de Hurlevent pendant la Première Guerre. Aujourd'hui, la Confrérie Défias a élu domicile et a transformé les sombres tunnels en sanctuaire privé. La rumeur dit que les voleurs ont enrôlé les gobelins intelligents pour les aider à construire quelque chose de terrible au fond des mines - mais ce que cela pourrait être est encore incertain. La rumeur veut que le chemin vers les Mortemines passe par le village tranquille et sans prétention de Moonbrook."
 
     -- Deadmines Bosses
+
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_3815 = "Nuage empoisonné"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_3815 =
+        "Inflige des dégâts de Nature aux ennemis proches toutes les 5 s pendant 45 s.\n\nDissipez cet effet de poison."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13298 = "Poison"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13298 =
+        "Inflige des dégâts de Nature toutes les 3 s pendant 30 s.\n\nDissipez cet effet de poison."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13884 = "Poison flétrissant"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13884 =
+        "Inflige des dégâts de Nature toutes les 3 s et réduit la Force et l’Agilité pendant 180 s.\n\nDissipez cet effet de poison."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_7357 = "Attaque empoisonnée"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_7357 =
+        "Inflige des dégâts de Nature toutes les 3 s et ralentit les attaques et les déplacements pendant 15 s.\n\nDissipez cet effet de poison."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_shredder = "Déchiqueteur de Sneed"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_7399 = "Terrifier"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_7399 =
+        "Fait fuir un ennemi de peur pendant 4 s.\n\nDissipez cet effet magique."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_3603 = "Douleur distrayante"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_3603 =
+        "Réduit la vitesse d’incantation de la cible de 35% pendant 15 s."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_5141 = "Éjection de Sneed"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_5141 =
+        "Éjecte Sneed du déchiqueteur pour qu’il rejoigne le combat."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_sneed = "Besoin"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3391 = "Débattre"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3391 =
+        "Effectue deux attaques supplémentaires."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3391 = "Débattre"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3391 =
+        "Effectue deux attaques supplémentaires."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61961 = "Jared Voss"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61961 =
         "Jared Voss est le fils de William Voss, un alchimiste renommé dont le magasin et la maison ont été incendiés sous Hurlevent et jamais reconstruits, laissant sa famille sans abri et amère envers la noblesse responsable. Jared, apprenti chez les tailleurs de pierre avant la mort de son père, a hérité à la fois de ses talents alchimiques et de son ressentiment ardent."
@@ -434,56 +464,71 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_644 =
         "En tant que contremaître en chef des Mortemines de la Confrérie Défias, Rhahk'Zor supervise et « motive » les ouvriers. Ses méthodes, bien que non conventionnelles, sont plutôt efficaces."
     IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_NAME_6304 = "Rhahk'Zor Slam"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 = "Rhahk'Zor frappe un ennemi, lui infligeant entre 64 et 86 dégâts physiques et l'étourdissant pendant 3 secondes."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 =
+        "Inflige des dégâts physiques à un ennemi et l’étourdit pendant 3 s."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_3586 = "Mineur Johnson"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_3586 =
         "Un mineur insaisissable, rarement vu parmi la population générale des Mortemines. On dit qu'il possède de nombreux objets convoités sur lesquels beaucoup souhaiteraient pouvoir mettre la main, si seulement ils pouvaient le rencontrer en premier lieu..."
-    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_6016 = "Armure de perçage"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_6016 = "Le mineur Johnson jette sa pioche sur son ennemi, perçant son armure et réduisant sa valeur d'armure de 10 % pendant 10 secondes."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_12097 = "Armure de perçage"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_12097 =
+        "Réduit l’armure de la cible."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_643 = "Besoin"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_643 =
         "Sneed a été embauché comme maître bûcheron pour son efficacité impitoyable. Son objectif est simple : construire un mastodonte au moindre coût possible. En utilisant le broyeur qu’il a lui-même construit pour diriger la production, il obtient des résultats incroyablement rapides."
     IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_6713 = "Désarmer"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 = "Sneed désarme son ennemi, le forçant à arrêter de manier son arme pendant 5 secondes."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 =
+        "Désarme un ennemi pendant 6 s."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_1763 = "Gilnide"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_1763 =
         "Glinid est un ingénieur hors pair et chef de la fonderie des opérations de la Confrérie Défias. Il s'assure que le poids lourd est chargé de suffisamment de canons et de munitions et ne tolérera aucune pause jusqu'à ce que les travaux soient terminés."
     IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_NAME_5213 = "Métal fondu"
     IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_EFFECT_5213 =
-        "Glinid projette du métal en fusion sur un ennemi, lui infligeant des dégâts de feu toutes les 3 secondes, augmentant le temps entre ses attaques de 54 % et réduisant son mouvement de 50 % pendant 15 secondes."
+        "Inflige des dégâts de Feu toutes les 3 s et ralentit les attaques et les déplacements pendant 15 s."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61963 = "Moissonneuse de chef-d'œuvre"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61963 =
         "Les mécaniciens gobelins des Défias sont fiers de leur plus grande création : le Masterpiece Harvester. Construit au plus profond de leur atelier caché, c'est le meilleur golem de récolte qu'ils aient jamais produit."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_646 = "M. Frapper"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6264 = "Réflexes agiles"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 = "Les réflexes agiles de M. Smite lui permettent d'augmenter ses chances de parer de 75 % pendant 8 secondes."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 =
+        "Augmente les chances de parade de 75% pendant 8 s."
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6435 = "Coup de châtiment"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 = "M. Smite frappe son ennemi, lui infligeant 50 dégâts physiques et l'étourdissant pendant 3 secondes."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 =
+        "Inflige des dégâts physiques à un ennemi et l’étourdit pendant 3 s."
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6432 = "Frapper le piétinement"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 = "M. Smite piétine le sol, étourdissant tous les ennemis pendant 10 secondes."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 =
+        "Étourdit les ennemis dans un rayon de 45 mètres pendant 10 s."
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3417 = "Débattre"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 = "M. Smite a la possibilité de lancer deux attaques supplémentaires."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 =
+        "Confère une chance d’effectuer des attaques supplémentaires."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_647 = "Capitaine Peau-Verte"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_647 = "Capitaine du mastodonte en cours, Greenskin est originaire de Booty Bay où il dirigeait autrefois une flotte de navires pirates."
     IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_5208 = "Harpon empoisonné"
     IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 =
-        "Le capitaine Greenskin poignarde son ennemi avec son harpon empoisonné, lui infligeant des dégâts physiques plus 30, puis 45 dégâts de nature supplémentaires toutes les 10 secondes pendant 1 minute."
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_845 = "Fendre"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_845 = "Le capitaine Greenskin fend tous les ennemis devant lui."
+        "Inflige des dégâts physiques à un ennemi, puis des dégâts de Nature toutes les 10 s pendant 60 s.\n\nDissipez cet effet de poison."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_15584 = "Fendre"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_15584 =
+        "Inflige des dégâts physiques à un ennemi et à ses alliés proches, touchant jusqu’à 3 cibles."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_639 = "Edwin VanCleef"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_639 =
         "Ancien chef de la guilde des tailleurs de pierre, des différends avec la Maison des Nobles ont conduit VanCleef à quitter Hurlevent et à créer la Confrérie Défias. VanCleef a ensuite revendiqué les Deadamines comme base d'opérations pour construire le poids lourd qui allait commencer son châtiment."
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 = "Poubelle"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 = "Edwin VanCleef a une chance de réaliser deux attaques supplémentaires."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 =
+        "Débattre"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 =
+        "Confère une chance d’effectuer des attaques supplémentaires."
     IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_5200 = "Les alliés de VanCleef"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 = "Edwin VanCleef fait appel à ses alliés, invoquant deux gardes noirs défias pour l'assister pendant la bataille."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 =
+        "Invoque deux gardes noirs défias pour l’aider au combat."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_645 = "Biscuit"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_645 = "Personne, à l'exception d'Edwin VanCleef, ne sait comment ni pourquoi Cookie a été promu cuisinier du navire. Mais pour les pirates, un repas est un repas."
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_6306 = "Éclaboussure d'acide"
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 =
-        "Cookie jette de la substance acide sur ses ennemis, ce qui fait que tous ceux qui se trouvent à proximité subissent des dégâts de nature toutes les 5 secondes pendant 30 secondes."
+        "Inflige des dégâts de Nature aux ennemis proches toutes les 5 s pendant 30 s."
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_5174 = "La cuisine des cookies"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 = "Cookie mange une partie de sa nourriture, le soignant de 111 à 129 points de vie."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 =
+        "Rend des points de vie au lanceur."
+
+    IJ_LOOT_NAME_1937 = "Coutelas trancheur"
+    IJ_LOOT_NAME_2169 = "Lame sifflante"
 
     -- BM
     IJ_DB_DUNGEON_BM_NAME = "Le marécage noir"

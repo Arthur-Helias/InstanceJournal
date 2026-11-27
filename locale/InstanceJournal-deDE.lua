@@ -429,6 +429,36 @@ if GetLocale() == "deDE" then
         "Einst das größte Goldproduktionszentrum im Land der Menschen, wurden die Totenminen aufgegeben, als die Horde im Ersten Krieg die Stadt Stormwind zerstörte. Jetzt hat sich die Defias-Bruderschaft niedergelassen und die dunklen Tunnel in ihr privates Heiligtum verwandelt. Es wird gemunkelt, dass die Diebe die schlauen Kobolde rekrutiert haben, um ihnen beim Bau von etwas Schrecklichem auf dem Grund der Minen zu helfen – aber was das sein könnte, ist noch ungewiss. Gerüchten zufolge führt der Weg in die Deadmines über das ruhige, unscheinbare Dorf Moonbrook."
 
     -- Deadmines Bosses
+
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_3815 = "Giftwolke"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_3815 =
+        "Fügt nahen Gegnern 45 Sek. lang alle 5 Sek. Naturschaden zu.\n\nEntfernt diesen Gifteffekt."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13298 = "Gift"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13298 =
+        "Verursacht 30 Sek. lang alle 3 Sek. Naturschaden.\n\nEntfernt diesen Gifteffekt."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13884 = "Siechendes Gift"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13884 =
+        "Verursacht alle 3 Sek. Naturschaden und verringert Stärke und Beweglichkeit für 180 Sek.\n\nEntfernt diesen Gifteffekt."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_7357 = "Giftiger Stich"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_7357 =
+        "Verursacht alle 3 Sek. Naturschaden und verringert Angriffs- und Bewegungstempo für 15 Sek.\n\nEntfernt diesen Gifteffekt."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_shredder = "Sneeds Schredder"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_7399 = "Erschrecken"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_7399 =
+        "Lässt einen Gegner 4 Sek. lang vor Furcht fliehen.\n\nBannt diesen magischen Effekt."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_3603 = "Ablenkender Schmerz"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_3603 =
+        "Verringert das Zaubertempo des Ziels 15 Sek. lang um 35%."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_5141 = "Sneed auswerfen"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_5141 =
+        "Wirft Sneed aus dem Schredder aus, damit er in den Kampf eingreift."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_sneed = "Niesen"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3391 = "Thrash"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3391 =
+        "Führt zwei zusätzliche Angriffe aus."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3391 = "Thrash"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3391 =
+        "Führt zwei zusätzliche Angriffe aus."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61961 = "Jared Voss"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61961 =
         "Jared Voss ist der Sohn von William Voss, einem berühmten Alchemisten, dessen Laden und Haus bei Stormwind niedergebrannt und nie wieder aufgebaut wurden, was seine Familie obdachlos und verbittert gegenüber dem verantwortlichen Adel zurückließ. Jared, der vor dem Tod seines Vaters bei den Steinmetzen in die Lehre ging, erbte sowohl dessen alchemistische Talente als auch seinen brennenden Groll."
@@ -436,55 +466,71 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_644 =
         "Als Hauptvorarbeiter der Defias-Bruderschaft in den Todesminen beaufsichtigt und „motiviert“ Rhahk'Zor die Arbeiter. Seine Methoden sind zwar unkonventionell, aber sehr effektiv."
     IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_NAME_6304 = "Rhahk'Zor Slam"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 = "Rhahk'Zor schlägt auf einen Feind ein, verursacht 64 bis 86 physischen Schaden und betäubt ihn 3 Sekunden lang."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 =
+        "Fügt einem Gegner körperlichen Schaden zu und betäubt ihn für 3 Sek."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_3586 = "Bergmann Johnson"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_3586 =
         "Ein schwer fassbarer Bergmann, der in der allgemeinen Bevölkerung der Deadmines selten zu sehen ist. Es wird gesagt, dass er viele begehrte Gegenstände besitzt, von denen sich viele wünschen, sie könnten sie in die Hände bekommen, wenn sie ihm nur überhaupt begegnen könnten ..."
-    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_6016 = "Rüstung durchbohren"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_6016 = "Miner Johnson stürzt sich mit seiner Spitzhacke auf seinen Feind, durchdringt dessen Rüstung und verringert seinen Rüstungswert 10 Sekunden lang um 10 %."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_12097 = "Rüstung durchbohren"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_12097 =
+        "Verringert die Rüstung des Ziels."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_643 = "Niesen"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_643 =
         "Sneed wurde wegen seiner rücksichtslosen Effizienz als Holzfäller eingestellt. Sein Ziel ist einfach: so kostengünstig wie möglich einen Moloch zu bauen. Indem er die Produktion mit dem von ihm selbst gebauten Aktenvernichter leitet, erzielt er erschreckend schnelle Ergebnisse."
     IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_6713 = "Entwaffnen"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 = "Sneed entwaffnet seinen Feind und zwingt ihn, für 5 Sekunden den Waffengebrauch einzustellen."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 =
+        "Entwaffnet einen Gegner für 6 Sek."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_1763 = "Gilnid"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_1763 =
         "Glinid ist ein meisterhafter Ingenieur und Leiter der Operationen der Defias-Bruderschaft. Er sorgt dafür, dass der Moloch mit ausreichend Kanonen und Munition beladen ist und duldet keine Pausen, bis die Arbeiten abgeschlossen sind."
     IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_NAME_5213 = "Geschmolzenes Metall"
     IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_EFFECT_5213 =
-        "Glinid wirft geschmolzenes Metall auf einen Feind und fügt ihm alle 3 Sekunden Feuerschaden zu. Dadurch erhöht sich die Zeit zwischen seinen Angriffen um 54 % und seine Bewegung verringert sich 15 Sekunden lang um 50 %."
+        "Verursacht alle 3 Sek. Feuerschaden und verringert Angriffs- und Bewegungstempo für 15 Sek."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61963 = "Meisterstück-Erntemaschine"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61963 =
         "Die Goblin-Mechaniker der Defias sind stolz auf ihre größte Kreation: den Masterpiece Harvester. Tief in ihrer verborgenen Werkstatt gebaut, ist es der beste Erntegolem, den sie je hervorgebracht haben."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_646 = "Herr Smite"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6264 = "Flinke Reflexe"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 = "Mr. Smites flinke Reflexe ermöglichen es ihm, seine Chance zum Parieren 8 Sekunden lang um 75 % zu erhöhen."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 =
+        "Erhöht die Parierchance 8 Sek. lang um 75%."
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6435 = "Smite Slam"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 = "Mr. Smite schlägt auf seinen Feind ein, fügt ihm 50 physischen Schaden zu und betäubt ihn 3 Sekunden lang."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 =
+        "Fügt einem Gegner körperlichen Schaden zu und betäubt ihn für 3 Sek."
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6432 = "Smite Stampfen"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 = "Mr. Smite stampft auf den Boden und betäubt alle Feinde 10 Sekunden lang."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 =
+        "Betäubt Gegner innerhalb von 45 Metern für 10 Sek."
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3417 = "Thrash"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 = "Mr. Smite erhält die Chance, zwei zusätzliche Angriffe auszuführen."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 =
+        "Gewährt eine Chance auf zusätzliche Angriffe."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_647 = "Kapitän Greenskin"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_647 = "Greenskin, Kapitän des laufenden Molochs, stammt aus Booty Bay, wo er früher eine Flotte von Piratenschiffen anführte."
     IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_5208 = "Vergiftete Harpune"
     IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 =
-        "Captain Greenskin sticht mit seiner vergifteten Harpune auf seinen Feind ein und fügt ihm 1 Minute lang alle 10 Sekunden physischen Schaden plus 30 und zusätzlich 45 Naturschaden zu."
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_845 = "Spalten"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_845 = "Captain Greenskin spaltet alle Feinde vor ihm."
+        "Fügt einem Gegner körperlichen Schaden zu und verursacht anschließend 60 Sek. lang alle 10 Sek. Naturschaden.\n\nEntfernt diesen Gifteffekt."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_15584 = "Spalten"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_15584 =
+        "Fügt einem Gegner und nahen Verbündeten körperlichen Schaden zu und trifft bis zu 3 Ziele."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_639 = "Edwin Van Cleef"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_639 =
         "Als ehemaliger Anführer der Steinmetzgilde führten Streitigkeiten mit dem Haus der Adligen dazu, dass VanCleef Stormwind City verließ und die Defias-Bruderschaft gründete. VanCleef beanspruchte dann die Deadmines als Operationsbasis für den Bau des Molochs, mit dem seine Vergeltung beginnen sollte."
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 = "Müll"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 = "Edwin VanCleef erhält die Chance, zwei zusätzliche Angriffe auszuführen."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 =
+        "Thrash"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 =
+        "Gewährt eine Chance auf zusätzliche Angriffe."
     IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_5200 = "VanCleefs Verbündete"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 = "Edwin VanCleef ruft seine Verbündeten auf und ruft ein Paar Defias-Schwarzwächter herbei, um ihm während der Schlacht zu helfen."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 =
+        "Beschwört zwei Schwarzgardisten der Defias zur Unterstützung im Kampf."
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_645 = "Plätzchen"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_645 = "Niemand außer Edwin VanCleef weiß, wie oder warum Cookie zum Schiffskoch befördert wurde. Für Piraten ist eine Mahlzeit jedoch eine Mahlzeit."
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_6306 = "Säurespritzer"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 = "Cookie wirft etwas Säure auf seine Feinde, wodurch alle in der Nähe 30 Sekunden lang alle 5 Sekunden Naturschaden erleiden."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 =
+        "Fügt nahen Gegnern 30 Sek. lang alle 5 Sek. Naturschaden zu."
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_5174 = "Cookie's Cooking"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 = "Cookie isst etwas von seinem Essen und heilt ihn um 111 bis 129 Gesundheit."
+    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 =
+        "Stellt Gesundheit des Zaubernden wieder her."
+
+    IJ_LOOT_NAME_1937 = "Kreissäge"
+    IJ_LOOT_NAME_2169 = "Sauserklinge"
 
     -- BM
     IJ_DB_DUNGEON_BM_NAME = "Der schwarze Morast"

@@ -30,7 +30,7 @@ DEADMINES.Entrances = {
     }
 }
 DEADMINES.Bosses = {
-    [1] = { -- NOTE: Probably has abilities, none are listed on the database
+    [1] = {
         Id = "61961",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "jared" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "jared" .. IMPF,
@@ -38,6 +38,36 @@ DEADMINES.Bosses = {
         Story = IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61961,
         MapCoordinateX = 28.5,
         MapCoordinateY = 30.8,
+        Abilities = {
+            [1] = {
+                Id = "3815",
+                Icon = "Spell_Nature_Regenerate",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_3815,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_3815,
+                Flags = {IMAF.Poison}
+            },
+            [2] = {
+                Id = "13298",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13298,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13298,
+                Flags = {IMAF.Poison}
+            },
+            [3] = {
+                Id = "13884",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13884,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13884,
+                Flags = {IMAF.Poison}
+            },
+            [4] = {
+                Id = "7357",
+                Icon = "Spell_Nature_Regenerate",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_7357,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_7357,
+                Flags = {IMAF.Poison}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[55377], DropChance = 50}, 
             [2] = {IJDB.I[55375], DropChance = 25}, 
@@ -54,9 +84,9 @@ DEADMINES.Bosses = {
         MapCoordinateY = 53.4,
         Abilities = {
             [1] = {
-                Id = "6304", 
-                Icon = "INV_Gauntlets_05", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_NAME_6304, 
+                Id = "6304",
+                Icon = "INV_Gauntlets_05",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_NAME_6304,
                 Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304
             }
         },
@@ -78,10 +108,10 @@ DEADMINES.Bosses = {
         IsRare = true,
         Abilities = {
             [1] = {
-                Id = "6016", 
-                Icon = "Spell_Shadow_VampiricAura", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_6016, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_6016
+                Id = "12097",
+                Icon = "Spell_Shadow_VampiricAura",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_12097,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_12097
             }
         },
         Loot = {
@@ -99,18 +129,53 @@ DEADMINES.Bosses = {
         MapCoordinateY = 74.5,
         Abilities = {
             [1] = {
-                Id = "6713", 
-                Icon = "Ability_Warrior_Disarm", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_6713, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713, 
-                Flags = {IMAF.Tank}
+                Id = "shredder",
+                Icon = "INV_Misc_Gear_01",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_shredder,
+                SubAbilities = {
+                    [1] = {
+                        Id = "7399",
+                        Icon = "Ability_Physical_Taunt",
+                        Name = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_7399,
+                        Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_7399,
+                        Flags = {IMAF.Magic}
+                    },
+                    [2] = {
+                        Id = "3603",
+                        Icon = "Ability_Racial_Cannibalize",
+                        Name = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_3603,
+                        Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_3603
+                    },
+                    [3] = {
+                        Id = "5141",
+                        Icon = "Spell_Fire_Fire",
+                        Name = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_5141,
+                        Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_5141
+                    }
+                }
+            },
+            [2] = {
+                Id = "sneed",
+                Icon = "INV_Misc_Head_Gnome_01",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_sneed,
+                SubAbilities = {
+                    [1] = {
+                        Id = "6713",
+                        Icon = "Ability_Warrior_Disarm",
+                        Name = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_6713,
+                        Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713,
+                        Flags = {IMAF.Tank}
+                    }
+                }
             }
         },
         Loot = {
             [1] = {IJDB.I[50256], DropChance = 100}, 
             [2] = {IJDB.I[5195], DropChance = 65}, 
             [3] = {IJDB.I[80707], DropChance = 60}, 
-            [4] = {IJDB.I[5194], DropChance = 35}
+            [4] = {IJDB.I[5194], DropChance = 35},
+            [5] = {IJDB.I[1937], DropChance = 10},
+            [6] = {IJDB.I[2169], DropChance = 90}
         }
     },
     [5] = {
@@ -123,9 +188,9 @@ DEADMINES.Bosses = {
         MapCoordinateY = 51.4,
         Abilities = {
             [1] = {
-                Id = "5213", 
-                Icon = "Spell_Fire_Fireball", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_NAME_5213, 
+                Id = "5213",
+                Icon = "Spell_Fire_Fireball",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_NAME_5213,
                 Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_EFFECT_5213
             }
         },
@@ -134,7 +199,7 @@ DEADMINES.Bosses = {
             [2] = {IJDB.I[1156], DropChance = 45}
         }
     },
-    [6] = { -- NOTE: Probably has abilities, none are listed on the database
+    [6] = { -- NOTE: Only auto attacks observed in reviewed logs; no abilities listed in the database
         Id = "61963",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "harvester" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "harvester" .. IMPF,
@@ -158,29 +223,37 @@ DEADMINES.Bosses = {
         MapCoordinateY = 11.6,
         Abilities = {
             [1] = {
-                Id = "6264", 
-                Icon = "Ability_MeleeDamage", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6264, 
+                Id = "6264",
+                Icon = "Ability_MeleeDamage",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6264,
                 Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264
             },
             [2] = {
-                Id = "6435", 
-                Icon = "INV_Gauntlets_05", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6435, 
+                Id = "6435",
+                Icon = "INV_Gauntlets_05",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6435,
                 Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435
             },
             [3] = {
-                Id = "6432", 
-                Icon = "Ability_WarStomp", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6432, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432, 
+                Id = "6432",
+                Icon = "Ability_WarStomp",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6432,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432,
                 Flags = {IMAF.Important, IMAF.Deadly}
             },
             [4] = {
-                Id = "3417", 
-                Icon = "Ability_GhoulFrenzy", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3417, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417
+                Id = "3417",
+                Icon = "Ability_GhoulFrenzy",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3417,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417,
+                SubAbilities = {
+                    [1] = {
+                        Id = "3391",
+                        Icon = "Ability_GhoulFrenzy",
+                        Name = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3391,
+                        Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3391
+                    }
+                }
             }
         },
         Loot = {
@@ -200,17 +273,17 @@ DEADMINES.Bosses = {
         MapCoordinateY = 22.4,
         Abilities = {
             [1] = {
-                Id = "5208", 
-                Icon = "Ability_Poisons", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_5208, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208, 
+                Id = "5208",
+                Icon = "Ability_Poisons",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_5208,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208,
                 Flags = {IMAF.Poison}
             },
             [2] = {
-                Id = "845", 
-                Icon = "Ability_Warrior_Cleave", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_845, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_845
+                Id = "15584",
+                Icon = "Ability_Warrior_Cleave",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_15584,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_15584
             }
         },
         Loot = {
@@ -229,10 +302,18 @@ DEADMINES.Bosses = {
         MapCoordinateY = 28.1,
         Abilities = {
             [1] = {
-                Id = "3417", 
-                Icon = "Ability_GhoulFrenzy", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417
+                Id = "3417",
+                Icon = "Ability_GhoulFrenzy",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417,
+                SubAbilities = {
+                    [1] = {
+                        Id = "3391",
+                        Icon = "Ability_GhoulFrenzy",
+                        Name = IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3391,
+                        Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3391
+                    }
+                }
             },
             [2] = {
                 Id = "5200",
@@ -248,7 +329,8 @@ DEADMINES.Bosses = {
             [3] = {IJDB.I[5202], DropChance = 30},
             [4] = {IJDB.I[5191], DropChance = 20},
             [5] = {IJDB.I[10399], DropChance = 20},
-            [6] = {IJDB.I[81005], DropChance = 8}
+            [6] = {IJDB.I[81005], DropChance = 8},
+            [7] = {IJDB.I[51217], DropChance = 1}
         }
     },
     [10] = {
@@ -261,17 +343,17 @@ DEADMINES.Bosses = {
         MapCoordinateY = 24.5,
         Abilities = {
             [1] = {
-                Id = "6306", 
-                Icon = "INV_Drink_06", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_6306, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306, 
+                Id = "6306",
+                Icon = "INV_Drink_06",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_6306,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306,
                 Flags = {IMAF.Poison}
             },
             [2] = {
-                Id = "5174", 
-                Icon = "Spell_Holy_Heal", 
-                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_5174, 
-                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174, 
+                Id = "5174",
+                Icon = "Spell_Holy_Heal",
+                Name = IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_5174,
+                Effect = IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174,
                 Flags = {IMAF.Interruptible}
             }
         },

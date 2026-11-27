@@ -468,61 +468,105 @@ IJ_DB_DUNGEON_DEADMINES_STORY =
     "Once the greatest gold production center in the human lands, the Deadmines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook."
 
 -- Deadmines Bosses
+
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_3815 = "Poison Cloud"
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_3815 =
+    "Deals Nature damage to nearby enemies every 5 sec. for 45 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13298 = "Poison"
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13298 =
+    "Deals Nature damage every 3 sec. for 30 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13884 = "Withering Poison"
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13884 =
+    "Deals Nature damage every 3 sec. and reduces Strength and Agility for 180 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_7357 = "Poisonous Stab"
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_7357 =
+    "Deals Nature damage every 3 sec. and slows attack and movement speed for 15 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_shredder = "Sneed’s Shredder"
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_7399 = "Terrify"
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_7399 =
+    "Causes an enemy to flee in fear for 4 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_3603 = "Distracting Pain"
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_3603 =
+    "Slows the target’s casting speed by 35% for 15 sec."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_5141 = "Eject Sneed"
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_5141 =
+    "Releases Sneed from the Shredder to join the battle."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_sneed = "Sneed"
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3391 =
+    "Performs two additional attacks."
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3391 =
+    "Performs two additional attacks."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61961 = "Jared Voss"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61961 =
     "Jared Voss is the son of William Voss, a renowned alchemist whose shop and home were burned down with Stormwind and never rebuilt, leaving his family homeless and bitter toward the nobility responsible. Jared, apprenticed to the Stonemasons before his father's death, inherited both his alchemical talents and his burning resentment."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_644 = "Rhahk'Zor"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_644 = "As the Defias Brotherhood's head foreman of the Deadmines, Rhahk'Zor supervises and \"motivates\" the laborers. His methods, though unconventional, are quite effective."
 IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_NAME_6304 = "Rhahk'Zor Slam"
-IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 = "Rhahk'Zor slams an enemy, dealing 64 to 86 physical damage and stunning them for 3 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 =
+    "Deals Physical damage to an enemy and stuns them for 3 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_3586 = "Miner Johnson"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_3586 =
     "An elusive miner, rarely seen among the general population of the Deadmines. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
-IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_6016 = "Pierce Armor"
-IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_6016 = "Miner Johnson lunges his pickaxe into his enemy, piercing their armor and reducing its armor value by 10% for 10 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_12097 = "Pierce Armor"
+IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_12097 =
+    "Reduces the target’s armor."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_643 = "Sneed"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_643 =
     "Sneed was hired as a lumbermaster for his ruthless efficiency. His goal is simple: construct a juggernaut as cheaply as possible. By using the shredder he built himself to lead production, he achieves terrifyingly fast results."
 IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_6713 = "Disarm"
-IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 = "Sneed disarms his enemy, forcing them to stop wielding their weapon for 5 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 =
+    "Disarms an enemy for 6 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_1763 = "Gilnid"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_1763 =
     "Glinid is a masterful engineer and head smelter of the Defias Brotherhood's operations. He ensures the juggernaut is loaded with sufficient cannons and ammunition and will tolerate no breaks until the work is complete."
 IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_NAME_5213 = "Molten Metal"
 IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_EFFECT_5213 =
-    "Glinid throws molten metal to an enemy, inflicting fire damage every 3 seconds, increasing the time between their attacks by 54%, and reducing their movement by 50% for 15 seconds."
+    "Deals Fire damage every 3 sec. and slows attack and movement speed for 15 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61963 = "Masterpiece Harvester"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61963 =
     "The goblin mechanics of the Defias pride themselves on their greatest creation: the Masterpiece Harvester. Built deep within their hidden workshop, it is the finest harvest golem they have ever produced."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_646 = "Mr. Smite"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_646 = "As Captain Greenskin's first mate, Smite is tasked with keeping the crew on their toes. Smite is a skilled weaponmaster, trained in all manner of slicing and bashing."
 IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6264 = "Nimble Reflexes"
-IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 = "Mr. Smite's nimble reflexes allows him to increase his chance to parry by 75% for 8 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 =
+    "Increases parry chance by 75% for 8 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6435 = "Smite Slam"
-IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 = "Mr. Smite slam his enemy, inflicting 50 physical damage and stunning them for 3 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 =
+    "Deals Physical damage to an enemy and stuns them for 3 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6432 = "Smite Stomp"
-IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 = "Mr. Smite stomps the ground, stunning all enemies for 10 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 =
+    "Stuns enemies within 45 yards for 10 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3417 = "Thrash"
-IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 = "Mr. Smite gains a chance to do two additional attacks."
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 =
+    "Grants a chance to make extra attacks."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_647 = "Captain Greenskin"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_647 = "Captain of the juggernaut-in-progress, Greenskin hails from Booty Bay where he formerly led a fleet of pirate vessels."
 IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_5208 = "Poisoned Harpoon"
-IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 = "Captain Greenskin stabs his enemy with his poisoned harpoon, inflicting physical damage plus 30, then an additional 45 nature damage every 10 seconds for 1 minute."
-IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_845 = "Cleave"
-IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_845 = "Captain Greenskin cleaves all enemies in front of him."
+IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 =
+    "Deals Physical damage to an enemy, then Nature damage every 10 sec. for 60 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_15584 = "Cleave"
+IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_15584 =
+    "Deals Physical damage to an enemy and nearby allies, hitting up to 3 targets."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_639 = "Edwin VanCleef"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_639 =
     "Formerly the leader of the Stonemasons Guild, disputes with the House of Nobles led VanCleef to leave Stormwind City and create the Defias Brotherhood. VanCleef then claimed the Deadmines as a base of operations to construct the juggernaut that would begin his retribution."
-IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 = "Trash"
-IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 = "Edwin VanCleef gains a chance to do two additional attacks."
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 =
+    "Thrash"
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 =
+    "Grants a chance to make extra attacks."
 IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_5200 = "VanCleef's Allies"
-IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 = "Edwin VanCleef call upon his allies, summoning a pair of Defias Blackguards to assist him during the battle."
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 =
+    "Summons two Defias Blackguards to assist in battle."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_645 = "Cookie"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_645 = "No one except Edwin VanCleef knows how or why Cookie was promoted to be the ship's cook. For pirates, though, a meal is a meal."
 IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_6306 = "Acid Splash"
-IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 = "Cookie throws some acidic goop onto his enemies, cause everyone nearby to receive nature damage every 5 seconds for 30 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 =
+    "Deals Nature damage to nearby enemies every 5 sec. for 30 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_5174 = "Cookie's Cooking"
-IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 = "Cookie eats some of his food, healing him for 111 to 129 health."
+IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 =
+    "Restores the caster’s health."
 
 -- Deadmines Loot
 IJ_LOOT_NAME_55377 = "Chemist's Shawl"
@@ -538,6 +582,8 @@ IJ_LOOT_NAME_50256 = "Fractured Sword"
 IJ_LOOT_NAME_5195 = "Gold-flecked Gloves"
 IJ_LOOT_NAME_80707 = "Operator Boots"
 IJ_LOOT_NAME_5194 = "Taskmaster Axe"
+IJ_LOOT_NAME_1937 = "Buzz Saw"
+IJ_LOOT_NAME_2169 = "Buzzer Blade"
 IJ_LOOT_NAME_5199 = "Smelting Pants"
 IJ_LOOT_NAME_1156 = "Lavishly Jeweled Ring"
 IJ_LOOT_NAME_55380 = "Craftsman's Pants"

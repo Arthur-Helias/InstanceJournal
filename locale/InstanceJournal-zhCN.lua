@@ -565,61 +565,105 @@ if GetLocale() == "zhCN" then
         "死亡矿井曾经是人类土地上最大的黄金生产中心，但在第一次战争期间部落夷平暴风城后，死亡矿井就被废弃了。现在迪菲亚兄弟会已经占据了住所，并将黑暗的隧道变成了他们的私人圣所。有传言说，盗贼们征召了聪明的妖精来帮助他们在矿井底部建造一些可怕的东西——但这可能是什么仍然不确定。有传言说，进入死亡矿井的道路位于安静、低调的月溪村。"
 
     -- Deadmines Bosses
+
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_3815 = "毒云"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_3815 =
+        "每5秒对附近的敌人造成一次自然伤害，持续45秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13298 = "毒药"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13298 =
+        "每3秒造成一次自然伤害，持续30秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13884 = "凋零毒药"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13884 =
+        "每3秒造成一次自然伤害，并降低力量和敏捷，持续180秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_7357 = "毒性刺伤"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_7357 =
+        "每3秒造成一次自然伤害，并降低攻击速度和移动速度，持续15秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_shredder = "斯尼德的伐木机"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_7399 = "恐吓"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_7399 =
+        "使一名敌人因恐惧而逃跑，持续4秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_3603 = "扰乱之痛"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_3603 =
+        "使目标的施法速度降低35%，持续15秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_5141 = "弹出斯尼德"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_5141 =
+        "将斯尼德从伐木机中弹出，使其加入战斗。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_sneed = "斯尼德"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3391 =
+        "发动两次额外攻击。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3391 =
+        "发动两次额外攻击。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61961 = "杰里德·维斯"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61961 =
         "贾里德·沃斯是威廉·沃斯的儿子，威廉·沃斯是一位著名的炼金术士，他的商店和房屋在暴风城被烧毁后再也没有重建，导致他的家人无家可归，并对负责的贵族怀有怨恨。贾里德在父亲去世前成为石匠会的学徒，继承了他的炼金术天赋和强烈的怨恨。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_644 = "拉克佐"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_644 = "作为死亡矿井迪菲亚兄弟会的首席工头，拉克佐监督并“激励”工人们。他的方法虽然非常规，但却非常有效。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_NAME_6304 = "拉克佐猛击"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 = "拉克佐尔猛击一名敌人，造成 64 到 86 点物理伤害，并使他们昏迷 3 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 =
+        "对一名敌人造成物理伤害，并使其昏迷3秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_3586 = "矿工约翰森"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_3586 =
         "一位难以捉摸的矿工，在死亡矿井的普通居民中很少见到。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_6016 = "刺穿护甲"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_6016 = "矿工约翰逊将他的镐刺向敌人，刺穿他们的护甲并使其护甲值降低 10%，持续 10 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_12097 = "刺穿护甲"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_12097 =
+        "降低目标的护甲。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_643 = "斯尼德"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_643 =
         "斯尼德因其冷酷的效率而被聘为伐木工。他的目标很简单：以尽可能低的成本建造一个庞然大物。通过使用他自己制造的碎纸机来领导生产，他取得了惊人的快速结果。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_6713 = "缴械"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 = "斯尼德解除了敌人的武装，迫使他们停止使用武器 5 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 =
+        "缴械一名敌人，持续6秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_1763 = "基尔尼格"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_1763 =
         "格林尼德是一位出色的工程师，也是迪菲亚兄弟会运营的首席冶炼师。他确保这艘巨无霸装载了足够的大炮和弹药，并且在工作完成之前不允许有任何休息。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_NAME_5213 = "熔铁之水"
     IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_EFFECT_5213 =
-        "格林尼德向敌人投掷熔化的金属，每 3 秒造成一次火焰伤害，使敌人的攻击间隔时间增加 54%，并使其移动速度减少 50%，持续 15 秒。"
+        "每3秒造成一次火焰伤害，并降低攻击速度和移动速度，持续15秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61963 = "收割者-最后杰作"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61963 = "迪菲亚的妖精机械师为他们最伟大的创造而自豪：杰作收割机。它建在他们隐藏的车间深处，是他们生产过的最好的收获傀儡。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_646 = "重拳先生"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_646 =
         "作为绿皮船长的大副，史密特的任务是让船员保持警惕。神之浩劫是一位熟练的武器大师，接受过各种切割、猛击和偶尔的穿刺射击的训练。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6264 = "迅捷反射"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 = "重击先生灵活的反应使他的格挡几率提高 75%，持续 8 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 =
+        "使招架几率提高75%，持续8秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6435 = "重拳猛击"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 = "重击先生猛击敌人，造成 50 点物理伤害并使其昏迷 3 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 =
+        "对一名敌人造成物理伤害，并使其昏迷3秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6432 = "重拳先生践踏"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 = "重击先生跺脚，击晕所有敌人 10 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 =
+        "使45码内的敌人昏迷10秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3417 = "痛击"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 = "重击先生有机会进行两次额外攻击。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 =
+        "有几率发动额外攻击。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_647 = "绿皮队长"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_647 = "格林斯金是这艘正在发展的主宰舰的船长，他来自藏宝海湾，他曾在那里领导一支海盗船队。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_5208 = "毒性鱼叉"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 = "格林斯金船长用他的毒鱼叉刺向敌人，每 10 秒造成 30 点物理伤害，然后每 10 秒额外造成 45 点自然伤害，持续 1 分钟。"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_845 = "顺劈斩"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_845 = "格林斯金队长将面前的所有敌人劈成两半。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 =
+        "对一名敌人造成物理伤害，随后每10秒造成一次自然伤害，持续60秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_15584 = "顺劈斩"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_15584 =
+        "对一名敌人及其附近的盟友造成物理伤害，最多影响3个目标。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_639 = "艾德温·范克里夫"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_639 =
         "范克里夫曾是石匠公会的领袖，与贵族院的纠纷导致范克里夫离开暴风城并创建了迪菲亚兄弟会。范克里夫随后声称死亡矿井是他建造主宰的行动基地，并开始了他的报复。"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 = "痛击"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 = "埃德温·范克里夫有机会进行两次额外的攻击。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 =
+        "痛击"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 =
+        "有几率发动额外攻击。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_5200 = "范克里夫的盟友"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 = "艾德温·范克里夫召集了他的盟友，召唤了一对迪菲亚暗黑卫士在战斗中协助他。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 =
+        "召唤两名迪菲亚黑衣卫兵协助战斗。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_645 = "曲奇"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_645 = "除了埃德温·范克里夫之外，没有人知道库奇如何或为何被提升为船上的厨师。但对于海盗来说，一顿饭就是一顿饭。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_6306 = "酸液溅射"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 = "曲奇 向敌人投掷一些酸性粘液，使附近的每个人每 5 秒受到自然伤害，持续 30 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 =
+        "每5秒对附近的敌人造成一次自然伤害，持续30秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_5174 = "烹制甜点"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 = "饼干吃了他的一些食物，治愈了他 111 到 129 点生命值。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 =
+        "恢复施法者的生命值。"
 
     -- Deadmines Loot
     IJ_LOOT_NAME_55377 = "化学家披风"
@@ -635,6 +679,8 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_5195 = "金斑手套"
     IJ_LOOT_NAME_80707 = "操作者靴子"
     IJ_LOOT_NAME_5194 = "工头战斧"
+    IJ_LOOT_NAME_1937 = "电锯"
+    IJ_LOOT_NAME_2169 = "蜂鸣之刃"
     IJ_LOOT_NAME_5199 = "铁匠短裤"
     IJ_LOOT_NAME_1156 = "豪华珠宝戒指"
     IJ_LOOT_NAME_55380 = "工匠皮裤"
