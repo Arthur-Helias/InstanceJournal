@@ -838,33 +838,218 @@ if GetLocale() == "ptBR" then
     -- ZF Bosses
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10082 = "Zerillis"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10082 =
-        "Um troll esquivo, raramente visto na cidade de Zul'Farrak. Diz-se que ele possui muitos itens cobiçados que muitos gostariam de poder colocar em suas mãos, se ao menos pudessem encontrá-lo em primeiro lugar..."
+        "Zerillis é um troll da areia raramente encontrado que patrulha as ruas de Zul'Farrak. Ele prende intrusos com redes e disparos gelados antes de atacar à distância."
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_6533 = "Rede"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_6533 =
+        "Enraíza um alvo por 10 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_12551 = "Disparo de Gelo"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_12551 =
+        "Dispara contra um alvo e reduz sua velocidade de movimento em 60% por 10 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_15547 = "Disparar"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_15547 =
+        "Dispara contra um alvo, causando dano Físico."
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7272 = "Theka, a Mártir"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7272 =
-        "Há muito tempo, a mártir Theka foi morta na guerra brutal entre os qiraji e os trolls. Zul'Farrak ainda está de pé por causa de seu corajoso sacrifício. Mesmo na morte, ele mantém vigília sobre sua amada cidade, e diz-se que as dezenas de guerreiros insectóides que o mataram foram amaldiçoados a viver como escaravelhos estúpidos, correndo ao lado do mártir."
+        "Há muito tempo, a mártir Theka foi morta na guerra brutal entre os qiraji e os trolls. Zul'Farrak ainda está de pé por causa de seu corajoso sacrifício. Mesmo na morte, ele mantém vigília sobre sua amada cidade, e diz-se que as dezenas de guerreiros insectóides que o mataram foram amaldiçoados a viver como escaravelhos estúpidos, correndo ao lado do mártir.\n\nTheka guarda uma das tábuas de Mosh'aru, cuja profecia descreve como conter a essência de Hakkar. Seu túmulo também contém uma inscrição que revela o verdadeiro nome do deus-aranha dos Cascassecas, Elortha no Shadra."
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_NAME_8600 = "Peste Febril"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_EFFECT_8600 =
+        "Causa dano de Natureza a um alvo, seguido de dano de Natureza adicional a cada 5 segundos por 180 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_NAME_11089 = "Transformação de Theka"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_EFFECT_11089 =
+        "Transforma-se em um escaravelho por 30 segundos, tornando-se imune a dano Físico e de Sombra.\n\nUse outras escolas de magia durante a transformação."
     IJ_DB_DUNGEON_ZF_BOSS_NAME_8127 = "Antu'sul"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_8127 =
         "Antu'sul prefere seus basiliscos sul'lithuz fortes e implacáveis. Ele trata essas feras com escamas como se fossem da família e é conhecido por matar qualquer um – até mesmo seus companheiros trolls – que machuquem seus preciosos filhos. Em vez de dar aos seus oponentes um enterro adequado, Antu'sul permite que os basiliscos festejem com quem ousar contrariá-lo."
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_10413 = "Choque Terreno"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_10413 =
+        "Causa dano de Natureza a um alvo, interrompe sua conjuração e impede feitiços dessa escola por 2 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11314 = "Totem de Nova de Fogo"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11314 =
+        "Invoca um totem que explode após um breve intervalo, causando dano de Fogo aos inimigos em um raio de 10 metros.\n\nDestrua o totem antes que exploda."
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_8376 = "Totem de Garra Terrena"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_8376 =
+        "Invoca um totem que periodicamente enraíza os inimigos em um raio de 10 metros por 4 segundos.\n\nDestrua o totem."
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11894 = "Lacaio de Antu'sul"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11894 =
+        "Invoca um Servo de Antu'sul para ajudá-lo em combate."
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11020 = "Petrificar"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11020 =
+        "Atordoa um alvo por 8 segundos, mas aumenta sua armadura em 30%."
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_10915 = "Cura Célere"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_10915 =
+        "Cura um alvo aliado após uma conjuração de 1,5 segundo."
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11895 = "Onda Curativa de Antu'sul"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11895 =
+        "Cura um alvo após uma conjuração de 1 segundo."
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11899 = "Totem de Cura"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11899 =
+        "Invoca uma proteção que cura periodicamente os aliados próximos.\n\nDestrua a proteção."
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7271 = "Feiticeiro Zum'rah"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7271 =
         "O poderoso loa Bwonsamdi zela pelos espíritos dos trolls Darkspear, mas muitos dos membros caídos da tribo Sandfury não recebem tal proteção após a morte. Esses espíritos torturados obedecem a Zum'rah, um feiticeiro cruel que usa sua magia negra para forçar os mortos da cidade a um serviço interminável."
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_12739 = "Seta Sombria"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_12739 =
+        "Causa dano de Sombra a um alvo após uma conjuração de 3 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_15245 = "Salva de Setas Sombrias"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_15245 =
+        "Causa dano de Sombra aos inimigos em um raio de 30 metros após uma conjuração de 3 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_12491 = "Onda Curativa"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_12491 =
+        "Cura um aliado após uma conjuração de 3 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_11086 = "Proteção de Zum'rah"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_11086 =
+        "Invoca uma proteção que cria servos esqueléticos periodicamente.\n\nDestrua a proteção."
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7275 = "Sacerdote das Sombras Sezz'ziz"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7275 =
         "Nekrum Gutchewer viveu misteriosamente muito além de sua vida natural, mas seu corpo em decomposição permanece forte o suficiente para ajudar Sezz'ziz. Juntos, esses dois trolls reuniram sacrifícios para a fera mítica Gahz'rilla, que dorme no coração da cidade. Muitos seguidores trolls aguardam ansiosamente o despertar da terrível criatura e farão qualquer coisa para cumprir o ritual."
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_15537 = "Seta Sombria"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_15537 =
+        "Causa dano de Sombra a um alvo após uma conjuração de 3 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_12039 = "Curar"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_12039 =
+        "Cura um aliado após uma conjuração de 3 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_8362 = "Renovar"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_8362 =
+        "Cura um aliado a cada 3 segundos por 20 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_13704 = "Grito Psíquico"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_13704 =
+        "Faz até cinco inimigos próximos fugirem de medo por 6 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_7796 = "Nekrum Cometripas"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_7796 =
+        "Luta ao lado dos outros combatentes deste encontro."
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_8600 = "Peste Febril"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_8600 =
+        "Causa dano de Natureza a um alvo, seguido de dano de Natureza adicional a cada 5 segundos por 180 segundos."
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7267 = "Chefe Ukorz Sandscalp"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7267 =
-        "O chefe Ukorz Sandscalp está obcecado em restaurar a antiga glória de sua tribo. Ele foi criado ouvindo histórias de uma época em que os trolls dominavam suas antigas terras sem a interferência de goblins, gnomos, piratas, ogros e outros intrusos estrangeiros. Sandscalp convocou seu fiel camarada Ruuzlu para ajudá-lo a iniciar um novo capítulo na história de Sandfury da única maneira que sua tribo conhece: com violência rápida e cegante."
+        "O chefe Ukorz Sandscalp está obcecado em restaurar a antiga glória de sua tribo. Ele foi criado ouvindo histórias de uma época em que os trolls dominavam suas antigas terras sem a interferência de goblins, gnomos, piratas, ogros e outros intrusos estrangeiros. Sandscalp convocou seu fiel camarada Ruuzlu para ajudá-lo a iniciar um novo capítulo na história de Sandfury da única maneira que sua tribo conhece: com violência rápida e cegante.\n\nUkorz já foi um líder promissor, mas a magia que ele e seus seguidores praticavam distorceu sua mente. Aqueles que buscam um futuro para Zul'Farrak agora pedem a morte do chefe e de Ruuzlu."
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_11837 = "Golpe Amplo"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_11837 =
+        "Causa dano Físico aos inimigos à frente do Chefe Ukorz Escalpo-de-areia.\n\nMantenha-o de costas para o grupo."
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_15496 = "Dividir"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_15496 =
+        "Causa dano Físico a um alvo e ao aliado mais próximo dele."
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_7366 = "Postura de Berserker"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_7366 =
+        "Assume uma postura agressiva."
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_8269 = "Enfurecer"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_8269 =
+        "Aumenta a velocidade de ataque e o dano Físico."
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_7268 = "Ruuzlu"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_7268 =
+        "Luta ao lado dos outros combatentes deste encontro."
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_3391 = "Surra"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_3391 =
+        "Concede dois ataques extras."
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_13518 = "Tóxico"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_13518 =
+        "Envenena um alvo, causando dano de Natureza a cada 3 segundos por 15 segundos."
     IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_gahzrillasummoning = "Invocação"
     IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_gahzrillasummoning =
         "Use a Marreta de Zul’Farrak para tocar o gongo ao lado do lago de Gahz’rilla e invocá-la."
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7273 = "Gahz'rilla"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7273 =
         "Diz a lenda que Gahz'rilla era um animal de estimação adorado pelos Deuses Antigos, ou mesmo um semideus por direito próprio. Seja qual for a verdade, os trolls Sandfury adoram esta monstruosa hidra há milhares de anos. Sempre cautelosos com a ira gelada da fera, os trolls só despertarão Gahz'rilla quando fizerem sacrifícios abundantes para saciar o apetite da criatura voraz."
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11836 = "Congelamento Sólido"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11836 =
+        "Atordoa um alvo por 10 segundos, causando dano de Gelo a cada 3 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11902 = "Impacto de Gahz'rilla"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11902 =
+        "Causa dano Físico aos inimigos próximos e os repele."
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11131 = "Estilhaço de Gelo"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11131 =
+        "Causa dano de Gelo a um alvo e reduz sua velocidade de movimento em 50% por 10 segundos."
     IJ_DB_DUNGEON_ZF_BOSS_NAME_62495 = "Zel'jeb, o Ancião"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_62495 =
-        "Embora o Chefe Ukorz Sandscalp já tenha sido um líder promissor cuja mente acabou sendo distorcida por magia negra, Zel'jeb representa as sombras mais antigas e persistentes da tribo Sandfury. Este antigo troll serve como um lembrete sombrio da magia que deu início à corrupção da liderança da cidade, ajudando a alimentar a natureza brutal e fria que agora define o santuário interno do chefe. À medida que as areias de Zul'Farrak mudam, Zel'jeb fica ao lado dos guerreiros mais fanáticos da tribo, garantindo que o legado de seu poder distorcido não simplesmente se esvai como a areia nas dunas."
+        "Zel'jeb foi um dos mais veneráveis senhores da guerra dos Farraki, antigo até mesmo para os padrões de seu povo. Fortalecido por embalsamamento sombrio e magia profana, ele retornou a Zul'Farrak. Sua presença corrompe as dunas de Tanaris e enfurece os espíritos, levando Zalsu, o Andarilho, a buscar um fim para sua alma inquieta."
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_52694 = "Embalsamamento Ancestral"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_52694 =
+        "Reduz em 90% o dano recebido de escolas diferentes de Fogo.\n\nCause dano de Fogo para romper o embalsamamento."
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_8147 = "Trovoada"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_8147 =
+        "Causa dano de Natureza aos inimigos próximos, reduzindo a velocidade de movimento e de ataque por 10 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_11876 = "Pisada de Guerra"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_11876 =
+        "Causa dano Físico aos inimigos próximos e os atordoa por 5 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_22678 = "Medo"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_22678 =
+        "Faz um alvo fugir de medo por 6 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_52695 = "Maldição dos Anos"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_52695 =
+        "Amaldiçoa os inimigos próximos por 60 segundos, causando dano de Natureza e drenando mana periodicamente."
     IJ_DB_DUNGEON_ZF_BOSS_NAME_62498 = "Arena Farraki"
-    IJ_DB_DUNGEON_ZF_BOSS_STORY_62498 = "A Farraki Arena é um campo de batalha de renome onde trolls de toda a cidade de Zul'Farrak vêm e competem em sangrentas partidas mortais."
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_62498 = "A Arena Farraki abriga disputas sangrentas entre os guerreiros de Zul'Farrak. Os desafiantes enfrentam Kath'zen, o Brutal, e Juthza, o Astuto, além do campeão da cidade, Razjal, o Veloz."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62496 = "Kath'zen, o Brutal"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62496 =
+        "Luta ao lado dos outros combatentes deste encontro."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_16095 = "Dilacerar Cruel"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_16095 =
+        "Faz um alvo sangrar, causando dano Físico a cada 3 segundos por 15 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_21553 = "Golpe Mortal"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_21553 =
+        "Causa dano Físico a um alvo e reduz a cura recebida em 50% por 10 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_15716 = "Enfurecer"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_15716 =
+        "Aumenta a velocidade de ataque e o dano Físico."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62497 = "Juthza, o Astuto"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62497 =
+        "Luta ao lado dos outros combatentes deste encontro."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_6533 = "Rede"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_6533 =
+        "Enraíza um alvo por 10 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_12540 = "Gouge"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_12540 =
+        "Causa dano Físico e incapacita um alvo por até 4 segundos. Dano interrompe o efeito."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_15656 = "Estocada Venenosa"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_15656 =
+        "Envenena um alvo, causando dano de Natureza a cada 3 segundos e reduzindo a velocidade de ataque e de movimento por 15 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62498 = "Campeão Razjal, o Veloz"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62498 =
+        "Luta ao lado dos outros combatentes deste encontro."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_22886 = "Investida Berserker"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_22886 =
+        "Investe contra um alvo, causando dano Físico e repelindo-o."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_45 = "Pisada de Guerra"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_45 =
+        "Repele os inimigos próximos."
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_11684 = "Fogo do Inferno"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_11684 =
+        "Canaliza dano de Fogo a si mesmo e aos inimigos próximos a cada segundo por até 15 segundos."
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_7795 = "Hidromante Velratha"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_7795 =
+        "A Hidromante Velratha vive junto à piscina sagrada de Gahz'rilla e guarda a segunda tábua de Mosh'aru. Cobiçando o poder da Tiara das Profundezas de Tabetha, ela enviou ladrões para roubá-la da casa da maga."
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12491 = "Onda Curativa"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12491 =
+        "Cura um aliado após uma conjuração de 3 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12739 = "Seta Sombria"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12739 =
+        "Causa dano de Sombra a um alvo após uma conjuração de 3 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_11086 = "Proteção de Zum'rah"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_11086 =
+        "Invoca uma proteção que cria servos esqueléticos periodicamente.\n\nDestrua a proteção."
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_15245 = "Salva de Setas Sombrias"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_15245 =
+        "Causa dano de Sombra aos inimigos em um raio de 30 metros após uma conjuração de 3 segundos."
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_10080 = "Sandarr Aniquiladunas"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_10080 =
+        "Sandarr Aniquiladunas é um troll da areia raramente encontrado nas passagens ocidentais de Zul'Farrak. Seus golpes poderosos e gritos intimidadores dificultam o avanço dos intrusos que cruzam seu caminho."
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_11976 = "Batida"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_11976 =
+        "Causa dano Físico a um alvo."
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_12555 = "Murro"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_12555 =
+        "Causa dano Físico a um alvo, interrompe sua conjuração e impede feitiços dessa escola por 5 segundos."
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_13730 = "Brado Desmoralizador"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_13730 =
+        "Reduz o poder de ataque corpo a corpo dos inimigos em um raio de 10 metros por 30 segundos."
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Assombração de Poeira"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
+        "A Assombração de Poeira é um troll da areia raramente encontrado em Zul'Farrak. Ele carrega a Bengala do Andarilho do Deserto.\n\nHá relatos de avistamentos perto do cemitério de Zum'rah, nas cabanas abaixo da pirâmide e na piscina de Gahz'rilla. O marcador do mapa usa o cemitério como referência."
+
+    IJ_LOOT_NAME_12471 = "Bengala do Andarilho do Deserto"
 
     -- ST
     IJ_DB_DUNGEON_ST_NAME = "O Templo de Atal’Hakkar"

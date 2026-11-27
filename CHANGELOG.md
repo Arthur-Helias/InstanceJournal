@@ -6,6 +6,8 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added missing abilities to the bosses in `Zul'Farrak`
+- Added `Hydromancer Velratha`, `Sandarr Dunereaver`, and `Dustwraith` to `Zul'Farrak`
 - Added missing abilities to the bosses in `Maraudon`
 - Added missing abilities to the bosses in `The Temple of Atal'Hakkar`
 - Added `Net` to `Gelihast` in `Blackfathom Deeps`
@@ -14,6 +16,7 @@ All changes to this project will be documented in this file.
 
 ### Changed
 
+- Updated selected boss lore in `Zul'Farrak`
 - Adjusted map markers for summoned encounters in `Dire Maul`, `Stratholme`, and `Blackrock Depths`
 - Updated selected boss lore in `Gilneas City`
 - Expanded selected boss lore in `Maraudon`

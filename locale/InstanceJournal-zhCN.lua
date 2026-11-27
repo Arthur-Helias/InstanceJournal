@@ -1129,36 +1129,220 @@ if GetLocale() == "zhCN" then
     -- ZF Bosses
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10082 = "泽雷利斯"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10082 =
-        "难以捉摸的巨魔，在祖尔法拉克城中很少见。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
+        "泽雷利斯是一名罕见的沙地巨魔，在祖尔法拉克的街道上巡逻。他用网和冰霜射击困住入侵者，然后从远处发起攻击。"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_6533 = "投网"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_6533 =
+        "使一个目标定身10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_12551 = "冰霜射击"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_12551 =
+        "射击一个目标，使其移动速度降低60%，持续10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_15547 = "射击"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_15547 =
+        "射击一个目标，造成物理伤害。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7272 = "殉教者塞卡"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7272 =
-        "很久以前，烈士塞卡在其拉虫族与巨魔之间的残酷战争中被杀。祖尔法拉克由于他的英勇牺牲而至今仍屹立不倒。即使在死后，他仍然对他心爱的城市守夜，据说杀死他的数十名昆虫战士被诅咒，成为无意识的圣甲虫，在烈士的身边疾驰。"
+        "很久以前，烈士塞卡在其拉虫族与巨魔之间的残酷战争中被杀。祖尔法拉克由于他的英勇牺牲而至今仍屹立不倒。即使在死后，他仍然对他心爱的城市守夜，据说杀死他的数十名昆虫战士被诅咒，成为无意识的圣甲虫，在烈士的身边疾驰。\n\n塞卡守护着一块摩沙鲁石板，石板上的预言记述了如何封存哈卡的精华。他的墓中还刻有一段铭文，揭示了枯木巨魔蜘蛛之神的真名：艾罗萨·诺·沙德拉。"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_NAME_8600 = "热疫"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_EFFECT_8600 =
+        "对一个目标造成自然伤害，之后每5秒造成额外自然伤害，持续180秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_NAME_11089 = "塞卡变形"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_EFFECT_11089 =
+        "变为圣甲虫30秒，免疫物理和暗影伤害。\n\n变形期间使用其他法术学派攻击。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_8127 = "安图苏尔"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_8127 =
         "安图苏尔更喜欢他的苏利兹石化蜥蜴，它们强大而无情。他对待这些有鳞的野兽就像家人一样，众所周知，他会击杀任何伤害他宝贝孩子的人，甚至是巨魔同伴。安图苏尔并没有给他的对手一个适当的埋葬，而是让石化蜥蜴吃掉任何胆敢侵犯他的人。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_10413 = "地震术"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_10413 =
+        "对一个目标造成自然伤害，打断其施法，并使其在2秒内无法施放该学派的法术。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11314 = "火焰新星图腾"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11314 =
+        "召唤一个图腾，短暂延迟后爆炸，对10码内的敌人造成火焰伤害。\n\n在图腾爆炸前将其摧毁。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_8376 = "陷地图腾"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_8376 =
+        "召唤一个图腾，周期性地使10码内的敌人定身4秒。\n\n摧毁图腾。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11894 = "安图苏尔的爪牙"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11894 =
+        "召唤一个安图苏尔的仆从协助战斗。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11020 = "石化"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11020 =
+        "使一个目标昏迷8秒，但其护甲提高30%。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_10915 = "快速治疗"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_10915 =
+        "施法1.5秒后治疗一个友方目标。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11895 = "安图苏尔的治疗波"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11895 =
+        "施法1秒后治疗一个目标。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11899 = "治疗结界"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11899 =
+        "召唤一个结界，周期性地治疗附近的盟友。\n\n摧毁结界。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7271 = "巫医祖穆拉恩"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7271 =
         "强大的神灵邦桑迪守护着暗矛巨魔的灵魂，但许多沙怒部落的阵亡成员死后并没有得到这样的庇护。这些饱受折磨的灵魂服从祖穆拉恩的命令。祖穆拉恩是一位残酷的巫医，他用黑暗魔法逼迫这座城市的死者永无休止地服役。"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_12739 = "暗影箭"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_12739 =
+        "施法3秒后对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_15245 = "暗影箭雨"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_15245 =
+        "施法3秒后对30码内的敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_12491 = "治疗波"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_12491 =
+        "施法3秒后治疗一个盟友。"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_11086 = "祖穆拉恩的结界"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_11086 =
+        "召唤一个结界，周期性地制造骷髅仆从。\n\n摧毁结界。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7275 = "暗影祭司塞瑟斯"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7275 =
         "耐克鲁姆神秘地活过了他的自然寿命，但他腐烂的身体仍然强大到足以协助塞瑟斯。这两个巨魔一起为沉睡在城市中心的神话野兽加兹瑞拉收集祭品。许多巨魔追随者热切地等待着这个可怕生物的苏醒，他们会不惜一切代价完成仪式。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_15537 = "暗影箭"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_15537 =
+        "施法3秒后对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_12039 = "治疗术"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_12039 =
+        "施法3秒后治疗一个盟友。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_8362 = "恢复"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_8362 =
+        "每3秒治疗一个盟友，持续20秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_13704 = "心灵尖啸"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_13704 =
+        "使附近最多五个敌人因恐惧而逃跑，持续6秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_7796 = "耐克鲁姆"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_7796 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_8600 = "热疫"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_8600 =
+        "对一个目标造成自然伤害，之后每5秒造成额外自然伤害，持续180秒。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7267 = "乌克兹·沙顶"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7267 =
-        "酋长乌科兹·沙卡普一心想让他的部落恢复昔日的辉煌。他从小就听着这样的故事长大：巨魔统治着他们古老的土地，不受妖精、侏儒、海盗、食人魔和其他外来入侵者的干扰。沙顶呼吁他信任的战友鲁兹鲁帮助他以他们部落所知道的唯一方式开启沙怒历史的新篇章：迅速而致盲的暴力。"
+        "酋长乌科兹·沙卡普一心想让他的部落恢复昔日的辉煌。他从小就听着这样的故事长大：巨魔统治着他们古老的土地，不受妖精、侏儒、海盗、食人魔和其他外来入侵者的干扰。沙顶呼吁他信任的战友鲁兹鲁帮助他以他们部落所知道的唯一方式开启沙怒历史的新篇章：迅速而致盲的暴力。\n\n乌克兹曾是一位前途光明的领袖，但他与追随者修习的魔法扭曲了他的心智。如今，为祖尔法拉克谋求未来的人们要求杀死这位酋长和卢兹鲁。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_11837 = "横扫"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_11837 =
+        "对乌克兹·沙顶前方的敌人造成物理伤害。\n\n使其背对队伍。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_15496 = "顺劈斩"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_15496 =
+        "对一个目标及其最近的盟友造成物理伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_7366 = "狂暴姿态"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_7366 =
+        "进入攻击性姿态。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_8269 = "狂怒"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_8269 =
+        "提高攻击速度和物理伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_7268 = "卢兹鲁"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_7268 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_3391 =
+        "获得两次额外攻击。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_13518 = "毒药"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_13518 =
+        "使一个目标中毒，每3秒造成自然伤害，持续15秒。"
     IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_gahzrillasummoning = "召唤"
     IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_gahzrillasummoning =
         "使用祖尔法拉克之槌敲响加兹瑞拉水池旁的锣，以召唤她。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7273 = "加兹瑞拉"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7273 =
         "传说加兹里拉是上古之神的宠爱宠物，甚至本身就是半神。不管真相是什么，沙怒巨魔几千年来一直崇拜这种可怕的九头蛇。巨魔们时刻警惕着这头野兽冰冷的愤怒，只有当他们有足够的祭品来满足这个贪婪生物的胃口时，他们才会唤醒加兹里拉。"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11836 = "冰冻"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11836 =
+        "使一个目标昏迷10秒，每3秒造成冰霜伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11902 = "加兹瑞拉猛击"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11902 =
+        "对附近的敌人造成物理伤害，并将其击退。"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11131 = "冰锥"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11131 =
+        "对一个目标造成冰霜伤害，使其移动速度降低50%，持续10秒。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_62495 = "年迈的泽尔杰布"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_62495 =
-        "虽然酋长乌科兹·沙卡普曾经是一位很有前途的领导者，但他的思想最终被黑魔法扭曲了，而泽尔杰布则代表了沙怒部落古老而挥之不去的阴影。这个古老的巨魔残酷地提醒人们，是魔法开始了城市领导层的腐败，助长了如今酋长内部密室的残酷和冷酷本性。当祖尔法拉克的沙子移动时，泽尔杰布与部落最狂热的战士并肩作战，确保他们留下的扭曲力量不会像沙丘上的沙子一样随风飘散。"
+        "泽尔杰布曾是法拉基最德高望重的军阀之一，即使以族人的标准衡量也极为古老。他借助黑暗防腐术和邪恶魔法重返祖尔法拉克。他的存在污染了塔纳利斯的沙丘，激怒了灵魂，因此流浪者扎尔苏寻求让他不安的灵魂安息。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_52694 = "远古防腐术"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_52694 =
+        "受到的除火焰以外的各学派伤害降低90%。\n\n造成火焰伤害以打破防腐效果。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_8147 = "雷霆一击"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_8147 =
+        "对附近的敌人造成自然伤害，降低其移动和攻击速度，持续10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_11876 = "战争践踏"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_11876 =
+        "对附近的敌人造成物理伤害，并使其昏迷5秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_22678 = "恐惧术"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_22678 =
+        "使一个目标因恐惧而逃跑，持续6秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_52695 = "岁月诅咒"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_52695 =
+        "诅咒附近的敌人60秒，周期性地造成自然伤害并吸取法力值。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_62498 = "法拉基竞技场"
-    IJ_DB_DUNGEON_ZF_BOSS_STORY_62498 = "法拉基竞技场是一个著名的战场，来自祖尔法拉克市各地的巨魔都会来这里参加血腥的死亡比赛。"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_62498 = "法拉基竞技场举办祖尔法拉克战士之间的血腥角斗。挑战者将面对残暴者卡兹恩、狡诈者尤萨，以及城市的勇士——迅捷的拉兹贾尔。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62496 = "残暴者卡兹恩"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62496 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_16095 = "恶毒撕裂"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_16095 =
+        "使一个目标流血，每3秒造成物理伤害，持续15秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_21553 = "致死打击"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_21553 =
+        "对一个目标造成物理伤害，使其受到的治疗降低50%，持续10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_15716 = "狂怒"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_15716 =
+        "提高攻击速度和物理伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62497 = "狡诈者尤萨"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62497 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_6533 = "投网"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_6533 =
+        "使一个目标定身10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_12540 = "凿击"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_12540 =
+        "造成物理伤害，并使一个目标瘫痪最多4秒。伤害会打破此效果。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_15656 = "毒性刺伤"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_15656 =
+        "使一个目标中毒，每3秒造成自然伤害，并降低其攻击和移动速度，持续15秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62498 = "迅捷的勇士拉兹贾尔"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62498 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_22886 = "狂暴冲锋"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_22886 =
+        "向一个目标冲锋，造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_45 = "战争践踏"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_45 =
+        "击退附近的敌人。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_11684 = "地狱烈焰"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_11684 =
+        "引导法术，每秒对自身及附近的敌人造成火焰伤害，最多持续15秒。"
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_7795 = "水占师维蕾萨"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_7795 =
+        "水占师维蕾萨居住在加兹瑞拉的圣池旁，持有第二块摩沙鲁石板。她觊觎塔贝萨的深渊皇冠所蕴含的力量，派遣盗贼从这位法师的家中偷走了它。"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12491 = "治疗波"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12491 =
+        "施法3秒后治疗一个盟友。"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12739 = "暗影箭"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12739 =
+        "施法3秒后对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_11086 = "祖穆拉恩的结界"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_11086 =
+        "召唤一个结界，周期性地制造骷髅仆从。\n\n摧毁结界。"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_15245 = "暗影箭雨"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_15245 =
+        "施法3秒后对30码内的敌人造成暗影伤害。"
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_10080 = "杉达尔·沙掠者"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_10080 =
+        "杉达尔·沙掠者是一名罕见的沙地巨魔，出没于祖尔法拉克西侧的通道。他用强力打击和威慑怒吼阻碍闯入者。"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_11976 = "打击"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_11976 =
+        "对一个目标造成物理伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_12555 = "拳击"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_12555 =
+        "对一个目标造成物理伤害，打断其施法，并使其在5秒内无法施放该学派的法术。"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_13730 = "挫志怒吼"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_13730 =
+        "降低10码内敌人的近战攻击强度，持续30秒。"
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "灰尘怨灵"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
+        "灰尘怨灵是祖尔法拉克中一名罕见的沙地巨魔。他携带着沙漠行者藤杖。\n\n据玩家报告，他曾出现在祖穆拉恩的墓地附近、金字塔下方的小屋旁以及加兹瑞拉的水池附近。地图标记以墓地作为参考位置。"
 
     -- ZF Loot
     IJ_LOOT_NAME_12470 = "沙行者护足"
+    IJ_LOOT_NAME_12471 = "沙漠行者藤杖"
     IJ_LOOT_NAME_9379 = "反击者桑萨斯"
     IJ_LOOT_NAME_9639 = "安图苏尔之手"
     IJ_LOOT_NAME_9640 = "虎钳夹口"
