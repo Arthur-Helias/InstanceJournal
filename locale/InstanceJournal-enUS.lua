@@ -296,40 +296,50 @@ IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1696 =
 IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_8599 = "Enrage"
 IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_8599 = "Targorr the Dread becomes enraged, increasing his physical damage and attack speed for 2 minutes."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3417 = "Thrash"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3417 = "Targorr the Dread gains a chance to do two additional attacks."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3417 =
+    "Gains a chance to perform two additional melee attacks."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3391 =
+    "Performs two additional melee attacks when Thrash triggers."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1666 = "Kam Deepfury"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1666 =
     "Kam Deepfury, according to Alliance intelligence in Dun Modr, has been determined as the organizer of the explosion that destroyed one of the bridges in the Thandol Span, as well as the death of one of Longbraid the Grim's kin. Unlike most other prisoners in the Stockade, he is not a member of the Defias Brotherhood."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_7164 = "Defensive Stance"
 IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_7164 = "Kam Deepfury assumes a defensive stance, reducing incoming damage."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_8242 = "Shield Slam"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_8242 = "Kam Deepfury slams his shield against an enemy, dealing damage and stunning them for 2 seconds."
-IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_871 = "Shield Wall"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_871 = "Kam Deepfury raises his shield, reducing all incoming damage by 60% for 12 seconds."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_8242 =
+    "Deals Physical damage to an enemy and stuns them for 2 sec."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_3419 = "Improved Blocking"
+IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_3419 =
+    "Increases block chance by 75% for 6 sec."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1717 = "Hamhock"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1717 =
     "Some rumors spread throughout Stormwind that Hamhock was a captured ogre from Duskwood, possibly making him a Splinter Fist Ogre. If this were true, he would fall under the possible command of Zzarc'Vul, leader of the clan at Vul'Gol Ogre Mound. Alternatively, he could be a captured member of the Defias Brotherhood."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_NAME_6742 = "Bloodlust"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_6742 = "Hamhock is taken by bloodlust, increasing him and his allies' attack speed by 30% for 30 seconds."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_6742 =
+    "Increases the target’s attack speed by 30% for 30 sec. Dispel this Magic buff."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_NAME_421 = "Chain Lightning"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_421 = "Hamhock casts a lightning bolt at an enemy, jumping to two other targets and dealing 190 to 220 nature damage to each."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_421 =
+    "Deals Nature damage with lightning that jumps between up to 3 targets. Each jump reduces the damage by 30%."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1716 = "Bazil Thredd"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1716 =
     "Bazil Thredd is the lieutenant and most trusted assistant of Edwin VanCleef. He was caught during the riots leading to the death of Queen Tiffin and imprisoned, later taking lead over the bandits of the Defias Brotherhood in the Stockade."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_9128 = "Battle Shout"
 IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_9128 = "Bazil Thredd shouts, empowering him and other allies granting them extra melee attack power for 2 minutes."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_7964 = "Smoke Bomb"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_7964 = "Bazil Thredd throws a smoke bomb, stunning all nearby enemies for 4 seconds."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_7964 =
+    "Stuns nearby enemies for 4 sec. Dispel this Magic effect."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1720 = "Bruegal Ironknuckle"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1720 =
     "An elusive dwarf, rarely seen among the general incarcerated population of Stormwind's Stockades. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1663 = "Dextren Ward"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1663 = "Ward had been caught stealing bodies from Raven Hill Cemetery and selling them to Morbent Fel, a crime that ultimately led to his capture and grim notoriety."
-IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_5246 = "Frightening Shout"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_5246 =
-    "Dextren Ward shouts at nearby enemies, causing them to flee in fear for 6 seconds.\n\nMake sure to clear the rooms around the encounter or you might accidentally overpull while feared!"
+IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_19134 = "Intimidating Shout"
+IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_19134 =
+    "Causes the targeted enemy to cower in fear and nearby enemies to flee for 8 sec.\n\nClear the nearby rooms before engaging to avoid pulling additional enemies while feared."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_11976 = "Strike"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_11976 = "Dextren Ward strikes his target for additional physical damage."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_11976 =
+    "Deals Physical damage to an enemy."
 
 -- Stockades Loot
 IJ_LOOT_NAME_80721 = "Heavy Prison Cuffs"

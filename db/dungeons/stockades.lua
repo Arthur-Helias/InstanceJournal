@@ -40,17 +40,25 @@ STOCKADES.Bosses = {
         MapCoordinateY = 21.2,
         Abilities = {
             [1] = {
-                Id = "8599", 
-                Icon = "Spell_Shadow_UnholyFrenzy", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_8599, 
-                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_8599, 
+                Id = "8599",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_8599,
+                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_8599,
                 Flags = {IMAF.Heal}
             },
             [2] = {
-                Id = "3417", 
-                Icon = "Ability_GhoulFrenzy", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3417, 
-                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3417
+                Id = "3417",
+                Icon = "Ability_GhoulFrenzy",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3417,
+                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3417,
+                SubAbilities = {
+                    [1] = {
+                        Id = "3391",
+                        Icon = "Ability_GhoulFrenzy",
+                        Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3391,
+                        Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3391
+                    }
+                }
             }
         },
         Loot = {
@@ -68,21 +76,22 @@ STOCKADES.Bosses = {
         MapCoordinateY = 30.2,
         Abilities = {
             [1] = {
-                Id = "7164", Icon = "Ability_Warrior_DefensiveStance", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_7164, 
+                Id = "7164",
+                Icon = "Ability_Warrior_DefensiveStance",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_7164,
                 Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_7164
             },
             [2] = {
-                Id = "8242", 
-                Icon = "Ability_Warrior_ShieldBash", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_8242, 
+                Id = "8242",
+                Icon = "Ability_Warrior_ShieldBash",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_8242,
                 Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_8242
             },
             [3] = {
-                Id = "871", 
-                Icon = "Ability_Warrior_ShieldWall", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_871, 
-                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_871
+                Id = "3419",
+                Icon = "Spell_Fire_FireArmor",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_3419,
+                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_3419
             }
         },
         Loot = {
@@ -101,11 +110,11 @@ STOCKADES.Bosses = {
         MapCoordinateY = 45.8,
         Abilities = {
             [1] = {
-                Id = "6742", 
-                Icon = "Spell_Nature_BloodLust", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_NAME_6742, 
-                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_6742, 
-                Flags = {IMAF.Heal}
+                Id = "6742",
+                Icon = "Spell_Nature_BloodLust",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_NAME_6742,
+                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_6742,
+                Flags = {IMAF.Heal, IMAF.Magic}
             },
             [2] = {
                 Id = "421",
@@ -130,23 +139,24 @@ STOCKADES.Bosses = {
         MapCoordinateY = 51.6,
         Abilities = {
             [1] = {
-                Id = "9128", 
-                Icon = "Ability_Warrior_BattleShout", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_9128, 
+                Id = "9128",
+                Icon = "Ability_Warrior_BattleShout",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_9128,
                 Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_9128
             },
             [2] = {
-                Id = "7964", 
-                Icon = "Ability_Hibernation", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_7964, 
-                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_7964, 
-                Flags = {IMAF.Important}
+                Id = "7964",
+                Icon = "Ability_Hibernation",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_7964,
+                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_7964,
+                Flags = {IMAF.Important, IMAF.Magic}
             }
         },
         Loot = {
             [1] = {IJDB.I[80729], DropChance = 35}, 
             [2] = {IJDB.I[80730], DropChance = 35}, 
-            [3] = {IJDB.I[80731], DropChance = 30}
+            [3] = {IJDB.I[80731], DropChance = 30},
+            [4] = {IJDB.I[51217], DropChance = 1}
         }
     },
     [5] = {
@@ -174,16 +184,16 @@ STOCKADES.Bosses = {
         MapCoordinateY = 20.9,
         Abilities = {
             [1] = {
-                Id = "5246", 
-                Icon = "Ability_GolemThunderClap", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_5246, 
-                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_5246, 
+                Id = "19134",
+                Icon = "Ability_GolemThunderClap",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_19134,
+                Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_19134,
                 Flags = {IMAF.Important}
             },
             [2] = {
-                Id = "11976", 
-                Icon = "Ability_Rogue_Ambush", 
-                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_11976, 
+                Id = "11976",
+                Icon = "Ability_Rogue_Ambush",
+                Name = IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_11976,
                 Effect = IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_11976
             }
         },
