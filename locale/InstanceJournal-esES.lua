@@ -272,26 +272,32 @@ if GetLocale() == "esES" then
     -- RFC Bosses
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11517 = "Oggleflint"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11517 = "Oggleflint y los otros troggs se retiraron a los niveles superiores de Ragefire Chasm una vez que los cultistas de Searing Blade se mudaron."
-    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_845 = "Adherirse"
-    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_845 = "Oggleflint divide a todos los enemigos frente a él."
+    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_15584 = "Adherirse"
+    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_15584 =
+        "Inflige daño físico a un enemigo y sus aliados cercanos, golpeando hasta 3 objetivos."
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11520 = "Taragaman el hambriento"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11520 =
         "Taragaman, considerado el líder de Searing Blade, se puede encontrar escondido en las ardientes profundidades de Ragefire Chasm y usando su influencia demoníaca para corromper a los ciudadanos de Orgrimmar."
     IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_11970 = "Nova de fuego"
-    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 = "Taragaman el Hambre inflige daño de fuego a los enemigos cercanos."
+    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 =
+        "Inflige daño de Fuego a los enemigos en un radio de 10 m."
     IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_18072 = "Uppercut"
-    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 = "Taragaman el Hambre golpea a un enemigo y lo derriba."
+    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 =
+        "Inflige daño físico a un enemigo y lo repele."
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11518 = "Jergosh el Invocador"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11518 =
         "Jergosh el Invocador ha rechazado los ideales de los orcos y practica las artes oscuras y demoníacas del brujo. Jergosh, líder de los cultistas de Searing Blade, habita en Ragefire Chasm, ideando un plan lo suficientemente peligroso como para llamar la atención del propio Thrall."
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_348 = "Inmolar"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_348 = "Jergosh el Invocador quema a un enemigo y le inflige daño de fuego con el tiempo."
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_702 = "Maldición de debilidad"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_702 = "Jergosh the Invoker maldice a un enemigo, reduciendo el daño físico infligido durante 30 segundos."
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_20800 = "Inmolar"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_20800 =
+        "Inflige daño de Fuego inmediato y cada 3 s durante 21 s.\n\nDisipa este efecto mágico."
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_18267 = "Maldición de debilidad"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_18267 =
+        "Reduce el daño físico infligido por un enemigo durante 30 s.\n\nElimina la maldición."
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11519 = "Bazzalan"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11519 = "Bazzalan lidera a los cultistas de Searing Blade junto con Jergosh the Invoker. Sus motivos no están claros, pero como todo sátiro, es un enemigo rápido y astuto."
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_744 = "Veneno"
-    IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 = "Bazzalan envenena a un enemigo y le inflige daño natural con el tiempo."
+    IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 =
+        "Inflige daño de Naturaleza cada 3 s durante 30 s.\n\nElimina este efecto de veneno."
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_14873 = "Golpe siniestro"
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_14873 = "Bazzalan golpea a un enemigo y le causa daño físico."
 

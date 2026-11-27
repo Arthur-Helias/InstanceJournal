@@ -236,26 +236,32 @@ IJ_DB_DUNGEON_RFC_STORY =
 -- RFC Bosses
 IJ_DB_DUNGEON_RFC_BOSS_NAME_11517 = "Oggleflint"
 IJ_DB_DUNGEON_RFC_BOSS_STORY_11517 = "Oggleflint and the other troggs retreated to the upper levels of Ragefire Chasm once the Searing Blade cultists moved in."
-IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_845 = "Cleave"
-IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_845 = "Oggleflint cleaves all enemies in front of him."
+IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_15584 = "Cleave"
+IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_15584 =
+    "Deals Physical damage to an enemy and nearby allies, hitting up to 3 targets."
 IJ_DB_DUNGEON_RFC_BOSS_NAME_11520 = "Taragaman the Hungerer"
 IJ_DB_DUNGEON_RFC_BOSS_STORY_11520 =
     "Thought to be the leader of the Searing Blade, Taragaman can be found hiding in the fiery depths of Ragefire Chasm and using his demonic influence to corrupt the citizens of Orgrimmar."
 IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_11970 = "Fire Nova"
-IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 = "Taragaman the Hungerer inflicts fire damage to nearby enemies."
+IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 =
+    "Deals Fire damage to enemies within 10 yards."
 IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_18072 = "Uppercut"
-IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 = "Taragaman the Hungerer punches an enemy, knocking them back."
+IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 =
+    "Deals Physical damage to an enemy and knocks them back."
 IJ_DB_DUNGEON_RFC_BOSS_NAME_11518 = "Jergosh the Invoker"
 IJ_DB_DUNGEON_RFC_BOSS_STORY_11518 =
     "Jergosh the Invoker has rejected the ideals of the orcs and practices the dark and demonic arts of the warlock. A leader of the Searing Blade cultists, Jergosh dwells within Ragefire Chasm, concocting a scheme dangerous enough to draw the attention of Thrall himself."
-IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_348 = "Immolate"
-IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_348 = "Jergosh the Invoker burns an enemy, inflicting fire damage over time."
-IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_702 = "Curse of Weakness"
-IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_702 = "Jergosh the Invoker curses an enemy, reducing their physical damage dealt for 30 seconds."
+IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_20800 = "Immolate"
+IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_20800 =
+    "Deals Fire damage immediately and every 3 sec. for 21 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_18267 = "Curse of Weakness"
+IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_18267 =
+    "Reduces an enemy’s Physical damage dealt for 30 sec.\n\nRemove the curse."
 IJ_DB_DUNGEON_RFC_BOSS_NAME_11519 = "Bazzalan"
 IJ_DB_DUNGEON_RFC_BOSS_STORY_11519 = "Bazzalan leads the Searing Blade cultists along with Jergosh the Invoker. His motives are unclear, but like all satyr, he is a swift and cunning foe."
 IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_744 = "Poison"
-IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 = "Bazzalan poisons an enemy, dealing nature damage over time."
+IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 =
+    "Deals Nature damage every 3 sec. for 30 sec.\n\nRemove this Poison effect."
 IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_14873 = "Sinister Strike"
 IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_14873 = "Bazzalan strikes an enemy, dealing physical damage."
 

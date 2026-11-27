@@ -333,26 +333,32 @@ if GetLocale() == "zhCN" then
     -- RFC Bosses
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11517 = "奥格弗林特"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11517 = "灼热之刃邪教徒进入后，奥格尔弗林特和其他穴居人就撤退到怒火裂谷的上层。"
-    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_845 = "顺劈斩"
-    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_845 = "奥格尔弗林特劈开他面前的所有敌人。"
+    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_15584 = "顺劈斩"
+    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_15584 =
+        "对一名敌人及其附近的盟友造成物理伤害，最多影响3个目标。"
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11520 = "饥饿者塔拉加曼"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11520 = "塔拉加曼被认为是灼热之刃的领袖，他隐藏在怒火裂谷的炽热深处，并利用他的恶魔影响力腐蚀奥格瑞玛的公民。"
     IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_11970 = "火焰新星"
-    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 = "饥饿者塔拉加曼对附近的敌人造成火焰伤害。"
+    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 =
+        "对10码内的敌人造成火焰伤害。"
     IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_18072 = "上钩拳"
-    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 = "饥饿者塔拉加曼猛击敌人，将他们击退。"
+    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 =
+        "对一名敌人造成物理伤害，并将其击退。"
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11518 = "祈求者耶戈什"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11518 =
         "祈求者耶戈什拒绝了兽人的理想，并实践了术士的黑暗恶魔艺术。作为灼热之刃邪教徒的领袖，杰戈什居住在怒火裂谷中，策划了一个足以引起萨尔本人注意的危险计划。"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_348 = "献祭"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_348 = "祈求者耶戈什会燃烧一名敌人，并持续造成火焰伤害。"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_702 = "虚弱诅咒"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_702 = "祈求者耶戈什诅咒一名敌人，减少他们造成的物理伤害，持续 30 秒。"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_20800 = "献祭"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_20800 =
+        "立即造成火焰伤害，并每3秒造成一次额外伤害，持续21秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_18267 = "虚弱诅咒"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_18267 =
+        "降低一名敌人造成的物理伤害，持续30秒。\n\n解除此诅咒。"
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11519 = "巴札兰"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11519 =
         "巴札兰与祈求者耶戈什一同统领着灼热之刃教派的教徒。他的真实动机尚不明确，但与所有萨特一样，他是一名身手敏捷、诡计多端的强敌。"
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_744 = "毒药"
-    IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 = "巴札兰使敌人中毒，随着时间的推移造成自然伤害。"
+    IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 =
+        "每3秒造成一次自然伤害，持续30秒。\n\n解除此中毒效果。"
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_14873 = "邪恶攻击"
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_14873 = "巴札兰攻击敌人，造成物理伤害。"
 
