@@ -57,7 +57,7 @@ if GetLocale() == "esES" then
         MoonwhisperCoast = 9, -- MoonwhisperCoast
         UnGoroCrater = 10, -- Crater Un'Goro
         WailingCaverns = 11, -- Cuevas de los Lamentos
-        Winterspring = 12, -- Winterspring
+        Winterspring = 12, -- Cuna del Invierno
         Darnassus = 13, -- Darnassus
         Desolace = 14, -- Desolace
         Durotar = 15, -- Durotar
