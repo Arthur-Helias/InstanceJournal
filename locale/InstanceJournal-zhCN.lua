@@ -4940,13 +4940,36 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_CG_BOSS_NAME_92109 = "守护者拉纳苏斯"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92109 =
         "守护者拉纳托斯最初驻扎在树林中，以击退不断蔓延的污染，但他自己飘忽不定的报告最终预示着一场悲剧性的失败。现在，他已经完全腐化和扭曲，体现了他曾经与之战斗的邪恶，这是对密斯特拉湖瀑布下方的黑暗的严酷警告。"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_derangedancients = "召唤失常的古树"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_derangedancients =
+        "拉纳索斯会召唤附近的失常古树参战。\n\n开怪前先清理周围的敌人。"
+    IJ_DB_DUNGEON_CG_BOSS_NAME_92128 = "生命之根与树影"
+    IJ_DB_DUNGEON_CG_BOSS_STORY_92128 = "生命之根和树影是新月林地的精英守卫。这里曾是德鲁伊宁静的隐居之所。腐化在林地中蔓延之际，他们与两棵扭曲的古树并肩作战。"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_twistedancients = "扭曲的古树"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_twistedancients = "两棵扭曲的古树协助守卫作战。"
+    IJ_LOOT_NAME_83230 = "守卫外衣"
+    IJ_LOOT_NAME_83231 = "新月林地法杖"
+    IJ_LOOT_NAME_83232 = "荆棘腰带"
+    IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS = "生命之根或树影均可掉落。所示概率适用于每位守卫。"
     IJ_DB_DUNGEON_CG_BOSS_NAME_92108 = "高阶女祭司阿勒西"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92108 = "目前塞纳里奥议会的研究中并没有关于高阶女祭司阿拉西娅的信息，这让她成为一个只居住在新月丛林深处的神秘人物。"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_starfire = "星火术"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
+        "对一个目标造成奥术伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "月火术"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
+        "对所有玩家造成奥术伤害，并持续造成伤害。"
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "欺诈者弗纳克提斯"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "除了在树林中充满敌意和狡猾的存在之外，欺骗者费内克提斯对学者和冒险家来说仍然是一个谜。"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "剑刃乱舞"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_bladeflurry =
+        "芬克提斯在战斗初期使用剑刃乱舞。\n\n无需近战的玩家应与他保持距离。"
     IJ_DB_DUNGEON_CG_BOSS_NAME_92110 = "拉克西斯大师"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
         "拉克西斯大师被认为是新月丛林腐烂的核心，他是该地区衰落的邪恶建筑师。他靠在熊怪和德鲁伊守护者中播下的痛苦和疯狂而茁壮成长，而除掉他是防止腐败蔓延到莫高雷的唯一希望。"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "全队昏迷"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
+        "拉克西斯的生命值降至50%时，会使所有玩家昏迷。"
 
     -- CG Loot
     IJ_LOOT_NAME_83220 = "林域部族项链"

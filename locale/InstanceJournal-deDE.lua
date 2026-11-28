@@ -3593,14 +3593,37 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_CG_BOSS_NAME_92109 = "Torwart Ranathos"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92109 =
         "Torwart Ranathos war ursprünglich im Hain stationiert, um die sich ausbreitende Seuche abzuwehren, doch seine eigenen unberechenbaren Berichte deuteten schließlich auf einen tragischen Misserfolg hin. Jetzt ist er völlig korrumpiert und verzerrt und verkörpert genau das Böse, gegen das er einst gekämpft hat, und dient als düstere Warnung vor der Dunkelheit, die sich unter den Wasserfällen des Mystralsees ausgebreitet hat."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_derangedancients = "Ruf der wahnsinnigen Uralten"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_derangedancients =
+        "Ranathos ruft nahe wahnsinnige Uralte in den Kampf.\n\nRäumt vor Kampfbeginn die Umgebung."
+    IJ_DB_DUNGEON_CG_BOSS_NAME_92128 = "Liferoot und Treeshade"
+    IJ_DB_DUNGEON_CG_BOSS_STORY_92128 = "Liferoot und Treeshade sind Elitewächter im Crescent Grove, einst ein ruhiger Rückzugsort für Druiden. Sie kämpfen an der Seite zweier verdrehter Uralter, während sich die Verderbnis im Hain ausbreitet."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_twistedancients = "Verdrehte Uralte"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_twistedancients = "Zwei verdrehte Uralte unterstützen die Wächter im Kampf."
+    IJ_LOOT_NAME_83230 = "Weste des Wächters"
+    IJ_LOOT_NAME_83231 = "Stab des Crescent Grove"
+    IJ_LOOT_NAME_83232 = "Dornenstranggürtel"
+    IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS = "Kann bei Warden Liferoot oder Warden Treeshade erbeutet werden. Die Chance gilt pro Wächter."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92108 = "Hohepriesterin A'lathea"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92108 =
         "Informationen über Hohepriesterin A'lathea fehlen in der aktuellen Forschung des Zirkels des Cenarius, so dass sie eine schattenhafte Gestalt ist, von der man nur in den tieferen Bereichen des Halbmondhains wohnhaft ist."
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_starfire = "Sternenfeuer"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
+        "Fügt einem Ziel Arkanschaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Mondfeuer"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
+        "Fügt allen Spielern Arkanschaden und weiteren Schaden im Laufe der Zeit zu."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis der Betrüger"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Abgesehen von seinem Ruf als feindselige und listige Präsenz im Hain bleibt Fenektis der Betrüger für Gelehrte und Abenteurer gleichermaßen ein absolutes Rätsel."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Klingenwirbel"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_bladeflurry =
+        "Fenektis setzt Klingenwirbel früh im Kampf ein.\n\nHaltet Abstand, wenn ihr nicht in Nahkampfreichweite sein müsst."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92110 = "Meister Raxxieth"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
         "Meister Raxxieth gilt als der Kern des Verfalls im Crescent Grove und ist der finstere Architekt des Untergangs der Region. Er lebt vom Elend und Wahnsinn, den er sowohl unter den Furbolgs als auch unter den druidischen Hütern gesät hat, und seine Entfernung ist die einzige Hoffnung, um zu verhindern, dass sich die Verderbnis bis nach Mulgore ausbreitet."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "Gruppenbetäubung"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
+        "Raxxieth betäubt alle Spieler, sobald seine Gesundheit 50% erreicht."
 
     -- HQ
     IJ_DB_DUNGEON_HQ_NAME = "Hateforge-Steinbruch"

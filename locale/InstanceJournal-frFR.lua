@@ -3591,14 +3591,37 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_CG_BOSS_NAME_92109 = "Gardien Ranathos"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92109 =
         "Le gardien Ranathos était initialement stationné dans le bosquet pour repousser la contamination, mais ses propres rapports erratiques ont finalement signalé un échec tragique. Désormais entièrement corrompu et déformé, il incarne le mal qu'il a combattu autrefois, servant de sombre avertissement aux ténèbres qui se sont installées sous les cascades du lac Mystral."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_derangedancients = "Appel des anciens déments"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_derangedancients =
+        "Ranathos appelle les anciens déments proches au combat.\n\nÉliminez les ennemis alentour avant d’engager le combat."
+    IJ_DB_DUNGEON_CG_BOSS_NAME_92128 = "Liferoot et Treeshade"
+    IJ_DB_DUNGEON_CG_BOSS_STORY_92128 = "Liferoot et Treeshade sont des gardiens d’élite de Crescent Grove, jadis un refuge paisible pour les druides. Ils combattent aux côtés de deux anciens tourmentés tandis que la corruption gagne le bosquet."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_twistedancients = "Anciens tourmentés"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_twistedancients = "Deux anciens tourmentés assistent les gardiens au combat."
+    IJ_LOOT_NAME_83230 = "Gilet du gardien"
+    IJ_LOOT_NAME_83231 = "Bâton de Crescent Grove"
+    IJ_LOOT_NAME_83232 = "Écharpe de ronces"
+    IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS = "Peut être obtenu sur Warden Liferoot ou Warden Treeshade. La chance indiquée vaut pour chaque gardien."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92108 = "Grande prêtresse A'lathea"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92108 =
         "Les informations concernant la Grande Prêtresse A'lathea sont absentes des recherches actuelles du Cercle Cénarien, la laissant comme une silhouette sombre connue uniquement pour résider dans les profondeurs du Bosquet du Croissant."
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_starfire = "Feu stellaire"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
+        "Inflige des dégâts des Arcanes à une cible."
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Éclat lunaire"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
+        "Inflige des dégâts des Arcanes à tous les joueurs, puis continue de leur infliger des dégâts sur la durée."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis le Trompeur"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Au-delà de sa réputation de présence hostile et rusée à l’intérieur du bosquet, Fenektis le Trompeur reste une énigme totale pour les érudits et les aventuriers."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Déluge de lames"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_bladeflurry =
+        "Fenektis utilise Déluge de lames tôt dans le combat.\n\nGardez vos distances si vous n’avez pas besoin d’être au corps à corps."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92110 = "Maître Raxxieth"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
         "Identifié comme étant au cœur de la pourriture de Crescent Grove, Maître Raxxieth est le sinistre architecte de la chute de la région. Il prospère grâce à la misère et à la folie qu'il a semées à la fois parmi les furbolgs et les gardiens druidiques, et son élimination est le seul espoir d'empêcher la corruption de se propager jusqu'à Mulgore."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "Étourdissement de groupe"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
+        "Raxxieth étourdit tous les joueurs lorsqu’il atteint 50 % de ses points de vie."
 
     -- HQ
     IJ_DB_DUNGEON_HQ_NAME = "Carrière de Forge-Hate"

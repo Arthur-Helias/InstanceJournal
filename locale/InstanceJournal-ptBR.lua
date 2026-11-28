@@ -3588,14 +3588,37 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_CG_BOSS_NAME_92109 = "Goleiro Ranathos"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92109 =
         "O Guardião Ranathos estava originalmente estacionado no bosque para repelir a mácula que se espalhava, mas seus próprios relatórios erráticos eventualmente sinalizaram um fracasso trágico. Agora totalmente corrompido e deformado, ele personifica o mal que uma vez lutou, servindo como um aviso sombrio da escuridão que tomou conta das cachoeiras do Lago Mystral."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_derangedancients = "Chamado dos Deranged Ancients"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_derangedancients =
+        "Ranathos chama os Deranged Ancients próximos para a luta.\n\nLimpe a área ao redor antes de puxá-lo."
+    IJ_DB_DUNGEON_CG_BOSS_NAME_92128 = "Liferoot e Treeshade"
+    IJ_DB_DUNGEON_CG_BOSS_STORY_92128 = "Liferoot e Treeshade são guardiões de elite de Crescent Grove, que já foi um refúgio tranquilo para os druidas. Eles lutam ao lado de dois Twisted Ancients enquanto a corrupção se espalha pelo bosque."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_twistedancients = "Twisted Ancients"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_twistedancients = "Dois Twisted Ancients auxiliam os guardiões em combate."
+    IJ_LOOT_NAME_83230 = "Colete do Guardião"
+    IJ_LOOT_NAME_83231 = "Cajado de Crescent Grove"
+    IJ_LOOT_NAME_83232 = "Faixa de Espinhos"
+    IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS = "Pode cair de Warden Liferoot ou Warden Treeshade. A chance exibida é por guardião."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92108 = "Alta Sacerdotisa A'lathea"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92108 =
         "Informações sobre a Alta Sacerdotisa A'lathea estão ausentes das pesquisas atuais do Círculo Cenariano, deixando-a como uma figura sombria conhecida apenas por residir nas profundezas do Bosque Crescente."
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_starfire = "Fogo Estelar"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
+        "Causa dano Arcano a um alvo."
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Fogo Lunar"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
+        "Causa dano Arcano a todos os jogadores e continua a causar dano ao longo do tempo."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis, a Enganadora"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Além de sua reputação de presença hostil e astuta dentro do bosque, Fenektis, o Enganador, permanece um enigma total tanto para estudiosos quanto para aventureiros."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Rajada de Lâminas"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_bladeflurry =
+        "Fenektis usa Rajada de Lâminas no início da luta.\n\nQuem não precisa atacar de perto deve manter distância."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92110 = "Mestre Raxieth"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
         "Identificado como o núcleo da podridão em Crescent Grove, Mestre Raxxieth é o sinistro arquiteto da queda da região. Ele prospera com a miséria e a loucura que semeou tanto entre os pelurbolg quanto entre os guardiões druidas, e sua remoção é a única esperança de impedir que a corrupção se espalhe até Mulgore."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "Atordoamento em Grupo"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
+        "Raxxieth atordoa todos os jogadores ao chegar a 50% de vida."
 
     -- HQ
     IJ_DB_DUNGEON_HQ_NAME = "Pedreira da Forja do Ódio"

@@ -4813,14 +4813,33 @@ IJ_DB_DUNGEON_CG_BOSS_STORY_92107 =
 IJ_DB_DUNGEON_CG_BOSS_NAME_92109 = "Keeper Ranathos"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92109 =
     "Keeper Ranathos was originally stationed at the grove to repel the spreading taint, but his own erratic reports eventually signaled a tragic failure. Now fully corrupted and warped, he embodies the very evil he once fought, serving as a grim warning of the darkness that has taken hold beneath the waterfalls of Mystral Lake."
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_derangedancients = "Call Deranged Ancients"
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_derangedancients =
+    "Ranathos calls nearby Deranged Ancients into the fight.\n\nClear the surrounding area before pulling him."
+IJ_DB_DUNGEON_CG_BOSS_NAME_92128 = "Liferoot and Treeshade"
+IJ_DB_DUNGEON_CG_BOSS_STORY_92128 = "Liferoot and Treeshade are elite wardens in the Crescent Grove, once a quiet retreat for druids. They fight alongside two Twisted Ancients while corruption spreads through the grove."
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_twistedancients = "Twisted Ancients"
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_twistedancients = "Two Twisted Ancients assist the wardens in combat."
 IJ_DB_DUNGEON_CG_BOSS_NAME_92108 = "High Priestess A'lathea"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92108 =
     "Information regarding High Priestess A'lathea is absent from current Cenarion Circle research, leaving her as a shadowy figure known only to reside within the deeper reaches of the Crescent Grove."
+IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_starfire = "Starfire"
+IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
+    "Deals Arcane damage to a target."
+IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Moonfire"
+IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
+    "Deals Arcane damage to all players and continues to damage them over time."
 IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis the Deceiver"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Beyond his reputation as a hostile and cunning presence inside the grove, Fenektis the Deceiver remains a total enigma to scholars and adventurers alike."
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Blade Flurry"
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_bladeflurry =
+    "Fenektis uses Blade Flurry early in the fight.\n\nKeep players who do not need to be in melee away from him."
 IJ_DB_DUNGEON_CG_BOSS_NAME_92110 = "Master Raxxieth"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
     "Identified as the core of the rot within the Crescent Grove, Master Raxxieth is the sinister architect of the region's downfall. He thrives on the misery and madness he has sown among both the furbolg and the druidic keepers, and his removal is the only hope for preventing the corruption from spreading as far as Mulgore."
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "Group Stun"
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
+    "Raxxieth stuns all players when he reaches 50% health."
 
 -- CG Loot
 IJ_LOOT_NAME_83220 = "Groveweald Tribal Necklace"
@@ -4833,6 +4852,10 @@ IJ_LOOT_NAME_83226 = "Bands of Ranathos"
 IJ_LOOT_NAME_83227 = "Glademender's Robes"
 IJ_LOOT_NAME_83228 = "Treads of the Keeper"
 IJ_LOOT_NAME_83229 = "Circlet of Cenarius"
+IJ_LOOT_NAME_83230 = "Warden's Vest"
+IJ_LOOT_NAME_83231 = "Crescent Grove Staff"
+IJ_LOOT_NAME_83232 = "Thornstrand Sash"
+IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS = "Drops from either Warden Liferoot or Warden Treeshade. The chance shown is per warden."
 IJ_LOOT_NAME_83210 = "Crescent Sigil"
 IJ_LOOT_NAME_83211 = "Moontouched Shoulders"
 IJ_LOOT_NAME_83209 = "Sentinel's Moonslicer"

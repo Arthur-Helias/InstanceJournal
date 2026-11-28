@@ -6,6 +6,8 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added boss mechanics and guidance for `Crescent Grove`
+- Added `Warden Liferoot` and `Warden Treeshade` to `Crescent Grove`
 - Added missing abilities to the bosses in `Razorfen Downs`
 - Added missing abilities to the bosses in `Uldaman`
 - Added missing `Level One Lunatic` loot to `Ragefire Chasm`, `The Deadmines`, `Wailing Caverns`, `Shadowfang Keep`, and `Gnomeregan`

@@ -718,6 +718,12 @@ I[83228] = {Id = "83228", Icon = "inv_boots_03", Name = IJ_LOOT_NAME_83228, Qual
 
 I[83229] = {Id = "83229", Icon = "inv_jewelry_ring_08", Name = IJ_LOOT_NAME_83229, Quality = IQ.Rare, ItemSlot = IS.Finger, LevelRequirement = 35}
 
+I[83230] = {Id = "83230", Icon = "INV_Chest_Wolf", Name = IJ_LOOT_NAME_83230, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Leather, LevelRequirement = 35}
+
+I[83231] = {Id = "83231", Icon = "INV_Staff_08", Name = IJ_LOOT_NAME_83231, Quality = IQ.Uncommon, ItemSlot = IS.TwoHand, ItemType = IT.Staff, LevelRequirement = 35}
+
+I[83232] = {Id = "83232", Icon = "INV_Belt_23", Name = IJ_LOOT_NAME_83232, Quality = IQ.Uncommon, ItemSlot = IS.Waist, ItemType = IT.Leather, LevelRequirement = 35}
+
 I[83210] = {Id = "83210", Icon = "inv_weapon_shortblade_23", Name = IJ_LOOT_NAME_83210, Quality = IQ.Rare, ItemSlot = IS.Trinket, LevelRequirement = 33}
 
 I[83211] = {Id = "83211", Icon = "inv_shoulder_05", Name = IJ_LOOT_NAME_83211, Quality = IQ.Rare, ItemSlot = IS.Shoulder, ItemType = IT.Leather, LevelRequirement = 33}
