@@ -2864,7 +2864,7 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_EFFECT_plaguemawevent =
         "Iniciad Extinguiendo el ídolo con belnistrasz en Zahúrda Rajacieno. Escoltadlo hasta el ídolo y protegedlo durante el ritual; Fauces de Peste el Podrido aparece durante este evento de misión."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7356 = "Fauces de Peste el Podrido"
-    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Una abominación podrida enviada para matar a cualquier aventurero que se atreva a entrar en Razorfen Downs."
+    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Fauces de Peste el Podrido es una abominación que aparece durante el intento de Belnistrasz de extinguir el ídolo de los jabaespines en las Bajadas de Razorfen. Mientras el ritual atrae la atención de los defensores del ídolo, los aventureros deben proteger a Belnistrasz y derrotar a Fauces de Peste para que pueda completar su tarea."
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_NAME_tutenkashsummoning = "Invocación"
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_EFFECT_tutenkashsummoning =
         "Tocad el gong tres veces, derrotando a los enemigos entre activaciones. Las dos primeras invocan oleadas de arañas; la tercera atrae a Tuten’kash."
@@ -2874,9 +2874,21 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7357 = "Ojo de fuego de Mordresh"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7357 =
         "A través de magia nigromántica, el Portavoz de la Muerte, Blackthorn, pudo reavivar las llamas del alma de Mordresh Fire Eye, devolviéndolo a la no muerte. Como ex chamán, Mordresh ha ejercido su retorcido control sobre los elementos. Quema y chamusca a todos aquellos que amenazan el trabajo del Portavoz de la Muerte."
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466 = "Bola de Fuego"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466 =
+        "Inflige daño de Fuego a un objetivo tras un lanzamiento de 3 s."
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470 = "Nova de Fuego"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470 =
+        "Inflige daño de Fuego a los enemigos en un radio de 10 m."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_8567 = "Glotón"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_8567 =
         "Haciendo honor a su nombre, esta enorme abominación ha pasado gran parte de su tiempo en Razorfen Downs atiborrándose de cadáveres mimados de jabalíes y sus amos jabaespines. La masa de carne rancia dentro de sus entrañas emana una nube de vapores nocivos y enfermedades paralizantes, que asfixian a los desafortunados aventureros que se acercan demasiado."
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626 = "Nube de enfermedad"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626 =
+        "Inflige periódicamente daño de Naturaleza a los enemigos en un radio de 5 m.\n\nLos DPS a distancia y los sanadores deben mantenerse alejados del jefe."
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795 = "Enfurecer"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795 =
+        "Aumenta la velocidad de ataque de Glotón un 30% a medida que disminuye su salud."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_62679 = "Profeta de la muerte Rakameg"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_62679 =
         "A medida que la influencia de Amnennar el Portador del Frío se expande, ha designado al Profeta de la Muerte Rakameg para supervisar la recolección de obsidiana oscura necesaria para las hechicerías más nefastas del Lich. Rakameg actúa como un conducto para la esencia malévola que surge a través de los Downs, predicando un evangelio de la no-muerte a los jabaespines desplazados. Es ferozmente protector con los artefactos de obsidiana dentro del bastión de la oscuridad, considerándolos la clave para garantizar que la esencia inmortal de su maestro permanezca inexpugnable para aquellos que buscan reparar las fracturas del mundo."
@@ -2885,7 +2897,19 @@ if GetLocale() == "esES" then
         "Un escurridizo jabalí que rara vez se ve entre los habitantes de Razorfen Downs. Se dice que posee muchos objetos codiciados que muchos desearían poder conseguir, si tan solo pudieran encontrarlo en primer lugar..."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7358 = "Amnennar el Portador de Frío"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7358 =
-        "El lich Amnennar inició planes para crear una base desde la cual atacar Orgrimmar y Theramore. Con ese fin, Amnennar se ha propuesto reclutar a los desesperados y recientemente desplazados jabaespines, prometiéndoles poder sobre la muerte para que puedan repeler a los invasores en sus tierras."
+        "El lich Amnennar inició planes para crear una base desde la cual atacar Orgrimmar y Theramore. Con ese fin, Amnennar se ha propuesto reclutar a los desesperados y recientemente desplazados jabaespines, prometiéndoles poder sobre la muerte para que puedan repeler a los invasores en sus tierras.\n\nSegún los informes llevados a Entrañas, Amnennar mantiene un vínculo telepático directo con Ner’zhul. Su esencia inmortal está ligada a una filacteria de obsidiana que el obispo oscuro Mordren busca para restaurar un cetro dañado."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530 = "Descarga de Escarcha"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530 =
+        "Inflige daño de Escarcha a un objetivo y reduce su velocidad de movimiento un 50% durante 4 s."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531 = "Nova de Escarcha"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531 =
+        "Inflige daño de Escarcha a los enemigos en un radio de 10 m y los inmoviliza durante un máximo de 8 s."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009 = "Cólera de Amnennar"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009 =
+        "Repele a un enemigo cercano.\n\nColocaos de modo que el empujón no os lance hacia otros enemigos."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642 = "Invocar espectros de Escarcha"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642 =
+        "Invoca espectros de Escarcha para que lo ayuden a medida que disminuye su salud.\n\nLos tanques deben hacerse cargo de los espectros y mantenerlos alejados de los sanadores."
 
     -- RFK
     IJ_DB_DUNGEON_RFK_NAME = "Kraul del Fenófilo Navajo"

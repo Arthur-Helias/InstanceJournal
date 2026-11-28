@@ -2864,7 +2864,7 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_EFFECT_plaguemawevent =
         "Commencez Extinction de l'idole auprès de Belnistrasz dans les Souilles de Tranchebauge. Escortez-le jusqu’à l’idole et protégez-le pendant le rituel ; Plaguemaw le Pourrissant apparaît pendant cet événement de quête."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7356 = "Plaguemaw le Pourrissant"
-    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Une abomination pourrie envoyée pour tuer tous les aventuriers qui osent entrer dans les Vallées de Tranchebauge."
+    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Plaguemaw le Pourrissant est une abomination rencontrée lorsque Belnistrasz tente d’éteindre l’idole des hurans dans les Vallées de Tranchebauge. Tandis que le rituel attire l’attention des défenseurs de l’idole, les aventuriers doivent protéger Belnistrasz et vaincre Plaguemaw pour lui permettre d’achever sa tâche."
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_NAME_tutenkashsummoning = "Invocation"
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_EFFECT_tutenkashsummoning =
         "Faites sonner le gong trois fois en éliminant les ennemis entre chaque activation. Les deux premières invoquent des vagues d’araignées ; la troisième fait venir Tuten’kash."
@@ -2874,9 +2874,21 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7357 = "Œil de feu de Mordresh"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7357 =
         "Grâce à la magie nécromantique, Death Speaker Blackthorn a pu raviver les flammes de l'âme de Mordresh Fire Eye, le ramenant à la non-vie. En tant qu'ancien chaman, Mordresh a exercé son contrôle tordu sur les éléments. Il brûle et écorche tous ceux qui menacent le travail du Death Speaker."
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466 = "Boule de feu"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466 =
+        "Inflige des dégâts de Feu à une cible après 3 s d’incantation."
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470 = "Nova de feu"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470 =
+        "Inflige des dégâts de Feu aux ennemis à moins de 10 mètres."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_8567 = "Glouton"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_8567 =
         "Fidèle à son nom, cette abomination massive a passé une grande partie de son temps dans les Downs de Razorfen à se gaver de cadavres gâtés de sangliers et de leurs maîtres quilboar. La masse de viande rance dans son intestin dégage un nuage de fumées nocives et de maladies paralysantes, étouffant les malheureux aventuriers qui s’approchent trop près."
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626 = "Nuage de maladie"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626 =
+        "Inflige périodiquement des dégâts de Nature aux ennemis à moins de 5 mètres.\n\nLes DPS à distance et les soigneurs doivent rester à l’écart du boss."
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795 = "Enrager"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795 =
+        "Augmente la vitesse d’attaque de Glouton de 30% à mesure que ses points de vie diminuent."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_62679 = "Prophète de la mort Rakameg"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_62679 =
         "Alors que l'influence d'Amnennar le Porte-Froid s'étend, il a nommé le prophète de la mort Rakameg pour superviser la collecte d'obsidienne noire nécessaire aux sorcelleries les plus néfastes de la Liche. Rakameg agit comme un canal pour l'essence malveillante qui déferle à travers les Downs, prêchant un évangile de non-mort aux quilboars déplacés. Il protège farouchement les artefacts d'obsidienne situés dans le bastion des ténèbres, les considérant comme la clé permettant de garantir que l'essence immortelle de son maître reste inattaquable par ceux qui cherchent à réparer les fractures du monde."
@@ -2885,7 +2897,19 @@ if GetLocale() == "frFR" then
         "Un sanglier insaisissable, rarement vu parmi les habitants des Vallées de Tranchebauge. On dit qu'il possède de nombreux objets convoités sur lesquels beaucoup souhaiteraient pouvoir mettre la main, si seulement ils pouvaient le rencontrer en premier lieu..."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7358 = "Amnennar le porteur du froid"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7358 =
-        "La liche Amnennar a commencé à planifier la création d'une base à partir de laquelle frapper Orgrimmar et Theramore. À cette fin, Amnennar a décidé de recruter des quilboars récemment déplacés et désespérés, en leur promettant le pouvoir sur la mort afin qu'ils puissent repousser les envahisseurs sur leurs terres."
+        "La liche Amnennar a commencé à planifier la création d'une base à partir de laquelle frapper Orgrimmar et Theramore. À cette fin, Amnennar a décidé de recruter des quilboars récemment déplacés et désespérés, en leur promettant le pouvoir sur la mort afin qu'ils puissent repousser les envahisseurs sur leurs terres.\n\nSelon les rapports apportés à Fossoyeuse, Amnennar entretient un lien télépathique direct avec Ner’zhul. Son essence immortelle est liée à un phylactère d’obsidienne recherché par le sombre évêque Mordren pour restaurer un sceptre endommagé."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530 = "Éclair de givre"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530 =
+        "Inflige des dégâts de Givre à une cible et réduit sa vitesse de déplacement de 50% pendant 4 s."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531 = "Nova de givre"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531 =
+        "Inflige des dégâts de Givre aux ennemis à moins de 10 mètres et les immobilise pendant un maximum de 8 s."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009 = "Courroux d’Amnennar"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009 =
+        "Repousse un ennemi proche.\n\nPlacez-vous de manière à ne pas être projeté vers d’autres ennemis."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642 = "Invocation de spectres de givre"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642 =
+        "Invoque des spectres de givre pour l’aider à mesure que ses points de vie diminuent.\n\nLes tanks doivent prendre les spectres et les tenir à l’écart des soigneurs."
 
     -- RFK
     IJ_DB_DUNGEON_RFK_NAME = "Kraul de Tranchebauge"

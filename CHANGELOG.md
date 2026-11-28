@@ -6,6 +6,7 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added missing abilities to the bosses in `Razorfen Downs`
 - Added missing abilities to the bosses in `Uldaman`
 - Added missing `Level One Lunatic` loot to `Ragefire Chasm`, `The Deadmines`, `Wailing Caverns`, `Shadowfang Keep`, and `Gnomeregan`
 - Added missing loot to selected dungeon and raid encounters
@@ -19,6 +20,7 @@ All changes to this project will be documented in this file.
 
 ### Changed
 
+- Updated selected boss lore in `Razorfen Downs`
 - Expanded selected boss lore in `Uldaman`
 - Arranged loot indicators side by side when multiple requirements or notes are present
 - Corrected `Level One Lunatic` item quality, challenge tags, and loot references; hid the legacy `Fractured Sword` entry

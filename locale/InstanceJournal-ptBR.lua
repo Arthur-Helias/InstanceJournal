@@ -2862,7 +2862,7 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_EFFECT_plaguemawevent =
         "Inicie Extinguindo o ídolo com Belnistrasz em Urzal dos Mortos. Escolte-o até o ídolo e proteja-o durante o ritual; Plaguemaw, o Apodrecido, aparece durante esse evento de missão."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7356 = "Plaguemaw, o Apodrecido"
-    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Uma abominação podre enviada para matar qualquer aventureiro que ouse entrar em Razorfen Downs."
+    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Plaguemaw, o Apodrecido, é uma abominação encontrada durante a tentativa de Belnistrasz de extinguir o ídolo dos javatuscos nas Colinas Razorfen. Enquanto o ritual atrai a atenção dos defensores do ídolo, os aventureiros precisam proteger Belnistrasz e derrotar Plaguemaw para que ele conclua seu trabalho."
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_NAME_tutenkashsummoning = "Invocação"
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_EFFECT_tutenkashsummoning =
         "Toque o gongo três vezes, derrotando os inimigos entre as ativações. As duas primeiras invocam ondas de aranhas; a terceira traz Tuten’kash."
@@ -2872,9 +2872,21 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7357 = "Olho de Fogo Mordresh"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7357 =
         "Através da magia necromântica, o Death Speaker Blackthorn foi capaz de reacender as chamas da alma de Mordresh Fire Eye, devolvendo-o à morte-viva. Como ex-xamã, Mordresh exerceu seu controle distorcido sobre os elementos. Ele queima e queima todos aqueles que ameaçam o trabalho do Orador da Morte."
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466 = "Bola de Fogo"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466 =
+        "Causa dano de Fogo a um alvo após um lançamento de 3 s."
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470 = "Nova de Fogo"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470 =
+        "Causa dano de Fogo aos inimigos em um raio de 10 m."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_8567 = "Glutão"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_8567 =
         "Fazendo jus ao seu nome, esta enorme abominação passou grande parte de seu tempo em Razorfen Downs se empanturrando de cadáveres estragados de javalis e seus mestres quilboars. A massa de carne rançosa dentro de seu intestino emana uma nuvem de gases nocivos e doenças paralisantes, sufocando aventureiros infelizes que se aproximam demais."
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626 = "Nuvem de Doença"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626 =
+        "Causa dano de Natureza periodicamente aos inimigos em um raio de 5 m.\n\nMantenha os DPS à distância e os curadores longe do boss."
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795 = "Enfurecer"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795 =
+        "Aumenta a velocidade de ataque de Glutão em 30% conforme sua vida diminui."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_62679 = "Morte Profeta Rakameg"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_62679 =
         "À medida que a influência de Amnennar, o Coldbringer, se expande, ele nomeou o Profeta da Morte Rakameg para supervisionar a coleção de obsidiana negra necessária para as feitiçarias mais nefastas do Lich. Rakameg atua como um canal para a essência malévola que surge através dos Downs, pregando um evangelho de morte aos javatuscos deslocados. Ele protege ferozmente os artefatos de obsidiana dentro do bastião das trevas, vendo-os como a chave para garantir que a essência imortal de seu mestre permaneça inatacável por aqueles que buscam consertar as fraturas do mundo."
@@ -2883,7 +2895,19 @@ if GetLocale() == "ptBR" then
         "Um esquivo javali, raramente visto entre os habitantes de Razorfen Downs. Diz-se que ele possui muitos itens cobiçados que muitos gostariam de poder colocar em suas mãos, se ao menos pudessem encontrá-lo em primeiro lugar..."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7358 = "Amnennar, o Arauto do Gelo"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7358 =
-        "O lich Amnennar iniciou planos para criar uma base para atacar Orgrimmar e Theramore. Para esse fim, Amnennar decidiu recrutar o povo quilboar recentemente deslocado e desesperado, prometendo-lhes poder sobre a morte para que possam repelir os invasores em suas terras."
+        "O lich Amnennar iniciou planos para criar uma base para atacar Orgrimmar e Theramore. Para esse fim, Amnennar decidiu recrutar o povo quilboar recentemente deslocado e desesperado, prometendo-lhes poder sobre a morte para que possam repelir os invasores em suas terras.\n\nSegundo os relatos levados à Cidade Baixa, Amnennar mantém um vínculo telepático direto com Ner’zhul. Sua essência imortal está ligada a uma filactéria de obsidiana procurada pelo Bispo Sombrio Mordren para restaurar um cetro danificado."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530 = "Seta de Gelo"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530 =
+        "Causa dano de Gelo a um alvo e reduz sua velocidade de movimento em 50% por 4 s."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531 = "Nova Congelante"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531 =
+        "Causa dano de Gelo aos inimigos em um raio de 10 m e os enraíza por até 8 s."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009 = "Ira de Amnennar"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009 =
+        "Arremessa um inimigo próximo para trás.\n\nPosicione-se para que o arremesso não o lance contra outros inimigos."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642 = "Evocar Espectros Gélidos"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642 =
+        "Evoca Espectros Gélidos para ajudá-lo conforme sua vida diminui.\n\nOs tanks devem assumir os espectros e mantê-los longe dos curadores."
 
     -- RFK
     IJ_DB_DUNGEON_RFK_NAME = "Razorfen Kraul"

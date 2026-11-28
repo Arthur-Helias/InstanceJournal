@@ -3803,7 +3803,7 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_EFFECT_plaguemawevent =
         "在剃刀高地的奔尼斯特拉兹处开始“封印神像”任务。护送他前往神像，并在仪式期间保护他；腐烂的普雷莫尔会在此任务事件中出现。"
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7356 = "腐烂的普雷莫尔"
-    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "一个腐烂的怪物被派去杀死任何胆敢进入剃刀高地的冒险者。"
+    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "腐烂的普雷莫尔是贝尼斯特拉兹试图熄灭剃刀高地野猪人神像时出现的憎恶。仪式引来了神像的守卫，冒险者必须保护贝尼斯特拉兹并击败普雷莫尔，让他完成任务。"
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_NAME_tutenkashsummoning = "召唤"
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_EFFECT_tutenkashsummoning =
         "敲响锣三次，每次敲击后先击败出现的敌人。前两次召来一波波蜘蛛，第三次则召来图特卡什。"
@@ -3813,9 +3813,21 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7357 = "火眼莫德雷斯"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7357 =
         "通过死灵魔法，死言者黑刺李能够重新点燃莫德雷什火眼的灵魂之火，使他恢复不死状态。作为一名前萨满，莫德雷什对元素施加了扭曲的控制。他烧毁了所有威胁死言者工作的人。"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466 = "火球术"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466 =
+        "施法3秒后，对一个目标造成火焰伤害。"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470 = "火焰新星"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470 =
+        "对10码范围内的敌人造成火焰伤害。"
     IJ_DB_DUNGEON_RFD_BOSS_NAME_8567 = "暴食者"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_8567 =
         "名副其实，这个巨大的可憎之物在剃刀丘陵度过了大部分时间，狼吞虎咽地吃着野猪和野猪人主人的腐烂尸体。他肠道内的大量腐肉散发出一团有毒烟雾和致残疾病，让走得太近的不幸冒险者窒息。"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626 = "疾病之云"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626 =
+        "周期性地对5码范围内的敌人造成自然伤害。\n\n远程输出和治疗者应远离首领。"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795 = "激怒"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795 =
+        "随着暴食者的生命值降低，使其攻击速度提高30%。"
     IJ_DB_DUNGEON_RFD_BOSS_NAME_62679 = "死亡预言者拉卡梅格"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_62679 =
         "随着寒冷使者阿门纳尔的影响力不断扩大，他任命死亡先知拉卡梅格来监督巫妖最邪恶的魔法所需的黑曜石的收集。拉卡梅格充当了流经唐斯的邪恶本质的管道，向流离失所的野猪人传播不死福音。他极力保护黑暗堡垒中的黑曜石文物，将它们视为确保他的主人的不朽本质不受那些寻求修补世界裂缝的人攻击的关键。"
@@ -3824,7 +3836,19 @@ if GetLocale() == "zhCN" then
         "难以捉摸的野猪人，在剃刀高地的居民中很少见到。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7358 = "寒冰之王亚门纳尔"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7358 =
-        "巫妖阿门纳尔开始计划建立一个基地来攻击奥格瑞玛和塞拉摩。为此，阿门纳尔着眼于招募最近流离失所且绝望的野猪人，向他们承诺战胜死亡的力量，以便他们能够击退他们土地上的入侵者。"
+        "巫妖阿门纳尔开始计划建立一个基地来攻击奥格瑞玛和塞拉摩。为此，阿门纳尔着眼于招募最近流离失所且绝望的野猪人，向他们承诺战胜死亡的力量，以便他们能够击退他们土地上的入侵者。\n\n根据送至幽暗城的报告，亚门纳尔与耐奥祖保持着直接的心灵感应联系。他不朽的灵魂被束缚在一个黑曜石护命匣中，黑暗主教莫德伦正寻找它来修复一柄受损的权杖。"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530 = "寒冰箭"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530 =
+        "对一个目标造成冰霜伤害，并使其移动速度降低50%，持续4秒。"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531 = "冰霜新星"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531 =
+        "对10码范围内的敌人造成冰霜伤害，并使其定身，最多持续8秒。"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009 = "亚门纳尔之怒"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009 =
+        "击退一个附近的敌人。\n\n注意站位，避免被击退到其他敌人附近。"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642 = "召唤冰霜亡魂"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642 =
+        "随着生命值降低，召唤冰霜亡魂协助作战。\n\n坦克应接住亡魂，避免它们攻击治疗者。"
 
     -- RFD Loot
     IJ_LOOT_NAME_10760 = "野猪之拳"

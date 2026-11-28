@@ -2866,7 +2866,7 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_EFFECT_plaguemawevent =
         "Beginnt Das Idol auslöschen bei Belnistrasz in den Hügeln von Razorfen. Eskortiert ihn zum Götzen und beschützt ihn während des Rituals; Plaguemaw der Verwesende erscheint während dieses Questereignisses."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7356 = "Plaguemaw der Verwesende"
-    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Eine verwesende Abscheulichkeit, die geschickt wurde, um jeden Abenteurer zu töten, der es wagt, die Razorfen Downs zu betreten."
+    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Plaguemaw der Verwesende ist eine Monstrosität, die während Belnistrasz’ Versuch auftaucht, das Götzenbild der Stacheleber in Razorfen Downs zu löschen. Während das Ritual die Verteidiger des Götzenbilds anlockt, müssen Abenteurer Belnistrasz beschützen und Plaguemaw besiegen, damit er seine Arbeit vollenden kann."
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_NAME_tutenkashsummoning = "Beschwörung"
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_EFFECT_tutenkashsummoning =
         "Schlagt den Gong dreimal und besiegt die Gegner zwischen den Aktivierungen. Die ersten beiden Male erscheinen Spinnenwellen, beim dritten Mal kommt Tuten’kash."
@@ -2876,9 +2876,21 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7357 = "Mordresh Feuerauge"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7357 =
         "Durch nekromantische Magie gelang es Todessprecher Blackthorn, die Flammen von Mordresh Feuerauges Seele wieder zu entfachen und ihn in den Untod zurückzubringen. Als ehemaliger Schamane hat Mordresh seine verdrehte Kontrolle über die Elemente ausgeübt. Er verbrennt und versengt alle, die die Arbeit des Todessprechers bedrohen."
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466 = "Feuerball"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466 =
+        "Fügt einem Ziel nach 3 Sek. Zauberzeit Feuerschaden zu."
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470 = "Feuernova"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470 =
+        "Fügt Gegnern innerhalb von 10 Metern Feuerschaden zu."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_8567 = "Vielfraß"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_8567 =
         "Diese riesige Abscheulichkeit macht seinem Namen alle Ehre und hat einen Großteil seiner Zeit in den Razorfen Downs damit verbracht, sich an den verwöhnten Leichen von Ebern und ihren Stachelebermeistern zu laben. Die Masse ranzigen Fleisches in seinem Darm verströmt eine Wolke schädlicher Dämpfe und lähmender Krankheiten, die unglückliche Abenteurer, die ihm zu nahe kommen, ersticken."
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626 = "Krankheitswolke"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626 =
+        "Fügt Gegnern innerhalb von 5 Metern regelmäßig Naturschaden zu.\n\nFernkämpfer und Heiler sollten Abstand zum Boss halten."
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795 = "Wutanfall"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795 =
+        "Erhöht mit sinkender Gesundheit die Angriffsgeschwindigkeit von Vielfraß um 30%."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_62679 = "Todesprophet Rakameg"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_62679 =
         "Während der Einfluss von Amnennar dem Kältebringer zunimmt, hat er den Todespropheten Rakameg damit beauftragt, die Sammlung von dunklem Obsidian zu beaufsichtigen, die für die schändlichsten Zaubereien des Lichs benötigt wird. Rakameg fungiert als Kanal für die böswillige Essenz, die durch die Downs strömt und dem vertriebenen Stacheleber das Evangelium des Untodes predigt. Er beschützt die Obsidian-Artefakte in der Bastion der Dunkelheit aufs Schärfste und betrachtet sie als Schlüssel, um sicherzustellen, dass die unsterbliche Essenz seines Meisters für diejenigen, die die Brüche der Welt heilen wollen, unangreifbar bleibt."
@@ -2887,7 +2899,19 @@ if GetLocale() == "deDE" then
         "Ein schwer fassbarer Stacheleber, der unter den Bewohnern der Razorfen Downs selten zu sehen ist. Es wird gesagt, dass er viele begehrte Gegenstände besitzt, von denen sich viele wünschen, sie könnten sie in die Hände bekommen, wenn sie ihm nur überhaupt begegnen könnten ..."
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7358 = "Amnennar der Kältebringer"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7358 =
-        "Der Lich Amnennar begann Pläne zur Schaffung einer Basis, von der aus er Orgrimmar und Theramore angreifen konnte. Zu diesem Zweck hat sich Amnennar zum Ziel gesetzt, das kürzlich vertriebene und verzweifelte Stachelebervolk zu rekrutieren und ihnen Macht über den Tod zu versprechen, damit sie Eindringlinge in ihrem Land abwehren können."
+        "Der Lich Amnennar begann Pläne zur Schaffung einer Basis, von der aus er Orgrimmar und Theramore angreifen konnte. Zu diesem Zweck hat sich Amnennar zum Ziel gesetzt, das kürzlich vertriebene und verzweifelte Stachelebervolk zu rekrutieren und ihnen Macht über den Tod zu versprechen, damit sie Eindringlinge in ihrem Land abwehren können.\n\nLaut den nach Unterstadt gebrachten Berichten unterhält Amnennar eine direkte telepathische Verbindung zu Ner’zhul. Seine unsterbliche Essenz ist an ein obsidianenes Phylakterium gebunden, das Dunkelbischof Mordren zur Wiederherstellung eines beschädigten Szepters sucht."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530 = "Frostblitz"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530 =
+        "Fügt einem Ziel Frostschaden zu und verringert seine Bewegungsgeschwindigkeit für 4 Sek. um 50%."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531 = "Frostnova"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531 =
+        "Fügt Gegnern innerhalb von 10 Metern Frostschaden zu und hält sie bis zu 8 Sek. lang fest."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009 = "Amnennars Zorn"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009 =
+        "Stößt einen nahen Gegner zurück.\n\nPositioniert euch so, dass euch der Rückstoß nicht zu weiteren Gegnern schleudert."
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642 = "Frostgespenster beschwören"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642 =
+        "Beschwört mit sinkender Gesundheit Frostgespenster zur Unterstützung.\n\nTankt die Gespenster und haltet sie von den Heilern fern."
 
     -- RFK
     IJ_DB_DUNGEON_RFK_NAME = "Razorfen Kraul"

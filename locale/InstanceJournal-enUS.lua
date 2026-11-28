@@ -3710,7 +3710,7 @@ IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_NAME_plaguemawevent = "Quest Event"
 IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_EFFECT_plaguemawevent =
     "Begin Extinguishing the Idol with Belnistrasz in Razorfen Downs. Escort him to the idol and protect him during the ritual; Plaguemaw the Rotting appears during this quest event."
 IJ_DB_DUNGEON_RFD_BOSS_NAME_7356 = "Plaguemaw the Rotting"
-IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "A rotting abomination sent to kill any adventurers that dares enter Razorfen Downs."
+IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Plaguemaw the Rotting is an abomination encountered during Belnistrasz's attempt to extinguish the quilboar idol in Razorfen Downs. As the ritual draws the attention of the idol's defenders, adventurers must protect Belnistrasz and defeat Plaguemaw to see his work through."
 IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_NAME_tutenkashsummoning = "Summoning"
 IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_EFFECT_tutenkashsummoning =
     "Ring the gong three times, defeating the enemies between activations. The first two summon waves of spiders; the third brings Tuten’kash."
@@ -3720,9 +3720,21 @@ IJ_DB_DUNGEON_RFD_BOSS_STORY_7355 =
 IJ_DB_DUNGEON_RFD_BOSS_NAME_7357 = "Mordresh Fire Eye"
 IJ_DB_DUNGEON_RFD_BOSS_STORY_7357 =
     "Through necromantic magic Death Speaker Blackthorn was able to rekindle the flames of Mordresh Fire Eye's soul, returning him to undeath. As a former shaman, Mordresh has exerted his twisted control over the elements. He burns and scorches all those who threaten the Death Speaker's work."
+IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466 = "Fireball"
+IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466 =
+    "Deals Fire damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470 = "Fire Nova"
+IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470 =
+    "Deals Fire damage to enemies within 10 yards."
 IJ_DB_DUNGEON_RFD_BOSS_NAME_8567 = "Glutton"
 IJ_DB_DUNGEON_RFD_BOSS_STORY_8567 =
     "Living up to his name, this massive abomination has spent much of his time in Razorfen Downs gorging himself on the spoiled corpses of boars and their quilboar masters. The mass of rancid meat within his gut emanates a cloud of noxious fumes and crippling diseases, choking unfortunate adventurers who stray too close."
+IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626 = "Disease Cloud"
+IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626 =
+    "Periodically deals Nature damage to enemies within 5 yards.\n\nKeep ranged damage dealers and healers away from the boss."
+IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795 = "Enrage"
+IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795 =
+    "Increases Glutton's attack speed by 30% as his health falls."
 IJ_DB_DUNGEON_RFD_BOSS_NAME_62679 = "Death Prophet Rakameg"
 IJ_DB_DUNGEON_RFD_BOSS_STORY_62679 =
     "As Amnennar the Coldbringer's influence expands, he has appointed Death Prophet Rakameg to oversee the collection of dark obsidian required for the Lich's most nefarious sorceries. Rakameg acts as a conduit for the malevolent essence surging through the Downs, preaching a gospel of undeath to the displaced quilboar. He is fiercely protective of the obsidian artifacts within the bastion of darkness, viewing them as the key to ensuring his master's immortal essence remains unassailable by those who seek to mend the world's fractures."
@@ -3731,7 +3743,19 @@ IJ_DB_DUNGEON_RFD_BOSS_STORY_7354 =
     "An elusive quillboar, rarely seen among the denizens of Razorfen Downs. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
 IJ_DB_DUNGEON_RFD_BOSS_NAME_7358 = "Amnennar the Coldbringer"
 IJ_DB_DUNGEON_RFD_BOSS_STORY_7358 =
-    "The lich Amnennar began plans to create a base from which to strike at Orgrimmar and Theramore. To that end, Amnennar has set his sights on recruiting the recently displaced and desperate quilboar people, promising them power over death so they can repel invaders in their lands."
+    "The lich Amnennar began plans to create a base from which to strike at Orgrimmar and Theramore. To that end, Amnennar has set his sights on recruiting the recently displaced and desperate quilboar people, promising them power over death so they can repel invaders in their lands.\n\nAccording to the reports brought to the Undercity, Amnennar maintains a direct telepathic link to Ner'zhul. His immortal essence is bound to an obsidian phylactery sought by Dark Bishop Mordren to restore a damaged scepter."
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530 = "Frostbolt"
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530 =
+    "Deals Frost damage to a target and reduces its movement speed by 50% for 4 seconds."
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531 = "Frost Nova"
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531 =
+    "Deals Frost damage to enemies within 10 yards and roots them for up to 8 seconds."
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009 = "Amnennar's Wrath"
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009 =
+    "Knocks a nearby enemy back.\n\nPosition yourself so the knockback does not send you into additional enemies."
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642 = "Summon Frost Spectres"
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642 =
+    "Summons Frost Spectres to aid him as his health falls.\n\nPick up the spectres and keep them off healers."
 
 -- RFD Loot
 IJ_LOOT_NAME_10760 = "Swine Fists"
