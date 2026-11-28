@@ -5119,17 +5119,17 @@ IJ_DB_DUNGEON_SWR_BOSS_NAME_62652 = "Subjugator Halthas Shadecrest"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62652 = "Aside from his established presence within the ruins of Stormwrought Castle, very little is known about the past or the specific motives of Subjugator Halthas Shadecrest."
 IJ_DB_DUNGEON_SWR_BOSS_NAME_62664 = "Mycellakos"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62664 =
-    "Mycellakos is a massive, living fungus that originated from a source of contamination deep beneath the ruined castle. Its core radiates a dark, twisted magic that has brought the surrounding fungi into a state of unnatural life. As the primary infector of the isle, it must be purged to stop the spread of its necrotic tissue."
+    "The living fungi found on Balor bear traces of dark magic. After examining samples, the investigator suspects that they all sprang from a larger fungus beneath the ruined castle. Mycellakos may be that source."
 IJ_DB_DUNGEON_SWR_BOSS_NAME_62661 = "Eldermaw the Primordial"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62661 = "The primordial beast known as Eldermaw remains an enigma to scholars, with no documentation existing to explain its habitation within the Stormwrought Ruins."
 IJ_DB_DUNGEON_SWR_BOSS_NAME_62665 = "Lady Drazare"
-IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Historical accounts are silent regarding Lady Drazare; she is recognized solely as one of the powerful entities dwelling within the ruins of Balor."
-IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for"
+IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Lady Drazare is a winged demon who oversees the experiments carried out deep within Stormwrought Castle. She holds a fragment of Arthur of Balor's soul, keeping his spirit bound to his former home."
+IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for and Mergothid"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62673 =
-    "A high-ranking and powerful warlock of the Shadow Council, Ighal'for is a disciple of the deranged Cho'gall. He wields a broken Bloodstone Pendant to channel void energies and summon aberrations from beyond the Nether. His fanatical devotion to his demon overlords makes him the primary architect of the horrors currently unfolding within the castle."
+    "Ighal'for, a warlock of the Shadow Council and disciple of Cho'gall, used the broken Bloodstone Pendant to summon Mergothid into Azeroth. The beholder is the demon the Council sought to bring through from beyond the Nether."
 IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Remains of the Innocent"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62670 =
-    "This haunting abomination was born from the cruel intent of the Shadow Council, manifesting as a mass of tormented young souls. O'jin and other sensitive spirits can hear the cries of these poor children, who were used as raw materials for the Council's vile experiments. Only by slaying this abomination can the innocent souls finally be set free."
+    "This haunting abomination was born from the cruel intent of the Shadow Council, manifesting as a mass of tormented young souls. O'jin and other sensitive spirits can hear the cries of these poor children, who were used as raw materials for the Council's vile experiments. Only by slaying this abomination can the innocent souls finally be set free.\n\nThe creature leaves behind a small wooden sword, badly corroded by the ooze. Part of the name engraved on its hilt can still be read."
 
 -- SWR Loot
 IJ_LOOT_NAME_58135 = "Dagger of Whispered Madness"

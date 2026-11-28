@@ -22,6 +22,8 @@ All changes to this project will be documented in this file.
 
 ### Changed
 
+- Clarified the `Ighal'for and Mergothid` encounter and updated selected boss lore in `Stormwrought Ruins`
+- Corrected the drop chance of `Stormwrought Deathsteed` to 0.2%
 - Updated selected boss lore in `Razorfen Downs`
 - Expanded selected boss lore in `Uldaman`
 - Arranged loot indicators side by side when multiple requirements or notes are present

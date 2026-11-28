@@ -3732,14 +3732,14 @@ if GetLocale() == "deDE" then
         "Abgesehen von seiner etablierten Präsenz in den Ruinen von Stormwrought Castle ist sehr wenig über die Vergangenheit oder die spezifischen Motive von Subjugator Halthas Shadecrest bekannt."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62664 = "Mycellakos"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62664 =
-        "Mycellakos ist ein riesiger, lebender Pilz, der aus einer Kontaminationsquelle tief unter der Burgruine stammt. Sein Kern strahlt eine dunkle, verdrehte Magie aus, die die umliegenden Pilze in einen Zustand unnatürlichen Lebens versetzt hat. Als Hauptinfektor der Insel muss sie gereinigt werden, um die Ausbreitung ihres nekrotischen Gewebes zu stoppen."
+        "Die lebenden Pilze auf Balor tragen Spuren dunkler Magie. Nach Untersuchung der Proben entstand der Verdacht, dass sie alle von einem größeren Pilz unter der Burgruine abstammen. Mycellakos könnte ihr Ursprung sein."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62661 = "Eldermaw der Ursprüngliche"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62661 = "Das als Eldermaw bekannte Urtier bleibt für Gelehrte ein Rätsel, da es keine Dokumentation gibt, die seine Behausung in den Stormwrought-Ruinen erklärt."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62665 = "Lady Drazare"
-    IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Historische Berichte schweigen über Lady Drazare; Sie gilt ausschließlich als eine der mächtigen Wesenheiten, die in den Ruinen von Balor wohnen."
-    IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for"
+    IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Lady Drazare ist eine geflügelte Dämonin, die die Experimente tief in der Burg Stormwrought beaufsichtigt. Sie besitzt ein Fragment von Arthurs Seele und bindet seinen Geist dadurch an sein einstiges Zuhause auf Balor."
+    IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for und Mergothid"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62673 =
-        "Ighal'for ist ein hochrangiger und mächtiger Hexenmeister des Schattenrats und ein Schüler des geistesgestörten Cho'gall. Er trägt einen zerbrochenen Blutsteinanhänger, um Leereenergien zu kanalisieren und Aberrationen von jenseits des Nethers zu beschwören. Seine fanatische Hingabe an seine dämonischen Oberherren macht ihn zum Hauptarchitekten der Schrecken, die sich derzeit im Schloss abspielen."
+        "Ighal'for, ein Hexenmeister des Schattenrats und Schüler von Cho'gall, benutzte den zerbrochenen Blutsteinanhänger, um Mergothid nach Azeroth zu beschwören. Der Betrachter ist der Dämon, den der Rat aus dem Nether herbeirufen wollte."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Überreste der Unschuldigen"
 
     -- FH
@@ -5405,7 +5405,7 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_KC_BOSS_STORY_91919 =
         "Kommandant Andreon und sein Zwillingsbruder, Hauptmann Rothynn, wurden in die Turmwache aufgenommen und erhielten jeweils ein Mal von Karazhan, verzaubert mit der Leyenergie des Turms. Während Rothynns Geist im Keller des Meisters spukte, blieb Andreons Aufenthaltsort den Magiern, die Karazhan untersuchten, unbekannt. Heute findet man ihn unter den Untoten in den Krypten unter dem Turm."
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62670 =
-        "Diese eindringliche Abscheulichkeit entstand aus der grausamen Absicht des Schattenrats und manifestierte sich als eine Masse gequälter junger Seelen. O'jin und andere sensible Geister können die Schreie dieser armen Kinder hören, die als Rohstoffe für die abscheulichen Experimente des Rates verwendet wurden. Nur durch die Tötung dieser Abscheulichkeit können die unschuldigen Seelen endlich befreit werden."
+        "Diese eindringliche Abscheulichkeit entstand aus der grausamen Absicht des Schattenrats und manifestierte sich als eine Masse gequälter junger Seelen. O'jin und andere sensible Geister können die Schreie dieser armen Kinder hören, die als Rohstoffe für die abscheulichen Experimente des Rates verwendet wurden. Nur durch die Tötung dieser Abscheulichkeit können die unschuldigen Seelen endlich befreit werden.\n\nDie Kreatur hinterlässt ein kleines Holzschwert, das der Schlamm stark angegriffen hat. Ein Teil des Namens auf dem Griff ist noch lesbar."
     IJ_DB_RAID_MC_BOSS_STORY_57642 =
         "Während des Krieges der Drei Hämmer versuchte Zauberer-Thane Thaurissan, den Dunkeleisenklan durch die Beschwörung eines mächtigen Dieners vor der Niederlage zu retten. Stattdessen entfesselte er Ragnaros, dessen Ankunft den Schwarzfels entstehen ließ, Thaurissan tötete und die überlebenden Dunkeleisenzwerge versklavte. Nun tritt der Erste Kaiser als Untoter im Geschmolzenen Kern auf und gehört weiterhin zu den Bedrohungen im Dienste des Feuerfürsten."
     IJ_DB_RAID_MC_BOSS_57642_ABILITY_NAME_52722 = "Arkaner Riss"

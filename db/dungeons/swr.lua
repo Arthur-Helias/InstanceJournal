@@ -128,7 +128,7 @@ SWR.Bosses = {
             [5] = {IJDB.I[24], DropChance = 6},
             [6] = {IJDB.I[58276], DropChance = 1},
             [7] = {IJDB.I[70], DropChance = 6},
-            [8] = {IJDB.I[950], DropChance = 1}
+            [8] = {IJDB.I[950], DropChance = 0.2}
         }
     },
     [7] = { -- NOTE: Missing abilities

@@ -3725,15 +3725,15 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62652 = "Além de sua presença estabelecida nas ruínas do Castelo Tempestuosa, muito pouco se sabe sobre o passado ou os motivos específicos do Subjugador Halthas Shadecrest."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62664 = "Mycellakos"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62664 =
-        "Mycellakos é um fungo enorme e vivo que se originou de uma fonte de contaminação nas profundezas do castelo em ruínas. Seu núcleo irradia uma magia sombria e distorcida que levou os fungos ao redor a um estado de vida não natural. Como principal infectante da ilha, deve ser purgado para impedir a propagação do seu tecido necrótico."
+        "Os fungos vivos encontrados em Balor trazem vestígios de magia sombria. Após examinar as amostras, quem as investigou suspeita que todos tenham surgido de um fungo maior sob o castelo em ruínas. Mycellakos pode ser essa fonte."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62661 = "Eldermaw, o Primordial"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62661 =
         "A besta primordial conhecida como Presa Anciã permanece um enigma para os estudiosos, sem nenhuma documentação existente para explicar sua habitação nas Ruínas Forjadas pela Tempestade."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62665 = "Senhora Drazare"
-    IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Os relatos históricos silenciam sobre Lady Drazare; ela é reconhecida apenas como uma das entidades poderosas que habitam as ruínas de Balor."
-    IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for"
+    IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Lady Drazare é uma demônia alada que supervisiona os experimentos nas profundezas do Castelo Stormwrought. Ela guarda um fragmento da alma de Arthur de Balor, mantendo o espírito dele preso ao seu antigo lar."
+    IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for e Mergothid"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62673 =
-        "Um feiticeiro poderoso e de alto escalão do Conselho das Sombras, Ighal'for é um discípulo do perturbado Cho'gall. Ele empunha um pingente de Bloodstone quebrado para canalizar energias vazias e invocar aberrações além do Nether. Sua devoção fanática aos seus senhores demônios faz dele o principal arquiteto dos horrores que atualmente se desenrolam no castelo."
+        "Ighal'for, bruxo do Conselho das Sombras e discípulo de Cho'gall, usou o Pingente de Pedra Sangrenta Partido para invocar Mergothid em Azeroth. O observador é o demônio que o Conselho queria trazer de além do Éter."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Restos mortais do inocente"
 
     -- FH
@@ -5395,7 +5395,7 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_KC_BOSS_STORY_91919 =
         "O Comandante Andreon e seu irmão gêmeo, Capitão Rothynn, foram aceitos na guarda da torre e receberam, cada um, uma Marca de Karazhan, encantada com a energia de ley da torre. Enquanto o espírito de Rothynn assombrava o Porão do Mestre, o paradeiro de Andreon permanecia desconhecido para os magos que investigavam Karazhan. Agora ele é encontrado entre os mortos-vivos nas criptas sob a torre."
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62670 =
-        "Esta abominação assustadora nasceu da intenção cruel do Concílio das Sombras, manifestando-se como uma massa de jovens almas atormentadas. O'jin e outros espíritos sensíveis podem ouvir os gritos dessas pobres crianças, que foram usadas como matéria-prima para os vis experimentos do Conselho. Somente matando esta abominação as almas inocentes poderão finalmente ser libertadas."
+        "Esta abominação assustadora nasceu da intenção cruel do Concílio das Sombras, manifestando-se como uma massa de jovens almas atormentadas. O'jin e outros espíritos sensíveis podem ouvir os gritos dessas pobres crianças, que foram usadas como matéria-prima para os vis experimentos do Conselho. Somente matando esta abominação as almas inocentes poderão finalmente ser libertadas.\n\nA criatura deixa para trás uma pequena espada de madeira, muito corroída pelo lodo. Ainda é possível ler parte do nome gravado no punho."
     IJ_DB_RAID_MC_BOSS_STORY_57642 =
         "Durante a Guerra dos Três Martelos, o Feiticeiro-Thane Thaurissan tentou salvar o clã Ferro Negro da derrota invocando um servo poderoso. Em vez disso, libertou Ragnaros, cuja chegada ergueu a Montanha Rocha Negra, matou Thaurissan e deixou os Ferro Negro sobreviventes escravizados. Agora encontrado como um morto-vivo no Núcleo Derretido, o Primeiro Imperador permanece entre as ameaças a serviço do Senhor do Fogo."
     IJ_DB_RAID_MC_BOSS_57642_ABILITY_NAME_52722 = "Ruptura Arcana"

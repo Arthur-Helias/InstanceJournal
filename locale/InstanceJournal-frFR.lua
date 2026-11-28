@@ -3729,15 +3729,15 @@ if GetLocale() == "frFR" then
         "Hormis sa présence établie dans les ruines du château Stormwrought, on sait très peu de choses sur le passé ou les motivations spécifiques du subjugateur Halthas Shadecrest."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62664 = "Mycellakos"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62664 =
-        "Mycellakos est un champignon vivant massif provenant d'une source de contamination située profondément sous le château en ruine. Son noyau dégage une magie sombre et tordue qui a amené les champignons environnants dans un état de vie contre nature. En tant que principal infecteur de l’île, il doit être purgé pour arrêter la propagation de ses tissus nécrotiques."
+        "Les champignons vivants de Balor portent des traces de magie noire. Après examen des échantillons, l’hypothèse est qu’ils proviennent tous d’un champignon plus grand sous le château en ruine. Mycellakos pourrait en être la source."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62661 = "Gueule-Ancien le Primordial"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62661 =
         "La bête primordiale connue sous le nom de Eldermaw reste une énigme pour les érudits, sans qu'aucune documentation n'existe pour expliquer son habitation dans les ruines Stormwrought."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62665 = "Dame Drazaré"
-    IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Les récits historiques sont muets concernant Lady Drazare ; elle est reconnue uniquement comme l'une des entités puissantes habitant les ruines de Balor."
-    IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'pour"
+    IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Dame Drazare est une démone ailée qui supervise les expériences menées dans les profondeurs du château de Stormwrought. Elle détient un fragment de l’âme d’Arthur de Balor et retient ainsi son esprit dans son ancien foyer."
+    IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for et Mergothid"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62673 =
-        "Démoniste de haut rang et puissant du Conseil des Ombres, Ighal'for est un disciple du dérangé Cho'gall. Il brandit un pendentif en pierre de sang brisé pour canaliser les énergies du Vide et invoquer des aberrations au-delà du Nether. Son dévouement fanatique envers ses seigneurs démoniaques fait de lui le principal architecte des horreurs qui se déroulent actuellement dans le château."
+        "Ighal'for, démoniste du Conseil des ombres et disciple de Cho'gall, a utilisé le pendentif en pierre de sang brisé pour invoquer Mergothid en Azeroth. Ce tyrannœil est le démon que le Conseil voulait faire venir du Néant."
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Restes des innocents"
 
     -- FH
@@ -5405,7 +5405,7 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_KC_BOSS_STORY_91919 =
         "Le Commandant Andreon et son frère jumeau, le Capitaine Rothynn, furent admis dans la garde de la tour et reçurent chacun une Marque de Karazhan, enchantée par l’énergie tellurique de la tour. Tandis que l’esprit de Rothynn hantait la Cave du Maître, les mages enquêtant sur Karazhan ignoraient où se trouvait Andreon. On le trouve désormais parmi les morts-vivants des cryptes sous la tour."
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62670 =
-        "Cette abomination obsédante est née de l'intention cruelle du Conseil des Ombres, se manifestant par une masse de jeunes âmes tourmentées. O'jin et d'autres esprits sensibles peuvent entendre les cris de ces pauvres enfants, qui ont servi de matière première aux viles expériences du Conseil. Ce n’est qu’en tuant cette abomination que les âmes innocentes pourront enfin être libérées."
+        "Cette abomination obsédante est née de l'intention cruelle du Conseil des Ombres, se manifestant par une masse de jeunes âmes tourmentées. O'jin et d'autres esprits sensibles peuvent entendre les cris de ces pauvres enfants, qui ont servi de matière première aux viles expériences du Conseil. Ce n’est qu’en tuant cette abomination que les âmes innocentes pourront enfin être libérées.\n\nLa créature laisse derrière elle une petite épée en bois, rongée par la vase. Une partie du nom gravé sur la poignée reste lisible."
     IJ_DB_RAID_MC_BOSS_STORY_57642 =
         "Pendant la guerre des Trois Marteaux, le sorcier-thane Thaurissan chercha à sauver le clan Sombrefer de la défaite en invoquant un puissant serviteur. Il libéra à la place Ragnaros, dont l'arrivée fit surgir le mont Rochenoire, tua Thaurissan et réduisit les Sombrefer survivants en esclavage. Désormais présent sous forme de mort-vivant dans le Cœur du Magma, le Premier Empereur reste l'une des menaces au service du Seigneur du Feu."
     IJ_DB_RAID_MC_BOSS_57642_ABILITY_NAME_52722 = "Rupture des arcanes"
