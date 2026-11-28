@@ -2,6 +2,12 @@
 
 All changes to this project will be documented in this file.
 
+## [1.4.9] - 2026-11-28
+
+### Fixed
+
+- Fixed `esES` locale zone ids
+
 ## [1.4.8] - 2026-11-16
 
 ### Added
