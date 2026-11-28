@@ -1339,28 +1339,112 @@ if GetLocale() == "deDE" then
     -- Uldaman Bosses
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_6906 = "Die verlorenen Zwerge"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_6906 =
-        "Auf der Suche nach Ruhm und vor allem nach Reichtum nahmen die drei Brüder Eric, Olaf und Baelog einen Auftrag der Explorers' League an, um tief in die Hallen von Uldaman einzudringen und einer Gruppe von Forschern den Weg freizumachen. Für diese drei Zwerge bedeutete das „Freimachen eines Weges“ jedoch leider, dass sie sich „hoffnungslos in einem uralten Labyrinth verirrten“. Als stolze Zwerge kämpfen sie bis zum Ende darum, zu verhindern, dass die Geheimnisse von Uldaman und der Forscherliga in die Hände der Horde fallen."
+        "Auf der Suche nach Ruhm und vor allem nach Reichtum nahmen die drei Brüder Eric, Olaf und Baelog einen Auftrag der Explorers' League an, um tief in die Hallen von Uldaman einzudringen und einer Gruppe von Forschern den Weg freizumachen. Für diese drei Zwerge bedeutete das „Freimachen eines Weges“ jedoch leider, dass sie sich „hoffnungslos in einem uralten Labyrinth verirrten“. Als stolze Zwerge kämpfen sie bis zum Ende darum, zu verhindern, dass die Geheimnisse von Uldaman und der Forscherliga in die Hände der Horde fallen.\n\nProspektor Sturmlanze befürchtet, dass Baelog und seine Gefährten hinter den Linien der Troggs festsitzen, und schickt Abenteurer auf die Suche nach ihnen."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_baelog = "Baelog"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_baelog =
+        "Kämpft in dieser Begegnung an der Seite der anderen Zwerge."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_14516 = "Schlag"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_14516 =
+        "Fügt einem Ziel erhöhten körperlichen Schaden zu."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_15620 = "Schießen"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_15620 =
+        "Schießt auf ein Ziel und verursacht körperlichen Schaden."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_eric = "Eric „Der Flinke“"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_eric =
+        "Kämpft in dieser Begegnung an der Seite der anderen Zwerge."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_6268 = "Stürmender Angriff"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_6268 =
+        "Erhöht die Bewegungsgeschwindigkeit für 3 Sek. um 60% und erhöht den Schaden seines nächsten Angriffs."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_olaf = "Olaf"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_olaf =
+        "Kämpft in dieser Begegnung an der Seite der anderen Zwerge."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_8242 = "Schildschlag"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_8242 =
+        "Fügt einem Ziel körperlichen Schaden zu und betäubt es für 2 Sek."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_6910 = "Schwelge"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_6910 =
-        "Einige Koryphäen der prestigeträchtigen Entdeckerliga von Ironforge haben eine uralte Verbindung zwischen ihrem Volk und den Troggs vermutet und darauf hingewiesen, dass das Horten von Titanartefakten durch die Troggs ein Ausdruck der eigenen Ehrfurcht der Zwerge vor solchen wundersamen Geräten sei. Wenn das wahr ist, kann der als Revelosh bekannte Trogg als das Trogg-Äquivalent eines Archäologen angesehen werden, obwohl alle historisch denkenden Abenteurer, die ihm begegnen, eher geneigt wären, ihn einen Dieb zu nennen."
+        "Einige Koryphäen der prestigeträchtigen Entdeckerliga von Ironforge haben eine uralte Verbindung zwischen ihrem Volk und den Troggs vermutet und darauf hingewiesen, dass das Horten von Titanartefakten durch die Troggs ein Ausdruck der eigenen Ehrfurcht der Zwerge vor solchen wundersamen Geräten sei. Wenn das wahr ist, kann der als Revelosh bekannte Trogg als das Trogg-Äquivalent eines Archäologen angesehen werden, obwohl alle historisch denkenden Abenteurer, die ihm begegnen, eher geneigt wären, ihn einen Dieb zu nennen.\n\nRevelosh trägt den Schaft von Tsol, der mit dem Medaillon von Gni’kiv zum Stab der Prähistorie zusammengesetzt werden kann, der im Kartenraum von Uldaman verwendet wird."
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_15801 = "Blitzschlag"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_15801 =
+        "Fügt einem Ziel nach 3 Sek. Zauberzeit Naturschaden zu."
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_16006 = "Kettenblitzschlag"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_16006 =
+        "Fügt einem Ziel Naturschaden zu und springt auf nahe Gegner über. Trifft nach 3 Sek. Zauberzeit bis zu drei Ziele."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7228 = "Ironaya"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7228 =
         "Die Titanen errichteten den Uldaman-Komplex nicht direkt, sondern nutzten verschiedene Diener, um seine Megalithhallen zu errichten. Das Pantheon beauftragte den Wächter Ironaya mit der Überwachung des Baus und der Instandhaltung von Uldaman, doch mit der Zeit verfiel das einst beeindruckende Gewölbe zur Ruine. In der Kartenkammer hat Ironaya Jahrtausende in einer Art Stasis verbracht, den ursprünglichen Masterplan von Khaz'goroth analysiert und versucht, einen Weg zu finden, den Komplex wieder in seine ursprüngliche Funktionalität zu versetzen."
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_8374 = "Bogenzerkracher"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_8374 =
+        "Fügt Gegnern vor Ironaya körperlichen Schaden zu.\n\nLasst sie vom Rest der Gruppe wegschauen."
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_11876 = "Kriegsdonner"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_11876 =
+        "Fügt nahen Gegnern körperlichen Schaden zu und betäubt sie für 5 Sek."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7023 = "Obsidian-Wächter"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7023 =
-        "Der Obsidianwächter war für die Bewachung der Geheimnisse von Uldaman verantwortlich, bis er von einer unbekannten Macht verdorben wurde. Ursprünglich aus dem gleichen Stein wie die Hallen von Uldaman selbst gefertigt, wurde der Großteil seines Körpers durch dunkles Glas ersetzt, das Zauber reflektieren kann. Was auch immer für die Verwandlung des Obsidian-Wächters verantwortlich war, muss unglaublich mächtig sein, denn es ist nicht einfach, den verzauberten Stein eines Titanenkonstrukts zu verändern."
+        "Der Obsidianwächter war für die Bewachung der Geheimnisse von Uldaman verantwortlich, bis er von einer unbekannten Macht verdorben wurde. Ursprünglich aus dem gleichen Stein wie die Hallen von Uldaman selbst gefertigt, wurde der Großteil seines Körpers durch dunkles Glas ersetzt, das Zauber reflektieren kann. Was auch immer für die Verwandlung des Obsidian-Wächters verantwortlich war, muss unglaublich mächtig sein, denn es ist nicht einfach, den verzauberten Stein eines Titanenkonstrukts zu verändern.\n\nTabetha schickt einen Magier los, um die mächtige Energiequelle des Schildwächters für ihre Arbeit zu bergen."
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_9941 = "Zauberreflexion"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_9941 =
+        "Gewährt dem Obsidianschildwächter eine Chance von 20%, Zauber auf ihren Wirker zurückzuwerfen."
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_10061 = "Obsidiansplitter beschwören"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_10061 =
+        "Beschwört Obsidiansplitter, die den Schildwächter im Kampf unterstützen.\n\nHaltet die Splitter unter Kontrolle, während ihr den Schildwächter bekämpft."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7206 = "Uralter Steinbewahrer"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7206 =
         "Als einer von vielen Golems, die das große Titanengewölbe bewachten und leiteten, war der Uralte Steinwächter Teil einer kleinen Gruppe, die als Vermittler zwischen den Wächtern, die die Kontrolle über die Anlage hatten, und ihren vielen Dienern diente. Mit der Verderbnis des Obsidian-Wächters ist der Uralte Steinbewahrer der letzte seiner Art und erfüllt seine Pflicht, indem er die Geheimnisse der Titanen so gut es geht beschützt, bis er unvermeidlich abgeschaltet wird."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7291 = "Galgann-Feuerhammer"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7291 =
         "Als Reaktion auf die Entdeckung Uldamans durch die Bronzebart-Zwerge startete der Clan der Dunkeleisenzwerge eine Invasion des Gewölbes, um seinen angestammten Feinden den Zugang zu den mächtigen Artefakten darin zu verwehren. Galgann Firehammer, ein Senator aus Shadowforge City, wurde geschickt, um die weitere Ausgrabung von Uldaman zu überwachen, damit der Kaiser das zerstörerische Potenzial der Artefakte gegen die Feinde der Dunkeleisenzwerge nutzen kann."
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_3356 = "Flammenpeitsche"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_3356 =
+        "Fügt einem Ziel Feuerschaden zu und verringert seinen Feuerwiderstand für 45 Sek. um 10."
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_8053 = "Flammenschock"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_8053 =
+        "Fügt einem Ziel Feuerschaden und anschließend 12 Sek. lang alle 3 Sek. zusätzlichen Feuerschaden zu."
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_11969 = "Feuernova"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_11969 =
+        "Fügt Gegnern innerhalb von 10 Metern Feuerschaden zu."
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_9482 = "Flammen verstärken"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_9482 =
+        "Erhöht den von einem Ziel erlittenen Feuerschaden für 30 Sek. um 100."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_4854 = "Grimlok"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_4854 =
-        "In der Trogg-Gesellschaft wird der größte, stärkste und bösartigste Trogg oft durch Machtdemonstrationen zum Häuptling. Grimlok ist insofern ein wahres Genie, als er die Kontrolle über die Stonevault-Trogs durch Einschüchterung und etwas, was man als grobe psychologische Kriegsführung bezeichnen könnte, behalten konnte. Nachdem er einen tödlichen Basilisken trainiert hat, nutzt Grimlok die Drohung der Versteinerung durch seine Bestie, um mögliche Usurpatoren in Schach zu halten."
+        "In der Trogg-Gesellschaft wird der größte, stärkste und bösartigste Trogg oft durch Machtdemonstrationen zum Häuptling. Grimlok ist insofern ein wahres Genie, als er die Kontrolle über die Stonevault-Trogs durch Einschüchterung und etwas, was man als grobe psychologische Kriegsführung bezeichnen könnte, behalten konnte. Nachdem er einen tödlichen Basilisken trainiert hat, nutzt Grimlok die Drohung der Versteinerung durch seine Bestie, um mögliche Usurpatoren in Schach zu halten.\n\nGrimlok besitzt außerdem den Saphir, der zur Wiederherstellung einer zerbrochenen magischen Halskette benötigt wird."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_9532 = "Blitzschlag"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_9532 =
+        "Fügt einem Ziel nach 3 Sek. Zauberzeit Naturschaden zu."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8292 = "Kettenblitz"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8292 =
+        "Fügt einem Ziel Naturschaden zu und springt auf nahe Gegner über. Trifft nach 2,5 Sek. Zauberzeit bis zu drei Ziele."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8143 = "Totem des Erdstoßes"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8143 =
+        "Beschwört ein Totem, das regelmäßig Furcht-, Bezauberungs- und Schlafeffekte von Verbündeten innerhalb von 30 Metern entfernt.\n\nZerstört das Totem."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_6742 = "Blutdurst"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_6742 =
+        "Erhöht Grimloks Angriffsgeschwindigkeit für 30 Sek. um 30%."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_11892 = "Schrumpfen"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_11892 =
+        "Schrumpft nahe Gegner und verringert ihre Stärke und Ausdauer für 120 Sek."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_2748 = "Archaedas"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_2748 =
-        "Tief in Uldaman befindet sich eine Kammer, die einen der größten Schätze der Titanen enthält, der von Norgannon selbst geschaffen wurde. Bisher ist es jedoch keinem Entdecker gelungen, sich Zugang zu dem Relikt zu verschaffen, denn jeder Versuch, dies zu tun, aktiviert den großen Wächter Archaedas, einen riesigen Wächter, der Schatzsucher durch seine mächtigen Angriffe und eine wahre Armee von Dienern mühelos ausschaltet. Archaedas besteht aus einigen der ältesten und stärksten Steine ​​aus den Tiefen Uldamans und ist ein ebenso furchteinflößender wie uralter Feind."
+        "Tief in Uldaman befindet sich eine Kammer, die einen der größten Schätze der Titanen enthält, der von Norgannon selbst geschaffen wurde. Bisher ist es jedoch keinem Entdecker gelungen, sich Zugang zu dem Relikt zu verschaffen, denn jeder Versuch, dies zu tun, aktiviert den großen Wächter Archaedas, einen riesigen Wächter, der Schatzsucher durch seine mächtigen Angriffe und eine wahre Armee von Dienern mühelos ausschaltet. Archaedas besteht aus einigen der ältesten und stärksten Steine ​​aus den Tiefen Uldamans und ist ein ebenso furchteinflößender wie uralter Feind.\n\nHinter seiner Kammer liegen die Scheiben von Norgannon, die die Erschaffung der Irdenen und die Geschichte ihrer Verbindung zu Troggs und Zwergen dokumentieren."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_6524 = "Bodenbeben"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_6524 =
+        "Betäubt Gegner innerhalb von 20 Metern für 2 Sek."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10259 = "Irdenen Zwerg erwecken"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10259 =
+        "Erweckt regelmäßig einen Irdenen Verwalter oder Irdenen Hallenformer, der sich dem Kampf anschließt."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10260 = "Rekonstruieren"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10260 =
+        "Irdene Verwalter kanalisieren einen Zauber, der Archaedas im Verlauf von 20 Sek. heilt.\n\nBesiegt die Verwalter, damit sie den Boss nicht reparieren."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10252 = "Irdene Wächter erwecken"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10252 =
+        "Erweckt im Verlauf des Kampfes sechs Irdene Wächter, die sich dem Kampf anschließen."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10258 = "Gewölbewächter erwecken"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10258 =
+        "Erweckt im Verlauf des Kampfes zwei Gewölbewächter, die sich dem Kampf anschließen."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_5568 = "Trampeln"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_5568 =
+        "Gewölbewächter fügen Gegnern innerhalb von 10 Metern körperlichen Schaden zu."
 
     -- DMN
     IJ_DB_DUNGEON_DMN_NAME = "Dire Maul North"

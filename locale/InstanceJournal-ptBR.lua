@@ -1335,28 +1335,112 @@ if GetLocale() == "ptBR" then
     -- Uldaman Bosses
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_6906 = "Os anões perdidos"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_6906 =
-        "Em busca de fama e, mais importante, fortuna, os três irmãos Eric, Olaf e Baelog assinaram um contrato com a Liga dos Exploradores para mergulhar fundo nos corredores de Uldaman e abrir caminho para um grupo de pesquisadores. Para esses três anões, no entanto, \"abrir caminho\" infelizmente implicava \"ficar irremediavelmente perdido em um antigo labirinto\". Anões orgulhosos até o fim, eles lutam para evitar que os segredos de Uldaman e da Liga dos Exploradores caiam nas mãos da Horda."
+        "Em busca de fama e, mais importante, fortuna, os três irmãos Eric, Olaf e Baelog assinaram um contrato com a Liga dos Exploradores para mergulhar fundo nos corredores de Uldaman e abrir caminho para um grupo de pesquisadores. Para esses três anões, no entanto, \"abrir caminho\" infelizmente implicava \"ficar irremediavelmente perdido em um antigo labirinto\". Anões orgulhosos até o fim, eles lutam para evitar que os segredos de Uldaman e da Liga dos Exploradores caiam nas mãos da Horda.\n\nO Prospector Stormpike teme que Baelog e seus companheiros tenham ficado presos atrás das linhas dos troggs e envia aventureiros para encontrá-los."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_baelog = "Baelog"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_baelog =
+        "Luta ao lado dos outros anões neste encontro."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_14516 = "Golpe"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_14516 =
+        "Causa dano físico aumentado a um alvo."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_15620 = "Disparar"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_15620 =
+        "Dispara contra um alvo, causando dano físico."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_eric = "Eric \"O Veloz\""
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_eric =
+        "Luta ao lado dos outros anões neste encontro."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_6268 = "Investida Acelerada"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_6268 =
+        "Aumenta a velocidade de movimento em 60% por 3 s e aumenta o dano do próximo ataque."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_olaf = "Olaf"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_olaf =
+        "Luta ao lado dos outros anões neste encontro."
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_8242 = "Golpe de Escudo"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_8242 =
+        "Causa dano físico a um alvo e o atordoa por 2 s."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_6910 = "Revelar"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_6910 =
-        "Alguns luminares da prestigiosa Liga dos Exploradores de Altaforja teorizaram uma ligação ancestral entre seu povo e os troggs, e apontaram para o acúmulo de artefatos titânicos pelos troggs como um reflexo da própria reverência dos anões por tais dispositivos maravilhosos. Se isso for verdade, o trogg conhecido como Revelosh pode ser considerado o trogg equivalente a um arqueólogo, embora qualquer aventureiro com mentalidade histórica que o encontre esteja mais inclinado a chamá-lo de ladrão."
+        "Alguns luminares da prestigiosa Liga dos Exploradores de Altaforja teorizaram uma ligação ancestral entre seu povo e os troggs, e apontaram para o acúmulo de artefatos titânicos pelos troggs como um reflexo da própria reverência dos anões por tais dispositivos maravilhosos. Se isso for verdade, o trogg conhecido como Revelosh pode ser considerado o trogg equivalente a um arqueólogo, embora qualquer aventureiro com mentalidade histórica que o encontre esteja mais inclinado a chamá-lo de ladrão.\n\nRevelosh carrega a Haste de Tsol, que pode ser unida ao Medalhão de Gni’kiv para formar o Cajado de Prehistoria usado na sala do mapa de Uldaman."
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_15801 = "Raio"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_15801 =
+        "Causa dano de Natureza a um alvo após um lançamento de 3 s."
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_16006 = "Cadeia de Raios"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_16006 =
+        "Causa dano de Natureza a um alvo e salta para inimigos próximos, atingindo até três alvos após um lançamento de 3 s."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7228 = "Ironaya"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7228 =
         "Os titãs não construíram o complexo de Uldaman diretamente, mas utilizaram vários servos para criar seus salões megalíticos. O Panteão confiou ao vigia Ironaya a supervisão da construção e manutenção de Uldaman, mas com o passar do tempo, a outrora imponente abóbada caiu em ruínas. Dentro da câmara do mapa, Ironaya passou milênios em uma forma de êxtase, analisando o plano mestre original elaborado por Khaz'goroth e tentando encontrar uma maneira de restaurar o complexo à sua funcionalidade original."
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_8374 = "Golpe em Arco"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_8374 =
+        "Causa dano físico aos inimigos à frente de Ironaya.\n\nMantenha-a de costas para o grupo."
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_11876 = "Pisada de Guerra"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_11876 =
+        "Causa dano físico aos inimigos próximos e os atordoa por 5 s."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7023 = "Sentinela Obsidiana"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7023 =
-        "A Sentinela Obsidiana foi responsável por guardar os segredos de Uldaman até ser afetado pela corrupção por uma força desconhecida. Originalmente feito da mesma pedra dos salões de Uldaman, este guardião teve a maior parte de seu corpo substituída por vidro escuro capaz de refletir feitiços. O que quer que tenha sido responsável pela transformação do Sentinela Obsidiana deve ser incrivelmente potente, pois não é fácil alterar a pedra encantada de uma construção titânica."
+        "A Sentinela Obsidiana foi responsável por guardar os segredos de Uldaman até ser afetado pela corrupção por uma força desconhecida. Originalmente feito da mesma pedra dos salões de Uldaman, este guardião teve a maior parte de seu corpo substituída por vidro escuro capaz de refletir feitiços. O que quer que tenha sido responsável pela transformação do Sentinela Obsidiana deve ser incrivelmente potente, pois não é fácil alterar a pedra encantada de uma construção titânica.\n\nTabetha envia um mago para recuperar a poderosa fonte de energia da sentinela para seu trabalho."
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_9941 = "Reflexão de Feitiços"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_9941 =
+        "Concede à Sentinela Obsidiana 20% de chance de refletir feitiços de volta ao lançador."
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_10061 = "Evocar Estilhaço de Obsidiana"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_10061 =
+        "Evoca Estilhaços de Obsidiana para ajudar a sentinela em combate.\n\nMantenha os estilhaços sob controle enquanto enfrenta a sentinela."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7206 = "Guardião de Pedra Antigo"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7206 =
         "Um dos muitos golens que trabalhavam e operavam o grande cofre titânico, o Antigo Guardião da Pedra fazia parte de um pequeno grupo que servia como intermediário entre os vigias deixados no controle da instalação e seus muitos servos. Com a corrupção do Obsidian Sentinel, o Ancient Stone Keeper é o último de sua espécie, cumprindo seu dever de proteger os segredos dos titãs da melhor maneira possível até seu inevitável desligamento."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7291 = "Martelo de Fogo Galgann"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7291 =
         "Reagindo à descoberta de Uldaman pelos anões Barbabronze, o clã Ferro Negro montou uma invasão ao cofre para impedir que seus inimigos ancestrais acessassem os poderosos artefatos contidos nele. Galgann Firehammer, um senador da Cidade de Shadowforge, foi enviado para supervisionar a escavação contínua de Uldaman para que o imperador pudesse aproveitar o potencial destrutivo dos artefatos contra os inimigos dos Dark Irons."
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_3356 = "Açoite Flamejante"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_3356 =
+        "Causa dano de Fogo a um alvo e reduz sua resistência ao Fogo em 10 por 45 s."
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_8053 = "Choque Flamejante"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_8053 =
+        "Causa dano de Fogo a um alvo, seguido de dano de Fogo adicional a cada 3 s por 12 s."
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_11969 = "Nova de Fogo"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_11969 =
+        "Causa dano de Fogo aos inimigos em um raio de 10 m."
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_9482 = "Amplificar Chamas"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_9482 =
+        "Aumenta em 100 o dano de Fogo recebido por um alvo por 30 s."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_4854 = "Grimlok"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_4854 =
-        "Na sociedade trogg, o trogg maior, mais forte e mais cruel muitas vezes se torna chefe através de demonstrações de poder. Grimlok é um gênio comparativo porque manteve o controle dos troggs Stonevault por meio de intimidação e do que pode ser considerado uma guerra psicológica grosseira. Tendo treinado um basilisco mortal, Grimlok usa a ameaça de petrificação por sua besta para manter quaisquer possíveis usurpadores na linha."
+        "Na sociedade trogg, o trogg maior, mais forte e mais cruel muitas vezes se torna chefe através de demonstrações de poder. Grimlok é um gênio comparativo porque manteve o controle dos troggs Stonevault por meio de intimidação e do que pode ser considerado uma guerra psicológica grosseira. Tendo treinado um basilisco mortal, Grimlok usa a ameaça de petrificação por sua besta para manter quaisquer possíveis usurpadores na linha.\n\nGrimlok também possui a safira necessária para restaurar um colar mágico quebrado."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_9532 = "Raio"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_9532 =
+        "Causa dano de Natureza a um alvo após um lançamento de 3 s."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8292 = "Raio em Cadeia"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8292 =
+        "Causa dano de Natureza a um alvo e salta para inimigos próximos, atingindo até três alvos após um lançamento de 2,5 s."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8143 = "Totem Sísmico"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8143 =
+        "Evoca um totem que remove periodicamente efeitos de Medo, Encantamento e Sono dos aliados em um raio de 30 m.\n\nDestrua o totem."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_6742 = "Sede de sangue"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_6742 =
+        "Aumenta a velocidade de ataque de Grimlok em 30% por 30 s."
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_11892 = "Encolher"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_11892 =
+        "Encolhe os inimigos próximos e reduz sua Força e Vigor por 120 s."
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_2748 = "Arqueadas"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_2748 =
-        "Nas profundezas de Uldaman existe uma câmara que contém um dos maiores tesouros dos titãs, criada pelo próprio Norgannon. No entanto, até agora nenhum explorador conseguiu obter acesso à relíquia, pois qualquer tentativa de fazê-lo ativa o grande observador Archaedas, um imenso guardião que despacha facilmente os caçadores de tesouros através de seus ataques poderosos e de um verdadeiro exército de servos. Feito com algumas das pedras mais antigas e fortes extraídas das profundezas de Uldaman, Archaedas é um inimigo tão formidável quanto antigo."
+        "Nas profundezas de Uldaman existe uma câmara que contém um dos maiores tesouros dos titãs, criada pelo próprio Norgannon. No entanto, até agora nenhum explorador conseguiu obter acesso à relíquia, pois qualquer tentativa de fazê-lo ativa o grande observador Archaedas, um imenso guardião que despacha facilmente os caçadores de tesouros através de seus ataques poderosos e de um verdadeiro exército de servos. Feito com algumas das pedras mais antigas e fortes extraídas das profundezas de Uldaman, Archaedas é um inimigo tão formidável quanto antigo.\n\nAlém de sua câmara estão os Discos de Norgannon, um registro da criação dos terranos e da história que os liga aos troggs e anões."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_6524 = "Tremor de solo"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_6524 =
+        "Atordoa os inimigos em um raio de 20 m por 2 s."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10259 = "Despertar Anão Terrano"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10259 =
+        "Desperta periodicamente um Custódio Terrano ou Escultor de Salões Terrano para entrar na luta."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10260 = "Reconstruir"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10260 =
+        "Custódios Terranos canalizam um feitiço que cura Archaedas ao longo de 20 s.\n\nDerrote os custódios para impedir que reparem o boss."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10252 = "Despertar Guardiões Terranos"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10252 =
+        "Desperta seis Guardiões Terranos para entrar na luta conforme a batalha avança."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10258 = "Despertar Guardião da Câmara"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10258 =
+        "Desperta dois Guardiões da Câmara para entrar na luta conforme a batalha avança."
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_5568 = "Atropelar"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_5568 =
+        "Guardiões da Câmara causam dano físico aos inimigos em um raio de 10 m."
 
     -- DMN
     IJ_DB_DUNGEON_DMN_NAME = "Mau Mau Norte"

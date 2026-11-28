@@ -1650,28 +1650,112 @@ IJ_DB_DUNGEON_ULDA_STORY =
 -- Uldaman Bosses
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_6906 = "The Lost Dwarves"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_6906 =
-    "Seeking fame and, more importantly, fortune, the three brothers Eric, Olaf, and Baelog took on a contract from the Explorers' League to delve deep into the halls of Uldaman and clear a path for a group of researchers. For these three dwarves, however, \"clearing a path\" unfortunately entailed \"getting hopelessly lost in an ancient labyrinth.\" Proud dwarves to the end, they fight to prevent the secrets of Uldaman and the Explorers' League from falling into the hands of the Horde."
+    "Seeking fame and, more importantly, fortune, the three brothers Eric, Olaf, and Baelog took on a contract from the Explorers' League to delve deep into the halls of Uldaman and clear a path for a group of researchers. For these three dwarves, however, \"clearing a path\" unfortunately entailed \"getting hopelessly lost in an ancient labyrinth.\" Proud dwarves to the end, they fight to prevent the secrets of Uldaman and the Explorers' League from falling into the hands of the Horde.\n\nProspector Stormpike fears that Baelog and his companions were trapped behind the trogg lines and sends adventurers to find them."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_baelog = "Baelog"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_baelog =
+    "Fights alongside the other dwarves in this encounter."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_14516 = "Strike"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_14516 =
+    "Deals increased Physical damage to a target."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_15620 = "Shoot"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_15620 =
+    "Shoots at a target, dealing Physical damage."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_eric = "Eric \"The Swift\""
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_eric =
+    "Fights alongside the other dwarves in this encounter."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_6268 = "Rushing Charge"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_6268 =
+    "Increases movement speed by 60% for 3 seconds and increases the damage of his next attack."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_olaf = "Olaf"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_olaf =
+    "Fights alongside the other dwarves in this encounter."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_8242 = "Shield Slam"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_8242 =
+    "Deals Physical damage to a target and stuns it for 2 seconds."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_6910 = "Revelosh"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_6910 =
-    "Some luminaries in Ironforge's prestigious Explorers' League have theorized an ancestral link between their people and the troggs, and pointed towards the troggs' hoarding of titan artifacts as a reflection of the dwarves' own reverence for such wondrous devices. If that is true, the trogg known as Revelosh can be considered the trogg equivalent of an archaeologist, although any historically minded adventurers who encounter him would be more inclined to call him a thief."
+    "Some luminaries in Ironforge's prestigious Explorers' League have theorized an ancestral link between their people and the troggs, and pointed towards the troggs' hoarding of titan artifacts as a reflection of the dwarves' own reverence for such wondrous devices. If that is true, the trogg known as Revelosh can be considered the trogg equivalent of an archaeologist, although any historically minded adventurers who encounter him would be more inclined to call him a thief.\n\nRevelosh carries the Shaft of Tsol, which can be joined with the Gni'kiv Medallion to form the Staff of Prehistoria used in Uldaman's map room."
+IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_15801 = "Lightning Bolt"
+IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_15801 =
+    "Deals Nature damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_16006 = "Chain Lightning"
+IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_16006 =
+    "Deals Nature damage to a target and chains to nearby enemies, affecting up to three targets after a 3-second cast."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_7228 = "Ironaya"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_7228 =
     "The titans did not construct the Uldaman complex directly but utilized various servants to create its megalithic halls. The Pantheon entrusted the watcher Ironaya with overseeing the construction and maintenance of Uldaman, but as time passed, the once awe-inspiring vault fell to ruin. Within the map chamber, Ironaya has spent millennia in a form of stasis, analyzing the original master plan drawn up by Khaz'goroth and attempting to find a way to restore the complex to its original functionality."
+IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_8374 = "Arcing Smash"
+IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_8374 =
+    "Deals Physical damage to enemies in front of Ironaya.\n\nKeep her facing away from the group."
+IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_11876 = "War Stomp"
+IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_11876 =
+    "Deals Physical damage to nearby enemies and stuns them for 5 seconds."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_7023 = "Obsidian Sentinel"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_7023 =
-    "The Obsidian Sentinel was responsible for guarding Uldaman's secrets until it was affected by corruption by an unknown force. Originally crafted from the same stone as the halls of Uldaman itself, this keeper has had the majority of its body replaced with dark glass capable of reflecting spells. Whatever was responsible for the Obsidian Sentinel's transformation must be incredibly potent, for it is not easy to alter the enchanted stone of a titan construct."
+    "The Obsidian Sentinel was responsible for guarding Uldaman's secrets until it was affected by corruption by an unknown force. Originally crafted from the same stone as the halls of Uldaman itself, this keeper has had the majority of its body replaced with dark glass capable of reflecting spells. Whatever was responsible for the Obsidian Sentinel's transformation must be incredibly potent, for it is not easy to alter the enchanted stone of a titan construct.\n\nTabetha sends a mage to recover the sentinel's powerful energy source for her work."
+IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_9941 = "Spell Reflection"
+IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_9941 =
+    "Gives the Obsidian Sentinel a 20% chance to reflect spells back at their caster."
+IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_10061 = "Summon Obsidian Shard"
+IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_10061 =
+    "Summons Obsidian Shards to aid the sentinel in battle.\n\nKeep the shards under control while fighting the sentinel."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_7206 = "Ancient Stone Keeper"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_7206 =
     "One of many golems that staffed and operated the great titan vault, the Ancient Stone Keeper was part of a small group that served as an intermediary between the watchers left in control of the facility and their many servants. With the corruption of the Obsidian Sentinel, the Ancient Stone Keeper is the last of its kind, performing its duty by protecting the secrets of the titans as best it can until its inevitable shutdown."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_7291 = "Galgann Firehammer"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_7291 =
     "Reacting to the discovery of Uldaman by Bronzebeard dwarves, the Dark Iron clan mounted an invasion of the vault to stop their ancestral foes from accessing the powerful artifacts within. Galgann Firehammer, a senator from Shadowforge City, was sent to oversee the continued excavation of Uldaman so that the emperor may harness the artifacts' destructive potential against the Dark Irons' enemies."
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_3356 = "Flame Lash"
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_3356 =
+    "Deals Fire damage to a target and reduces its Fire resistance by 10 for 45 seconds."
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_8053 = "Flame Shock"
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_8053 =
+    "Deals Fire damage to a target, followed by additional Fire damage every 3 seconds for 12 seconds."
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_11969 = "Fire Nova"
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_11969 =
+    "Deals Fire damage to enemies within 10 yards."
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_9482 = "Amplify Flames"
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_9482 =
+    "Increases the Fire damage taken by a target by 100 for 30 seconds."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_4854 = "Grimlok"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_4854 =
-    "In trogg society, the biggest, strongest, and most vicious trogg often becomes chieftain through displays of power. Grimlok is a comparative genius in that he has maintained control of the Stonevault troggs through intimidation and what might be considered crude psychological warfare. Having trained a deadly basilisk, Grimlok uses the threat of petrification by his beast to keep any would-be usurpers in line."
+    "In trogg society, the biggest, strongest, and most vicious trogg often becomes chieftain through displays of power. Grimlok is a comparative genius in that he has maintained control of the Stonevault troggs through intimidation and what might be considered crude psychological warfare. Having trained a deadly basilisk, Grimlok uses the threat of petrification by his beast to keep any would-be usurpers in line.\n\nGrimlok also possesses the sapphire needed to restore a shattered magical necklace."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_9532 =
+    "Deals Nature damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8292 = "Chain Bolt"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8292 =
+    "Deals Nature damage to a target and chains to nearby enemies, affecting up to three targets after a 2.5-second cast."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8143 = "Tremor Totem"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8143 =
+    "Summons a totem that periodically removes Fear, Charm, and Sleep effects from allies within 30 yards.\n\nDestroy the totem."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_6742 = "Bloodlust"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_6742 =
+    "Increases Grimlok's attack speed by 30% for 30 seconds."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_11892 = "Shrink"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_11892 =
+    "Shrinks nearby enemies and reduces their Strength and Stamina for 120 seconds."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_2748 = "Archaedas"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_2748 =
-    "Deep within Uldaman is a chamber containing one of the greatest treasures of the titans, created by Norgannon himself. However, thus far no explorers have managed to gain access to the relic, for any attempt at doing so activates the great watcher Archaedas, an immense guardian who easily dispatches treasure seekers through his powerful attacks and a veritable army of servants. Crafted from some of the oldest, strongest stone taken from Uldaman's depths, Archaedas is a foe as formidable as he is ancient."
+    "Deep within Uldaman is a chamber containing one of the greatest treasures of the titans, created by Norgannon himself. However, thus far no explorers have managed to gain access to the relic, for any attempt at doing so activates the great watcher Archaedas, an immense guardian who easily dispatches treasure seekers through his powerful attacks and a veritable army of servants. Crafted from some of the oldest, strongest stone taken from Uldaman's depths, Archaedas is a foe as formidable as he is ancient.\n\nBeyond his chamber lie the Discs of Norgannon, a record of the creation of the earthen and the history linking them to troggs and dwarves."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_6524 = "Ground Tremor"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_6524 =
+    "Stuns enemies within 20 yards for 2 seconds."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10259 = "Awaken Earthen Dwarf"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10259 =
+    "Periodically awakens an Earthen Custodian or Earthen Hallshaper to join the fight."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10260 = "Reconstruct"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10260 =
+    "Earthen Custodians channel a spell that heals Archaedas over 20 seconds.\n\nDefeat the custodians to prevent them from repairing the boss."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10252 = "Awaken Earthen Guardians"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10252 =
+    "Awakens six Earthen Guardians to join the fight as the battle progresses."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10258 = "Awaken Vault Warder"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10258 =
+    "Awakens two Vault Warders to join the fight as the battle progresses."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_5568 = "Trample"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_5568 =
+    "Vault Warders deal Physical damage to enemies within 10 yards."
 
 -- Uldaman Loot
 IJ_LOOT_NAME_9399 = "Precision Arrow"

@@ -1745,28 +1745,112 @@ if GetLocale() == "zhCN" then
     -- Uldaman Bosses
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_6906 = "失踪的矮人"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_6906 =
-        "为了寻求名誉，更重要的是为了财富，埃里克、奥拉夫和贝洛格三兄弟接受了探险家联盟的一份合同，深入奥达曼的大厅，为一群研究人员扫清道路。然而，对于这三个矮人来说，“扫清道路”不幸地意味着“绝望地迷失在古老的迷宫中”。作为骄傲的矮人，他们坚持到底，为防止奥达曼和探险者联盟的秘密落入部落手中而奋斗。"
+        "为了寻求名誉，更重要的是为了财富，埃里克、奥拉夫和贝洛格三兄弟接受了探险家联盟的一份合同，深入奥达曼的大厅，为一群研究人员扫清道路。然而，对于这三个矮人来说，“扫清道路”不幸地意味着“绝望地迷失在古老的迷宫中”。作为骄傲的矮人，他们坚持到底，为防止奥达曼和探险者联盟的秘密落入部落手中而奋斗。\n\n勘察员雷矛担心巴尔洛戈和他的同伴被困在穴居人的防线后方，于是派冒险者去寻找他们。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_baelog = "巴尔洛戈"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_baelog =
+        "在本场战斗中与其他矮人并肩作战。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_14516 = "打击"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_14516 =
+        "对一个目标造成提高的物理伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_15620 = "射击"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_15620 =
+        "射击一个目标，造成物理伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_eric = "艾瑞克「迅捷」"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_eric =
+        "在本场战斗中与其他矮人并肩作战。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_6268 = "急速冲锋"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_6268 =
+        "移动速度提高60%，持续3秒，并提高下一次攻击的伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_olaf = "奥拉夫"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_olaf =
+        "在本场战斗中与其他矮人并肩作战。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_8242 = "盾牌猛击"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_8242 =
+        "对一个目标造成物理伤害并使其昏迷2秒。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_6910 = "鲁维罗什"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_6910 =
-        "铁炉堡久负盛名的探险者联盟中的一些名人提出了他们的人民和穴居人之间祖先联系的理论，并指出穴居人囤积泰坦文物反映了矮人对这种奇妙装置的崇敬。如果这是真的，那么被称为 鲁维罗什 的穴居人就可以被认为是相当于考古学家的穴居人，尽管任何有历史头脑的冒险家遇到他会更倾向于称他为小偷。"
+        "铁炉堡久负盛名的探险者联盟中的一些名人提出了他们的人民和穴居人之间祖先联系的理论，并指出穴居人囤积泰坦文物反映了矮人对这种奇妙装置的崇敬。如果这是真的，那么被称为 鲁维罗什 的穴居人就可以被认为是相当于考古学家的穴居人，尽管任何有历史头脑的冒险家遇到他会更倾向于称他为小偷。\n\n鲁维罗什携带着索尔之杖，可以与尼基夫徽章组合成史前法杖，在奥达曼的地图室中使用。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_15801 = "闪电箭"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_15801 =
+        "施法3秒后，对一个目标造成自然伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_16006 = "闪电链"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_16006 =
+        "施法3秒后，对一个目标造成自然伤害，并跳向附近敌人，最多影响三个目标。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7228 = "艾隆纳亚"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7228 =
         "泰坦们并没有直接建造奥达曼建筑群，而是利用各种仆人来建造其巨石大厅。万神殿委托观察者伊罗纳亚监督奥达曼的建造和维护，但随着时间的流逝，这座曾经令人敬畏的金库逐渐变成了废墟。在地图室内，艾诺纳亚以一种停滞状态度过了数千年，分析卡兹格罗斯最初制定的总体规划，并试图找到一种方法来恢复该建筑群的原始功能。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_8374 = "圆弧斩"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_8374 =
+        "对艾隆纳亚前方的敌人造成物理伤害。\n\n让她背对队伍。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_11876 = "战争践踏"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_11876 =
+        "对附近敌人造成物理伤害并使其昏迷5秒。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7023 = "黑曜石哨兵"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7023 =
-        "黑曜石哨兵负责守护奥达曼的秘密，直到它受到未知力量的腐败影响。这个守护者最初是用与奥达曼大厅相同的石头制成的，它的大部分身体都被能够反射法术的深色玻璃所取代。无论是什么导致了黑曜石哨兵的转变，都必须非常强大，因为改变泰坦构造体的魔法石并不容易。"
+        "黑曜石哨兵负责守护奥达曼的秘密，直到它受到未知力量的腐败影响。这个守护者最初是用与奥达曼大厅相同的石头制成的，它的大部分身体都被能够反射法术的深色玻璃所取代。无论是什么导致了黑曜石哨兵的转变，都必须非常强大，因为改变泰坦构造体的魔法石并不容易。\n\n塔贝萨派遣一位法师取回哨兵强大的能量源，用于她的工作。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_9941 = "法术反射"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_9941 =
+        "使黑曜石哨兵有20%的几率将法术反射给施法者。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_10061 = "召唤黑曜石碎片"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_10061 =
+        "召唤黑曜石碎片协助哨兵作战。\n\n与哨兵战斗时控制好这些碎片。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7206 = "古代的石头看守者"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7206 =
         "远古石像守护者是负责管理和操作巨大泰坦穹顶的众多傀儡之一，他是一个小团体的一部分，该团体充当控制该设施的观察者和他们的众多仆人之间的中间人。随着黑曜石哨兵的腐化，远古石守者成为同类中的最后一个，通过尽最大努力保护泰坦的秘密来履行其职责，直到其不可避免的关闭。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7291 = "加加恩·火锤"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7291 =
         "铜须矮人发现奥达曼后，黑铁氏族发起了对金库的入侵，以阻止他们的祖先敌人获取其中强大的神器。影炉城的参议员加尔甘·火锤被派去监督奥达曼的持续挖掘工作，以便皇帝能够利用这些文物的破坏潜力来对抗黑铁的敌人。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_3356 = "烈焰鞭笞"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_3356 =
+        "对一个目标造成火焰伤害，并使其火焰抗性降低10点，持续45秒。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_8053 = "烈焰震击"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_8053 =
+        "对一个目标造成火焰伤害，随后每3秒造成额外火焰伤害，持续12秒。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_11969 = "火焰新星"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_11969 =
+        "对10码范围内的敌人造成火焰伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_9482 = "火焰增效"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_9482 =
+        "使一个目标受到的火焰伤害提高100点，持续30秒。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_4854 = "格瑞姆洛克"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_4854 =
-        "在穴居人社会中，最大、最强、最凶恶的穴居人常常通过展示权力成为酋长。格里姆洛克是一个比较天才的人，因为他通过恐吓和可能被认为是粗暴的心理战来维持对石穴穴居人的控制。在训练了一只致命的蛇怪后，格里姆洛克利用他的野兽石化的威胁来阻止任何潜在的篡夺者。"
+        "在穴居人社会中，最大、最强、最凶恶的穴居人常常通过展示权力成为酋长。格里姆洛克是一个比较天才的人，因为他通过恐吓和可能被认为是粗暴的心理战来维持对石穴穴居人的控制。在训练了一只致命的蛇怪后，格里姆洛克利用他的野兽石化的威胁来阻止任何潜在的篡夺者。\n\n格瑞姆洛克还持有修复一条破碎魔法项链所需的蓝宝石。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_9532 =
+        "施法3秒后，对一个目标造成自然伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8292 = "链状闪电"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8292 =
+        "施法2.5秒后，对一个目标造成自然伤害，并跳向附近敌人，最多影响三个目标。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8143 = "战栗图腾"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8143 =
+        "召唤一个图腾，周期性地移除30码范围内友方单位的恐惧、魅惑和睡眠效果。\n\n摧毁图腾。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_6742 = "嗜血术"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_6742 =
+        "使格瑞姆洛克的攻击速度提高30%，持续30秒。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_11892 = "缩小"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_11892 =
+        "使附近敌人体型缩小，并降低其力量和耐力，持续120秒。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_2748 = "阿扎达斯"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_2748 =
-        "奥达曼深处有一个密室，里面藏有泰坦最伟大的宝藏之一，由诺甘农亲自创造。然而，到目前为止，还没有任何探险家能够成功进入该遗迹，因为任何这样做的尝试都会激活伟大的观察者阿凯达斯，他是一个巨大的守护者，可以通过他强大的攻击和名副其实的仆人军队轻易地消灭寻宝者。阿凯达斯由奥达曼深处最古老、最坚固的石头制成，是一个既古老又可怕的敌人。"
+        "奥达曼深处有一个密室，里面藏有泰坦最伟大的宝藏之一，由诺甘农亲自创造。然而，到目前为止，还没有任何探险家能够成功进入该遗迹，因为任何这样做的尝试都会激活伟大的观察者阿凯达斯，他是一个巨大的守护者，可以通过他强大的攻击和名副其实的仆人军队轻易地消灭寻宝者。阿凯达斯由奥达曼深处最古老、最坚固的石头制成，是一个既古老又可怕的敌人。\n\n他的房间深处存放着诺甘农圆盘，记录了土灵的创造过程，以及他们与穴居人和矮人之间的历史联系。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_6524 = "大地震颤"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_6524 =
+        "使20码范围内的敌人昏迷2秒。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10259 = "唤醒土灵矮人"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10259 =
+        "周期性地唤醒一个土灵看守或土灵塑像师加入战斗。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10260 = "重建"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10260 =
+        "土灵看守引导一个法术，在20秒内治疗阿扎达斯。\n\n击败看守，阻止他们修复首领。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10252 = "唤醒土灵守卫"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10252 =
+        "随着战斗进行，唤醒六个土灵守卫加入战斗。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10258 = "唤醒地窟看守者"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10258 =
+        "随着战斗进行，唤醒两个地窟看守者加入战斗。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_5568 = "践踏"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_5568 =
+        "地窟看守者对10码范围内的敌人造成物理伤害。"
 
     -- Uldaman Loot
     IJ_LOOT_NAME_9399 = "精准之箭"
