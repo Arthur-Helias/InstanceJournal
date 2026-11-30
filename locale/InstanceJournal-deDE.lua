@@ -1269,6 +1269,21 @@ if GetLocale() == "deDE" then
         "Umhüllt den Zaubernden mit 3 Blitzladungen, die Angreifern Naturschaden zufügen können. Jeder Gegenschlag verbraucht eine Ladung. Bannt diesen magischen Effekt."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx der Schänder"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "Ein alter Satyr, der im alten Tempel von Elune herumschleicht."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807 = "Gedankenschinden"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807 =
+        "Fügt einem Gegner über 3 Sekunden Schattenschaden zu und verringert sein Bewegungstempo um 50%."
+    IJ_DB_DUNGEON_BFD_BOSS_NAME_12876 = "Baron Aquanis"
+    IJ_DB_DUNGEON_BFD_BOSS_STORY_12876 =
+        "Aquanis ist ein verderbter Wasserelementar unter den überfluteten Ruinen des Mondschreins. Je'neu Sancrea vom Irdenen Ring sucht nach seiner seltsamen Wasserkugel, um den Ursprung seiner Verderbnis zu ergründen."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning = "Beschwörung"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning =
+        "Nehmt während der Quest Unter den Ruinen den Tiefenkern aus dem versunkenen Tiefenstein in den Ruinen des Mondschreins, um Baron Aquanis zu beschwören."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043 = "Frostblitz"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043 =
+        "Fügt einem Gegner Frostschaden zu und verringert sein Bewegungstempo 4 Sekunden lang."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907 = "Frostnova"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907 =
+        "Fügt Gegnern in der Nähe Frostschaden zu und hält sie bis zu 8 Sekunden lang fest."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Alte Serra'kis"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "Viele der Kreaturen, die unter den Ruinen des Mondschreins schwammen, wurden zu Nahrungszwecken getötet, nachdem der Kult des Schattenhammers Einzug gehalten hatte, doch der größte Drescher im Wasser erwies sich als uneinholbar, und diejenigen, die darauf beharrten, ihn zu jagen, kamen unweigerlich bei dem Versuch ums Leben."
@@ -7517,6 +7532,7 @@ if GetLocale() == "deDE" then
     IJ_NPC_NAME_820 = "Scout Riell"
     IJ_QUEST_NAME_6922 = "Baron Aquanis"
     IJ_QUEST_OBJECTIVE_6922 = "Bringt die seltsame Wasserkugel zu Je'neu Sancrea am Außenposten Zoram'gar im Eschental."
+    IJ_LOOT_NAME_16782 = "Seltsame Wasserkugel"
     IJ_NPC_NAME_12736 = "Je'neu Sancrea"
     IJ_QUEST_NAME_6561 = "Blackfathom-Schurkerei"
     IJ_QUEST_OBJECTIVE_6561 = "Bringt den Kopf von Twilight Lord Kelris zu Bashana Runetotem in Thunder Bluff."

@@ -1624,6 +1624,21 @@ if GetLocale() == "zhCN" then
         "使施法者被3层闪电护盾包围，可能对攻击者造成自然伤害。每次反击消耗一层。驱散此魔法效果。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "污染者维尔塞拉克斯"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "一位远古萨特，潜伏在艾露恩的古老神殿中。"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807 = "精神鞭笞"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807 =
+        "对一名敌人引导3秒，持续造成暗影伤害，并使其移动速度降低50%。"
+    IJ_DB_DUNGEON_BFD_BOSS_NAME_12876 = "阿奎尼斯男爵"
+    IJ_DB_DUNGEON_BFD_BOSS_STORY_12876 =
+        "阿奎尼斯是潜伏在月神殿遗迹水下的腐化水元素。大地之环的耶努·萨克雷想研究他携带的奇怪水球，查明腐化的源头。"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning = "召唤"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning =
+        "在任务“废墟之间”期间，从月神殿遗迹水下的深渊之石中取出深渊之核，即可召唤阿奎尼斯男爵。"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043 = "寒冰箭"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043 =
+        "对一名敌人造成冰霜伤害，并使其移动速度降低，持续4秒。"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907 = "冰霜新星"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907 =
+        "对附近的敌人造成冰霜伤害，并使其无法移动，最多持续8秒。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "老瑟拉吉斯"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "在暮光之锤邪教定居后，许多在月神殿废墟下游泳的生物都被杀死作为食物，但事实证明水中最大的长尾鲨是无法捕获的，那些坚持狩猎它的人不可避免地会在尝试中死亡。"

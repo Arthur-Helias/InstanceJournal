@@ -1267,6 +1267,21 @@ if GetLocale() == "frFR" then
         "Entoure le lanceur de 3 charges de foudre pouvant infliger des dégâts de Nature aux attaquants. Chaque riposte consomme une charge. Dissipez cet effet magique."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx le Profanateur"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "Un ancien satyre, rôdant dans l'ancien temple d'Élune."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807 = "Fouet mental"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807 =
+        "Canalise des dégâts d’Ombre sur un ennemi pendant 3 secondes et réduit sa vitesse de déplacement de 50%."
+    IJ_DB_DUNGEON_BFD_BOSS_NAME_12876 = "Baron Aquanis"
+    IJ_DB_DUNGEON_BFD_BOSS_STORY_12876 =
+        "Aquanis est un élémentaire d’eau corrompu qui se trouve sous les ruines immergées du sanctuaire lunaire. Je'neu Sancrea, du Cercle terrestre, cherche le globe qu’il porte afin de découvrir l’origine de sa corruption."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning = "Invocation"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning =
+        "Pendant la quête Parmi les ruines, prenez le noyau dans la Pierre de la Brasse, immergée dans les ruines du sanctuaire lunaire, pour invoquer le Baron Aquanis."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043 = "Éclair de givre"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043 =
+        "Inflige des dégâts de Givre à un ennemi et le ralentit pendant 4 secondes."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907 = "Nova de givre"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907 =
+        "Inflige des dégâts de Givre aux ennemis proches et les immobilise jusqu’à 8 secondes."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Vieux Serra'kis"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "De nombreuses créatures nageant sous les ruines du sanctuaire lunaire ont été tuées pour se nourrir après que le culte du Marteau du Crépuscule ait élu domicile, mais le plus gros renard de l'eau s'est avéré inattrapable, et ceux qui ont persisté à le chasser sont inévitablement morts dans cette tentative."
@@ -7513,6 +7528,7 @@ if GetLocale() == "frFR" then
     IJ_NPC_NAME_820 = "Éclaireur Riell"
     IJ_QUEST_NAME_6922 = "Baron Aquanis"
     IJ_QUEST_OBJECTIVE_6922 = "Apportez l'étrange globe d'eau à Je'neu Sancrea, à l'avant-poste de Zoram'gar, Orneval."
+    IJ_LOOT_NAME_16782 = "Étrange globe d’eau"
     IJ_NPC_NAME_12736 = "Je'neu Sancrea"
     IJ_QUEST_NAME_6561 = "Méchant de Fathom Noire"
     IJ_QUEST_OBJECTIVE_6561 = "Apportez la tête du Seigneur du Crépuscule Kelris au Totem runique de Bashana à Thunder Bluff."

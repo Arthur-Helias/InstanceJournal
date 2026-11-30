@@ -1265,6 +1265,21 @@ if GetLocale() == "ptBR" then
         "Envolve o lançador em 3 cargas de raios que podem causar dano de Natureza aos atacantes. Cada retaliação consome uma carga. Dissipe este efeito mágico."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx, o Profanador"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "Um antigo sátiro, escondido no antigo templo de Eluna."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807 = "Açoite Mental"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807 =
+        "Canaliza dano de Sombra em um inimigo por 3 segundos e reduz sua velocidade de movimento em 50%."
+    IJ_DB_DUNGEON_BFD_BOSS_NAME_12876 = "Barão Aquanis"
+    IJ_DB_DUNGEON_BFD_BOSS_STORY_12876 =
+        "Aquanis é um elemental da água corrompido que vive sob as águas das ruínas do santuário lunar. Je'neu Sancrea, do Anel da Terra, procura o globo que ele carrega para descobrir o que o corrompeu."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning = "Invocação"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning =
+        "Durante a missão Entre as ruínas, pegue o Núcleo das Profundezas na Pedra Profunda, submersa nas ruínas do santuário lunar, para invocar o Barão Aquanis."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043 = "Seta de Gelo"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043 =
+        "Causa dano de Gelo a um inimigo e reduz sua velocidade de movimento por 4 segundos."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907 = "Nova Congelante"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907 =
+        "Causa dano de Gelo aos inimigos próximos e os imobiliza por até 8 segundos."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Velho Serra'kis"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "Muitas das criaturas que nadavam sob as Ruínas do Santuário Lunar foram mortas para comer depois que o culto do Martelo do Crepúsculo fixou residência, mas o maior debulhador na água provou ser incapturável, e aqueles que persistiram em caçá-lo inevitavelmente morreram na tentativa."
@@ -7489,6 +7504,7 @@ if GetLocale() == "ptBR" then
     IJ_NPC_NAME_820 = "Batedor Riell"
     IJ_QUEST_NAME_6922 = "Barão Aquanis"
     IJ_QUEST_OBJECTIVE_6922 = "Leve o Estranho Globo de Água para Je'neu Sancrea no Posto Avançado Zoram'gar, Vale Gris."
+    IJ_LOOT_NAME_16782 = "Estranho Globo de Água"
     IJ_NPC_NAME_12736 = "Je'neu Sancrea"
     IJ_QUEST_NAME_6561 = "Vilania Negra"
     IJ_QUEST_OBJECTIVE_6561 = "Leve a cabeça do Lorde do Crepúsculo Kelris para Bashana Runetotem em Thunder Bluff."

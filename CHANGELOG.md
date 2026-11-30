@@ -6,6 +6,7 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added `Baron Aquanis` and `Mind Flay` for `Velthelaxx the Defiler` in `Blackfathom Deeps`
 - Added boss mechanics, summoning guidance for `Grubbis`, and missing loot in `Gnomeregan`
 - Added missing abilities, optional encounters for `Roogug` and `Razorfen Spearhide`, and `Thornspike` loot in `Razorfen Kraul`
 - Added boss mechanics and guidance for `Crescent Grove`

@@ -1529,6 +1529,21 @@ IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550 =
     "Surrounds the caster with 3 charges of lightning that can deal Nature damage to attackers. Each retaliation consumes a charge. Dispel this Magic effect."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx the Defiler"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "An ancient satyr, skulking in the ancient temple to Elune."
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807 = "Mind Flay"
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807 =
+    "Channels Shadow damage into an enemy over 3 seconds and reduces their movement speed by 50%."
+IJ_DB_DUNGEON_BFD_BOSS_NAME_12876 = "Baron Aquanis"
+IJ_DB_DUNGEON_BFD_BOSS_STORY_12876 =
+    "Aquanis is a corrupted water elemental found beneath the flooded Moonshrine Ruins. Je'neu Sancrea of the Earthen Ring seeks the strange globe he carries to learn what corrupted him."
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning = "Summoning"
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning =
+    "While on Amongst the Ruins, take the Fathom Core from the submerged Fathom Stone in the Moonshrine Ruins to summon Baron Aquanis."
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043 = "Frostbolt"
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043 =
+    "Deals Frost damage to an enemy and slows their movement for 4 seconds."
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907 = "Frost Nova"
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907 =
+    "Deals Frost damage to nearby enemies and roots them for up to 8 seconds."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Old Serra'kis"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
     "Many of the creatures swimming beneath the Moonshrine Ruins were killed for food after the Twilight's Hammer cult took up residence, but the largest thresher in the water proved to be uncatchable, and those who persisted in hunting it inevitably died in the attempt."

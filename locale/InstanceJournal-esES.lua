@@ -1267,6 +1267,21 @@ if GetLocale() == "esES" then
         "Rodea al taumaturgo con 3 cargas de relámpagos que pueden infligir daño de Naturaleza a los atacantes. Cada represalia consume una carga. Disipa este efecto mágico."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx el Profanador"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "Un antiguo sátiro, merodeando en el antiguo templo de Elune."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807 = "Tortura mental"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807 =
+        "Canaliza daño de las Sombras sobre un enemigo durante 3 segundos y reduce su velocidad de movimiento un 50%."
+    IJ_DB_DUNGEON_BFD_BOSS_NAME_12876 = "Barón Aquanis"
+    IJ_DB_DUNGEON_BFD_BOSS_STORY_12876 =
+        "Aquanis es un elemental de agua corrupto que habita bajo las ruinas inundadas del santuario lunar. Je'neu Sancrea, del Anillo de la Tierra, busca el globo que porta para descubrir qué lo corrompió."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning = "Invocación"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning =
+        "Durante la misión Entre las ruinas, recoge el núcleo de la Piedra de Profundidad, sumergida en las ruinas del santuario lunar, para invocar al Barón Aquanis."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043 = "Descarga de Escarcha"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043 =
+        "Inflige daño de Escarcha a un enemigo y reduce su velocidad de movimiento durante 4 segundos."
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907 = "Nova de Escarcha"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907 =
+        "Inflige daño de Escarcha a los enemigos cercanos y los inmoviliza durante un máximo de 8 segundos."
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Viejo Serra'kis"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "Muchas de las criaturas que nadaban bajo las Ruinas del Santuario Lunar fueron asesinadas para alimentarse después de que el culto del Martillo Crepuscular se estableciera, pero el trillador más grande en el agua resultó ser imposible de capturar, y aquellos que persistieron en cazarlo inevitablemente murieron en el intento."
@@ -7500,6 +7515,7 @@ if GetLocale() == "esES" then
     IJ_NPC_NAME_820 = "Explorador Riell"
     IJ_QUEST_NAME_6922 = "Barón Aquanis"
     IJ_QUEST_OBJECTIVE_6922 = "Llévale la extraña esfera de agua a Je'neu Sancrea en el puesto avanzado de Zoram'gar, Vallefresno."
+    IJ_LOOT_NAME_16782 = "Extraña esfera de agua"
     IJ_NPC_NAME_12736 = "Je'neu Sancrea"
     IJ_QUEST_NAME_6561 = "Villanía de Brazanegra"
     IJ_QUEST_OBJECTIVE_6561 = "Lleva la cabeza de Twilight Lord Kelris a Bashana Runetotem en Thunder Bluff."

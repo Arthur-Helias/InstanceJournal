@@ -141,7 +141,7 @@ BFD.Bosses = {
             }
         }
     },
-    [5] = { -- NOTE: Missing abilities
+    [5] = {
         Id = "62530",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "velthelaxx" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "velthelaxx" .. IMPF,
@@ -149,6 +149,14 @@ BFD.Bosses = {
         Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_62530,
         MapCoordinateX = 55.3,
         MapCoordinateY = 63.6,
+        Abilities = {
+            [1] = {
+                Id = "18807",
+                Icon = "Spell_Shadow_SiphonMana",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807
+            }
+        },
         Loot = {
             [1] = {IJDB.I[58120], DropChance = 25}, 
             [2] = {IJDB.I[58121], DropChance = 25}, 
@@ -157,6 +165,42 @@ BFD.Bosses = {
         }
     },
     [6] = {
+        Id = "12876",
+        Portrait = IMP .. IMPD .. "dme\\hydrospawn" .. IMPP,
+        Frame = IMP .. IMPD .. "dme\\hydrospawn" .. IMPF,
+        Name = IJ_DB_DUNGEON_BFD_BOSS_NAME_12876,
+        Story = IJ_DB_DUNGEON_BFD_BOSS_STORY_12876,
+        IsSummoned = true,
+        MapCoordinateX = 44.9,
+        MapCoordinateY = 83.6,
+        MapIsBelow = true,
+        Abilities = {
+            [1] = {
+                Id = "aquanissummoning",
+                Icon = "INV_Misc_StoneTablet_01",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning
+            },
+            [2] = {
+                Id = "15043",
+                Icon = "Spell_Frost_FrostBolt02",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043,
+                Flags = {IMAF.Magic}
+            },
+            [3] = {
+                Id = "14907",
+                Icon = "Spell_Frost_FrostNova",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907,
+                Flags = {IMAF.Magic}
+            }
+        },
+        Loot = {
+            [1] = {IJDB.I[16782], DropChance = 100}
+        }
+    },
+    [7] = {
         Id = "4830",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "serrakis" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "serrakis" .. IMPF,
@@ -178,7 +222,7 @@ BFD.Bosses = {
             [3] = {IJDB.I[6901], DropChance = 33}
         }
     },
-    [7] = {
+    [8] = {
         Id = "4832",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "kelris" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "kelris" .. IMPF,
@@ -207,7 +251,7 @@ BFD.Bosses = {
             [3] = {IJDB.I[80719], DropChance = 15}
         }
     },
-    [8] = {
+    [9] = {
         Id = "4829",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "akumai" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "akumai" .. IMPF,
