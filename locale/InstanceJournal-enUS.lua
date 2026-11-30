@@ -1588,21 +1588,78 @@ IJ_DB_DUNGEON_GNOMEREGAN_STORY =
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7361 = "Grubbis"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7361 =
     "The radioactive gas that flooded the city was meant to anger the troggs and kill the gnomes, and Thermaplugg's plan was brutally effective. One trogg, however, reacted oddly to the substance: Grubbis grew. And grew. It was a side effect that Sicco had not anticipated, but he's never been one to waste valuable (and dangerous) resources. This giant trogg now patrols the tunnels of Gnomeregan. His loyal basilisk pet, Chomper, helps Grubbis sniff out gas leaks, tasty fungi, and even tastier intruders."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_NAME_grubbisevent = "Summoning"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_EFFECT_grubbisevent =
+    "Speak to Blastmaster Emi Shortfuse and protect her from waves of troggs while she seals the tunnels. Grubbis emerges with his basilisk, Chomper."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7079 = "Viscous Fallout"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7079 =
     "The formerly robust and elegantly complex waterways of Gnomeregan are now an irradiated mess filled with toxic slime. A lone water elemental who had dwelt in the gnomes' aquifer became trapped in the contamination, and the pollution corrupted its pure form. It currently wanders the halls of Gnomeregan in anger and agony, a liquid embodiment of the vile poison of Thermaplugg's betrayal."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_NAME_21687 = "Toxic Volley"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_EFFECT_21687 =
+    "Poisons nearby enemies, dealing Nature damage immediately and additional Nature damage over time."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6235 = "Electrocutioner 6000"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6235 =
     "Mekgineer Thermaplugg is not a patient gnome. Rather than putting his inventions through a battery of tests to determine their safety and effectiveness, he rushes them into the field and moves on to the next project. The Electrocutioner 6000 was his first attempt at harnessing electricity as a weapon via a super-charged mechano-tank. Lieutenant Tom \"Sizzlepants\" Crankle, the only soldier to survive piloting the Electrocutioner, is now something of a hero among the leper gnomes."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11082 = "Megavolt"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11082 =
+    "Deals Nature damage to enemies in a cone in front of the Electrocutioner."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11085 = "Chain Bolt"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11085 =
+    "Deals Nature damage with a bolt that jumps to nearby enemies, hitting up to three targets."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_15605 = "Shock"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_15605 =
+    "Deals Nature damage to a single enemy."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6229 = "Crowd Pummeler 9-60"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6229 =
     "In Gnomeregan's heyday, inventors would compete for status by pitting their creations against one another. The mekgineer Oglethorpe Obnoticus built an unbeatable robot, and this earned his respect in the high tinker's court. Sicco Thermaplugg stole Obnoticus's blueprints and then made a giant version of the machine. He set his forgery loose, and the horrific results drove the ruling council to banish the innocent Obnoticus. The Crowd Pummeler 9-60 is still one of Thermaplugg's favorite (stolen) inventions."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_5568 = "Trample"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_5568 =
+    "Deals physical damage to nearby enemies."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_8374 = "Arcing Smash"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_8374 =
+    "Deals physical damage to enemies in a frontal cone."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_10887 = "Crowd Pummel"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_10887 =
+    "Deals physical damage to nearby enemies, knocks them back, and can interrupt spellcasting."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6228 = "Dark Iron Ambassador"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6228 =
     "Nobody knows why an ambassador of the Dark Iron dwarves was sent to the fallen capital city of Gnomeregan. Some rumors spread that the Dark Irons had a deal with Thermaplugg to direct the troggs to Gnomeregan from their operations in Uldaman where the troggs originated."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_9053 = "Fireball"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_9053 =
+    "Hurls a fireball that deals Fire damage to an enemy."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_12544 = "Frost Armor"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_12544 =
+    "Increases the Ambassador's armor and can chill enemies who strike him in melee."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_6136 = "Chilled"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_6136 =
+    "Reduces movement speed and melee attack speed."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7800 = "Mekgineer Thermaplugg"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7800 =
     "Murderer, traitor, and self-proclaimed king of the gnomes, the mekgineer Sicco Thermaplugg rules over the radioactive halls of Gnomeregan with a malfunctioning iron fist. His subjects are numerous, vicious, and insane enough to defend their crazed king against any intrusion from the upper world. It is Thermaplugg's madness that makes him so dangerous; he possesses the cunning to destroy everything around him, with no thought for his own life. There is a reason that even the monsters of Gnomeregan fear him."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stageone = "Stage One"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stageone =
+    "Thermaplugg starts the fight with a single-target knockback and activates bomb dispensers."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_10101 = "Knock Away"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_10101 =
+    "Deals physical damage to an enemy and knocks them back."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11511 = "Activate Bomb A"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11511 =
+    "Activates a dispenser that periodically releases Walking Bombs."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stagetwo = "Stage Two"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stagetwo =
+    "At about 50% health, Thermaplugg switches to an area knockback and activates bomb dispensers more often."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11130 = "Knock Away"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11130 =
+    "Deals physical damage to nearby enemies and knocks them back."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11795 = "Activate Bomb B"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11795 =
+    "Continues activating Walking Bomb dispensers at shorter intervals."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_walkingbombs = "Walking Bombs"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_walkingbombs =
+    "Walking Bombs emerge from active dispensers throughout the fight. Press the button on an active dispenser to shut it off."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11504 = "Walking Bomb Effect"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11504 =
+    "The bomb detonates, dealing damage to nearby enemies."
 
 -- Gnomeregan Loot
 IJ_LOOT_NAME_9445 = "Grubbis Paws"
@@ -1614,6 +1671,7 @@ IJ_LOOT_NAME_9453 = "Toxic Revenger"
 IJ_LOOT_NAME_9454 = "Acidic Walkers"
 IJ_LOOT_NAME_9446 = "Electrocutioner Leg"
 IJ_LOOT_NAME_9447 = "Electrocutioner Lagnut"
+IJ_LOOT_NAME_6893 = "Workshop Key"
 IJ_LOOT_NAME_9448 = "Spidertank Oilrag"
 IJ_LOOT_NAME_9449 = "Manual Crowd Pummeler"
 IJ_LOOT_NAME_9450 = "Gnomebot Operating Boots"

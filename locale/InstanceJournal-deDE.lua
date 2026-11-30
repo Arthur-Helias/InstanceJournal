@@ -1303,23 +1303,82 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7361 = "Grubbis"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7361 =
         "Das radioaktive Gas, das die Stadt überflutete, sollte die Troggs verärgern und die Gnome töten, und Thermapluggs Plan war brutal wirksam. Ein Trogg reagierte jedoch seltsam auf die Substanz: Grubbis wuchs. Und wuchs. Es war ein Nebeneffekt, mit dem Sicco nicht gerechnet hatte, aber er war nie jemand, der wertvolle (und gefährliche) Ressourcen verschwendete. Dieser riesige Trogg patrouilliert jetzt in den Tunneln von Gnomeregan. Sein treuer Basilisk-Haustier Chomper hilft Grubbis dabei, Gaslecks, schmackhafte Pilze und noch schmackhaftere Eindringlinge aufzuspüren."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_NAME_grubbisevent = "Beschwörung"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_EFFECT_grubbisevent =
+        "Sprecht mit Sprengmeisterin Emi Kurzlunte und beschützt sie vor den Troggwellen, während sie die Tunnel versiegelt. Grubbis erscheint mit seinem Basilisken Mampfer."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7079 = "Viskoser Fallout"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7079 =
         "Die ehemals robusten und elegant komplexen Wasserstraßen von Gnomeregan sind heute ein verstrahltes Durcheinander voller giftigem Schleim. Ein einsamer Wasserelementar, der im Grundwasserleiter der Gnome gelebt hatte, wurde in der Verunreinigung gefangen und die Verunreinigung verdarb seine reine Form. Derzeit wandert es voller Wut und Qual durch die Hallen von Gnomeregan, eine flüssige Verkörperung des abscheulichen Giftes von Thermapluggs Verrat."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_NAME_21687 = "Toxische Salve"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_EFFECT_21687 =
+        "Vergiftet Gegner in der Nähe und fügt ihnen sofort sowie im Laufe der Zeit Naturschaden zu."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6235 = "Elektroschocker 6000"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6235 =
         "Mekgineer Thermaplugg ist kein geduldiger Gnom. Anstatt seine Erfindungen einer Reihe von Tests zu unterziehen, um ihre Sicherheit und Wirksamkeit zu ermitteln, schickt er sie schnell ins Feld und geht zum nächsten Projekt über. Der Electrocutioner 6000 war sein erster Versuch, Elektrizität mithilfe eines aufgeladenen Mechanopanzers als Waffe zu nutzen. Leutnant Tom „Sizzlepants“ Crankle, der einzige Soldat, der die Steuerung des Electrocutioner überlebt hat, ist mittlerweile so etwas wie ein Held unter den Leprazwergen."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11082 = "Megavolt"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11082 =
+        "Fügt Gegnern in einem Kegel vor dem Elektrokutor Naturschaden zu."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11085 = "Kettenblitz"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11085 =
+        "Schleudert einen Blitz, der Naturschaden verursacht und auf bis zu drei Gegner in der Nähe überspringt."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_15605 = "Schock"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_15605 =
+        "Fügt einem einzelnen Gegner Naturschaden zu."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6229 = "Crowd Pummeler 9-60"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6229 =
         "In Gnomeregans Blütezeit konkurrierten Erfinder um ihren Status, indem sie ihre Kreationen gegeneinander ausspielten. Der Mekgineer Oglethorpe Obnoticus baute einen unschlagbaren Roboter, der sich am Hofe des Hochtüftlers Respekt einbrachte. Sicco Thermaplugg hat die Baupläne von Obnoticus gestohlen und dann eine riesige Version der Maschine hergestellt. Er ließ seine Fälschung los, und die schrecklichen Ergebnisse veranlassten den herrschenden Rat, den unschuldigen Obnoticus zu verbannen. Der Crowd Pummeler 9-60 ist immer noch eine der beliebtesten (gestohlenen) Erfindungen von Thermaplugg."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_5568 = "Trampeln"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_5568 =
+        "Fügt Gegnern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_8374 = "Bogenschlag"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_8374 =
+        "Fügt Gegnern in einem frontalen Kegel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_10887 = "Massenprügel"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_10887 =
+        "Fügt Gegnern in der Nähe körperlichen Schaden zu, stößt sie zurück und kann gewirkte Zauber unterbrechen."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6228 = "Botschafter der Dunkeleisenzwerge"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6228 =
         "Niemand weiß, warum ein Botschafter der Dunkeleisenzwerge in die gefallene Hauptstadt Gnomeregan geschickt wurde. Einige Gerüchte verbreiteten sich, dass die Dunkeleisenzwerge einen Deal mit Thermaplugg hatten, um die Troggs von ihren Operationen in Uldaman, wo die Troggs ihren Ursprung hatten, nach Gnomeregan zu leiten."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_9053 = "Feuerball"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_9053 =
+        "Schleudert einen Feuerball, der einem Gegner Feuerschaden zufügt."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_12544 = "Frostrüstung"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_12544 =
+        "Erhöht die Rüstung des Botschafters und kann Gegner unterkühlen, die ihn im Nahkampf treffen."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_6136 = "Unterkühlt"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_6136 =
+        "Verringert das Bewegungstempo und die Nahkampfangriffsgeschwindigkeit."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7800 = "Mekgineer Thermaplugg"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7800 =
         "Der Mekgineer Sicco Thermaplugg, Mörder, Verräter und selbsternannter König der Gnome, herrscht mit einer defekten Eisenfaust über die radioaktiven Hallen von Gnomeregan. Seine Untertanen sind zahlreich, bösartig und verrückt genug, um ihren verrückten König gegen jedes Eindringen der Oberwelt zu verteidigen. Es ist Thermapluggs Wahnsinn, der ihn so gefährlich macht; Er besitzt die List, alles um sich herum zu zerstören, ohne an sein eigenes Leben zu denken. Es gibt einen Grund, warum sogar die Monster von Gnomeregan ihn fürchten."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stageone = "Erste Phase"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stageone =
+        "Thermaplugg beginnt den Kampf mit einem Rückstoß gegen einzelne Ziele und aktiviert Bombenspender."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_10101 = "Wegschlagen"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_10101 =
+        "Fügt einem Gegner körperlichen Schaden zu und stößt ihn zurück."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11511 = "Bombe A aktivieren"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11511 =
+        "Aktiviert einen Spender, der regelmäßig wandelnde Bomben freisetzt."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stagetwo = "Zweite Phase"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stagetwo =
+        "Bei etwa 50% Gesundheit wechselt Thermaplugg zu einem Flächenrückstoß und aktiviert seine Bombenspender häufiger."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11130 = "Wegschlagen"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11130 =
+        "Fügt Gegnern in der Nähe körperlichen Schaden zu und stößt sie zurück."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11795 = "Bombe B aktivieren"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11795 =
+        "Aktiviert die Spender für wandelnde Bomben in kürzeren Abständen."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_walkingbombs = "Wandelnde Bomben"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_walkingbombs =
+        "Wandelnde Bomben kommen während des Kampfes aus aktiven Spendern. Drückt den Knopf eines aktiven Spenders, um ihn abzuschalten."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11504 = "Effekt der wandelnden Bombe"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11504 =
+        "Die Bombe explodiert und fügt Gegnern in der Nähe Schaden zu."
 
     IJ_LOOT_NAME_910011 = "Kleiner Verprügler"
+    IJ_LOOT_NAME_6893 = "Werkstattschlüssel"
+    IJ_LOOT_NAME_81275 = "Intakte Haupteinheit des Stampfers"
     IJ_LOOT_NAME_910089 = "Mampfers Prügel"
     IJ_LOOT_NAME_910090 = "Basiliskenblaster"
     IJ_LOOT_NAME_910092 = "Giftiger Schürhaken"

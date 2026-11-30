@@ -36,14 +36,23 @@ GNOMEREGAN.Entrances = {
     }
 }
 GNOMEREGAN.Bosses = {
-    [1] = { -- NOTE: Missing abilities
+    [1] = {
         Id = "7361",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "grubbis" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "grubbis" .. IMPF,
         Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7361,
         Story = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7361,
+        IsSummoned = true,
         MapCoordinateX = 87.0,
         MapCoordinateY = 38.2,
+        Abilities = {
+            [1] = {
+                Id = "grubbisevent",
+                Icon = "INV_Misc_Bomb_05",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_NAME_grubbisevent,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_EFFECT_grubbisevent
+            }
+        },
         Loot = {
             [1] = {IJDB.I[9445], DropChance = 25}, 
             [2] = {IJDB.I[80737], DropChance = 25}, 
@@ -54,7 +63,7 @@ GNOMEREGAN.Bosses = {
             [7] = {IJDB.I[910094], DropChance = 100}
         }
     },
-    [2] = { -- NOTE: Missing abilities
+    [2] = {
         Id = "7079",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "fallout" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "fallout" .. IMPF,
@@ -62,6 +71,15 @@ GNOMEREGAN.Bosses = {
         Story = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7079,
         MapCoordinateX = 65.6,
         MapCoordinateY = 29.9,
+        Abilities = {
+            [1] = {
+                Id = "21687",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_NAME_21687,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_EFFECT_21687,
+                Flags = {IMAF.Poison}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[9452], DropChance = 33}, 
             [2] = {IJDB.I[9453], DropChance = 33}, 
@@ -70,7 +88,7 @@ GNOMEREGAN.Bosses = {
             [5] = {IJDB.I[910103], DropChance = 100}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = {
         Id = "6235",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "electrocutioner" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "electrocutioner" .. IMPF,
@@ -78,15 +96,36 @@ GNOMEREGAN.Bosses = {
         Story = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6235,
         MapCoordinateX = 32.6,
         MapCoordinateY = 41.4,
+        Abilities = {
+            [1] = {
+                Id = "11082",
+                Icon = "Spell_Nature_ChainLightning",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11082,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11082
+            },
+            [2] = {
+                Id = "11085",
+                Icon = "Spell_Nature_ChainLightning",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11085,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11085
+            },
+            [3] = {
+                Id = "15605",
+                Icon = "Spell_Nature_WispHeal",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_15605,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_15605
+            }
+        },
         Loot = {
             [1] = {IJDB.I[9446], DropChance = 33}, 
             [2] = {IJDB.I[9447], DropChance = 33}, 
             [3] = {IJDB.I[9448], DropChance = 33},
             [4] = {IJDB.I[910093], DropChance = 50},
-            [5] = {IJDB.I[910117], DropChance = 100}
+            [5] = {IJDB.I[910117], DropChance = 100},
+            [6] = {IJDB.I[6893], DropChance = 100}
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [4] = {
         Id = "6229",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "pummeler" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "pummeler" .. IMPF,
@@ -94,15 +133,36 @@ GNOMEREGAN.Bosses = {
         Story = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6229,
         MapCoordinateX = 44.7,
         MapCoordinateY = 88.5,
+        Abilities = {
+            [1] = {
+                Id = "5568",
+                Icon = "Spell_Nature_NaturesWrath",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_5568,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_5568
+            },
+            [2] = {
+                Id = "8374",
+                Icon = "Ability_Warrior_Cleave",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_8374,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_8374
+            },
+            [3] = {
+                Id = "10887",
+                Icon = "INV_Gauntlets_04",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_10887,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_10887
+            }
+        },
         Loot = {
             [1] = {IJDB.I[9449], DropChance = 33}, 
             [2] = {IJDB.I[9450], DropChance = 33}, 
             [3] = {IJDB.I[80740], DropChance = 33},
             [4] = {IJDB.I[910011], DropChance = 50},
-            [5] = {IJDB.I[910118], DropChance = 100}
+            [5] = {IJDB.I[910118], DropChance = 100},
+            [6] = {IJDB.I[81275], DropChance = 0.8}
         }
     },
-    [5] = { -- NOTE: Missing abilities
+    [5] = {
         Id = "6228",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "ambassador" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "ambassador" .. IMPF,
@@ -111,6 +171,30 @@ GNOMEREGAN.Bosses = {
         IsRare = true,
         MapCoordinateX = 19.5,
         MapCoordinateY = 67.3,
+        Abilities = {
+            [1] = {
+                Id = "9053",
+                Icon = "Spell_Fire_FlameBolt",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_9053,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_9053
+            },
+            [2] = {
+                Id = "12544",
+                Icon = "Spell_Frost_FrostArmor02",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_12544,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_12544,
+                Flags = {IMAF.Magic},
+                SubAbilities = {
+                    [1] = {
+                        Id = "6136",
+                        Icon = "Spell_Frost_FrostArmor02",
+                        Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_6136,
+                        Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_6136,
+                        Flags = {IMAF.Magic}
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[9455], DropChance = 33}, 
             [2] = {IJDB.I[9456], DropChance = 33}, 
@@ -118,7 +202,7 @@ GNOMEREGAN.Bosses = {
             [4] = {IJDB.I[910097], DropChance = 50}
         }
     },
-    [6] = { -- NOTE: Missing abilities
+    [6] = {
         Id = "7800",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "thermaplugg" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "thermaplugg" .. IMPF,
@@ -126,6 +210,62 @@ GNOMEREGAN.Bosses = {
         Story = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7800,
         MapCoordinateX = 17.3,
         MapCoordinateY = 38.5,
+        Abilities = {
+            [1] = {
+                Id = "stageone",
+                Icon = "INV_Gizmo_01",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stageone,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stageone,
+                SubAbilities = {
+                    [1] = {
+                        Id = "10101",
+                        Icon = "INV_Gauntlets_05",
+                        Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_10101,
+                        Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_10101
+                    },
+                    [2] = {
+                        Id = "11511",
+                        Icon = "INV_Misc_Bomb_05",
+                        Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11511,
+                        Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11511
+                    }
+                }
+            },
+            [2] = {
+                Id = "stagetwo",
+                Icon = "INV_Gizmo_01",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stagetwo,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stagetwo,
+                SubAbilities = {
+                    [1] = {
+                        Id = "11130",
+                        Icon = "INV_Gauntlets_05",
+                        Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11130,
+                        Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11130
+                    },
+                    [2] = {
+                        Id = "11795",
+                        Icon = "INV_Misc_Bomb_05",
+                        Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11795,
+                        Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11795
+                    }
+                }
+            },
+            [3] = {
+                Id = "walkingbombs",
+                Icon = "INV_Misc_Bomb_05",
+                Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_walkingbombs,
+                Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_walkingbombs,
+                SubAbilities = {
+                    [1] = {
+                        Id = "11504",
+                        Icon = "Spell_Fire_SelfDestruct",
+                        Name = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11504,
+                        Effect = IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11504
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[9458], DropChance = 25},
             [2] = {IJDB.I[9459], DropChance = 25},

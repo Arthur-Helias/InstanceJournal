@@ -1324,6 +1324,8 @@ I[9453] = {Id = "9453", Icon = "inv_weapon_shortblade_02", Name = IJ_LOOT_NAME_9
 
 I[9454] = {Id = "9454", Icon = "inv_boots_05", Name = IJ_LOOT_NAME_9454, Quality = IQ.Rare, ItemSlot = IS.Feet, ItemType = IT.Cloth, LevelRequirement = 27}
 
+I[6893] = {Id = "6893", Icon = "INV_Misc_Key_06", Name = IJ_LOOT_NAME_6893, Quality = IQ.Common, ItemSlot = IS.Key}
+
 I[9446] = {Id = "9446", Icon = "inv_sword_30", Name = IJ_LOOT_NAME_9446, Quality = IQ.Rare, ItemSlot = IS.MainHand, ItemType = IT.Sword, LevelRequirement = 29}
 
 I[9447] = {Id = "9447", Icon = "inv_misc_gear_04", Name = IJ_LOOT_NAME_9447, Quality = IQ.Rare, ItemSlot = IS.Finger, LevelRequirement = 29}

@@ -1683,21 +1683,78 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7361 = "格鲁比斯"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7361 =
         "淹没城市的放射性气体是为了激怒穴居人并杀死侏儒，而瑟玛普拉格的计划非常有效。然而，一名穴居人对这种物质的反应很奇怪：格鲁比斯长大了。并且成长了。这是西科没有预料到的副作用，但他从来都不是一个浪费宝贵（和危险）资源的人。这个巨大的穴居人现在在诺莫瑞根的隧道中巡逻。他忠诚的蛇怪宠物 咀嚼者 帮助格鲁比斯嗅出煤气泄漏、美味的真菌，甚至更美味的入侵者。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_NAME_grubbisevent = "召唤"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_EFFECT_grubbisevent =
+        "与爆破专家艾米交谈，在她封锁隧道时保护她，击退一波波穴居人。格鲁比斯会和他的石化蜥蜴咀嚼者一起出现。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7079 = "粘性辐射尘"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7079 =
         "诺莫瑞根曾经坚固而优雅复杂的水道现在变成了充满有毒粘液的受辐射混乱。居住在侏儒含水层中的孤独水元素被困在污染之中，而污染破坏了其纯粹的形态。它目前在愤怒和痛苦中徘徊在诺莫瑞根的大厅里，是瑟玛普拉格背叛的邪恶毒药的液体化身。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_NAME_21687 = "毒液箭雨"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_EFFECT_21687 =
+        "使附近的敌人中毒，立即造成自然伤害，并在之后持续造成自然伤害。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6235 = "电刑器6000型"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6235 =
         "制造者瑟玛普拉格 并不是一个有耐心的侏儒。他没有对他的发明进行一系列测试以确定其安全性和有效性，而是将它们匆忙投入该领域并继续进行下一个项目。 电刑器6000型 是他首次尝试通过增压机械坦克利用电力作为武器。汤姆·“嘶嘶”·克兰克尔中尉是唯一一位驾驶电刑者幸存的士兵，现在已成为麻风侏儒中的英雄。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11082 = "百万伏特"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11082 =
+        "对电刑器前方锥形范围内的敌人造成自然伤害。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11085 = "闪电链"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11085 =
+        "释放一道造成自然伤害的闪电，在附近敌人之间跳跃，最多命中三个目标。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_15605 = "震击"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_15605 =
+        "对一名敌人造成自然伤害。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6229 = "群体打击者9-60"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6229 =
         "在诺莫瑞根的鼎盛时期，发明家们会让各自的造物互相较量，以争夺地位。机械师奥格索普·奥布诺提斯打造了一台无可匹敌的机器人，并因此赢得了高级修补匠廷中的尊敬。希科·瑟玛普拉格偷走了奥布诺提斯的设计图，又制造出这台机器的巨型版本。他放出了这件赝品，而可怕的后果导致统治委员会放逐了无辜的奥布诺提斯。群体打击者9-60 至今仍是瑟玛普拉格最喜爱的偷来发明之一。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_5568 = "践踏"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_5568 =
+        "对附近的敌人造成物理伤害。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_8374 = "弧形重击"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_8374 =
+        "对前方锥形范围内的敌人造成物理伤害。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_10887 = "群体重击"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_10887 =
+        "对附近敌人造成物理伤害并将其击退，还可能打断施法。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6228 = "黑铁大师"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6228 =
         "没有人知道为什么黑铁矮人的大使被派往沦陷的首都诺莫瑞根。有传言称，黑铁军团与瑟玛普拉格达成协议，将穴居人从他们在奥达曼的行动中引导至诺莫瑞根，那里是穴居人的发源地。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_9053 = "火球术"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_9053 =
+        "向一名敌人发射火球，造成火焰伤害。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_12544 = "霜甲术"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_12544 =
+        "提高大使的护甲，并可能使近战攻击他的敌人受到冰冷效果。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_6136 = "冰冷"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_6136 =
+        "降低移动速度和近战攻击速度。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7800 = "制造者瑟玛普拉格"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7800 =
         "机械师西科·瑟玛普拉格是杀人犯、叛徒，自称为侏儒之王，他用失效的铁拳统治着诺莫瑞根的放射性大厅。他的臣民人数众多，凶恶且疯狂，足以保卫他们疯狂的国王免受来自上层世界的任何入侵。正是瑟玛普拉格的疯狂让他变得如此危险。他拥有狡猾的能力，可以摧毁周围的一切，而不顾自己的生命。即使是诺莫瑞根的怪物也害怕他，这是有原因的。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stageone = "第一阶段"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stageone =
+        "战斗开始时，瑟玛普拉格会击退单个目标并启动炸弹投放装置。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_10101 = "击飞"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_10101 =
+        "对一名敌人造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11511 = "启动炸弹 A"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11511 =
+        "启动一台投放装置，定期释放行走炸弹。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stagetwo = "第二阶段"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stagetwo =
+        "生命值降至约50%时，瑟玛普拉格改为击退附近敌人，并更频繁地启动炸弹投放装置。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11130 = "击飞"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11130 =
+        "对附近的敌人造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11795 = "启动炸弹 B"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11795 =
+        "继续启动行走炸弹投放装置，间隔比之前更短。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_walkingbombs = "行走炸弹"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_walkingbombs =
+        "战斗期间，运行中的装置会释放行走炸弹。按下运行中装置的按钮即可将其关闭。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11504 = "行走炸弹效果"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11504 =
+        "炸弹爆炸，对附近的敌人造成伤害。"
 
     -- Gnomeregan Loot
     IJ_LOOT_NAME_9445 = "格鲁比斯的爪子"
@@ -1709,6 +1766,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_9454 = "酸性长靴"
     IJ_LOOT_NAME_9446 = "电刑器的腿"
     IJ_LOOT_NAME_9447 = "电刑器腿杆"
+    IJ_LOOT_NAME_6893 = "车间钥匙"
     IJ_LOOT_NAME_9448 = "蜘蛛坦克油布"
     IJ_LOOT_NAME_9449 = "手动惩戒器"
     IJ_LOOT_NAME_9450 = "侏儒机械人操作靴"

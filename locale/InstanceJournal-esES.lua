@@ -1301,23 +1301,82 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7361 = "Grubbis"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7361 =
         "El gas radiactivo que inundó la ciudad estaba destinado a enojar a los troggs y matar a los gnomos, y el plan de Thermaplugg fue brutalmente efectivo. Sin embargo, un trogg reaccionó de manera extraña a la sustancia: Grubbis creció. Y creció. Era un efecto secundario que Sicco no había previsto, pero nunca ha sido de los que desperdician recursos valiosos (y peligrosos). Este trogg gigante patrulla ahora los túneles de Gnomeregan. Su leal mascota basilisco, Chomper, ayuda a Grubbis a detectar fugas de gas, hongos sabrosos e intrusos aún más sabrosos."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_NAME_grubbisevent = "Invocación"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_EFFECT_grubbisevent =
+        "Habla con la artificiera Emi y protégela de las oleadas de troggs mientras sella los túneles. Grubbis aparece con su basilisco, Mascahuesos."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7079 = "Lluvia viscosa"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7079 =
         "Los antiguos canales robustos y elegantemente complejos de Gnomeregan son ahora un desastre irradiado lleno de limo tóxico. Un elemental de agua solitario que había habitado en el acuífero de los gnomos quedó atrapado en la contaminación, y la contaminación corrompió su forma pura. Actualmente deambula por los pasillos de Gnomeregan con ira y agonía, una encarnación líquida del vil veneno de la traición de Thermaplugg."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_NAME_21687 = "Descarga tóxica"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_EFFECT_21687 =
+        "Envenena a los enemigos cercanos e inflige daño de Naturaleza inmediato y adicional en el tiempo."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6235 = "Electrocutor 6000"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6235 =
         "Mekgineer Thermaplugg no es un gnomo paciente. En lugar de someter sus inventos a una serie de pruebas para determinar su seguridad y eficacia, los lanza al campo y pasa al siguiente proyecto. El Electrocutioner 6000 fue su primer intento de aprovechar la electricidad como arma a través de un mecanotanque supercargado. El teniente Tom \"Sizzlepants\" Crankle, el único soldado que sobrevivió pilotando el Electrocutioner, es ahora una especie de héroe entre los gnomos leprosos."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11082 = "Megavoltio"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11082 =
+        "Inflige daño de Naturaleza a los enemigos en un cono frente al Electrocutor."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11085 = "Descarga en cadena"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11085 =
+        "Lanza una descarga que inflige daño de Naturaleza y salta a enemigos cercanos, hasta un máximo de tres objetivos."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_15605 = "Choque"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_15605 =
+        "Inflige daño de Naturaleza a un enemigo."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6229 = "Golpeador de multitudes 9-60"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6229 =
         "En el apogeo de Gnomeregan, los inventores competían por el estatus enfrentando sus creaciones entre sí. El ingeniero mecánico Oglethorpe Obnoticus construyó un robot imbatible, y esto se ganó su respeto en la corte de los grandes caldereros. Sicco Thermaplugg robó los planos de Obnoticus y luego hizo una versión gigante de la máquina. Dejó escapar su falsificación y los horribles resultados llevaron al consejo gobernante a desterrar al inocente Obnoticus. El Crowd Pummeler 9-60 sigue siendo uno de los inventos favoritos (robados) de Thermaplugg."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_5568 = "Pisotear"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_5568 =
+        "Inflige daño físico a los enemigos cercanos."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_8374 = "Golpe en arco"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_8374 =
+        "Inflige daño físico a los enemigos en un cono frontal."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_10887 = "Paliza en área"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_10887 =
+        "Inflige daño físico a los enemigos cercanos, los repele y puede interrumpir sus lanzamientos de hechizos."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6228 = "Embajador Hierro Negro"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6228 =
         "Nadie sabe por qué un embajador de los enanos Hierro Negro fue enviado a la capital caída de Gnomeregan. Se difundieron algunos rumores de que los Hierro Negro tenían un trato con Thermaplugg para dirigir a los troggs a Gnomeregan desde sus operaciones en Uldaman, donde se originaron los troggs."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_9053 = "Bola de Fuego"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_9053 =
+        "Lanza una bola de fuego que inflige daño de Fuego a un enemigo."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_12544 = "Armadura de Escarcha"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_12544 =
+        "Aumenta la armadura del Embajador y puede enfriar a los enemigos que lo golpean cuerpo a cuerpo."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_6136 = "Enfriado"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_6136 =
+        "Reduce la velocidad de movimiento y de ataque cuerpo a cuerpo."
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7800 = "Mekgineer Thermaplugg"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7800 =
         "Asesino, traidor y autoproclamado rey de los gnomos, el ingeniero mecánico Sicco Thermaplugg gobierna los pasillos radiactivos de Gnomeregan con un puño de hierro que no funciona correctamente. Sus súbditos son lo suficientemente numerosos, viciosos y locos como para defender a su enloquecido rey contra cualquier intrusión del mundo superior. Es la locura de Thermaplugg lo que lo hace tan peligroso; Posee la astucia de destruir todo lo que le rodea, sin pensar en su propia vida. Hay una razón por la que incluso los monstruos de Gnomeregan le temen."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stageone = "Primera fase"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stageone =
+        "Thermaplugg comienza el combate repeliendo a un solo objetivo cada vez y activando dispensadores de bombas."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_10101 = "Repeler"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_10101 =
+        "Inflige daño físico a un enemigo y lo repele."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11511 = "Activar bomba A"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11511 =
+        "Activa un dispensador que libera Bombas Andantes periódicamente."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stagetwo = "Segunda fase"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stagetwo =
+        "Alrededor del 50% de salud, Thermaplugg pasa a repeler en área y activa los dispensadores de bombas con mayor frecuencia."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11130 = "Repeler"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11130 =
+        "Inflige daño físico a los enemigos cercanos y los repele."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11795 = "Activar bomba B"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11795 =
+        "Sigue activando los dispensadores de Bombas Andantes a intervalos más cortos."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_walkingbombs = "Bombas Andantes"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_walkingbombs =
+        "Las Bombas Andantes salen de los dispensadores activos durante todo el combate. Pulsa el botón de un dispensador activo para desactivarlo."
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11504 = "Efecto de Bomba Andante"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11504 =
+        "La bomba detona e inflige daño a los enemigos cercanos."
 
     IJ_LOOT_NAME_910011 = "Pequeño vapuleador"
+    IJ_LOOT_NAME_6893 = "Llave de taller"
+    IJ_LOOT_NAME_81275 = "Unidad central intacta del aporreador"
     IJ_LOOT_NAME_910089 = "Maza de Mascahuesos"
     IJ_LOOT_NAME_910090 = "Destructor de basiliscos"
     IJ_LOOT_NAME_910092 = "Atizador tóxico"
