@@ -1208,6 +1208,9 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_ST_BOSS_NAME_5709 = "Sombra de Eranikus"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5709 =
         "Eranikus, ex-consorte de Ysera, a Sonhadora, foi enviado para proteger as ruínas de Atal'Hakkar e impedir o surgimento de Hakkar. Uma vez dentro do templo, ele e sua comitiva foram corrompidos pelas forças das trevas, e ele se tornou uma sombra, puxado entre os reinos do Sonho Esmeralda e o plano físico. Apesar de sua corrupção, Eranikus ainda pode invocar seus poderes como dragão verde para vomitar ácido corrosivo em seus inimigos ou prendê-los em um sono profundo.\n\nAté a fonte de essência em seu covil foi maculada. Quando um fragmento de seu espírito é colocado nela na esperança de purificação, a magia corrompida acaba dilacerando sua essência e aprofundando seu tormento."
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_reinforcements = "Reforços"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_reinforcements =
+        "Limpe todos os packs da sala anterior e da sala central antes de puxar a Sombra de Eranikus. Ela chama para a luta os inimigos que ainda estiverem vivos em qualquer uma das duas salas."
     IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876 = "Pisada de Guerra"
     IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876 =
         "Causa dano Físico aos inimigos em até 5 metros e os atordoa por 5 segundos."

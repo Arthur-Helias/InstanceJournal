@@ -25,6 +25,7 @@ All changes to this project will be documented in this file.
 
 ### Changed
 
+- Documented which rooms to clear before pulling `Shade of Eranikus` in `The Temple of Atal'Hakkar`
 - Clarified how to obtain the `Lower Reserve Key` in the `Pedestal of Unity` quest
 - Updated lore for `Web Master Torkon` and `Elder Hollowblood` and corrected `Zuluhed the Whacked` drop chances in `Dragonmaw Retreat`
 - Updated selected boss lore and corrected the `Ivory Boar` drop chance in `Razorfen Kraul`

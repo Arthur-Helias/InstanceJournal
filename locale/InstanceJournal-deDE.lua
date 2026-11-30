@@ -1212,6 +1212,9 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_ST_BOSS_NAME_5709 = "Schatten von Eranikus"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5709 =
         "Eranikus, ehemaliger Gemahl von Ysera der Träumerin, wurde geschickt, um die Ruinen von Atal'Hakkar zu bewachen und Hakkars Auftauchen zu verhindern. Sobald er sich im Tempel befand, wurden er und sein Gefolge von seinen dunklen Mächten verdorben und er wurde zu einem Schatten, der zwischen den Bereichen des Smaragdgrünen Traums und der physischen Ebene hin- und hergerissen wurde. Trotz seiner Verderbtheit kann Eranikus immer noch auf seine Kräfte als grüner Drache zurückgreifen, um ätzende Säure auf seine Feinde zu spucken oder sie in einen tiefen Schlaf zu versetzen.\n\nSelbst der Essenzborn in seinem Unterschlupf ist verderbt. Wird ein Fragment seines Geistes in der Hoffnung auf Läuterung hineingelegt, zerreißt die verderbte Magie stattdessen seine Essenz und vertieft seine Qualen."
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_reinforcements = "Verstärkung"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_reinforcements =
+        "Beseitigt vor dem Kampf gegen Eranikus’ Schemen alle Gegnergruppen im vorherigen Raum und im Zentralraum. Überlebende Gegner aus beiden Räumen werden in den Kampf gerufen."
     IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876 = "Kriegsdonner"
     IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876 =
         "Fügt Gegnern im Umkreis von 5 Metern körperlichen Schaden zu und betäubt sie 5 Sekunden lang."

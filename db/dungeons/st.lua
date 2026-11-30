@@ -556,12 +556,19 @@ ST.Bosses = {
         MapCoordinateY = 87.7,
         Abilities = {
             [1] = {
+                Id = "reinforcements",
+                Icon = "Ability_Warrior_BattleShout",
+                Name = IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_reinforcements,
+                Effect = IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_reinforcements,
+                Flags = {IMAF.Important}
+            },
+            [2] = {
                 Id = "11876",
                 Icon = "Ability_BullRush",
                 Name = IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876,
                 Effect = IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876
             },
-            [2] = {
+            [3] = {
                 Id = "12890",
                 Icon = "Spell_Shadow_Cripple",
                 Name = IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_12890,

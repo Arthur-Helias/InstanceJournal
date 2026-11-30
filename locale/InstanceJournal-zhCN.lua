@@ -1526,6 +1526,9 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_ST_BOSS_NAME_5709 = "伊兰尼库斯的阴影"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5709 =
         "伊瑟拉的前配偶伊兰尼库斯被派去守卫阿塔哈卡的废墟并阻止哈卡的出现。一旦进入圣殿，他和他的随从就被黑暗力量所腐蚀，他变成了一个阴影，被拉扯在翡翠梦境和物理位面之间。尽管被腐化，伊兰尼库斯仍然可以召唤他作为绿龙的力量向他的敌人喷出腐蚀性酸液或将他们困在深度睡眠中。\n\n就连他巢穴中的精华之泉也遭到了污染。当人们怀着净化的希望将他的灵魂碎片放入其中时，腐化的魔法却撕裂了他的精华，使他承受更深的痛苦。"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_reinforcements = "援军"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_reinforcements =
+        "开怪前，清掉前一间房和中央房间里的所有怪群。伊兰尼库斯的阴影会把这两个房间里还活着的敌人叫进战斗。"
     IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876 = "战争践踏"
     IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876 =
         "对5码内的敌人造成物理伤害，并使其昏迷5秒。"
