@@ -3784,7 +3784,7 @@ if GetLocale() == "esES" then
     -- HQ
     IJ_DB_DUNGEON_HQ_NAME = "Cantera Forja del Odio"
     IJ_DB_DUNGEON_HQ_STORY =
-        "Excavada en lo profundo de las Estepas Ardientes, la Cantera Forja del Odio fue originalmente una creación de Orvak Sternrock, diseñada para expandir el alcance de la Unión de Mineros Hierro Negro. Sin embargo, un engaño encubierto llevó a la destitución de Orvak como Alto Capataz, reemplazado por el fraudulento Bargul Blackhammer. Desde entonces, la cantera se ha convertido en un hervidero de actividades ilícitas; Corren rumores de que se está preparando en secreto un volátil 'Hateforge Brew', mientras que los elementales nacidos del ácido se manifiestan en los potentes charcos de escorrentía. Lo que más preocupa tanto al rey Magni Barbabronce como a la Horda es la llegada del Martillo Crepuscular, que se ha movido a las profundidades para explotar el trabajo del Hierro Negro para sus propios fines apocalípticos."
+        "En las profundidades de las Estepas Ardientes, Bargul Blackhammer propuso al Senado Hierro Negro excavar la Cantera Forja del Odio. Con su respaldo, destituyó al alto capataz Orvak Sternrock. Los mineros que siguieron leales a Orvak fueron esclavizados. Ahora circulan rumores sobre un brebaje secreto, mientras el Martillo Crepuscular aprovecha el trabajo de los Hierro Negro en las entrañas de la cantera."
 
     -- HQ Bosses
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60735 = "Alto capataz Bargul Martillo Negro"
@@ -3795,9 +3795,10 @@ if GetLocale() == "esES" then
         "Con un ego que rivaliza con los maestros de Blackrock Spire, el ingeniero Figgles es un cerebro arrogante que insiste en marcar cada creación mecánica con su propio nombre. Supervisa la compleja maquinaria de la cantera y los misteriosos planes relacionados con los nacimientos de dragones. Su genio técnico sólo es comparable a su narcisismo, lo que lo convierte en el objetivo principal del Clan Roca Negra, que busca detener la expansión tecnológica de Hierro Negro."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60829 = "Corrosión"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60829 =
-        "Los charcos de ácido dentro de Hateforge Quarry son tan increíblemente potentes que eventualmente dieron origen a una entidad malévola de pura disolución. Manifestada a partir de la escorrentía química del proceso de elaboración secreto del Hierro Negro, Corrosis es un ser de líquido corrosivo y cambiante. Su esencia misma es buscada por maestros herreros como Frig Thunderforge, quienes creen que el núcleo del elemental contiene la clave para templar armas de poder inimaginable."
+        "Corrosión surgió de las potentes charcas de ácido de la Cantera Forja del Odio. Frig Thunderforge busca su esencia para forjar un arma junto con el Corazón de Derrumbloque."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60734 = "Aniquilador de odiosos"
-    IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 = "Si bien se confirma que es un residente de Hateforge Quarry, poco más se sabe sobre el Hatereaver Annihilator o el papel que desempeña dentro de la excavación."
+    IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 =
+        "El Aniquilador de odiosos es un gólem de guerra Hierro Negro que vigila las galerías interiores de la cantera."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "Har'gesh Clama fatalidad"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
         "Har'gesh Doomcaller es la sombra detrás del trabajo de los Hierro Negro, supervisando las operaciones del Martillo Crepuscular desde lo más profundo de la cantera. Su presencia es una amenaza directa a la seguridad del reino, lo que llevó tanto a la Alianza como a la Horda a exigir su destitución para evitar que la influencia del culto se extienda más."

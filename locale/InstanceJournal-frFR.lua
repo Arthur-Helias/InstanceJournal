@@ -3783,7 +3783,7 @@ if GetLocale() == "frFR" then
     -- HQ
     IJ_DB_DUNGEON_HQ_NAME = "Carrière de Forge-Hate"
     IJ_DB_DUNGEON_HQ_STORY =
-        "Creusée au plus profond des Steppes Ardentes, la carrière de Hateforge était à l'origine une idée originale d'Orvak Sternrock, conçue pour étendre la portée de l'Union des mineurs de Sombrefer. Cependant, une tromperie sournoise a conduit à la destitution d'Orvak en tant que haut contremaître, remplacé par le frauduleux Bargul Blackhammer. Depuis, la carrière est devenue une ruche d’activités illicites ; des rumeurs circulent selon lesquelles une «Hateforge Brew» volatile serait concoctée en secret, tandis que des élémentaires nés dans l'acide se manifesteraient dans les puissants bassins de ruissellement. Le plus préoccupant pour le roi Magni Barbe-de-Bronze et la Horde est l'arrivée du Marteau du Crépuscule, qui s'est déplacé dans les profondeurs pour exploiter le travail des Sombrefer à leurs propres fins apocalyptiques."
+        "Au cœur des Steppes Ardentes, Bargul Blackhammer a proposé au Sénat des Sombrefer de creuser la carrière de Hateforge. Fort de ce soutien, il a destitué le haut contremaître Orvak Sternrock, et les mineurs restés fidèles à Orvak ont été réduits en esclavage. Des rumeurs circulent depuis au sujet d'un breuvage secret, tandis que le Marteau du Crépuscule exploite le travail des Sombrefer dans les profondeurs."
 
     -- HQ Bosses
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60735 = "Haut contremaître Bargul Blackhammer"
@@ -3794,9 +3794,10 @@ if GetLocale() == "frFR" then
         "Doté d'un ego qui rivalise avec celui des maîtres de Blackrock Spire, l'ingénieur Figgles est un cerveau arrogant qui insiste pour donner à chaque création mécanique son propre nom. Il supervise les machines complexes de la carrière et les mystérieux plans impliquant des mises bas de dragons. Son génie technique n'a d'égal que son narcissisme, ce qui fait de lui une cible privilégiée pour le clan Rochenoire qui cherche à stopper l'expansion technologique du Sombrefer."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60829 = "Corrose"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60829 =
-        "Les bassins acides de la carrière Hateforge sont si incroyablement puissants qu’ils ont finalement donné naissance à une entité malveillante de pure dissolution. Manifesté par le ruissellement chimique du processus de brassage secret du Sombrefer, Corrosis est un être constitué d'un liquide corrosif et changeant. Son essence même est recherchée par des maîtres forgerons comme Frig Thunderforge, qui croient que le noyau de l'élémentaire détient la clé pour tempérer des armes d'une puissance inimaginable."
+        "Corrose a surgi des bassins d'acide de la carrière de Hateforge. Frig Thunderforge convoite son essence pour forger une arme avec le Cœur de Glissement de terrain."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60734 = "Annihilateur Hatereaver"
-    IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 = "Bien qu'il soit confirmé qu'il s'agit d'un résident de la carrière Hateforge, on sait peu de choses sur l'Annihilateur Hatereaver ou sur le rôle qu'il joue dans les fouilles."
+    IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 =
+        "L'Annihilateur Hatereaver est un golem de guerre sombrefer qui garde les galeries intérieures de la carrière de Hateforge."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "Har'gesh l'invocateur du destin"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
         "Har'gesh Doomcaller est l'ombre derrière le travail du Sombrefer, supervisant les opérations du Marteau du Crépuscule depuis les profondeurs de la carrière. Sa présence constitue une menace directe pour la sécurité du royaume, incitant l'Alliance et la Horde à exiger son retrait afin d'empêcher l'influence du culte de s'étendre davantage."

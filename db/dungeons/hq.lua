@@ -46,7 +46,7 @@ HQ.Bosses = {
             [5] = {IJDB.I[60569], DropChance = 20},
             [6] = {IJDB.I[60570], DropChance = 15},
             [7] = {IJDB.I[51217], DropChance = 5},
-            [8] = {IJDB.I[70226], DropChance = 2}
+            [8] = {IJDB.I[70226], DropChance = 1.2}
         }
     },
     [2] = { -- NOTE: Missing abilities
@@ -65,8 +65,8 @@ HQ.Bosses = {
             [5] = {IJDB.I[60545], DropChance = 20},
             [6] = {IJDB.I[60539], DropChance = 15},
             [7] = {IJDB.I[51217], DropChance = 5},
-            [8] = {IJDB.I[70226], DropChance = 2},
-            [9] = {IJDB.I[13325], DropChance = 1}
+            [8] = {IJDB.I[70226], DropChance = 1.2},
+            [9] = {IJDB.I[13325], DropChance = 0.025}
         }
     },
     [3] = { -- NOTE: Missing abilities
@@ -101,7 +101,7 @@ HQ.Bosses = {
             [5] = {IJDB.I[60564], DropChance = 20},
             [6] = {IJDB.I[60560], DropChance = 15},
             [7] = {IJDB.I[51217], DropChance = 5},
-            [8] = {IJDB.I[70226], DropChance = 2}
+            [8] = {IJDB.I[70226], DropChance = 1.2}
         }
     },
     [5] = { -- NOTE: Missing abilities
@@ -116,7 +116,7 @@ HQ.Bosses = {
             [1] = {IJDB.I[51217], DropChance = 100},
             [2] = {IJDB.I[51045], DropChance = 25},
             [3] = {IJDB.I[51046], DropChance = 25},
-            [4] = {IJDB.I[60551], DropChance = 2},
+            [4] = {IJDB.I[60551], DropChance = 1.2},
             [5] = {IJDB.I[70226], DropChance = 3},
             [6] = {IJDB.I[60550], DropChance = 20},
             [7] = {IJDB.I[60549], DropChance = 20},

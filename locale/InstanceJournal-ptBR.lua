@@ -3780,7 +3780,7 @@ if GetLocale() == "ptBR" then
     -- HQ
     IJ_DB_DUNGEON_HQ_NAME = "Pedreira da Forja do Ódio"
     IJ_DB_DUNGEON_HQ_STORY =
-        "Escavada nas profundezas das Estepes Ardentes, a Pedreira Hateforge foi originalmente ideia de Orvak Sternrock, projetada para expandir o alcance da União dos Mineiros de Ferro Negro. No entanto, o engano dissimulado levou à remoção de Orvak do cargo de Alto Capataz, substituído pelo fraudulento Bargul Blackhammer. Desde então, a pedreira tornou-se um centro de atividades ilícitas; rumores giram em torno de uma volátil 'Hateforge Brew' sendo preparada em segredo, enquanto elementais ácidos se manifestam nas potentes piscinas de escoamento. O que mais preocupa o Rei Magni Barbabronze e a Horda é a chegada do Martelo do Crepúsculo, que se mudou para as profundezas para explorar o trabalho do Ferro Negro para seus próprios fins apocalípticos."
+        "Nas profundezas das Estepes Ardentes, Bargul Blackhammer propôs a escavação da Pedreira Hateforge ao Senado dos anões Ferro Negro. Com o apoio do Senado, depôs o capataz-chefe Orvak Sternrock. Os mineiros que permaneceram leais a Orvak foram escravizados. Hoje circulam rumores sobre uma bebida secreta chamada Hateforge Brew, enquanto o Martelo do Crepúsculo explora o trabalho dos anões nas galerias mais profundas."
 
     -- HQ Bosses
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60735 = "Alto Capataz Bargul Martelo Negro"
@@ -3791,9 +3791,10 @@ if GetLocale() == "ptBR" then
         "Com um ego que rivaliza com os mestres do Pináculo da Rocha Negra, o Engenheiro Figgles é um gênio arrogante que insiste em marcar cada criação mecânica com seu próprio nome. Ele supervisiona o complexo maquinário da pedreira e os planos misteriosos envolvendo filhotes de dragões. Seu gênio técnico é igualado apenas por seu narcisismo, tornando-o o alvo principal do Clã Rocha Negra, que busca deter a expansão tecnológica do Ferro Negro."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60829 = "Corrose"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60829 =
-        "As poças de ácido na Pedreira Hateforge são tão incrivelmente potentes que eventualmente deram origem a uma entidade malévola de pura dissolução. Manifestado a partir do escoamento químico do processo secreto de fermentação do Ferro Negro, Corrose é um ser de líquido corrosivo e mutável. Sua própria essência é procurada por mestres ferreiros como Frig Thunderforge, que acreditam que o núcleo do elemental contém a chave para temperar armas de poder inimaginável."
+        "Corrose surgiu das poças de ácido da Pedreira Hateforge. Frig Thunderforge procura sua essência para forjar uma arma com o Coração do Desabamento."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60734 = "Aniquilador Odiador"
-    IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 = "Embora confirmado como residente da Pedreira Hateforge, pouco mais se sabe sobre o Aniquilador Hatereaver ou o papel que ele desempenha na escavação."
+    IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 =
+        "O Aniquilador Odiador é um golem de guerra dos anões Ferro Negro que guarda as galerias internas da Pedreira Hateforge."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "Har'gesh Invocador da Perdição"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
         "Har'gesh Convocador da Perdição é a sombra por trás do trabalho do Ferro Negro, supervisionando as operações do Martelo do Crepúsculo desde os confins da pedreira. Sua presença é uma ameaça direta à segurança do reino, levando tanto a Aliança quanto a Horda a exigirem sua remoção para evitar que a influência do culto se espalhe ainda mais."

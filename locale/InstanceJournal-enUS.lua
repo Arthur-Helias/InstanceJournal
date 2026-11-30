@@ -5029,7 +5029,7 @@ IJ_LOOT_NAME_83216 = "Blood-Spattered Helm"
 -- HQ
 IJ_DB_DUNGEON_HQ_NAME = "Hateforge Quarry"
 IJ_DB_DUNGEON_HQ_STORY =
-    "Excavated deep within the Burning Steppes, the Hateforge Quarry was originally the brainchild of Orvak Sternrock, designed to expand the reach of the Dark Iron Miners Union. However, underhanded deceit led to Orvak's removal as High Foreman, replaced by the fraudulent Bargul Blackhammer. Since then, the quarry has become a hive of illicit activity; rumors swirl of a volatile 'Hateforge Brew' being concocted in secret, while acid-born elementals manifest in the potent runoff pools. Most concerning to King Magni Bronzebeard and the Horde alike is the arrival of the Twilight's Hammer, who have moved into the depths to exploit the Dark Iron's labor for their own apocalyptic ends."
+    "Deep in the Burning Steppes, Bargul Blackhammer proposed the Hateforge Quarry to the Dark Iron Senate. With its backing, he ousted High Foreman Orvak Sternrock, and the miners who stayed loyal to Orvak were enslaved. Rumors of a secret Hateforge Brew now circulate as the Twilight's Hammer exploits the Dark Iron's work in the depths."
 
 -- HQ Bosses
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60735 = "High Foreman Bargul Blackhammer"
@@ -5040,9 +5040,10 @@ IJ_DB_DUNGEON_HQ_BOSS_STORY_60736 =
     "With an ego that rivals the masters of Blackrock Spire, Engineer Figgles is an arrogant mastermind who insists on branding every mechanical creation with his own name. He oversees the quarry's complex machinery and the mysterious plans involving dragon whelpings. His technical genius is matched only by his narcissism, making him a primary target for the Blackrock Clan who seek to halt the Dark Iron's technological expansion."
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60829 = "Corrosis"
 IJ_DB_DUNGEON_HQ_BOSS_STORY_60829 =
-    "The acid pools within the Hateforge Quarry are so incredibly potent that they eventually gave birth to a malevolent entity of pure dissolution. Manifested from the chemical runoff of the Dark Iron's secret brewing process, Corrosis is a being of shifting, corrosive liquid. Its very essence is sought by master smiths like Frig Thunderforge, who believe the elemental's core holds the key to tempering weapons of unimaginable power."
+    "Corrosis emerged from the potent acid pools of Hateforge Quarry. Frig Thunderforge seeks its essence to forge a weapon together with the Heart of Landslide."
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60734 = "Hatereaver Annihilator"
-IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 = "While confirmed to be a resident of the Hateforge Quarry, little else is known about the Hatereaver Annihilator or the role it plays within the excavation."
+IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 =
+    "The Hatereaver Annihilator is a Dark Iron war golem that guards the inner passages of Hateforge Quarry."
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "Har'gesh Doomcaller"
 IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
     "Har'gesh Doomcaller is the shadow behind the Dark Iron's toil, overseeing the Twilight's Hammer's operations from the deepest reaches of the quarry. His presence is a direct threat to the safety of the kingdom, prompting both the Alliance and the Horde to demand his removal to prevent the cult's influence from spreading further."

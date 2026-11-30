@@ -3785,7 +3785,7 @@ if GetLocale() == "deDE" then
     -- HQ
     IJ_DB_DUNGEON_HQ_NAME = "Hateforge-Steinbruch"
     IJ_DB_DUNGEON_HQ_STORY =
-        "Der tief in der Brennenden Steppe ausgegrabene Hateforge-Steinbruch war ursprünglich die Idee von Orvak Sternrock, um die Reichweite der Dark Iron Miners Union zu erweitern. Eine hinterhältige Täuschung führte jedoch dazu, dass Orvak als Obervorarbeiter abgesetzt und durch den betrügerischen Bargul Schwarzhammer ersetzt wurde. Seitdem ist der Steinbruch zu einem Hort illegaler Aktivitäten geworden; Es kursieren Gerüchte darüber, dass im Geheimen ein flüchtiges „Hateforge Brew“ gebraut wird, während sich in den wirkungsstarken Abflussbecken säuregeborene Elementare manifestieren. Am besorgniserregendsten für König Magni Bronzebeard und die Horde ist die Ankunft des Hammers des Zwielichts, der in die Tiefen vorgedrungen ist, um die Arbeit der Dunkeleisenzwerge für ihre eigenen apokalyptischen Ziele auszunutzen."
+        "Tief in der Brennenden Steppe schlug Bargul Schwarzhammer dem Senat der Dunkeleisenzwerge den Hateforge-Steinbruch vor. Mit dessen Rückendeckung setzte er Obervorarbeiter Orvak Sternrock ab. Die Bergleute, die Orvak treu blieben, wurden versklavt. Heute kursieren Gerüchte über einen geheimen Hateforge-Sud, während der Hammer des Zwielichts in der Tiefe die Arbeit der Dunkeleisenzwerge für seine Zwecke nutzt."
 
     -- HQ Bosses
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60735 = "Obervorarbeiter Bargul Blackhammer"
@@ -3796,10 +3796,10 @@ if GetLocale() == "deDE" then
         "Mit einem Ego, das mit den Herren von Blackrock Spire konkurriert, ist Engineer Figgles ein arroganter Mastermind, der darauf besteht, jede mechanische Kreation mit seinem eigenen Namen zu versehen. Er überwacht die komplexen Maschinen des Steinbruchs und die mysteriösen Pläne rund um die Geburt von Drachen. Sein technisches Genie wird nur von seinem Narzissmus übertroffen, was ihn zum Hauptziel des Blackrock-Clans macht, der die technologische Expansion der Dunkeleisenzwergen aufhalten will."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60829 = "Korrosion"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60829 =
-        "Die Säurebecken im Hateforge-Steinbruch sind so unglaublich wirksam, dass sie schließlich ein bösartiges Wesen reiner Auflösung hervorbrachten. Corrosis entsteht aus den chemischen Abflüssen des geheimen Brauprozesses der Dunkeleisenzwerge und ist ein Wesen aus sich verändernder, ätzender Flüssigkeit. Seine wahre Essenz wird von Meisterschmieden wie Frig Thunderforge gesucht, die glauben, dass der Kern des Elementars den Schlüssel zum Härten von Waffen von unvorstellbarer Macht enthält."
+        "Korrosion entstand in den ätzenden Säurebecken des Hateforge-Steinbruchs. Frig Thunderforge will aus seiner Essenz und dem Herzen von Erdrutsch eine Waffe schmieden."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60734 = "Hatereaver-Vernichter"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 =
-        "Obwohl bestätigt wurde, dass er ein Bewohner des Hateforge-Steinbruchs ist, ist wenig anderes über den Hatereaver Annihilator oder die Rolle, die er bei der Ausgrabung spielt, bekannt."
+        "Der Hatereaver-Vernichter ist ein Kriegsgolem der Dunkeleisenzwerge, der die inneren Stollen des Hateforge-Steinbruchs bewacht."
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "Har'gesh-Verdammnisrufer"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
         "Har'gesh Doomcaller ist der Schatten hinter der Arbeit der Dunkeleisenzwerge und überwacht die Operationen des Twilight's Hammer aus den tiefsten Tiefen des Steinbruchs. Seine Anwesenheit stellt eine direkte Bedrohung für die Sicherheit des Königreichs dar und veranlasst sowohl die Allianz als auch die Horde, seine Entfernung zu fordern, um zu verhindern, dass sich der Einfluss des Kults weiter ausbreitet."
