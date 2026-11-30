@@ -54,7 +54,7 @@ RFK.Bosses = {
             }
         },
         Loot = {
-            [1] = {IJDB.I[6841], Note = IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841}
+            [1] = {IJDB.I[6841], DropChance = 100, Note = IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841}
         }
     },
     [2] = {
