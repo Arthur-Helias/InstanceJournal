@@ -1894,6 +1894,12 @@ I[10765] = {Id = "10765", Icon = "inv_gauntlets_09", Name = IJ_LOOT_NAME_10765, 
 
 I[2816] = {Id = "2816", Icon = "inv_mace_07", Name = IJ_LOOT_NAME_2816, Quality = IQ.Rare, ItemSlot = IS.MainHand, ItemType = IT.Mace, LevelRequirement = 28}
 
+I[6841] = {Id = "6841", Icon = "INV_Potion_01", Name = IJ_LOOT_NAME_6841, Quality = IQ.Common, ItemSlot = IS.Quest}
+
+I[6679] = {Id = "6679", Icon = "INV_Spear_05", Name = IJ_LOOT_NAME_6679, Quality = IQ.Uncommon, ItemSlot = IS.TwoHand, ItemType = IT.Polearm, LevelRequirement = 24}
+
+I[6681] = {Id = "6681", Icon = "INV_Weapon_ShortBlade_10", Name = IJ_LOOT_NAME_6681, Quality = IQ.Common, ItemSlot = IS.OneHand, ItemType = IT.Dagger, LevelRequirement = 27}
+
 I[6682] = {Id = "6682", Icon = "inv_chest_cloth_20", Name = IJ_LOOT_NAME_6682, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Cloth, LevelRequirement = 26}
 
 I[6685] = {Id = "6685", Icon = "inv_shoulder_09", Name = IJ_LOOT_NAME_6685, Quality = IQ.Uncommon, ItemSlot = IS.Shoulder, ItemType = IT.Cloth, LevelRequirement = 25}

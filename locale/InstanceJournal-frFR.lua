@@ -2917,30 +2917,110 @@ if GetLocale() == "frFR" then
         "Les légendes racontent que là où le demi-dieu Agamaggan tomba, son sang donna naissance à de grandes masses de vignes épineuses. De nombreux sangliers ont élu domicile dans le plus grand groupe d'épines géantes, Razorfen, qu'ils vénèrent comme le lieu de repos d'Agamaggan."
 
     -- RFK Bosses
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_6168 = "Roogug"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_6168 = "Roogug est un lanceur de sorts huran que l’on rencontre dans un passage latéral près de l’entrée du Kraal de Tranchebauge. Les guerriers cherchent sa fiole de phlogistique pour faire fabriquer une armure."
+    IJ_DB_DUNGEON_RFK_BOSS_6168_ABILITY_EFFECT_stonerumbler = "Un grondeterre de pierre aide Roogug au combat."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4428 = "Orateur de la mort Jargba"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4428 =
         "Les Death Speakers de la tribu Death's Head remplissent deux fonctions : diffuser de la propagande et discipliner ceux qui refusent d'obéir à Charlga Razorflank et, par extension, à ses mystérieux nouveaux alliés. Jargba s'est fait un nom parmi les Death Speakers en dominant l'esprit même des dissidents, les forçant à accepter la volonté de leurs dirigeants."
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_9613 = "Trait de l’ombre"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_9613 =
+        "Inflige des dégâts d’Ombre à la cible."
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_14515 = "Domination mentale"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_14515 =
+        "Prend le contrôle d’un joueur pendant 15 secondes."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4424 = "Aggem Malédiction Épine"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4424 =
-        "Commandant des forces militaires de Razorfen, le seigneur de guerre Ramtusk est un énorme Quilboar vieillissant dont la peau épaisse porte les cicatrices de nombreuses batailles avec des centaures, des harpies, des orcs et même des taurens. Au cours de ses dernières années, Ramtusk a embrassé la compagnie des chefs spirituels Quilboar ; Aggem Thorncurse et Death Speaker Jargba guident ses pensées depuis le royaume des esprits."
+        "Aggem Thorncurse est un guide spirituel des hurans du Kraal de Tranchebauge. Il invoque un esprit de sanglier pour combattre à ses côtés."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_6192 = "Cri de guerre"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_6192 =
+        "Augmente la puissance d’attaque en mêlée des alliés proches."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_8286 = "Invocation d’un esprit de sanglier"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_8286 =
+        "Invoque un esprit de sanglier pour l’aider au combat."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_14900 = "Salve de guérison"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_14900 =
+        "Soigne un allié puis rebondit sur les alliés proches, jusqu’à trois cibles."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4420 = "Suzerain Ramtusk"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4420 =
         "Commandant des forces militaires de Death's Head, Overlord Ramtusk est un énorme quilboar vieillissant dont la peau épaisse porte les cicatrices de nombreuses batailles avec des centaures, des harpies, des orcs et même des taurens. Plutôt que d'être ralenti par son âge avancé, Ramtusk dirige ses troupes avec l'autorité rapide et confiante d'un vétéran forgé au combat. Le frapper au sol porterait sûrement un coup paralysant à la Tête de Mort."
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_9128 = "Cri de guerre"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_9128 =
+        "Augmente la puissance d’attaque en mêlée des alliés proches."
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_15548 = "Coup de tonnerre"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_15548 =
+        "Inflige des dégâts de Nature aux ennemis proches et ralentit leurs attaques et leurs déplacements."
+
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_4438 = "Peau-de-lance de Tranchebauge"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_4438 =
+        "Un combattant huran rare que l’on peut trouver près du seigneur Ramtusk dans le Kraal de Tranchebauge."
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8148 = "Aura d’épines"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8148 =
+        "Protège les alliés proches avec des épines qui infligent des dégâts de Nature aux attaquants."
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8259 = "Barrage tournoyant"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8259 =
+        "Inflige des dégâts physiques aux ennemis proches."
+    IJ_LOOT_NAME_6841 = "Fiole de phlogistique"
+    IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841 = "Objet des quêtes d’armure de guerrier Courrier durci au feu et Armure brutale."
+    IJ_LOOT_NAME_6679 = "Perce-armure"
+    IJ_LOOT_NAME_6681 = "Pointe d’épine"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4842 = "L'invocateur de la Terre Halmgar"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4842 =
         "Un sanglier insaisissable, rarement vu parmi les habitants de Razorfen Kraul. On dit qu'elle possède de nombreux objets convoités sur lesquels beaucoup souhaiteraient pouvoir mettre la main, si seulement ils pouvaient la rencontrer en premier lieu..."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_9532 = "Éclair"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_9532 =
+        "Inflige des dégâts de Nature à la cible."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_2484 = "Totem de lien terrestre"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_2484 =
+        "Invoque un totem qui ralentit les ennemis proches.\n\nDétruisez-le pour éliminer la source du ralentissement."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_stonerumbler = "Grondeterre de pierre"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_stonerumbler =
+        "Un grondeterre de pierre aide Halmgar au combat."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_62503 = "Pourriépine"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_62503 =
-        "Rotthorn est l'incarnation vivante de la magie naturelle noueuse qui a transformé l'ordre de Razorfen Kraul en un désordre de ronces et d'épines. Considéré à l'origine comme un produit de la magie primitive des sangliers, cet élémentaire en peau de ronce a en réalité été rendu fou par une présence beaucoup plus sombre et sinistre qui se cachait dans son antre. Il se manifeste désormais dans un état de colère perpétuelle, son cœur même – le Tainted Brambleheart – palpitant d’une énergie étrangère que même les druides les plus expérimentés trouvent impénétrable et profondément troublant."
+        "Rotthorn est une manifestation vivante de la magie dénaturée des épines du Kraal de Tranchebauge. La quête du cœur de ronce souillé part du soupçon que la magie des hurans a rapproché les épines de la corruption. Une présence étrangère a également été ressentie dans le kraal."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_7102 = "Contagion de pourriture"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_7102 =
+        "Une maladie qui ralentit les attaques et les incantations de la cible. Elle peut se transmettre à un allié proche lorsque la cible est touchée."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_8272 = "Tremblement mental"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_8272 =
+        "Réduit la vitesse d’incantation de la cible."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_21748 = "Salve d’épines"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_21748 =
+        "Inflige des dégâts de Nature aux ennemis proches et les renverse pendant 2 secondes."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_25311 = "Corruption"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_25311 =
+        "Inflige des dégâts d’Ombre périodiques."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4422 = "Agathelos le Enragé"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4422 =
         "Les sangliers sont vénérés dans la culture des sangliers, et les sangliers particulièrement grands et tenaces sont considérés comme une faveur d'Agamaggan. Déjà une créature puissante, Agathelos a été nourri avec du guano de chauve-souris Kraul, ce qui produit un effet exaspérant, entraînant une augmentation de l'endurance et de la force. Les Têtes de Mort prévoient d'utiliser Agathelos comme une arme puissante pour écraser tous ceux qui s'opposent à eux."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8260 = "Charge précipitée"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8260 =
+        "Augmente brièvement la vitesse de déplacement d’Agathelos et les dégâts de sa prochaine attaque."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8269 = "Enrager"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8269 =
+        "Agathelos enrage deux fois à mesure que sa vie baisse, ce qui augmente sa vitesse d’attaque et ses dégâts physiques."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8285 = "Saccage"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8285 =
+        "Inflige des dégâts physiques aux ennemis proches et les étourdit pendant 2,5 secondes."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8555 = "Laissé pour mort"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8555 =
+        "Inflige des dégâts physiques à une cible et la force à feindre la mort."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4425 = "Chasseur aveugle"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4425 =
         "Une chauve-souris insaisissable, rarement vue parmi les habitants de Razorfen Kraul. On dit qu'il possède de nombreux objets convoités sur lesquels beaucoup souhaiteraient pouvoir mettre la main, si seulement ils pouvaient les trouver en premier lieu..."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4421 = "Charlga Razorflanc"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4421 =
-        "Le chef (ou \"crone\") des tribus Razorfen est Charlga Razorflank, un quilboar dont les pratiques expérimentales et puissantes de géomancie sont sans égal. Son ascension fulgurante au pouvoir et la violence croissante entre les membres des tribus quilboars ne peuvent conduire qu'à une seule chose : la guerre."
+        "Le chef (ou \"crone\") des tribus Razorfen est Charlga Razorflank, un quilboar dont les pratiques expérimentales et puissantes de géomancie sont sans égal. Son ascension fulgurante au pouvoir et la violence croissante entre les membres des tribus quilboars ne peuvent conduire qu'à une seule chose : la guerre.\n\nDepuis le Kraal de Tranchebauge, Charlga rassemble une armée. Un tauren chassé du sud des Tarides réclame son cœur pour se venger."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8292 = "Éclair en chaîne"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8292 =
+        "Inflige des dégâts de Nature qui rebondissent sur les ennemis proches et touchent jusqu’à trois cibles."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8361 = "Pureté"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8361 =
+        "Rend Charlga insensible aux attaques et aux sorts pendant 2 secondes."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_6077 = "Rénovation"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_6077 =
+        "Soigne la cible sur 15 secondes."
 
     -- SCHOLO
     IJ_DB_DUNGEON_SCHOLO_NAME = "Scholomance"

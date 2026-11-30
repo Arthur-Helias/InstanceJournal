@@ -3789,30 +3789,110 @@ IJ_DB_DUNGEON_RFK_STORY =
     "Legends state that where the demigod Agamaggan fell, his blood gave rise to great masses of thorny vines. Many quilboar have taken up residence in the largest cluster of giant thorns, the Razorfen, which they revere as Agamaggan's resting place."
 
 -- RFK Bosses
+IJ_DB_DUNGEON_RFK_BOSS_NAME_6168 = "Roogug"
+IJ_DB_DUNGEON_RFK_BOSS_STORY_6168 = "Roogug is a quilboar spellcaster encountered in a side passage near the entrance to Razorfen Kraul. Warriors seek his Vial of Phlogiston to have a suit of armor made."
+IJ_DB_DUNGEON_RFK_BOSS_6168_ABILITY_EFFECT_stonerumbler = "A Stone Rumbler joins Roogug in combat."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4428 = "Death Speaker Jargba"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4428 =
     "The Death Speakers of the Death's Head tribe serve two functions: to disseminate propaganda and to discipline those who refuse to obey Charlga Razorflank and, by extension, her mysterious new allies. Jargba has made a name for himself among the Death Speakers by dominating the very minds of dissidents, forcing them to accept the will of their leaders."
+IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_9613 = "Shadow Bolt"
+IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_9613 =
+    "Deals Shadow damage to the target."
+IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_14515 = "Dominate Mind"
+IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_14515 =
+    "Takes control of a player for 15 seconds."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4424 = "Aggem Thorncurse"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4424 =
-    "The commander of the Razorfen military forces, Warlord Ramtusk is a massive aging Quilboar whose thick hide bears the scars of many battles with centaur, harpies, orcs, and even tauren. In his later years, Ramtusk has embraced the company of Quilboar spirit leaders; Aggem Thorncurse and Death Speaker Jargba guide his thoughts from the spirit realm."
+    "Aggem Thorncurse is a quilboar spiritual leader in Razorfen Kraul. He calls upon a boar spirit to fight beside him."
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_6192 = "Battle Shout"
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_6192 =
+    "Increases the melee attack power of nearby allies."
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_8286 = "Summon Boar Spirit"
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_8286 =
+    "Summons a Boar Spirit to assist in combat."
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_14900 = "Chain Heal"
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_14900 =
+    "Heals an ally and jumps to nearby allies, affecting up to three targets."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4420 = "Overlord Ramtusk"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4420 =
     "The commander of the Death's Head military forces, Overlord Ramtusk is a massive aging quilboar whose thick hide bears the scars of many battles with centaur, harpies, orcs, and even tauren. Rather than being slowed by his advanced years, Ramtusk directs his troops with the swift and confident authority of a battle-forged veteran. Striking him down would surely deal a crippling blow to the Death's Head."
+IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_9128 = "Battle Shout"
+IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_9128 =
+    "Increases the melee attack power of nearby allies."
+IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_15548 = "Thunderclap"
+IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_15548 =
+    "Deals Nature damage to nearby enemies and slows their attacks and movement."
+
+IJ_DB_DUNGEON_RFK_BOSS_NAME_4438 = "Razorfen Spearhide"
+IJ_DB_DUNGEON_RFK_BOSS_STORY_4438 =
+    "A rare quilboar fighter found near Overlord Ramtusk in Razorfen Kraul."
+IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8148 = "Thorns Aura"
+IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8148 =
+    "Protects nearby allies with thorns that deal Nature damage to attackers."
+IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8259 = "Whirling Barrage"
+IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8259 =
+    "Deals Physical damage to nearby enemies."
+IJ_LOOT_NAME_6841 = "Vial of Phlogiston"
+IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841 = "Quest item for the warrior quests Fire Hardened Mail and Brutal Armor."
+IJ_LOOT_NAME_6679 = "Armor Piercer"
+IJ_LOOT_NAME_6681 = "Thornspike"
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4842 = "Earthcaller Halmgar"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4842 =
     "An elusive quillboar, rarely seen among the denizens of Razorfen Kraul. She is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter her in the first place..."
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_9532 =
+    "Deals Nature damage to the target."
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_2484 = "Earthbind Totem"
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_2484 =
+    "Summons a totem that slows nearby enemies.\n\nDestroy the totem to remove the source of the slow."
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_stonerumbler = "Stone Rumbler"
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_stonerumbler =
+    "A Stone Rumbler joins Halmgar in combat."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_62503 = "Rotthorn"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_62503 =
-    "Rotthorn is the living embodiment of the gnarled natural magic that has twisted the order of Razorfen Kraul into a mess of bramble and thorn. Originally thought to be a product of primitive quilboar magic, this Bramblehide elemental was actually driven to madness by a much darker, sinister presence lurking within the lair. It now manifests in a state of perpetual anger, its very heart-the Tainted Brambleheart-pulsating with a foreign energy that even the most experienced druids find inscrutable and deeply unsettling."
+    "Rotthorn is a living manifestation of the twisted thorn magic in Razorfen Kraul. The quest for the Tainted Brambleheart follows the suspicion that the quilboar’s magic has brought the thorns closer to corruption, while a strange, foreign presence has also been felt in the Kraul."
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_7102 = "Contagion of Rot"
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_7102 =
+    "A disease that slows the target’s attacks and casting. It can spread to a nearby ally when the target is hit."
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_8272 = "Mind Tremor"
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_8272 =
+    "Reduces the target’s casting speed."
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_21748 = "Thorn Volley"
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_21748 =
+    "Deals Nature damage to nearby enemies and knocks them down for 2 seconds."
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_25311 = "Corruption"
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_25311 =
+    "Deals Shadow damage over time."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4422 = "Agathelos the Raging"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4422 =
     "Boars are revered within quilboar culture, and particularly large and tenacious ones are seen as a favor from Agamaggan. Already a powerful creature, Agathelos has been fed Kraul bat guano, which produces a maddening effect, resulting in increased stamina and strength. The Death's Head plan to utilize Agathelos as a powerful weapon to crush all who oppose them."
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8260 = "Rushing Charge"
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8260 =
+    "Briefly increases Agathelos’s movement speed and the damage of his next attack."
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8269 =
+    "Agathelos enrages twice as his health falls, increasing his attack speed and Physical damage."
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8285 = "Rampage"
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8285 =
+    "Deals Physical damage to nearby enemies and stuns them for 2.5 seconds."
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8555 = "Left for Dead"
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8555 =
+    "Deals Physical damage to a target and forces it to feign death."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4425 = "Blind Hunter"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4425 =
     "An elusive bat, rarely seen among the denizens of Razorfen Kraul. It is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter it in the first place..."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4421 = "Charlga Razorflank"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4421 =
-    "The leader (or \"crone\") of the Razorfen tribes is Charlga Razorflank, a quilboar whose experimental and powerful Geomancy practices are second to none. Her meteoric rise to power and the rapidly increasing violence between quilboar tribesmen can only lead to one thing: war."
+    "The leader (or \"crone\") of the Razorfen tribes is Charlga Razorflank, a quilboar whose experimental and powerful Geomancy practices are second to none. Her meteoric rise to power and the rapidly increasing violence between quilboar tribesmen can only lead to one thing: war.\n\nFrom within Razorfen Kraul, Charlga is gathering an army. A tauren driven from the southern Barrens seeks her heart in vengeance."
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8292 = "Chain Bolt"
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8292 =
+    "Deals Nature damage that jumps to nearby enemies, striking up to three targets."
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8361 = "Purity"
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8361 =
+    "Makes Charlga immune to attacks and spells for 2 seconds."
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_6077 = "Renew"
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_6077 =
+    "Heals the target over 15 seconds."
 
 -- RFK Loot
 IJ_LOOT_NAME_2816 = "Death Speaker Scepter"

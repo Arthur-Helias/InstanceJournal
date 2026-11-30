@@ -2917,30 +2917,110 @@ if GetLocale() == "esES" then
         "Las leyendas cuentan que donde cayó el semidiós Agamaggan, su sangre dio lugar a grandes masas de enredaderas espinosas. Muchos jabaespines se han instalado en el mayor grupo de espinas gigantes, el Razorfen, al que veneran como lugar de descanso de Agamaggan."
 
     -- RFK Bosses
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_6168 = "Roogug"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_6168 = "Roogug es un lanzador de conjuros jabaespín que se encuentra en un pasadizo lateral cerca de la entrada a Razorfen Kraul. Los guerreros buscan su vial de flogisto para encargar una armadura."
+    IJ_DB_DUNGEON_RFK_BOSS_6168_ABILITY_EFFECT_stonerumbler = "Un retumbador de piedra ayuda a Roogug en combate."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4428 = "Portavoz de la muerte Jargba"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4428 =
         "Los Portavoces de la Muerte de la tribu Death's Head cumplen dos funciones: difundir propaganda y disciplinar a quienes se niegan a obedecer a Charlga Razorflank y, por extensión, a sus misteriosos nuevos aliados. Jargba se ha hecho un nombre entre los Portavoces de la Muerte al dominar las mentes de los disidentes, obligándolos a aceptar la voluntad de sus líderes."
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_9613 = "Descarga de las Sombras"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_9613 =
+        "Inflige daño de las Sombras al objetivo."
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_14515 = "Dominar mente"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_14515 =
+        "Controla a un jugador durante 15 segundos."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4424 = "Aggem Maldición de espinas"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4424 =
-        "El comandante de las fuerzas militares de Razorfen, el señor de la guerra Ramtusk, es un enorme y anciano Jabaespines cuya gruesa piel muestra las cicatrices de muchas batallas con centauros, arpías, orcos e incluso tauren. En sus últimos años, Colmillo de Carnero ha abrazado la compañía de líderes espirituales jabaespines; Aggem Thorncurse y Death Speaker Jargba guían sus pensamientos desde el reino de los espíritus."
+        "Aggem Thorncurse es un líder espiritual de los jabaespines en Razorfen Kraul. Invoca a un espíritu de jabalí para que luche a su lado."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_6192 = "Grito de batalla"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_6192 =
+        "Aumenta el poder de ataque cuerpo a cuerpo de los aliados cercanos."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_8286 = "Invocar espíritu de jabalí"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_8286 =
+        "Invoca un espíritu de jabalí para que le ayude en combate."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_14900 = "Sanación en cadena"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_14900 =
+        "Sana a un aliado y salta a aliados cercanos, hasta un máximo de tres objetivos."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4420 = "Señor Supremo Colmillo de Carnero"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4420 =
         "El comandante de las fuerzas militares de la Calavera, el Señor Supremo Colmillo de Ramo, es un enorme y anciano jabalí cuya gruesa piel muestra las cicatrices de muchas batallas con centauros, arpías, orcos e incluso tauren. En lugar de verse frenado por su avanzada edad, Ramtusk dirige sus tropas con la autoridad rápida y segura de un veterano forjado en la batalla. Derribarlo seguramente le daría un golpe devastador a la Calavera."
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_9128 = "Grito de batalla"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_9128 =
+        "Aumenta el poder de ataque cuerpo a cuerpo de los aliados cercanos."
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_15548 = "Atronar"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_15548 =
+        "Inflige daño de Naturaleza a los enemigos cercanos y ralentiza sus ataques y movimiento."
+
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_4438 = "Piel de lanza de Razorfen"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_4438 =
+        "Un combatiente jabaespín poco común que se encuentra cerca de Ramtusk en Razorfen Kraul."
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8148 = "Aura de espinas"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8148 =
+        "Protege a los aliados cercanos con espinas que infligen daño de Naturaleza a sus atacantes."
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8259 = "Aluvión giratorio"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8259 =
+        "Inflige daño físico a los enemigos cercanos."
+    IJ_LOOT_NAME_6841 = "Vial de flogisto"
+    IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841 = "Objeto de las misiones de armadura de guerrero Correo endurecido al fuego y Armadura brutal."
+    IJ_LOOT_NAME_6679 = "Perforador de armaduras"
+    IJ_LOOT_NAME_6681 = "Púa espinosa"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4842 = "Clamatierras Halmgar"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4842 =
         "Un esquivo jabalí que rara vez se ve entre los habitantes de Razorfen Kraul. Se dice que posee muchos objetos codiciados que muchos desearían poder conseguir, si tan solo pudieran encontrarla en primer lugar..."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_9532 = "Descarga de relámpagos"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_9532 =
+        "Inflige daño de Naturaleza al objetivo."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_2484 = "Tótem Nexo terrestre"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_2484 =
+        "Invoca un tótem que ralentiza a los enemigos cercanos.\n\nDestruid el tótem para eliminar la fuente de la ralentización."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_stonerumbler = "Retumbador de piedra"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_stonerumbler =
+        "Un retumbador de piedra ayuda a Halmgar en combate."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_62503 = "Espino podrido"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_62503 =
-        "Rotthorn es la encarnación viviente de la retorcida magia natural que ha convertido la orden de Razorfen Kraul en un desastre de zarzas y espinas. Originalmente se pensaba que era un producto de la magia primitiva de los jabaespines, pero este elemental de Zarzas en realidad fue llevado a la locura por una presencia mucho más oscura y siniestra que acechaba dentro de la guarida. Ahora se manifiesta en un estado de ira perpetua, su mismo corazón, el Tainted Zarza, palpita con una energía extraña que incluso los druidas más experimentados encuentran inescrutable y profundamente inquietante."
+        "Rotthorn es una manifestación viva de la magia retorcida de las espinas de Razorfen Kraul. La búsqueda del corazón de zarza corrupto nace de la sospecha de que la magia de los jabaespines acercó las espinas a la corrupción, mientras se percibía allí una presencia extraña."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_7102 = "Contagio de podredumbre"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_7102 =
+        "Enfermedad que ralentiza los ataques y lanzamientos del objetivo. Puede propagarse a un aliado cercano cuando el objetivo recibe un golpe."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_8272 = "Temblor mental"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_8272 =
+        "Reduce la velocidad de lanzamiento del objetivo."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_21748 = "Salva de espinas"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_21748 =
+        "Inflige daño de Naturaleza a los enemigos cercanos y los derriba durante 2 segundos."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_25311 = "Corrupción"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_25311 =
+        "Inflige daño de las Sombras periódico."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4422 = "Agathelos el Furioso"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4422 =
         "Los jabalíes son venerados dentro de la cultura de los jabaespines, y los particularmente grandes y tenaces son vistos como un favor de Agamaggan. Agathelos, que ya es una criatura poderosa, ha sido alimentado con guano de murciélago Kraul, que produce un efecto enloquecedor, lo que resulta en una mayor resistencia y fuerza. La Calavera planea utilizar a Agathelos como un arma poderosa para aplastar a todos los que se les opongan."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8260 = "Carga veloz"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8260 =
+        "Aumenta brevemente la velocidad de movimiento de Agathelos y el daño de su siguiente ataque."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8269 = "Enfurecer"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8269 =
+        "Agathelos enfurece dos veces a medida que pierde salud, lo que aumenta su velocidad de ataque y su daño físico."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8285 = "Desenfreno"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8285 =
+        "Inflige daño físico a los enemigos cercanos y los aturde durante 2,5 segundos."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8555 = "Dado por muerto"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8555 =
+        "Inflige daño físico a un objetivo y lo obliga a fingir su muerte."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4425 = "Cazador ciego"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4425 =
         "Un murciélago esquivo, rara vez visto entre los habitantes de Razorfen Kraul. Se dice que posee muchos artículos codiciados que muchos desearían poder conseguir, si tan solo pudieran encontrarlos en primer lugar..."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4421 = "Charlga Flanco Navajo"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4421 =
-        "La líder (o \"bruja\") de las tribus Razorfen es Charlga Razorflank, una jabaespine cuyas prácticas experimentales y poderosas de geomancia son insuperables. Su meteórico ascenso al poder y el rápido aumento de la violencia entre los miembros de las tribus de los jabaespines sólo pueden conducir a una cosa: la guerra."
+        "La líder (o \"bruja\") de las tribus Razorfen es Charlga Razorflank, una jabaespine cuyas prácticas experimentales y poderosas de geomancia son insuperables. Su meteórico ascenso al poder y el rápido aumento de la violencia entre los miembros de las tribus de los jabaespines sólo pueden conducir a una cosa: la guerra.\n\nDesde Razorfen Kraul, Charlga reúne un ejército. Un tauren expulsado del sur de Los Baldíos busca su corazón por venganza."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8292 = "Descarga en cadena"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8292 =
+        "Inflige daño de Naturaleza que salta a enemigos cercanos y alcanza hasta tres objetivos."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8361 = "Pureza"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8361 =
+        "Vuelve a Charlga inmune a los ataques y hechizos durante 2 segundos."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_6077 = "Renovar"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_6077 =
+        "Sana al objetivo durante 15 segundos."
 
     -- SCHOLO
     IJ_DB_DUNGEON_SCHOLO_NAME = "Escolomancia"

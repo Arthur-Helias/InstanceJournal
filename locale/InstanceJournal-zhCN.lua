@@ -3882,30 +3882,110 @@ if GetLocale() == "zhCN" then
         "传说，半神阿迦玛甘倒下的地方，他的血液长出了大团带刺的藤蔓。许多野猪人已经在最大的巨荆棘丛中定居下来，剃刀沼泽，他们将这里视为阿迦玛甘的安息之所。"
 
     -- RFK Bosses
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_6168 = "鲁古格"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_6168 = "鲁古格是一名野猪人施法者，位于剃刀沼泽入口附近的一条岔路。战士们需要他的燃素之瓶来打造护甲。"
+    IJ_DB_DUNGEON_RFK_BOSS_6168_ABILITY_EFFECT_stonerumbler = "一个石行者协助鲁古格作战。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4428 = "亡语者贾格巴"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4428 =
         "死亡之头部落的死亡语者有两个职能：传播宣传和惩戒那些拒绝服从查尔加·拉佐尔弗兰克以及她神秘的新盟友的人。贾格巴通过控制持不同政见者的思想，迫使他们接受领导人的意志，在死言者中赢得了声誉。"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_9613 = "暗影箭"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_9613 =
+        "对目标造成暗影伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_14515 = "支配心灵"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_14515 =
+        "控制一名玩家15秒。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4424 = "阿格姆·荆棘诅咒"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4424 =
-        "拉姆图斯克是剃刀沼泽军队的指挥官，他是一头年迈体型巨大的野猪人，厚厚的皮毛上刻满了与半人马、鹰身女妖、兽人甚至牛头人的多次战斗留下的伤痕。在他的晚年，拉姆图斯克与野猪人精神领袖为伴。阿格姆·刺咒和死言者贾格巴从精神领域引导他的思想。"
+        "阿格姆是剃刀沼泽野猪人的精神领袖。他召唤野猪之魂与自己并肩作战。"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_6192 = "战斗怒吼"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_6192 =
+        "提高附近盟友的近战攻击强度。"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_8286 = "召唤野猪之魂"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_8286 =
+        "召唤一个野猪之魂协助战斗。"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_14900 = "治疗链"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_14900 =
+        "治疗一名盟友并跳向附近的盟友，最多影响三个目标。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4420 = "主宰拉姆塔斯"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4420 =
         "拉姆图斯克大王是死亡之头军队的指挥官，他是一头体型巨大、年迈的野猪人，厚厚的皮肤上刻满了与半人马、鹰身女妖、兽人甚至牛头人多次战斗的伤痕。拉姆图斯克并没有因年事已高而放慢脚步，而是以身经百战的老兵般迅速而自信的权威指挥着他的部队。将他击倒，对死神头颅来说，绝对是重创。"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_9128 = "战斗怒吼"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_9128 =
+        "提高附近盟友的近战攻击强度。"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_15548 = "雷霆一击"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_15548 =
+        "对附近敌人造成自然伤害，并降低其攻击和移动速度。"
+
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_4438 = "剃刀沼泽刺枪兵"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_4438 =
+        "一名罕见的野猪人战士，可在剃刀沼泽的主宰拉姆塔斯克附近遇到。"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8148 = "荆棘光环"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8148 =
+        "用荆棘保护附近盟友，对攻击者造成自然伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8259 = "旋风猛击"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8259 =
+        "对附近敌人造成物理伤害。"
+    IJ_LOOT_NAME_6841 = "燃素之瓶"
+    IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841 = "战士护甲任务“弗伦的铠甲”和“野蛮护甲”的任务物品。"
+    IJ_LOOT_NAME_6679 = "穿甲之矛"
+    IJ_LOOT_NAME_6681 = "棘刺"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4842 = "唤地者哈穆加"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4842 =
         "难以捉摸的野猪人，在剃刀沼泽的居民中很少见到。据说她拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到她就好了……"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_9532 =
+        "对目标造成自然伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_2484 = "地缚图腾"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_2484 =
+        "召唤一个减速附近敌人的图腾。\n\n摧毁图腾以消除减速来源。"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_stonerumbler = "石行者"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_stonerumbler =
+        "一个石行者协助哈尔姆加作战。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_62503 = "罗特索恩"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_62503 =
-        "罗特霍恩是粗糙自然魔法的活生生体现，它已将剃刀沼泽的秩序扭曲成一片混乱的荆棘和荆棘。最初被认为是原始野猪人魔法的产物，这个黑莓皮元素实际上是被潜伏在巢穴中的一个更黑暗、更险恶的存在逼疯的。现在它以一种永恒的愤怒状态显现，它的心脏——被污染的荆棘之心——充满了一种外来能量，即使是最有经验的德鲁伊也会感到难以理解和深感不安。"
+        "腐棘是剃刀沼泽扭曲荆棘魔法的活化身。寻找受污染的荆棘之心，源于对野猪人魔法使荆棘更易受到腐化的怀疑。沼泽中也有人感受到一股陌生的气息。"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_7102 = "腐烂传染"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_7102 =
+        "一种降低目标攻击和施法速度的疾病。目标被击中时，疾病可能传染给附近的盟友。"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_8272 = "心灵震颤"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_8272 =
+        "降低目标的施法速度。"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_21748 = "荆棘齐射"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_21748 =
+        "对附近敌人造成自然伤害并将其击倒2秒。"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_25311 = "腐蚀术"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_25311 =
+        "持续造成暗影伤害。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4422 = "暴怒的阿迦赛罗斯"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4422 =
         "野猪在野猪人文化中受到崇敬，特别大且顽强的野猪被视为阿伽马甘的恩惠。阿加瑟洛斯已经是一种强大的生物，他被喂食了克劳尔蝙蝠粪便，这会产生令人发狂的效果，从而增加耐力和力量。死亡之首计划利用阿加瑟洛斯作为强大的武器来粉碎所有反对他们的人。"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8260 = "急速冲锋"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8260 =
+        "短暂提高阿迦赛罗斯的移动速度和下一次攻击的伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8269 =
+        "阿迦赛罗斯在生命值下降时会激怒两次，提高攻击速度和物理伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8285 = "暴怒"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8285 =
+        "对附近敌人造成物理伤害并使其昏迷2.5秒。"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8555 = "弃之不顾"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8555 =
+        "对一个目标造成物理伤害，并强迫其装死。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4425 = "盲眼猎手"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4425 =
         "一种难以捉摸的蝙蝠，在剃刀沼泽的居民中很少见到。据说它拥有许多令人垂涎的物品，很多人都希望能亲手得到它们，如果他们能一开始就遇到它就好了……"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4421 = "卡尔加·刺肋"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4421 =
-        "剃刀部落的首领（或“老太婆”）是查尔加·剃刀翼，一位野猪人，其实验性和强大的风水实践是首屈一指的。她的迅速崛起和野猪人部落成员之间迅速增加的暴力只能导致一件事：战争。"
+        "剃刀部落的首领（或“老太婆”）是查尔加·剃刀翼，一位野猪人，其实验性和强大的风水实践是首屈一指的。她的迅速崛起和野猪人部落成员之间迅速增加的暴力只能导致一件事：战争。\n\n卡尔加在剃刀沼泽集结军队。一名被逐出贫瘠之地南部的牛头人为了复仇，想要夺取她的心脏。"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8292 = "链状闪电"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8292 =
+        "造成自然伤害并跳向附近敌人，最多命中三个目标。"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8361 = "纯净"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8361 =
+        "使卡尔加免疫攻击和法术2秒。"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_6077 = "恢复"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_6077 =
+        "在15秒内持续治疗目标。"
 
     -- RFK Loot
     IJ_LOOT_NAME_2816 = "亡语者节杖"

@@ -6,6 +6,7 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added missing abilities, optional encounters for `Roogug` and `Razorfen Spearhide`, and `Thornspike` loot in `Razorfen Kraul`
 - Added boss mechanics and guidance for `Crescent Grove`
 - Added `Warden Liferoot` and `Warden Treeshade` to `Crescent Grove`
 - Added missing abilities to the bosses in `Razorfen Downs`
@@ -22,6 +23,7 @@ All changes to this project will be documented in this file.
 
 ### Changed
 
+- Updated selected boss lore and corrected the `Ivory Boar` drop chance in `Razorfen Kraul`
 - Clarified the `Ighal'for and Mergothid` encounter and updated selected boss lore in `Stormwrought Ruins`
 - Corrected the drop chance of `Stormwrought Deathsteed` to 0.2%
 - Updated selected boss lore in `Razorfen Downs`

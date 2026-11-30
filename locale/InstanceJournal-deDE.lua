@@ -2919,30 +2919,110 @@ if GetLocale() == "deDE" then
         "Legenden besagen, dass dort, wo der Halbgott Agamaggan fiel, sein Blut große Mengen dorniger Ranken entstehen ließ. Viele Stacheleber haben sich in der größten Ansammlung riesiger Dornen, dem Razorfen, niedergelassen, das sie als Agamaggans Ruhestätte verehren."
 
     -- RFK Bosses
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_6168 = "Roogug"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_6168 = "Roogug ist ein Zauberwirker der Stacheleber in einem Seitengang nahe dem Eingang zum Kral von Razorfen. Krieger suchen sein Fläschchen Phlogiston, um sich eine Rüstung anfertigen zu lassen."
+    IJ_DB_DUNGEON_RFK_BOSS_6168_ABILITY_EFFECT_stonerumbler = "Ein Steingroller unterstützt Roogug im Kampf."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4428 = "Todessprecher Jargba"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4428 =
         "Die Todessprecher des Stammes der Todesköpfe erfüllen zwei Funktionen: Sie verbreiten Propaganda und disziplinieren diejenigen, die Charlga Razorflank und damit auch ihren mysteriösen neuen Verbündeten den Gehorsam verweigern. Jargba hat sich unter den Todessprechern einen Namen gemacht, indem er die Gedanken von Dissidenten dominiert und sie gezwungen hat, den Willen ihrer Anführer zu akzeptieren."
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_9613 = "Schattenblitz"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_9613 =
+        "Fügt dem Ziel Schattenschaden zu."
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_14515 = "Gedankenkontrolle"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_14515 =
+        "Übernimmt 15 Sekunden lang die Kontrolle über einen Spieler."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4424 = "Aggem Dornenfluch"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4424 =
-        "Der Kommandeur der Streitkräfte von Razorfen, Kriegsherr Ramtusk, ist ein riesiger alternder Stacheleber, dessen dickes Fell die Narben vieler Schlachten mit Zentauren, Harpyien, Orks und sogar Tauren trägt. In seinen späteren Jahren hat Ramtusk die Gesellschaft der Geisterführer der Stacheleber angenommen; Aggem Thorncurse und Death Speaker Jargba leiten seine Gedanken aus dem Geisterreich."
+        "Aggem Thorncurse ist ein spiritueller Anführer der Stacheleber im Kral von Razorfen. Er ruft einen Ebergeist herbei, der an seiner Seite kämpft."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_6192 = "Schlachtruf"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_6192 =
+        "Erhöht die Nahkampfangriffskraft naher Verbündeter."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_8286 = "Ebergeist beschwören"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_8286 =
+        "Beschwört einen Ebergeist zur Unterstützung im Kampf."
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_14900 = "Kettenheilung"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_14900 =
+        "Heilt einen Verbündeten und springt auf nahe Verbündete über. Trifft bis zu drei Ziele."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4420 = "Oberherr Ramtusk"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4420 =
         "Der Kommandeur der Todeskopf-Streitkräfte, Overlord Ramtusk, ist ein riesiger alternder Stacheleber, dessen dickes Fell die Narben vieler Schlachten mit Zentauren, Harpyien, Orks und sogar Tauren trägt. Ramtusk lässt sich nicht von seinen fortgeschrittenen Jahren ausbremsen, sondern dirigiert seine Truppen mit der schnellen und selbstbewussten Autorität eines kampferprobten Veteranen. Ihn niederzuschlagen würde dem Totenkopf mit Sicherheit einen vernichtenden Schlag versetzen."
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_9128 = "Schlachtruf"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_9128 =
+        "Erhöht die Nahkampfangriffskraft naher Verbündeter."
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_15548 = "Donnerknall"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_15548 =
+        "Fügt nahen Gegnern Naturschaden zu und verlangsamt ihre Angriffe und Bewegung."
+
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_4438 = "Speerhaut von Razorfen"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_4438 =
+        "Ein seltener Kämpfer der Stacheleber nahe Oberanführer Ramtusk im Kral von Razorfen."
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8148 = "Dornenaura"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8148 =
+        "Schützt nahe Verbündete mit Dornen, die Angreifern Naturschaden zufügen."
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8259 = "Wirbelangriff"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8259 =
+        "Fügt nahen Gegnern körperlichen Schaden zu."
+    IJ_LOOT_NAME_6841 = "Fläschchen Phlogiston"
+    IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841 = "Questgegenstand für die Kriegerquests Feuergehärtetes Kettenhemd und Brutale Rüstung."
+    IJ_LOOT_NAME_6679 = "Rüstungsstecher"
+    IJ_LOOT_NAME_6681 = "Dornstachel"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4842 = "Erdrufer Halmgar"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4842 =
         "Ein schwer fassbarer Stacheleber, der unter den Bewohnern von Razorfen Kraul selten zu sehen ist. Sie soll viele begehrte Gegenstände besitzen, von denen sich viele wünschen, sie könnten sie in die Hände bekommen, wenn sie ihr nur überhaupt begegnen könnten ..."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_9532 = "Blitzschlag"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_9532 =
+        "Fügt dem Ziel Naturschaden zu."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_2484 = "Totem der Erdbindung"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_2484 =
+        "Beschwört ein Totem, das nahe Gegner verlangsamt.\n\nZerstört das Totem, um die Quelle der Verlangsamung zu beseitigen."
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_stonerumbler = "Steingroller"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_stonerumbler =
+        "Ein Steingroller unterstützt Halmgar im Kampf."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_62503 = "Rotthorn"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_62503 =
-        "Rotthorn ist die lebendige Verkörperung der knorrigen Naturmagie, die den Orden des Razorfen Kraul in ein Durcheinander aus Dornen und Dornen verwandelt hat. Ursprünglich dachte man, dass es sich bei diesem Brombeerhaut-Elementar um ein Produkt der primitiven Stachelebermagie handelte, doch in Wirklichkeit wurde er von einer viel dunkleren, finstereren Präsenz, die in der Höhle lauerte, in den Wahnsinn getrieben. Es manifestiert sich nun in einem Zustand ständiger Wut, und sein Herz – das Verdorbene Brombeerherz – pulsiert mit einer fremden Energie, die selbst die erfahrensten Druiden unergründlich und zutiefst beunruhigend finden."
+        "Rotthorn ist eine lebende Verkörperung der verdrehten Dornenmagie im Kral von Razorfen. Die Suche nach dem verdorbenen Dornherz folgt dem Verdacht, dass die Magie der Stacheleber die Dornen der Verderbnis nähergebracht hat. Auch eine fremde Präsenz wurde im Kral gespürt."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_7102 = "Ansteckende Fäulnis"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_7102 =
+        "Eine Krankheit, die Angriffe und Zauber des Ziels verlangsamt. Wenn das Ziel getroffen wird, kann sie auf einen nahen Verbündeten überspringen."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_8272 = "Gedankenbeben"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_8272 =
+        "Verringert das Zaubertempo des Ziels."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_21748 = "Dornensalve"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_21748 =
+        "Fügt nahen Gegnern Naturschaden zu und wirft sie 2 Sekunden lang zu Boden."
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_25311 = "Verderbnis"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_25311 =
+        "Verursacht Schattenschaden im Laufe der Zeit."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4422 = "Agathelos der Wütende"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4422 =
         "Wildschweine werden in der Stacheleberkultur verehrt und besonders große und zähe Wildschweine werden als Gefallen von Agamaggan angesehen. Agathelos ist bereits eine mächtige Kreatur und wurde mit Kraul-Fledermaus-Guano gefüttert, was eine wahnsinnige Wirkung erzeugt und zu erhöhter Ausdauer und Kraft führt. Der Totenkopf plant, Agathelos als mächtige Waffe einzusetzen, um alle Gegner zu vernichten."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8260 = "Stürmender Angriff"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8260 =
+        "Erhöht kurz Agathelos’ Bewegungsgeschwindigkeit und den Schaden seines nächsten Angriffs."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8269 =
+        "Agathelos gerät bei sinkender Gesundheit zweimal in Wut, was sein Angriffstempo und seinen körperlichen Schaden erhöht."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8285 = "Tobsucht"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8285 =
+        "Fügt nahen Gegnern körperlichen Schaden zu und betäubt sie 2,5 Sekunden lang."
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8555 = "Totgeglaubt"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8555 =
+        "Fügt einem Ziel körperlichen Schaden zu und zwingt es, sich totzustellen."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4425 = "Blinder Jäger"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4425 =
         "Eine schwer fassbare Fledermaus, die unter den Bewohnern des Razorfen Kraul selten zu sehen ist. Es wird gesagt, dass er viele begehrte Gegenstände besitzt, von denen sich viele wünschen, sie könnten sie in die Hände bekommen, wenn sie ihnen nur überhaupt begegnen könnten ..."
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4421 = "Charlga Razorflank"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4421 =
-        "Der Anführer (oder „Alte“) der Razorfen-Stämme ist Charlga Razorflank, ein Stacheleber, dessen experimentelle und kraftvolle Geomantiepraktiken ihresgleichen suchen. Ihr kometenhafter Aufstieg zur Macht und die rasch zunehmende Gewalt zwischen Stacheleber-Stammesangehörigen können nur zu einem führen: Krieg."
+        "Der Anführer (oder „Alte“) der Razorfen-Stämme ist Charlga Razorflank, ein Stacheleber, dessen experimentelle und kraftvolle Geomantiepraktiken ihresgleichen suchen. Ihr kometenhafter Aufstieg zur Macht und die rasch zunehmende Gewalt zwischen Stacheleber-Stammesangehörigen können nur zu einem führen: Krieg.\n\nIn Razorfen Kraul sammelt Charlga ein Heer. Ein aus dem südlichen Brachland vertriebener Tauren verlangt aus Rache ihr Herz."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8292 = "Kettenblitz"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8292 =
+        "Verursacht Naturschaden, der auf nahe Gegner überspringt und bis zu drei Ziele trifft."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8361 = "Reinheit"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8361 =
+        "Macht Charlga 2 Sekunden lang immun gegen Angriffe und Zauber."
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_6077 = "Erneuerung"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_6077 =
+        "Heilt das Ziel im Laufe von 15 Sekunden."
 
     -- SCHOLO
     IJ_DB_DUNGEON_SCHOLO_NAME = "Scholomance"
