@@ -195,6 +195,20 @@ ZF.Bosses = {
         }
     },
     [5] = {
+        Id = "10081",
+        Portrait = IMP .. IMPD .. instanceMediaAcronym .. "dustwraith" .. IMPP,
+        Frame = IMP .. IMPD .. instanceMediaAcronym .. "dustwraith" .. IMPF,
+        Name = IJ_DB_DUNGEON_ZF_BOSS_NAME_10081,
+        Story = IJ_DB_DUNGEON_ZF_BOSS_STORY_10081,
+        MapCoordinateX = 46.9,
+        MapCoordinateY = 17.5,
+        IsRare = true,
+        Loot = {
+            [1] = {IJDB.I[12471], DropChance = 18.55},
+            [2] = {IJDB.I[9243], DropChance = 0.42}
+        }
+    },
+    [6] = {
         Id = "7275",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "sezzziz" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "sezzziz" .. IMPF,
@@ -255,7 +269,7 @@ ZF.Bosses = {
             [6] = {IJDB.I[51217], DropChance = 1}
         }
     },
-    [6] = {
+    [7] = {
         Id = "7267",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "ukorz" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "ukorz" .. IMPF,
@@ -320,7 +334,48 @@ ZF.Bosses = {
             [7] = {IJDB.I[51217], DropChance = 5}
         }
     },
-    [7] = {
+    [8] = {
+        Id = "7795",
+        Portrait = IMP .. IMPD .. instanceMediaAcronym .. "velratha" .. IMPP,
+        Frame = IMP .. IMPD .. instanceMediaAcronym .. "velratha" .. IMPF,
+        Name = IJ_DB_DUNGEON_ZF_BOSS_NAME_7795,
+        Story = IJ_DB_DUNGEON_ZF_BOSS_STORY_7795,
+        MapCoordinateX = 34.2,
+        MapCoordinateY = 41.3,
+        Abilities = {
+            [1] = {
+                Id = "12491",
+                Icon = "Spell_Nature_MagicImmunity",
+                Name = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12491,
+                Effect = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12491,
+                Flags = {IMAF.Interruptible}
+            },
+            [2] = {
+                Id = "12739",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12739,
+                Effect = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12739,
+                Flags = {IMAF.Interruptible}
+            },
+            [3] = {
+                Id = "11086",
+                Icon = "Spell_Totem_WardOfDraining",
+                Name = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_11086,
+                Effect = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_11086
+            },
+            [4] = {
+                Id = "15245",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_15245,
+                Effect = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_15245,
+                Flags = {IMAF.Interruptible}
+            }
+        },
+        Loot = {
+            [1] = {IJDB.I[9243], DropChance = 0.7}
+        }
+    },
+    [9] = {
         Id = "7273",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "gahzrilla" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "gahzrilla" .. IMPF,
@@ -363,7 +418,7 @@ ZF.Bosses = {
             [4] = {IJDB.I[51217], DropChance = 1}
         }
     },
-    [8] = {
+    [10] = {
         Id = "62495",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "zeljeb" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "zeljeb" .. IMPF,
@@ -413,7 +468,7 @@ ZF.Bosses = {
             [4] = {IJDB.I[58119], DropChance = 25}
         }
     },
-    [9] = {
+    [11] = {
         Id = "62498",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "arena" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "arena" .. IMPF,
@@ -509,48 +564,7 @@ ZF.Bosses = {
             [4] = {IJDB.I[58095], DropChance = 25}
         }
     },
-    [10] = {
-        Id = "7795",
-        Portrait = IMP .. IMPD .. instanceMediaAcronym .. "velratha" .. IMPP,
-        Frame = IMP .. IMPD .. instanceMediaAcronym .. "velratha" .. IMPF,
-        Name = IJ_DB_DUNGEON_ZF_BOSS_NAME_7795,
-        Story = IJ_DB_DUNGEON_ZF_BOSS_STORY_7795,
-        MapCoordinateX = 34.0,
-        MapCoordinateY = 41.3,
-        Abilities = {
-            [1] = {
-                Id = "12491",
-                Icon = "Spell_Nature_MagicImmunity",
-                Name = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12491,
-                Effect = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12491,
-                Flags = {IMAF.Interruptible}
-            },
-            [2] = {
-                Id = "12739",
-                Icon = "Spell_Shadow_ShadowBolt",
-                Name = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12739,
-                Effect = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12739,
-                Flags = {IMAF.Interruptible}
-            },
-            [3] = {
-                Id = "11086",
-                Icon = "Spell_Totem_WardOfDraining",
-                Name = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_11086,
-                Effect = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_11086
-            },
-            [4] = {
-                Id = "15245",
-                Icon = "Spell_Shadow_ShadowBolt",
-                Name = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_15245,
-                Effect = IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_15245,
-                Flags = {IMAF.Interruptible}
-            }
-        },
-        Loot = {
-            [1] = {IJDB.I[9243], DropChance = 0.7}
-        }
-    },
-    [11] = {
+    [12] = {
         Id = "10080",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "sandarr" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "sandarr" .. IMPF,
@@ -581,20 +595,6 @@ ZF.Bosses = {
         },
         Loot = {
             [1] = {IJDB.I[9243], DropChance = 2.12}
-        }
-    },
-    [12] = {
-        Id = "10081",
-        Portrait = IMP .. IMPD .. instanceMediaAcronym .. "dustwraith" .. IMPP,
-        Frame = IMP .. IMPD .. instanceMediaAcronym .. "dustwraith" .. IMPF,
-        Name = IJ_DB_DUNGEON_ZF_BOSS_NAME_10081,
-        Story = IJ_DB_DUNGEON_ZF_BOSS_STORY_10081,
-        MapCoordinateX = 46.7,
-        MapCoordinateY = 17.5,
-        IsRare = true,
-        Loot = {
-            [1] = {IJDB.I[12471], DropChance = 18.55},
-            [2] = {IJDB.I[9243], DropChance = 0.42}
         }
     }
 }
