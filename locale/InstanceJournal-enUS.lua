@@ -5151,7 +5151,8 @@ IJ_DB_DUNGEON_DMR_BOSS_NAME_62066 = "Cavernweb Broodmother"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62066 =
     "The Dragonmaw orcs have used their dark arts to enslave and magically enhance the arachnids living within the mining shafts of Grim Batol. The Cavernweb Broodmother is the terrifying result of these rituals, possessing an unparalleled poison that causes agonizing pain. She and her enhanced brood act as a lethal defense mechanism, protecting the deeper reaches of the retreat from any who would disrupt the clan's operations."
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62067 = "Web Master Torkon"
-IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 = "Little information is available regarding Web Master Torkon, though his presence has been noted as a significant inhabitant of the Dragonmaw Retreat."
+IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 =
+    "A Dragonmaw orc in the spider-infested tunnels of the retreat, Torkon carries the Fragment of Algoron, one of the two stone fragments needed to activate the Pedestal of Unity."
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62071 = "Garlok Flamekeeper"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62071 =
     "Garlok is a powerful pyremaster who nurtures the 'Eternal Flame,' a source of potent energy kept hidden by the orcs' primitive sorcery. He protects this ancient magic with a fanatical devotion, using the flame to power the Dragonmaw's machinations. For those seeking to undermine the clan or claim the relic for the Dark Lady, Garlok stands as a wall of incinerating heat."
@@ -5165,7 +5166,8 @@ IJ_DB_DUNGEON_DMR_BOSS_NAME_62070 = "Overlord Blackheart"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62070 =
     "A true monster through and through, Overlord Blackheart is the architect of the vicious raiding parties that plague the Wetlands. Responsible for the abduction and death of many citizens of Menethil Harbor, he is the iron fist of the Dragonmaw veterans. As the primary military leader within the retreat, his demise is essential to ensuring the safety of the southern lands."
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62038 = "Elder Hollowblood"
-IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 = "Records regarding Elder Hollowblood are remarkably scarce, aside from the fact that he is a confirmed denizen of the Dragonmaw Retreat."
+IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 =
+    "Hollowblood is a Dragonmaw elder who wields the elements. He calls down lightning and uses totems to harness fire and earth."
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62072 = "Searistrasz"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62072 =
     "The brother of Nydiszanz, Searistrasz is a noble red dragon currently suffering the 'plight of submission.' Enslaved by the Dragonmaw using the power of the Demon Soul, he is forced to follow their heinous bidding within the ancient mines. His painful cries echo through the caverns, a tragic testament to the orcs' continued subjugation of the Red Dragonflight."
@@ -5186,6 +5188,7 @@ IJ_LOOT_NAME_58042 = "Venomtouched Gloves"
 IJ_LOOT_NAME_58043 = "Cavern Silk Trousers"
 IJ_LOOT_NAME_37009 = "Cavernweb Hatchling"
 IJ_LOOT_NAME_41874 = "Fragment of Algoron"
+IJ_LOOT_NAME_41875 = "Fragment of Dathronag"
 IJ_LOOT_NAME_41566 = "Webmaster's Ring"
 IJ_LOOT_NAME_41567 = "Cavernrock Stompers"
 IJ_LOOT_NAME_41568 = "Torkon's Belt"
@@ -8807,7 +8810,8 @@ IJ_LOOT_NAME_41830 = "Mosshide Ring"
 
 -- Quest 41774
 IJ_QUEST_NAME_41774 = "Pedestal of Unity"
-IJ_QUEST_OBJECTIVE_41774 = ""
+IJ_QUEST_OBJECTIVE_41774 =
+    "Collect the Fragment of Algoron from Web Master Torkon and the Fragment of Dathronag from the Chest of Dathronag. Place both fragments into the Pedestal of Unity to obtain the Lower Reserve Key, which opens the Lower Reserve Gate."
 IJ_NPC_NAME_2020220 = "Pedestal of Unity"
 IJ_LOOT_NAME_41876 = "Lower Reserve Key"
 

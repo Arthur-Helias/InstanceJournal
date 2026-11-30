@@ -3814,7 +3814,8 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62066 =
         "Os orcs Presa do Dragão usaram suas artes sombrias para escravizar e aprimorar magicamente os aracnídeos que vivem nas minas de Grim Batol. A Cavernweb Broodmother é o resultado terrível desses rituais, possuindo um veneno incomparável que causa uma dor agonizante. Ela e sua ninhada aprimorada atuam como um mecanismo de defesa letal, protegendo as partes mais profundas da retirada de qualquer um que possa atrapalhar as operações do clã."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62067 = "Webmaster Torkon"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 = "Poucas informações estão disponíveis sobre o Web Master Torkon, embora sua presença tenha sido notada como um habitante significativo do Retiro Presa do Dragão."
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 =
+        "Torkon é um orc do clã Presa do Dragão que vive nos túneis infestados de aranhas do refúgio. Ele carrega o Fragmento de Algoron, uma das duas peças de pedra necessárias para ativar o Pedestal da Unidade."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62071 = "Garlok Guardião das Chamas"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62071 =
         "Garlok é um poderoso mestre da pira que nutre a 'Chama Eterna', uma fonte de energia potente mantida escondida pela feitiçaria primitiva dos orcs. Ele protege esta magia antiga com uma devoção fanática, usando a chama para alimentar as maquinações do Dragonmaw. Para aqueles que procuram minar o clã ou reivindicar a relíquia para a Dama Negra, Garlok permanece como uma parede de calor incinerante."
@@ -3828,7 +3829,8 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62070 =
         "Um verdadeiro monstro por completo, Overlord Blackheart é o arquiteto dos cruéis grupos de ataque que assolam os Wetlands. Responsável pelo sequestro e morte de muitos cidadãos do Porto de Menethil, ele é o punho de ferro dos veteranos Presa do Dragão. Como principal líder militar da retirada, a sua morte é essencial para garantir a segurança das terras do sul."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62038 = "Ancião Hollowblood"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 = "Registros sobre o Ancião Hollowblood são notavelmente escassos, além do fato de que ele é um habitante confirmado do Retiro Presa do Dragão."
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 =
+        "Hollowblood é um ancião do clã Presa do Dragão que domina os elementos. Ele invoca raios e usa totens para canalizar o poder do fogo e da terra."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62072 = "Searistrasz"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62072 =
         "O irmão de Nydiszanz, Searistrasz é um nobre dragão vermelho que atualmente sofre a 'situação de submissão'. Escravizado pelo Presa do Dragão usando o poder da Alma Demoníaca, ele é forçado a seguir suas ordens hediondas dentro das antigas minas. Seus gritos dolorosos ecoam pelas cavernas, um trágico testemunho da contínua subjugação da Red Dragonflight pelos orcs."
@@ -5806,8 +5808,12 @@ if GetLocale() == "ptBR" then
     IJ_QUEST_OBJECTIVE_41750 = "Vingue os gnolls Pelede Musgo matando seu ex-líder Gowlfang no Retiro Presa do Dragão. Depois, retorne para Grimbite em seu acampamento no Cinturão Verde nos Pântanos."
     IJ_NPC_NAME_62636 = "Grimbite"
     IJ_QUEST_NAME_41774 = "Pedestal da Unidade"
-    IJ_QUEST_OBJECTIVE_41774 = ""
+    IJ_QUEST_OBJECTIVE_41774 =
+        "Pegue o Fragmento de Algoron com Webmaster Torkon e o Fragmento de Dathronag no Baú de Dathronag. Coloque os dois fragmentos no Pedestal da Unidade para obter a Chave da Reserva Inferior, que abre o portão da Reserva Inferior."
     IJ_NPC_NAME_2020220 = "Pedestal da Unidade"
+    IJ_LOOT_NAME_41874 = "Fragmento de Algoron"
+    IJ_LOOT_NAME_41875 = "Fragmento de Dathronag"
+    IJ_LOOT_NAME_41876 = "Chave da Reserva Inferior"
     IJ_QUEST_NAME_40827 = "A chave para Karazhan VIII"
     IJ_QUEST_OBJECTIVE_40827 = "Mate Immol'thar em Dire Maul, recupere joias de sua pele e retorne para Vandol."
     IJ_QUEST_NAME_41012 = "A Ligação Superior II"

@@ -3818,7 +3818,8 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62066 =
         "Los orcos Faucedraco han utilizado sus artes oscuras para esclavizar y mejorar mágicamente a los arácnidos que viven dentro de los pozos mineros de Grim Batol. La Cavernweb Broodmother es el aterrador resultado de estos rituales y posee un veneno incomparable que causa un dolor agonizante. Ella y su prole mejorada actúan como un mecanismo de defensa letal, protegiendo los confines más profundos de la retirada de cualquiera que pueda interrumpir las operaciones del clan."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62067 = "Maestro web Torkon"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 = "Hay poca información disponible sobre Web Master Torkon, aunque su presencia ha sido notada como un habitante importante del Retiro Dragonmaw."
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 =
+        "Torkon es un orco Faucedraco que habita en los túneles infestados de arañas del retiro. Lleva el Fragmento de Algoron, una de las dos piezas de piedra necesarias para activar el Pedestal de la Unidad."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62071 = "Guardallamas Garlok"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62071 =
         "Garlok es un poderoso maestro de la pira que alimenta la \"Llama Eterna\", una fuente de energía potente que se mantiene oculta gracias a la brujería primitiva de los orcos. Protege esta antigua magia con una devoción fanática, utilizando la llama para impulsar las maquinaciones de Dragonmaw. Para aquellos que buscan socavar el clan o reclamar la reliquia para la Dama Oscura, Garlok se erige como un muro de calor incinerador."
@@ -3832,7 +3833,8 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62070 =
         "Un verdadero monstruo de principio a fin, Overlord Blackheart es el arquitecto de los feroces grupos de asalto que asolan los Humedales. Responsable del secuestro y muerte de muchos ciudadanos de Menethil Harbour, es el puño de hierro de los veteranos de Dragonmaw. Como principal líder militar en la retirada, su desaparición es esencial para garantizar la seguridad de las tierras del sur."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62038 = "Anciano sangre hueca"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 = "Los registros sobre el élder Hollowblood son notablemente escasos, aparte del hecho de que es un habitante confirmado del Retiro Dragonmaw."
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 =
+        "Sangre Hueca es un anciano Faucedraco que domina los elementos. Invoca rayos y utiliza tótems para canalizar el poder del fuego y la tierra."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62072 = "Searistrasz"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62072 =
         "Searistrasz, el hermano de Nydiszanz, es un noble dragón rojo que actualmente sufre la \"difícil situación de la sumisión\". Esclavizado por Dragonmaw usando el poder del Demon Soul, se ve obligado a seguir sus atroces órdenes dentro de las antiguas minas. Sus dolorosos gritos resuenan a través de las cavernas, un testimonio trágico del continuo sometimiento del Vuelo Rojo por parte de los orcos."
@@ -5816,8 +5818,12 @@ if GetLocale() == "esES" then
     IJ_QUEST_OBJECTIVE_41750 = "Venga a los gnolls Mosshide matando a su antiguo líder Gowlfang en Dragonmaw Retreat. Luego regresa con Grimbite en su campamento en The Green Belt en los humedales."
     IJ_NPC_NAME_62636 = "grimbita"
     IJ_QUEST_NAME_41774 = "Pedestal de la Unidad"
-    IJ_QUEST_OBJECTIVE_41774 = ""
+    IJ_QUEST_OBJECTIVE_41774 =
+        "Recoge el Fragmento de Algoron del Maestro web Torkon y el Fragmento de Dathronag del Cofre de Dathronag. Coloca ambos fragmentos en el Pedestal de la Unidad para conseguir la Llave de la Reserva Inferior, que abre la puerta de la Reserva Inferior."
     IJ_NPC_NAME_2020220 = "Pedestal de la Unidad"
+    IJ_LOOT_NAME_41874 = "Fragmento de Algoron"
+    IJ_LOOT_NAME_41875 = "Fragmento de Dathronag"
+    IJ_LOOT_NAME_41876 = "Llave de la Reserva Inferior"
     IJ_QUEST_NAME_40827 = "La clave de Karazhan VIII"
     IJ_QUEST_OBJECTIVE_40827 = "Mata a Immol'thar en Dire Maul, recupera gemas de su piel y regresa con Vandol."
     IJ_QUEST_NAME_41012 = "La unión superior II"

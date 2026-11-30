@@ -1038,6 +1038,8 @@ I[37009] = {Id = "37009", Icon = "inv_misc_monsterspidercarapace_01", Name = IJ_
 
 I[41874] = {Id = "41874", Icon = "inv_misc_stonetablet_02", Name = IJ_LOOT_NAME_41874, Quality = IQ.Uncommon, ItemSlot = IS.Quest}
 
+I[41875] = {Id = "41875", Icon = "inv_misc_stonetablet_06", Name = IJ_LOOT_NAME_41875, Quality = IQ.Uncommon, ItemSlot = IS.Quest}
+
 I[41566] = {Id = "41566", Icon = "inv_jewelry_ring_22", Name = IJ_LOOT_NAME_41566, Quality = IQ.Rare, ItemSlot = IS.Finger, LevelRequirement = 26}
 
 I[41567] = {Id = "41567", Icon = "inv_boots_01", Name = IJ_LOOT_NAME_41567, Quality = IQ.Uncommon, ItemSlot = IS.Feet, ItemType = IT.Mail, LevelRequirement = 26}

@@ -3817,7 +3817,8 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62066 =
         "Les orcs Dragonmaw ont utilisé leurs arts sombres pour asservir et améliorer magiquement les arachnides vivant dans les puits miniers de Grim Batol. La Cavernweb Broodmother est le résultat terrifiant de ces rituels, possédant un poison sans précédent qui provoque une douleur atroce. Elle et sa progéniture améliorée agissent comme un mécanisme de défense mortel, protégeant les profondeurs de la retraite de quiconque pourrait perturber les opérations du clan."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62067 = "Webmaster Torkon"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 = "Peu d'informations sont disponibles concernant le Web Master Torkon, bien que sa présence ait été notée comme un habitant important de la Retraite Dragonmaw."
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 =
+        "Torkon est un orc du clan Gueule-de-Dragon qui vit dans les tunnels infestés d’araignées de la retraite. Il porte le fragment d’Algoron, l’une des deux pièces de pierre nécessaires pour activer le piédestal de l’unité."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62071 = "Garlok Gardien des flammes"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62071 =
         "Garlok est un puissant maître du bûcher qui nourrit la « Flamme éternelle », une source d'énergie puissante gardée cachée par la sorcellerie primitive des orcs. Il protège cette magie ancienne avec une dévotion fanatique, utilisant la flamme pour alimenter les machinations de Dragonmaw. Pour ceux qui cherchent à saper le clan ou à réclamer la relique de la Dame noire, Garlok se présente comme un mur de chaleur incinérante."
@@ -3831,7 +3832,8 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62070 =
         "Véritable monstre de bout en bout, Overlord Blackheart est l'architecte des raids vicieux qui ravagent les zones humides. Responsable de l'enlèvement et de la mort de nombreux citoyens du port de Menethil, il est la main de fer des vétérans de Dragonmaw. En tant que principal chef militaire de la retraite, sa disparition est essentielle pour assurer la sécurité des terres du sud."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62038 = "Ancien Hollowblood"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 = "Les archives concernant l'Ancien Hollowblood sont remarquablement rares, mis à part le fait qu'il est un habitant confirmé de la Retraite Dragonmaw."
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 =
+        "Hollowblood est un ancien du clan Gueule-de-Dragon qui maîtrise les éléments. Il fait tomber la foudre et utilise ses totems pour canaliser le feu et la terre."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62072 = "Searistrasz"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62072 =
         "Le frère de Nydiszanz, Searistrasz est un noble dragon rouge qui souffre actuellement du « sort de la soumission ». Asservi par Dragonmaw utilisant le pouvoir de l'âme démoniaque, il est obligé de suivre leurs ordres odieux dans les anciennes mines. Ses cris douloureux résonnent dans les cavernes, témoignage tragique de la domination continue du Vol draconique rouge par les orcs."
@@ -5817,8 +5819,12 @@ if GetLocale() == "frFR" then
     IJ_QUEST_OBJECTIVE_41750 = "Vengez les gnolls Mosshide en tuant leur ancien chef Gowlfang dans la retraite Dragonmaw. Retournez ensuite à Grimbite dans leur camp dans la ceinture verte des zones humides."
     IJ_NPC_NAME_62636 = "Morsure grimpante"
     IJ_QUEST_NAME_41774 = "Piédestal de l'unité"
-    IJ_QUEST_OBJECTIVE_41774 = ""
+    IJ_QUEST_OBJECTIVE_41774 =
+        "Récupérez le fragment d’Algoron sur Webmaster Torkon et le fragment de Dathronag dans le coffre de Dathronag. Placez les deux fragments dans le piédestal de l’unité pour obtenir la clé de la réserve inférieure, qui en ouvre la porte."
     IJ_NPC_NAME_2020220 = "Piédestal de l'unité"
+    IJ_LOOT_NAME_41874 = "Fragment d’Algoron"
+    IJ_LOOT_NAME_41875 = "Fragment de Dathronag"
+    IJ_LOOT_NAME_41876 = "Clé de la réserve inférieure"
     IJ_QUEST_NAME_40827 = "La clé de Karazhan VIII"
     IJ_QUEST_OBJECTIVE_40827 = "Tuez Immol'thar à Dire Maul, récupérez les gemmes de sa peau et retournez voir Vandol."
     IJ_QUEST_NAME_41012 = "La reliure supérieure II"

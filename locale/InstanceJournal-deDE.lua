@@ -3820,7 +3820,8 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62066 =
         "Die Dragonmaw-Orks haben ihre dunklen Künste genutzt, um die Spinnentiere, die in den Bergbauschächten von Grim Batol leben, zu versklaven und magisch zu verstärken. Die Cavernweb Broodmother ist das schreckliche Ergebnis dieser Rituale und besitzt ein beispielloses Gift, das quälende Schmerzen verursacht. Sie und ihre verstärkte Brut fungieren als tödlicher Abwehrmechanismus und schützen die tieferen Bereiche des Rückzugs vor jedem, der die Operationen des Clans stören könnte."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62067 = "Webmaster Torkon"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 = "Über Netzmeister Torkon liegen nur wenige Informationen vor, obwohl seine Anwesenheit als bedeutender Bewohner des Drachenmal-Zufluchtsortes erwähnt wird."
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 =
+        "Torkon ist ein Ork des Drachenmalklans, der sich in den von Spinnen bevölkerten Tunneln des Zufluchtsorts aufhält. Er trägt das Fragment von Algoron bei sich, eines der beiden Steinstücke, die zur Aktivierung des Sockels der Einheit benötigt werden."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62071 = "Garlok Flammenhüter"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62071 =
         "Garlok ist ein mächtiger Feuerwerksmeister, der die „Ewige Flamme“ nährt, eine Quelle mächtiger Energie, die von der primitiven Zauberei der Orks verborgen gehalten wird. Er beschützt diese uralte Magie mit fanatischer Hingabe und nutzt die Flamme, um die Machenschaften des Drachenmals voranzutreiben. Für diejenigen, die den Clan schwächen oder das Relikt für die Dunkle Fürstin beanspruchen wollen, ist Garlok eine Mauer aus verbrennender Hitze."
@@ -3834,7 +3835,8 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62070 =
         "Overlord Blackheart ist durch und durch ein wahres Monster und der Architekt der bösartigen Raubzüge, die die Feuchtgebiete heimsuchen. Er ist für die Entführung und den Tod vieler Bürger von Menethil Harbour verantwortlich und die eiserne Faust der Drachenmal-Veteranen. Als wichtigster militärischer Anführer des Rückzugs ist sein Tod für die Gewährleistung der Sicherheit der südlichen Länder von entscheidender Bedeutung."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62038 = "Elder Hollowblood"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 = "Aufzeichnungen über Elder Hollowblood sind bemerkenswert rar, abgesehen von der Tatsache, dass er ein bestätigter Bewohner des Dragonmaw Retreat ist."
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 =
+        "Hollowblood ist ein Ältester des Drachenmalklans und gebietet über die Elemente. Er ruft Blitze herab und nutzt Totems, um die Kräfte von Feuer und Erde zu bündeln."
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62072 = "Searistrasz"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62072 =
         "Searistrasz, der Bruder von Nydiszanz, ist ein edler roter Drache, der derzeit unter der „Notlage der Unterwerfung“ leidet. Er wird vom Drachenmal mit der Macht der Dämonenseele versklavt und ist gezwungen, ihren abscheulichen Befehlen in den alten Minen zu folgen. Seine schmerzerfüllten Schreie hallen durch die Höhlen und sind ein tragisches Zeugnis der anhaltenden Unterwerfung des Roten Drachenschwarms durch die Orks."
@@ -5817,8 +5819,12 @@ if GetLocale() == "deDE" then
         "Räche die Mosshide-Gnolle, indem du ihren ehemaligen Anführer Gowlfang im Dragonmaw Retreat tötest. Anschließend kehren Sie zu Grimbite in ihrem Lager im Grünen Gürtel in den Feuchtgebieten zurück."
     IJ_NPC_NAME_62636 = "Grimbit"
     IJ_QUEST_NAME_41774 = "Sockel der Einheit"
-    IJ_QUEST_OBJECTIVE_41774 = ""
+    IJ_QUEST_OBJECTIVE_41774 =
+        "Holt das Fragment von Algoron von Webmaster Torkon und das Fragment von Dathronag aus Dathronags Truhe. Setzt beide Fragmente in den Sockel der Einheit ein, um den Schlüssel zur unteren Reserve zu erhalten, der das Tor dorthin öffnet."
     IJ_NPC_NAME_2020220 = "Sockel der Einheit"
+    IJ_LOOT_NAME_41874 = "Fragment von Algoron"
+    IJ_LOOT_NAME_41875 = "Fragment von Dathronag"
+    IJ_LOOT_NAME_41876 = "Schlüssel zur unteren Reserve"
     IJ_QUEST_NAME_40827 = "Der Schlüssel zu Karazhan VIII"
     IJ_QUEST_OBJECTIVE_40827 = "Töte Immol'thar in Düsterbruch, hole Edelsteine ​​aus seiner Haut und kehre zu Vandol zurück."
     IJ_QUEST_NAME_41012 = "Der obere Einband II"

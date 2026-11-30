@@ -24,6 +24,8 @@ All changes to this project will be documented in this file.
 
 ### Changed
 
+- Clarified how to obtain the `Lower Reserve Key` in the `Pedestal of Unity` quest
+- Updated lore for `Web Master Torkon` and `Elder Hollowblood` and corrected `Zuluhed the Whacked` drop chances in `Dragonmaw Retreat`
 - Updated selected boss lore and corrected the `Ivory Boar` drop chance in `Razorfen Kraul`
 - Clarified the `Ighal'for and Mergothid` encounter and updated selected boss lore in `Stormwrought Ruins`
 - Corrected the drop chance of `Stormwrought Deathsteed` to 0.2%

@@ -189,9 +189,9 @@ DMR.Bosses = {
             [3] = {IJDB.I[41847], DropChance = 20},
             [4] = {IJDB.I[41848], DropChance = 20},
             [5] = {IJDB.I[58099], DropChance = 20},
-            [6] = {IJDB.I[69], DropChance = 5},
-            [7] = {IJDB.I[71], DropChance = 5},
-            [8] = {IJDB.I[41895], DropChance = 2}
+            [6] = {IJDB.I[69], DropChance = 4.5},
+            [7] = {IJDB.I[71], DropChance = 4.5},
+            [8] = {IJDB.I[41895], DropChance = 1.5}
         }
     }
 }
