@@ -32,7 +32,7 @@ SMLIB.Entrances = {
     }
 }
 SMLIB.Bosses = {
-    [1] = { -- NOTE: Missing abilities
+    [1] = {
         Id = "3974",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "loksey" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "loksey" .. IMPF,
@@ -41,6 +41,21 @@ SMLIB.Bosses = {
         MapCoordinateX = 29.4,
         MapCoordinateY = 84.4,
         MapId = IZI.SMLib,
+        Abilities = {
+            [1] = {
+                Id = "6742",
+                Icon = "Spell_Nature_BloodLust",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_6742,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_6742,
+                Flags = {IMAF.Magic}
+            },
+            [2] = {
+                Id = "trackinghounds",
+                Icon = "Ability_Hunter_Pet_Wolf",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_trackinghounds,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_trackinghounds
+            }
+        },
         Loot = {
             [1] = {IJDB.I[7710], DropChance = 33}, 
             [2] = {IJDB.I[3456], DropChance = 33}, 
@@ -48,7 +63,7 @@ SMLIB.Bosses = {
             [4] = {IJDB.I[51217], DropChance = 1}
         }
     },
-    [2] = { -- NOTE: Missing abilities
+    [2] = {
         Id = "61983",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "wystan" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "wystan" .. IMPF,
@@ -57,6 +72,26 @@ SMLIB.Bosses = {
         MapCoordinateX = 71.8,
         MapCoordinateY = 40.8,
         MapId = IZI.SMLib,
+        Abilities = {
+            [1] = {
+                Id = "8402",
+                Icon = "Spell_Fire_FlameBolt",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_8402,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_8402
+            },
+            [2] = {
+                Id = "15618",
+                Icon = "Ability_Kick",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_15618,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_15618
+            },
+            [3] = {
+                Id = "22916",
+                Icon = "INV_Gauntlets_05",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_22916,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_22916
+            }
+        },
         Loot = {
             [1] = {IJDB.I[55470], DropChance = 25}, 
             [2] = {IJDB.I[55471], DropChance = 25}, 
@@ -64,7 +99,7 @@ SMLIB.Bosses = {
             [4] = {IJDB.I[55473], DropChance = 25}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = {
         Id = "6487",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "doan" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "doan" .. IMPF,
@@ -73,6 +108,42 @@ SMLIB.Bosses = {
         MapCoordinateX = 83.4,
         MapCoordinateY = 74.6,
         MapId = IZI.SMLib,
+        Abilities = {
+            [1] = {
+                Id = "8988",
+                Icon = "Spell_Holy_Silence",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_8988,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_8988,
+                Flags = {IMAF.Magic}
+            },
+            [2] = {
+                Id = "9433",
+                Icon = "Spell_Nature_WispSplode",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9433,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9433
+            },
+            [3] = {
+                Id = "13323",
+                Icon = "Spell_Nature_Polymorph",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_13323,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_13323,
+                Flags = {IMAF.Magic}
+            },
+            [4] = {
+                Id = "9438",
+                Icon = "Spell_Holy_DivineIntervention",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9438,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9438,
+                Flags = {IMAF.Important}
+            },
+            [5] = {
+                Id = "9435",
+                Icon = "Spell_Fire_SelfDestruct",
+                Name = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9435,
+                Effect = IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9435,
+                Flags = {IMAF.Important}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[7711], DropChance = 25}, 
             [2] = {IJDB.I[7712], DropChance = 25}, 

@@ -204,7 +204,7 @@ BRD.Bosses = {
         Name = IJ_DB_DUNGEON_BRD_BOSS_NAME_16059,
         Story = IJ_DB_DUNGEON_BRD_BOSS_STORY_16059,
         IsSummoned = true,
-        MapCoordinateX = 53.7,
+        MapCoordinateX = 56.2,
         MapCoordinateY = 71.7,
         Abilities = {
             [1] = {
@@ -349,7 +349,8 @@ BRD.Bosses = {
         Loot = {
             [1] = {IJDB.I[22256], DropChance = 2}, 
             [2] = {IJDB.I[22205], DropChance = 2}, 
-            [3] = {IJDB.I[22254], DropChance = 1}
+            [3] = {IJDB.I[22254], DropChance = 1},
+            [4] = {IJDB.I[22255], DropChance = 25}
         }
     },
     [9] = {

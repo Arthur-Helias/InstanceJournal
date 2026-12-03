@@ -2,6 +2,52 @@
 
 All changes to this project will be documented in this file.
 
+## [1.4.10] - 2026-11-30
+
+### Added
+
+- Added `Baron Aquanis` and `Mind Flay` for `Velthelaxx the Defiler` in `Blackfathom Deeps`
+- Added boss mechanics, summoning guidance for `Grubbis`, and missing loot in `Gnomeregan`
+- Added missing abilities, optional encounters for `Roogug` and `Razorfen Spearhide`, and `Thornspike` loot in `Razorfen Kraul`
+- Added boss mechanics and guidance for `Crescent Grove`
+- Added `Warden Liferoot` and `Warden Treeshade` to `Crescent Grove`
+- Added missing abilities to the bosses in `Razorfen Downs`
+- Added missing abilities to the bosses in `Uldaman`
+- Added missing `Level One Lunatic` loot to `Ragefire Chasm`, `The Deadmines`, `Wailing Caverns`, `Shadowfang Keep`, and `Gnomeregan`
+- Added missing loot to selected dungeon and raid encounters
+- Added missing abilities to the bosses in `Zul'Farrak`
+- Added `Hydromancer Velratha`, `Sandarr Dunereaver`, and `Dustwraith` to `Zul'Farrak`
+- Added missing abilities to the bosses in `Maraudon`
+- Added missing abilities to the bosses in `The Temple of Atal'Hakkar`
+- Added `Net` to `Gelihast` in `Blackfathom Deeps`
+- Added missing abilities to the bosses in `Scarlet Monastery`
+- Added missing abilities to the bosses in `Wailing Caverns`, `Shadowfang Keep`, and `Blackfathom Deeps`
+
+### Changed
+
+- Corrected selected loot drop chances and updated lore in `Hateforge Quarry`
+- Documented which rooms to clear before pulling `Shade of Eranikus` in `The Temple of Atal'Hakkar`
+- Clarified how to obtain the `Lower Reserve Key` in the `Pedestal of Unity` quest
+- Updated lore for `Web Master Torkon` and `Elder Hollowblood` and corrected `Zuluhed the Whacked` drop chances in `Dragonmaw Retreat`
+- Updated selected boss lore and corrected the `Ivory Boar` drop chance in `Razorfen Kraul`
+- Clarified the `Ighal'for and Mergothid` encounter and updated selected boss lore in `Stormwrought Ruins`
+- Corrected the drop chance of `Stormwrought Deathsteed` to 0.2%
+- Updated selected boss lore in `Razorfen Downs`
+- Expanded selected boss lore in `Uldaman`
+- Arranged loot indicators side by side when multiple requirements or notes are present
+- Corrected `Level One Lunatic` item quality, challenge tags, and loot references; hid the legacy `Fractured Sword` entry
+- Updated selected boss lore in `Zul'Farrak`
+- Adjusted map markers for summoned encounters in `Dire Maul`, `Stratholme`, and `Blackrock Depths`
+- Updated selected boss lore in `Gilneas City`
+- Expanded selected boss lore in `Maraudon`
+- Expanded boss lore in `The Temple of Atal'Hakkar`
+- Added Fear Ward prevention guidance for `Antnormi` in `Black Morass`
+- Updated boss abilities and expanded boss lore in `Windhorn Canyon`
+- Updated boss abilities and spell references in `The Stockade`
+- Updated boss abilities and spell references in `The Deadmines`
+- Updated boss abilities and expanded selected boss lore in `Frostmane Hollow`
+- Corrected boss spell references and clarified ability descriptions in `Ragefire Chasm`
+
 ## [1.4.9] - 2026-11-28
 
 ### Fixed

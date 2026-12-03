@@ -40,10 +40,10 @@ RFC.Bosses = {
         MapCoordinateY = 38.1,
         Abilities = {
             [1] = {
-                Id = "845", 
+                Id = "15584",
                 Icon = "Ability_Warrior_Cleave", 
-                Name = IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_845, 
-                Effect = IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_845
+                Name = IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_15584,
+                Effect = IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_15584
             }
         },
         Loot = {
@@ -79,7 +79,7 @@ RFC.Bosses = {
             [1] = {IJDB.I[14145], DropChance = 33}, 
             [2] = {IJDB.I[14148], DropChance = 33}, 
             [3] = {IJDB.I[14149], DropChance = 33}, 
-            [4] = {IJDB.I[64], DropChance = 25}
+            [4] = {IJDB.I[5235], DropChance = 100}
         }
     },
     [3] = {
@@ -92,16 +92,17 @@ RFC.Bosses = {
         MapCoordinateY = 81.5,
         Abilities = {
             [1] = {
-                Id = "348", 
+                Id = "20800",
                 Icon = "Spell_Fire_Immolation", 
-                Name = IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_348, 
-                Effect = IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_348
+                Name = IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_20800,
+                Effect = IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_20800,
+                Flags = {IMAF.Magic}
             },
             [2] = {
-                Id = "702", 
+                Id = "18267",
                 Icon = "Spell_Shadow_CurseOfMannoroth", 
-                Name = IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_702, 
-                Effect = IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_702, 
+                Name = IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_18267,
+                Effect = IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_18267,
                 Flags = {IMAF.Curse}
             }
         },
@@ -140,7 +141,11 @@ RFC.Bosses = {
             [1] = {IJDB.I[80703], DropChance = 30}, 
             [2] = {IJDB.I[80704], DropChance = 30}, 
             [3] = {IJDB.I[80705], DropChance = 30}, 
-            [4] = {IJDB.I[5235], DropChance = 100}
+            [4] = {IJDB.I[64], DropChance = 25},
+            [5] = {IJDB.I[51217], DropChance = 1},
+            -- Drops from mobs within Ragefire Chasm; retained under Bazzalan
+            -- for the Level One Lunatic challenge.
+            [6] = {IJDB.I[12862], DropChance = 25, Note = IJ_NOTES_BURNINGBLADEGRIMOIRE}
         }
     }
 }

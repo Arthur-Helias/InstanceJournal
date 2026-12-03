@@ -78,7 +78,7 @@ RFD.Bosses = {
             [4] = {IJDB.I[10775], DropChance = 33}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = {
         Id = "7357",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "mordresh" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "mordresh" .. IMPF,
@@ -86,6 +86,21 @@ RFD.Bosses = {
         Story = IJ_DB_DUNGEON_RFD_BOSS_STORY_7357,
         MapCoordinateX = 66.4,
         MapCoordinateY = 37.1,
+        Abilities = {
+            [1] = {
+                Id = "12466",
+                Icon = "Spell_Fire_FlameBolt",
+                Name = IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466,
+                Effect = IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466,
+                Flags = {IMAF.Interruptible}
+            },
+            [2] = {
+                Id = "12470",
+                Icon = "Spell_Fire_SealOfFire",
+                Name = IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470,
+                Effect = IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470
+            }
+        },
         Loot = {
             [1] = {IJDB.I[10769], DropChance = 33}, 
             [2] = {IJDB.I[10770], DropChance = 33}, 
@@ -93,7 +108,7 @@ RFD.Bosses = {
             [4] = {IJDB.I[51217], DropChance = 1}
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [4] = {
         Id = "8567",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "glutton" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "glutton" .. IMPF,
@@ -101,6 +116,20 @@ RFD.Bosses = {
         Story = IJ_DB_DUNGEON_RFD_BOSS_STORY_8567,
         MapCoordinateX = 27.6,
         MapCoordinateY = 55.6,
+        Abilities = {
+            [1] = {
+                Id = "12626",
+                Icon = "Spell_Shadow_CorpseExplode",
+                Name = IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626,
+                Effect = IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626
+            },
+            [2] = {
+                Id = "12795",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795,
+                Effect = IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795
+            }
+        },
         Loot = {
             [1] = {IJDB.I[80745], DropChance = 33}, 
             [2] = {IJDB.I[10774], DropChance = 33}, 
@@ -138,7 +167,7 @@ RFD.Bosses = {
             [3] = {IJDB.I[10768], DropChance = 33}
         }
     },
-    [7] = { -- NOTE: Missing abilities
+    [7] = {
         Id = "7358",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "amnennar" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "amnennar" .. IMPF,
@@ -146,6 +175,34 @@ RFD.Bosses = {
         Story = IJ_DB_DUNGEON_RFD_BOSS_STORY_7358,
         MapCoordinateX = 34.1,
         MapCoordinateY = 49.1,
+        Abilities = {
+            [1] = {
+                Id = "15530",
+                Icon = "Spell_Frost_FrostBolt02",
+                Name = IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530,
+                Effect = IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530,
+                Flags = {IMAF.Magic, IMAF.Interruptible}
+            },
+            [2] = {
+                Id = "15531",
+                Icon = "Spell_Frost_FrostNova",
+                Name = IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531,
+                Effect = IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531,
+                Flags = {IMAF.Magic}
+            },
+            [3] = {
+                Id = "13009",
+                Icon = "Ability_Kick",
+                Name = IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009,
+                Effect = IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009
+            },
+            [4] = {
+                Id = "12642",
+                Icon = "Spell_Shadow_SummonVoidWalker",
+                Name = IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642,
+                Effect = IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642
+            }
+        },
         Loot = {
             [1] = {IJDB.I[10761], DropChance = 20},
             [2] = {IJDB.I[10762], DropChance = 20},

@@ -546,6 +546,8 @@ I[22205] = {Id = "22205", Icon = "inv_bracer_14", Name = IJ_LOOT_NAME_22205, Qua
 
 I[22254] = {Id = "22254", Icon = "inv_wand_02", Name = IJ_LOOT_NAME_22254, Quality = IQ.Rare, ItemSlot = IS.Ranged, ItemType = IT.Wand, LevelRequirement = 52}
 
+I[22255] = {Id = "22255", Icon = "INV_Jewelry_Ring_04", Name = IJ_LOOT_NAME_22255, Quality = IQ.Rare, ItemSlot = IS.Finger, LevelRequirement = 52}
+
 I[11839] = {Id = "11839", Icon = "inv_helmet_44", Name = IJ_LOOT_NAME_11839, Quality = IQ.Rare, ItemSlot = IS.Head, ItemType = IT.Cloth, LevelRequirement = 50}
 
 I[11841] = {Id = "11841", Icon = "inv_pants_09", Name = IJ_LOOT_NAME_11841, Quality = IQ.Rare, ItemSlot = IS.Legs, ItemType = IT.Cloth, LevelRequirement = 50}
@@ -716,6 +718,12 @@ I[83228] = {Id = "83228", Icon = "inv_boots_03", Name = IJ_LOOT_NAME_83228, Qual
 
 I[83229] = {Id = "83229", Icon = "inv_jewelry_ring_08", Name = IJ_LOOT_NAME_83229, Quality = IQ.Rare, ItemSlot = IS.Finger, LevelRequirement = 35}
 
+I[83230] = {Id = "83230", Icon = "INV_Chest_Wolf", Name = IJ_LOOT_NAME_83230, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Leather, LevelRequirement = 35}
+
+I[83231] = {Id = "83231", Icon = "INV_Staff_08", Name = IJ_LOOT_NAME_83231, Quality = IQ.Uncommon, ItemSlot = IS.TwoHand, ItemType = IT.Staff, LevelRequirement = 35}
+
+I[83232] = {Id = "83232", Icon = "INV_Belt_23", Name = IJ_LOOT_NAME_83232, Quality = IQ.Uncommon, ItemSlot = IS.Waist, ItemType = IT.Leather, LevelRequirement = 35}
+
 I[83210] = {Id = "83210", Icon = "inv_weapon_shortblade_23", Name = IJ_LOOT_NAME_83210, Quality = IQ.Rare, ItemSlot = IS.Trinket, LevelRequirement = 33}
 
 I[83211] = {Id = "83211", Icon = "inv_shoulder_05", Name = IJ_LOOT_NAME_83211, Quality = IQ.Rare, ItemSlot = IS.Shoulder, ItemType = IT.Leather, LevelRequirement = 33}
@@ -750,6 +758,10 @@ I[55376] = {Id = "55376", Icon = "INV_Weapon_ShortBlade_02", Name = IJ_LOOT_NAME
 
 I[9496] = {Id = "9496", Icon = "INV_Misc_Cape_12", Name = IJ_LOOT_NAME_9496, Quality = IQ.Uncommon, ItemSlot = IS.Back, ItemType = IT.Cloth, ChallengeRestriction = {IC.LevelOneLunatic}}
 
+I[910010] = {Id = "910010", Icon = "INV_Fishingpole_02", Name = IJ_LOOT_NAME_910010, Quality = IQ.Uncommon, ItemSlot = IS.TwoHand, ItemType = IT.FishingPole, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910021] = {Id = "910021", Icon = "INV_Shield_10", Name = IJ_LOOT_NAME_910021, Quality = IQ.Uncommon, ItemSlot = IS.OffHand, ItemType = IT.Shield, ChallengeRestriction = {IC.LevelOneLunatic}}
+
 I[872] = {Id = "872", Icon = "INV_ThrowingAxe_01", Name = IJ_LOOT_NAME_872, Quality = IQ.Rare, ItemSlot = IS.TwoHand, ItemType = IT.TwoHandedAxe, LevelRequirement = 16}
 
 I[5187] = {Id = "5187", Icon = "INV_Hammer_09", Name = IJ_LOOT_NAME_5187, Quality = IQ.Uncommon, ItemSlot = IS.TwoHand, ItemType = IT.TwoHandedMace, LevelRequirement = 16}
@@ -760,6 +772,8 @@ I[5444] = {Id = "5444", Icon = "INV_Misc_Cape_11", Name = IJ_LOOT_NAME_5444, Qua
 
 I[5443] = {Id = "5443", Icon = "INV_Shield_02", Name = IJ_LOOT_NAME_5443, Quality = IQ.Rare, ItemSlot = IS.OffHand, ItemType = IT.Shield, LevelRequirement = 15}
 
+-- Legacy Turtle WoW item for the Level One Lunatic challenge.
+-- It is unknown whether OctoWoW will add it.
 I[50256] = {Id = "50256", Icon = "INV_Sword_06", Name = IJ_LOOT_NAME_50256, Quality = IQ.Common, ItemSlot = IS.TwoHand, ItemType = IT.TwoHandedSword, ChallengeRestriction = {IC.LevelOneLunatic}}
 
 I[5195] = {Id = "5195", Icon = "INV_Gauntlets_23", Name = IJ_LOOT_NAME_5195, Quality = IQ.Uncommon, ItemSlot = IS.Hands, ItemType = IT.Cloth, LevelRequirement = 17}
@@ -767,6 +781,10 @@ I[5195] = {Id = "5195", Icon = "INV_Gauntlets_23", Name = IJ_LOOT_NAME_5195, Qua
 I[80707] = {Id = "80707", Icon = "INV_Boots_03", Name = IJ_LOOT_NAME_80707, Quality = IQ.Uncommon, ItemSlot = IS.Feet, ItemType = IT.Leather, LevelRequirement = 17}
 
 I[5194] = {Id = "5194", Icon = "INV_ThrowingAxe_06", Name = IJ_LOOT_NAME_5194, Quality = IQ.Rare, ItemSlot = IS.TwoHand, ItemType = IT.TwoHandedAxe, LevelRequirement = 18}
+
+I[1937] = {Id = "1937", Icon = "INV_Sword_24", Name = IJ_LOOT_NAME_1937, Quality = IQ.Uncommon, ItemSlot = IS.OneHand, ItemType = IT.Sword, LevelRequirement = 16}
+
+I[2169] = {Id = "2169", Icon = "INV_Weapon_ShortBlade_05", Name = IJ_LOOT_NAME_2169, Quality = IQ.Common, ItemSlot = IS.OneHand, ItemType = IT.Dagger, LevelRequirement = 16}
 
 I[5199] = {Id = "5199", Icon = "INV_Pants_02", Name = IJ_LOOT_NAME_5199, Quality = IQ.Uncommon, ItemSlot = IS.Legs, ItemType = IT.Leather, LevelRequirement = 16}
 
@@ -792,7 +810,7 @@ I[5200] = {Id = "5200", Icon = "INV_Spear_07", Name = IJ_LOOT_NAME_5200, Quality
 
 I[10403] = {Id = "10403", Icon = "INV_Belt_26", Name = IJ_LOOT_NAME_10403, Quality = IQ.Uncommon, ItemSlot = IS.Waist, ItemType = IT.Leather, LevelRequirement = 17}
 
-I[29980] = {Id = "29980", Icon = "INV_Jewelry_Ring_22", Name = IJ_LOOT_NAME_29980, Quality = IQ.Uncommon, ItemSlot = IS.Finger}
+I[29980] = {Id = "29980", Icon = "INV_Jewelry_Ring_22", Name = IJ_LOOT_NAME_29980, Quality = IQ.Uncommon, ItemSlot = IS.Finger, ChallengeRestriction = {IC.LevelOneLunatic}}
 
 I[5193] = {Id = "5193", Icon = "INV_Misc_Cape_08", Name = IJ_LOOT_NAME_5193, Quality = IQ.Rare, ItemSlot = IS.Back, ItemType = IT.Cloth, LevelRequirement = 20}
 
@@ -804,7 +822,7 @@ I[10399] = {Id = "10399", Icon = "INV_Chest_Leather_08", Name = IJ_LOOT_NAME_103
 
 I[81005] = {Id = "81005", Icon = "INV_shoulder_11", Name = IJ_LOOT_NAME_81005, Quality = IQ.Rare, ItemSlot = IS.Shoulder, ItemType = IT.Mail, LevelRequirement = 20}
 
-I[9338] = {Id = "9338", Icon = "INV_Misc_Eye_01", Name = IJ_LOOT_NAME_9338, Quality = IQ.Common, ItemSlot = IS.Neck, ChallengeRestriction = {IC.LevelOneLunatic}}
+I[9338] = {Id = "9338", Icon = "INV_Misc_Eye_01", Name = IJ_LOOT_NAME_9338, Quality = IQ.Uncommon, ItemSlot = IS.Neck, ChallengeRestriction = {IC.LevelOneLunatic}}
 
 I[5197] = {Id = "5197", Icon = "INV_Fabric_Silk_02", Name = IJ_LOOT_NAME_5197, Quality = IQ.Uncommon, ItemSlot = IS.OneHand, ItemType = IT.Mace, LevelRequirement = 16}
 
@@ -862,6 +880,8 @@ I[18302] = {Id = "18302", Icon = "inv_jewelry_ring_20", Name = IJ_LOOT_NAME_1830
 
 I[18311] = {Id = "18311", Icon = "inv_staff_14", Name = IJ_LOOT_NAME_18311, Quality = IQ.Rare, ItemSlot = IS.TwoHand, ItemType = IT.Staff, LevelRequirement = 53}
 
+I[18354] = {Id = "18354", Icon = "INV_Jewelry_Amulet_05", Name = IJ_LOOT_NAME_18354, Quality = IQ.Rare, ItemSlot = IS.Trinket, LevelRequirement = 55, ClassRestriction = {IMCL.Warlock}}
+
 I[18325] = {Id = "18325", Icon = "inv_helmet_31", Name = IJ_LOOT_NAME_18325, Quality = IQ.Rare, ItemSlot = IS.Head, ItemType = IT.Leather, LevelRequirement = 53}
 
 I[18309] = {Id = "18309", Icon = "inv_gauntlets_20", Name = IJ_LOOT_NAME_18309, Quality = IQ.Rare, ItemSlot = IS.Hands, ItemType = IT.Leather, LevelRequirement = 54}
@@ -909,6 +929,14 @@ I[18464] = {Id = "18464", Icon = "inv_jewelry_ring_06", Name = IJ_LOOT_NAME_1846
 I[18493] = {Id = "18493", Icon = "inv_shoulder_26", Name = IJ_LOOT_NAME_18493, Quality = IQ.Rare, ItemSlot = IS.Shoulder, ItemType = IT.Plate, LevelRequirement = 55}
 
 I[18494] = {Id = "18494", Icon = "inv_shoulder_15", Name = IJ_LOOT_NAME_18494, Quality = IQ.Rare, ItemSlot = IS.Shoulder, ItemType = IT.Mail, LevelRequirement = 55}
+
+I[18490] = {Id = "18490", Icon = "INV_Helmet_41", Name = IJ_LOOT_NAME_18490, Quality = IQ.Rare, ItemSlot = IS.Head, ItemType = IT.Leather, LevelRequirement = 56}
+
+I[18483] = {Id = "18483", Icon = "INV_Wand_05", Name = IJ_LOOT_NAME_18483, Quality = IQ.Rare, ItemSlot = IS.Ranged, ItemType = IT.Wand, LevelRequirement = 56}
+
+I[18485] = {Id = "18485", Icon = "INV_Shield_13", Name = IJ_LOOT_NAME_18485, Quality = IQ.Rare, ItemSlot = IS.OffHand, ItemType = IT.Shield, LevelRequirement = 56}
+
+I[18484] = {Id = "18484", Icon = "INV_Weapon_ShortBlade_04", Name = IJ_LOOT_NAME_18484, Quality = IQ.Rare, ItemSlot = IS.OneHand, ItemType = IT.Sword, LevelRequirement = 56}
 
 I[18496] = {Id = "18496", Icon = "inv_misc_cape_02", Name = IJ_LOOT_NAME_18496, Quality = IQ.Rare, ItemSlot = IS.Back, ItemType = IT.Cloth, LevelRequirement = 55}
 
@@ -1009,6 +1037,8 @@ I[58043] = {Id = "58043", Icon = "inv_pants_01", Name = IJ_LOOT_NAME_58043, Qual
 I[37009] = {Id = "37009", Icon = "inv_misc_monsterspidercarapace_01", Name = IJ_LOOT_NAME_37009, Quality = IQ.Uncommon, ItemSlot = IS.Pet}
 
 I[41874] = {Id = "41874", Icon = "inv_misc_stonetablet_02", Name = IJ_LOOT_NAME_41874, Quality = IQ.Uncommon, ItemSlot = IS.Quest}
+
+I[41875] = {Id = "41875", Icon = "inv_misc_stonetablet_06", Name = IJ_LOOT_NAME_41875, Quality = IQ.Uncommon, ItemSlot = IS.Quest}
 
 I[41566] = {Id = "41566", Icon = "inv_jewelry_ring_22", Name = IJ_LOOT_NAME_41566, Quality = IQ.Rare, ItemSlot = IS.Finger, LevelRequirement = 26}
 
@@ -1296,6 +1326,8 @@ I[9453] = {Id = "9453", Icon = "inv_weapon_shortblade_02", Name = IJ_LOOT_NAME_9
 
 I[9454] = {Id = "9454", Icon = "inv_boots_05", Name = IJ_LOOT_NAME_9454, Quality = IQ.Rare, ItemSlot = IS.Feet, ItemType = IT.Cloth, LevelRequirement = 27}
 
+I[6893] = {Id = "6893", Icon = "INV_Misc_Key_06", Name = IJ_LOOT_NAME_6893, Quality = IQ.Common, ItemSlot = IS.Key}
+
 I[9446] = {Id = "9446", Icon = "inv_sword_30", Name = IJ_LOOT_NAME_9446, Quality = IQ.Rare, ItemSlot = IS.MainHand, ItemType = IT.Sword, LevelRequirement = 29}
 
 I[9447] = {Id = "9447", Icon = "inv_misc_gear_04", Name = IJ_LOOT_NAME_9447, Quality = IQ.Rare, ItemSlot = IS.Finger, LevelRequirement = 29}
@@ -1321,6 +1353,28 @@ I[9459] = {Id = "9459", Icon = "inv_axe_03", Name = IJ_LOOT_NAME_9459, Quality =
 I[9461] = {Id = "9461", Icon = "inv_misc_gear_01", Name = IJ_LOOT_NAME_9461, Quality = IQ.Rare, ItemSlot = IS.Finger, LevelRequirement = 32}
 
 I[9492] = {Id = "9492", Icon = "inv_gizmo_01", Name = IJ_LOOT_NAME_9492, Quality = IQ.Rare, ItemSlot = IS.Head, ItemType = IT.Cloth, LevelRequirement = 32}
+
+I[910011] = {Id = "910011", Icon = "INV_Mace_07", Name = IJ_LOOT_NAME_910011, Quality = IQ.Epic, ItemSlot = IS.TwoHand, ItemType = IT.TwoHandedMace, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910089] = {Id = "910089", Icon = "INV_Gizmo_02", Name = IJ_LOOT_NAME_910089, Quality = IQ.Epic, ItemSlot = IS.TwoHand, ItemType = IT.TwoHandedMace, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910090] = {Id = "910090", Icon = "INV_Weapon_Rifle_03", Name = IJ_LOOT_NAME_910090, Quality = IQ.Epic, ItemSlot = IS.Ranged, ItemType = IT.Gun, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910092] = {Id = "910092", Icon = "INV_Sword_13", Name = IJ_LOOT_NAME_910092, Quality = IQ.Epic, ItemSlot = IS.OneHand, ItemType = IT.Dagger, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910093] = {Id = "910093", Icon = "INV_Sword_30", Name = IJ_LOOT_NAME_910093, Quality = IQ.Epic, ItemSlot = IS.OneHand, ItemType = IT.Sword, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910094] = {Id = "910094", Icon = "INV_Wand_03", Name = IJ_LOOT_NAME_910094, Quality = IQ.Rare, ItemSlot = IS.Ability, ClassRestriction = {IMCL.Hunter}, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910097] = {Id = "910097", Icon = "INV_Wand_09", Name = IJ_LOOT_NAME_910097, Quality = IQ.Rare, ItemSlot = IS.Ranged, ItemType = IT.Wand, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910099] = {Id = "910099", Icon = "Spell_Arcane_PortalDarnassus", Name = IJ_LOOT_NAME_910099, Quality = IQ.Epic, ItemSlot = IS.OffHand, ItemType = IT.Shield, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910103] = {Id = "910103", Icon = "INV_Misc_Gem_Sapphire_03", Name = IJ_LOOT_NAME_910103, Quality = IQ.Rare, ItemSlot = IS.Ability, ClassRestriction = {IMCL.Warlock}, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910117] = {Id = "910117", Icon = "INV_Jewelry_Talisman_02", Name = IJ_LOOT_NAME_910117, Quality = IQ.Rare, ItemSlot = IS.Ability, ClassRestriction = {IMCL.Warrior}, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910118] = {Id = "910118", Icon = "INV_Ingot_01", Name = IJ_LOOT_NAME_910118, Quality = IQ.Rare, ItemSlot = IS.Ability, ClassRestriction = {IMCL.Paladin}, ChallengeRestriction = {IC.LevelOneLunatic}}
 
 I[40084] = {Id = "40084", Icon = "inv_scroll_03", Name = IJ_LOOT_NAME_40084, Quality = IQ.Uncommon, ItemSlot = IS.Profession, ItemType = IT.Engineering}
 
@@ -1764,7 +1818,7 @@ I[80701] = {Id = "80701", Icon = "INV_Pants_02", Name = IJ_LOOT_NAME_80701, Qual
 
 I[80702] = {Id = "80702", Icon = "INV_Shirt_05", Name = IJ_LOOT_NAME_80702, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Cloth, LevelRequirement = 13}
 
-I[17041] = {Id = "17041", Icon = "INV_Mace_01", Name = IJ_LOOT_NAME_17041, Quality = IQ.Common, ItemSlot = IS.OneHand, ItemType = IT.Mace, LevelRequirement = 13, ChallengeRestriction = {IC.LevelOneLunatic}}
+I[17041] = {Id = "17041", Icon = "INV_Mace_01", Name = IJ_LOOT_NAME_17041, Quality = IQ.Common, ItemSlot = IS.OneHand, ItemType = IT.Mace, ChallengeRestriction = {IC.LevelOneLunatic}}
 
 I[14145] = {Id = "14145", Icon = "INV_Weapon_ShortBlade_12", Name = IJ_LOOT_NAME_14145, Quality = IQ.Uncommon, ItemSlot = IS.MainHand, ItemType = IT.Sword, LevelRequirement = 13}
 
@@ -1780,7 +1834,7 @@ I[14150] = {Id = "14150", Icon = "INV_Chest_Cloth_24", Name = IJ_LOOT_NAME_14150
 
 I[14151] = {Id = "14151", Icon = "INV_Weapon_ShortBlade_25", Name = IJ_LOOT_NAME_14151, Quality = IQ.Uncommon, ItemSlot = IS.OneHand, ItemType = IT.Dagger, LevelRequirement = 13}
 
-I[80111] = {Id = "80111", Icon = "INV_Shirt_07", Name = IJ_LOOT_NAME_80111, Quality = IQ.Common, ItemSlot = IS.Chest, ItemType = IT.Cloth, ChallengeRestriction = {IC.LevelOneLunatic}}
+I[80111] = {Id = "80111", Icon = "INV_Shirt_07", Name = IJ_LOOT_NAME_80111, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Cloth, ChallengeRestriction = {IC.LevelOneLunatic}}
 
 I[55004] = {Id = "55004", Icon = "INV_Jewelry_Talisman_01", Name = IJ_LOOT_NAME_55004, Quality = IQ.Poor, ItemSlot = IS.Neck, ChallengeRestriction = {IC.LevelOneLunatic}}
 
@@ -1791,6 +1845,8 @@ I[80704] = {Id = "80704", Icon = "INV_Chest_Chain", Name = IJ_LOOT_NAME_80704, Q
 I[80705] = {Id = "80705", Icon = "INV_Spear_08", Name = IJ_LOOT_NAME_80705, Quality = IQ.Uncommon, ItemSlot = IS.TwoHand, ItemType = IT.Polearm, LevelRequirement = 13}
 
 I[5235] = {Id = "5235", Icon = "INV_Staff_02", Name = IJ_LOOT_NAME_5235, Quality = IQ.Common, ItemSlot = IS.Ranged, ItemType = IT.Wand, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[12862] = {Id = "12862", Icon = "INV_Misc_Book_09", Name = IJ_LOOT_NAME_12862, Quality = IQ.Uncommon, ItemSlot = IS.HeldInOffHand, ChallengeRestriction = {IC.LevelOneLunatic}}
 
 I[10760] = {Id = "10760", Icon = "inv_gauntlets_23", Name = IJ_LOOT_NAME_10760, Quality = IQ.Rare, ItemSlot = IS.Hands, ItemType = IT.Leather, LevelRequirement = 35}
 
@@ -1841,6 +1897,12 @@ I[10764] = {Id = "10764", Icon = "inv_chest_plate12", Name = IJ_LOOT_NAME_10764,
 I[10765] = {Id = "10765", Icon = "inv_gauntlets_09", Name = IJ_LOOT_NAME_10765, Quality = IQ.Rare, ItemSlot = IS.Hands, ItemType = IT.Leather, LevelRequirement = 39}
 
 I[2816] = {Id = "2816", Icon = "inv_mace_07", Name = IJ_LOOT_NAME_2816, Quality = IQ.Rare, ItemSlot = IS.MainHand, ItemType = IT.Mace, LevelRequirement = 28}
+
+I[6841] = {Id = "6841", Icon = "INV_Potion_01", Name = IJ_LOOT_NAME_6841, Quality = IQ.Common, ItemSlot = IS.Quest}
+
+I[6679] = {Id = "6679", Icon = "INV_Spear_05", Name = IJ_LOOT_NAME_6679, Quality = IQ.Uncommon, ItemSlot = IS.TwoHand, ItemType = IT.Polearm, LevelRequirement = 24}
+
+I[6681] = {Id = "6681", Icon = "INV_Weapon_ShortBlade_10", Name = IJ_LOOT_NAME_6681, Quality = IQ.Common, ItemSlot = IS.OneHand, ItemType = IT.Dagger, LevelRequirement = 27}
 
 I[6682] = {Id = "6682", Icon = "inv_chest_cloth_20", Name = IJ_LOOT_NAME_6682, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Cloth, LevelRequirement = 26}
 
@@ -2077,6 +2139,8 @@ I[13944] = {Id = "13944", Icon = "inv_chest_chain_17", Name = IJ_LOOT_NAME_13944
 
 I[13951] = {Id = "13951", Icon = "inv_bracer_18", Name = IJ_LOOT_NAME_13951, Quality = IQ.Rare, ItemSlot = IS.Wrist, ItemType = IT.Plate, LevelRequirement = 57}
 
+I[13950] = {Id = "13950", Icon = "INV_Belt_09", Name = IJ_LOOT_NAME_13950, Quality = IQ.Rare, ItemSlot = IS.Waist, ItemType = IT.Mail, LevelRequirement = 57}
+
 I[13953] = {Id = "13953", Icon = "inv_sword_41", Name = IJ_LOOT_NAME_13953, Quality = IQ.Rare, ItemSlot = IS.MainHand, ItemType = IT.Sword, LevelRequirement = 57}
 
 I[13964] = {Id = "13964", Icon = "inv_weapon_shortblade_25", Name = IJ_LOOT_NAME_13964, Quality = IQ.Rare, ItemSlot = IS.OneHand, ItemType = IT.Dagger, LevelRequirement = 57}
@@ -2110,6 +2174,20 @@ I[13937] = {Id = "13937", Icon = "inv_jewelry_talisman_12", Name = IJ_LOOT_NAME_
 I[80713] = {Id = "80713", Icon = "inv_chest_leather_07", Name = IJ_LOOT_NAME_80713, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Leather, LevelRequirement = 18}
 
 I[80714] = {Id = "80714", Icon = "inv_belt_20", Name = IJ_LOOT_NAME_80714, Quality = IQ.Rare, ItemSlot = IS.Waist, ItemType = IT.Mail, LevelRequirement = 18}
+
+I[5254] = {Id = "5254", Icon = "INV_Shoulder_08", Name = IJ_LOOT_NAME_5254, Quality = IQ.Common, ItemSlot = IS.Shoulder, ItemType = IT.Leather, LevelRequirement = 15}
+
+I[910013] = {Id = "910013", Icon = "INV_Misc_Note_03", Name = IJ_LOOT_NAME_910013, Quality = IQ.Rare, ItemSlot = IS.Ability, ClassRestriction = {IMCL.Shaman}, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910015] = {Id = "910015", Icon = "INV_Misc_Book_07", Name = IJ_LOOT_NAME_910015, Quality = IQ.Rare, ItemSlot = IS.Ability, ClassRestriction = {IMCL.Priest}, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910081] = {Id = "910081", Icon = "INV_Misc_Cape_10", Name = IJ_LOOT_NAME_910081, Quality = IQ.Rare, ItemSlot = IS.Back, ItemType = IT.Cloth, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910083] = {Id = "910083", Icon = "Spell_Shadow_LifeDrain", Name = IJ_LOOT_NAME_910083, Quality = IQ.Rare, ItemSlot = IS.Finger, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910084] = {Id = "910084", Icon = "INV_Jewelry_Ring_42", Name = IJ_LOOT_NAME_910084, Quality = IQ.Rare, ItemSlot = IS.Finger, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910101] = {Id = "910101", Icon = "INV_Misc_Bone_03", Name = IJ_LOOT_NAME_910101, Quality = IQ.Uncommon, ItemSlot = IS.Ability, ClassRestriction = {IMCL.Druid}, ChallengeRestriction = {IC.LevelOneLunatic}}
 
 I[1292] = {Id = "1292", Icon = "inv_axe_23", Name = IJ_LOOT_NAME_1292, Quality = IQ.Rare, ItemSlot = IS.OneHand, ItemType = IT.Axe, LevelRequirement = 20}
 
@@ -3073,6 +3151,18 @@ I[6460] = {Id = "6460", Icon = "inv_belt_03", Name = IJ_LOOT_NAME_6460, Quality 
 
 I[6465] = {Id = "6465", Icon = "inv_chest_cloth_36", Name = IJ_LOOT_NAME_6465, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Cloth, LevelRequirement = 17}
 
+I[910027] = {Id = "910027", Icon = "INV_Shield_21", Name = IJ_LOOT_NAME_910027, Quality = IQ.Uncommon, ItemSlot = IS.OffHand, ItemType = IT.Shield, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910029] = {Id = "910029", Icon = "INV_Staff_Goldfeathered_01", Name = IJ_LOOT_NAME_910029, Quality = IQ.Epic, ItemSlot = IS.TwoHand, ItemType = IT.Staff, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910036] = {Id = "910036", Icon = "INV_Misc_Herb_BlackLotus", Name = IJ_LOOT_NAME_910036, Quality = IQ.Uncommon, ItemSlot = IS.Ability, ClassRestriction = {IMCL.Druid}, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[910040] = {Id = "910040", Icon = "INV_Jewelry_Ring_12", Name = IJ_LOOT_NAME_910040, Quality = IQ.Uncommon, ItemSlot = IS.Finger, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[2190] = {Id = "2190", Icon = "INV_Chest_Cloth_20", Name = IJ_LOOT_NAME_2190, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Cloth, ChallengeRestriction = {IC.LevelOneLunatic}}
+
+I[2189] = {Id = "2189", Icon = "INV_Shirt_17", Name = IJ_LOOT_NAME_2189, Quality = IQ.Uncommon, ItemSlot = IS.Chest, ItemType = IT.Leather, ChallengeRestriction = {IC.LevelOneLunatic}}
+
 I[10410] = {Id = "10410", Icon = "inv_pants_11", Name = IJ_LOOT_NAME_10410, Quality = IQ.Rare, ItemSlot = IS.Legs, ItemType = IT.Leather, LevelRequirement = 18}
 
 I[5243] = {Id = "5243", Icon = "inv_wand_11", Name = IJ_LOOT_NAME_5243, Quality = IQ.Rare, ItemSlot = IS.Ranged, ItemType = IT.Wand, LevelRequirement = 15}
@@ -3194,6 +3284,7 @@ I[33045] = {Id = "33045", Icon = "ability_smash", Name = IJ_LOOT_NAME_33045, Qua
 I[42277] = {Id = "42277", Icon = "INV_Helmet_04", Name = IJ_LOOT_NAME_42277, Quality = IQ.Epic, ItemSlot = IS.Head, ItemType = IT.Leather, LevelRequirement = 26}
 
 I[12470] = {Id = "12470", Icon = "inv_bracer_04", Name = IJ_LOOT_NAME_12470, Quality = IQ.Rare, ItemSlot = IS.Feet, ItemType = IT.Leather, LevelRequirement = 42}
+I[12471] = {Id = "12471", Icon = "inv_staff_21", Name = IJ_LOOT_NAME_12471, Quality = IQ.Rare, ItemSlot = IS.HeldInOffHand, LevelRequirement = 42}
 
 I[9379] = {Id = "9379", Icon = "inv_sword_45", Name = IJ_LOOT_NAME_9379, Quality = IQ.Rare, ItemSlot = IS.OneHand, ItemType = IT.Sword, LevelRequirement = 44}
 
@@ -3861,6 +3952,10 @@ I[33084] = {Id = "33084", Icon = "pristine_chromatic_scale_1", Name = IJ_LOOT_NA
 
 I[33085] = {Id = "33085", Icon = "over-tinkered_lens_3", Name = IJ_LOOT_NAME_33085, Quality = IQ.Epic, ItemSlot = IS.Enchantment, ItemType = IT.Engineering, LevelRequirement = 60}
 
+I[33090] = {Id = "33090", Icon = "INV_Misc_StoneTablet_06", Name = IJ_LOOT_NAME_33090, Quality = IQ.Epic, ItemSlot = IS.Relic, ItemType = IT.Totem, LevelRequirement = 60}
+
+I[33097] = {Id = "33097", Icon = "INV_Stone_05", Name = IJ_LOOT_NAME_33097, Quality = IQ.Epic, ItemSlot = IS.Relic, ItemType = IT.Idol, LevelRequirement = 60}
+
 I[19345] = {Id = "19345", Icon = "Spell_Holy_BlessingOfProtection", Name = IJ_LOOT_NAME_19345, Quality = IQ.Epic, ItemSlot = IS.Trinket, LevelRequirement = 60, ClassRestriction = {IMCL.Priest}}
 
 I[19368] = {Id = "19368", Icon = "INV_Weapon_Rifle_02", Name = IJ_LOOT_NAME_19368, Quality = IQ.Epic, ItemSlot = IS.Ranged, ItemType = IT.Gun, LevelRequirement = 60}
@@ -4080,6 +4175,8 @@ I[61192] = {Id = "61192", Icon = "INV_Scroll_05", Name = IJ_LOOT_NAME_61192, Qua
 I[61219] = {Id = "61219", Icon = "INV_Misc_Note_01", Name = IJ_LOOT_NAME_61219, Quality = IQ.Rare, ItemSlot = IS.Profession, ItemType = IT.Enchanting}
 
 I[61739] = {Id = "61739", Icon = "INV_Misc_Note_01", Name = IJ_LOOT_NAME_61739, Quality = IQ.Rare, ItemSlot = IS.Profession, ItemType = IT.Enchanting}
+
+I[61674] = {Id = "61674", Icon = "INV_Misc_Gem_Diamond_03", Name = IJ_LOOT_NAME_61674, Quality = IQ.Rare, ItemSlot = IS.Reagent, LevelRequirement = 58}
 
 I[70001] = {Id = "70001", Icon = "INV_Misc_Note_01", Name = IJ_LOOT_NAME_70001, Quality = IQ.Rare, ItemSlot = IS.Profession, ItemType = IT.Enchanting}
 

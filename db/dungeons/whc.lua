@@ -30,7 +30,7 @@ WHC.Entrances = {
     }
 }
 WHC.Bosses = {
-    [1] = { -- NOTE: Missing abilities
+    [1] = {
         Id = "pathun",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "pathun" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "pathun" .. IMPF,
@@ -38,6 +38,26 @@ WHC.Bosses = {
         Story = IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun,
         MapCoordinateX = 33.1,
         MapCoordinateY = 44.3,
+        Abilities = {
+            [1] = {
+                Id = "14030",
+                Icon = "Ability_Ensnare",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_14030,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_14030
+            },
+            [2] = {
+                Id = "11554",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_11554,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_11554
+            },
+            [3] = {
+                Id = "6266",
+                Icon = "Ability_WarStomp",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_6266,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_6266
+            }
+        },
         Loot = {
             [1] = {IJDB.I[33025], DropChance = 25}, 
             [2] = {IJDB.I[33026], DropChance = 25}, 
@@ -46,7 +66,7 @@ WHC.Bosses = {
             [5] = {IJDB.I[70242], DropChance = 6}
         }
     },
-    [2] = { -- NOTE: Missing abilities
+    [2] = {
         Id = "ahgktos",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "ahgktos" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "ahgktos" .. IMPF,
@@ -54,6 +74,28 @@ WHC.Bosses = {
         Story = IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos,
         MapCoordinateX = 26.3,
         MapCoordinateY = 9.7,
+        Abilities = {
+            [1] = {
+                Id = "23105",
+                Icon = "Spell_Nature_CallStorm",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_23105,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_23105,
+                Flags = {IMAF.Important}
+            },
+            [2] = {
+                Id = "12882",
+                Icon = "Spell_Nature_EarthBind",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_12882,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_12882
+            },
+            [3] = {
+                Id = "945",
+                Icon = "Spell_Nature_LightningShield",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_945,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_945,
+                Flags = {IMAF.Magic}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[33024], DropChance = 25}, 
             [2] = {IJDB.I[33022], DropChance = 25}, 
@@ -61,7 +103,7 @@ WHC.Bosses = {
             [4] = {IJDB.I[33021], DropChance = 25}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = {
         Id = "vortalus",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "vortalus" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "vortalus" .. IMPF,
@@ -79,21 +121,27 @@ WHC.Bosses = {
         Abilities = {
             [1] = {
                 Id = "6982",
-                Icon = "spell_nature_earthbind",
+                Icon = "Spell_Nature_EarthBind",
                 Name = IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982,
                 Effect = IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982,
                 Flags = {IMAF.Interruptible, IMAF.Important}
             },
             [2] = {
-                Id = "vortaluschainlightning",
-                Icon = "spell_nature_chainlightning",
-                Name = IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_vortaluschainlightning,
-                Effect = IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_vortaluschainlightning,
+                Id = "22355",
+                Icon = "Spell_Nature_ChainLightning",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_22355,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_22355,
                 Flags = {IMAF.Interruptible}
+            },
+            [3] = {
+                Id = "36578",
+                Icon = "Spell_Nature_Cyclone",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_36578,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_36578
             }
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [4] = {
         Id = "walgan",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "walgan" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "walgan" .. IMPF,
@@ -101,6 +149,26 @@ WHC.Bosses = {
         Story = IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan,
         MapCoordinateX = 18.2,
         MapCoordinateY = 68.7,
+        Abilities = {
+            [1] = {
+                Id = "16044",
+                Icon = "Ability_Warrior_Cleave",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16044,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16044
+            },
+            [2] = {
+                Id = "16727",
+                Icon = "Ability_BullRush",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16727,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16727
+            },
+            [3] = {
+                Id = "28131",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_28131,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_28131
+            }
+        },
         Loot = {
             [1] = {IJDB.I[33082], DropChance = 25}, 
             [2] = {IJDB.I[33035], DropChance = 25}, 
@@ -108,7 +176,7 @@ WHC.Bosses = {
             [4] = {IJDB.I[33033], DropChance = 25}
         }
     },
-    [5] = { -- NOTE: Missing abilities
+    [5] = {
         Id = "narlgom",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "narlgom" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "narlgom" .. IMPF,
@@ -117,6 +185,28 @@ WHC.Bosses = {
         MapCoordinateX = 36.8,
         MapCoordinateY = 56.8,
         MapIsBelow = true,
+        Abilities = {
+            [1] = {
+                Id = "11445",
+                Icon = "Spell_Shadow_UnholyStrength",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_11445,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_11445,
+                Flags = {IMAF.Magic}
+            },
+            [2] = {
+                Id = "57747",
+                Icon = "Spell_Shadow_RainOfFire",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_57747,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_57747,
+                Flags = {IMAF.Important}
+            },
+            [3] = {
+                Id = "42004",
+                Icon = "Spell_Shadow_SummonVoidWalker",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_42004,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_42004
+            }
+        },
         Loot = {
             [1] = {IJDB.I[42276], DropChance = 25}, 
             [2] = {IJDB.I[33040], DropChance = 25}, 
@@ -124,7 +214,7 @@ WHC.Bosses = {
             [4] = {IJDB.I[33037], DropChance = 25}
         }
     },
-    [6] = { -- NOTE: Missing abilities
+    [6] = {
         Id = "stormhoof",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "stormhoof" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "stormhoof" .. IMPF,
@@ -142,15 +232,28 @@ WHC.Bosses = {
         },
         Abilities = {
             [1] = {
-                Id = "stormhoofcorruption",
-                Icon = "spell_shadow_abominationexplosion",
-                Name = IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_stormhoofcorruption,
-                Effect = IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_stormhoofcorruption,
+                Id = "11672",
+                Icon = "Spell_Shadow_AbominationExplosion",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11672,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11672,
+                Flags = {IMAF.Magic}
+            },
+            [2] = {
+                Id = "11712",
+                Icon = "Spell_Shadow_CurseOfSargeras",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11712,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11712,
                 Flags = {IMAF.Curse}
+            },
+            [3] = {
+                Id = "57748",
+                Icon = "Spell_Nature_Lightning",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_57748,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_57748
             }
         }
     },
-    [7] = { -- NOTE: Missing abilities
+    [7] = {
         Id = "shalk",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "shalk" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "shalk" .. IMPF,
@@ -158,6 +261,20 @@ WHC.Bosses = {
         Story = IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk,
         MapCoordinateX = 48.6,
         MapCoordinateY = 44.0,
+        Abilities = {
+            [1] = {
+                Id = "19471",
+                Icon = "Ability_Warrior_Charge",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_19471,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_19471
+            },
+            [2] = {
+                Id = "41121",
+                Icon = "Spell_Holy_Excorcism_02",
+                Name = IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_41121,
+                Effect = IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_41121
+            }
+        },
         Loot = {
             [1] = {IJDB.I[33047], DropChance = 33},
             [2] = {IJDB.I[33046], DropChance = 33},

@@ -165,6 +165,7 @@ if GetLocale() == "zhCN" then
     IJ_NOTES_YAUJ = "亚尔基公主必须最后被击杀。"
     IJ_NOTES_EMP = "达格兰·索瑞森大帝必须最后被击杀。"
     IJ_NOTES_TRIBUTE = "仅在完美贡品中掉落。"
+    IJ_NOTES_BURNINGBLADEGRIMOIRE = "由怒焰裂谷内的火刃术士掉落。"
 
     -- Challenges
     IJ_CHALLENGES_LEVELONELUNATIC = "一级疯子"
@@ -333,26 +334,32 @@ if GetLocale() == "zhCN" then
     -- RFC Bosses
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11517 = "奥格弗林特"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11517 = "灼热之刃邪教徒进入后，奥格尔弗林特和其他穴居人就撤退到怒火裂谷的上层。"
-    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_845 = "顺劈斩"
-    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_845 = "奥格尔弗林特劈开他面前的所有敌人。"
+    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_15584 = "顺劈斩"
+    IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_15584 =
+        "对一名敌人及其附近的盟友造成物理伤害，最多影响3个目标。"
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11520 = "饥饿者塔拉加曼"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11520 = "塔拉加曼被认为是灼热之刃的领袖，他隐藏在怒火裂谷的炽热深处，并利用他的恶魔影响力腐蚀奥格瑞玛的公民。"
     IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_11970 = "火焰新星"
-    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 = "饥饿者塔拉加曼对附近的敌人造成火焰伤害。"
+    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 =
+        "对10码内的敌人造成火焰伤害。"
     IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_18072 = "上钩拳"
-    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 = "饥饿者塔拉加曼猛击敌人，将他们击退。"
+    IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 =
+        "对一名敌人造成物理伤害，并将其击退。"
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11518 = "祈求者耶戈什"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11518 =
         "祈求者耶戈什拒绝了兽人的理想，并实践了术士的黑暗恶魔艺术。作为灼热之刃邪教徒的领袖，杰戈什居住在怒火裂谷中，策划了一个足以引起萨尔本人注意的危险计划。"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_348 = "献祭"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_348 = "祈求者耶戈什会燃烧一名敌人，并持续造成火焰伤害。"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_702 = "虚弱诅咒"
-    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_702 = "祈求者耶戈什诅咒一名敌人，减少他们造成的物理伤害，持续 30 秒。"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_20800 = "献祭"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_20800 =
+        "立即造成火焰伤害，并每3秒造成一次额外伤害，持续21秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_18267 = "虚弱诅咒"
+    IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_18267 =
+        "降低一名敌人造成的物理伤害，持续30秒。\n\n解除此诅咒。"
     IJ_DB_DUNGEON_RFC_BOSS_NAME_11519 = "巴札兰"
     IJ_DB_DUNGEON_RFC_BOSS_STORY_11519 =
         "巴札兰与祈求者耶戈什一同统领着灼热之刃教派的教徒。他的真实动机尚不明确，但与所有萨特一样，他是一名身手敏捷、诡计多端的强敌。"
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_744 = "毒药"
-    IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 = "巴札兰使敌人中毒，随着时间的推移造成自然伤害。"
+    IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 =
+        "每3秒造成一次自然伤害，持续30秒。\n\n解除此中毒效果。"
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_14873 = "邪恶攻击"
     IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_14873 = "巴札兰攻击敌人，造成物理伤害。"
 
@@ -360,7 +367,8 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_80700 = "部族敲击棍棒"
     IJ_LOOT_NAME_80701 = "灰尘皮裤"
     IJ_LOOT_NAME_80702 = "缝制布马甲"
-    IJ_LOOT_NAME_17041 = "炽热的平底锅"
+    IJ_LOOT_NAME_17041 = "炽热平底锅"
+    IJ_LOOT_NAME_12862 = "火刃魔典"
     IJ_LOOT_NAME_14145 = "被诅咒的魔刃"
     IJ_LOOT_NAME_14148 = "水晶腕轮"
     IJ_LOOT_NAME_14149 = "地下斗篷"
@@ -387,40 +395,50 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_8599 = "狂怒"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_8599 = "恐惧者塔戈尔变得愤怒，增加他的物理伤害和攻击速度，持续 2 分钟。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3417 = "痛击"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3417 = "恐惧者塔戈尔有机会进行两次额外攻击。"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3417 =
+        "有一定几率发动两次额外的近战攻击。"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3391 =
+        "痛击触发时发动两次额外的近战攻击。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1666 = "卡姆·深怒"
     IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1666 =
         "根据丹莫德的联盟情报，卡姆·深怒已被确定为摧毁坦多尔跨度的一座桥梁的爆炸的组织者，以及冷酷者长布雷德的一名亲属的死亡。与监狱中的大多数其他囚犯不同，他不是迪菲亚兄弟会的成员。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_7164 = "防御姿态"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_7164 = "卡姆·深怒采取防御姿态，减少传入的伤害。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_8242 = "盾牌猛击"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_8242 = "卡姆·深怒用盾牌猛击敌人，造成伤害并使他们昏迷 2 秒。"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_871 = "盾墙"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_871 = "卡姆·深怒 举起护盾，将所有受到的伤害降低 60%，持续 12 秒。"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_8242 =
+        "对一名敌人造成物理伤害并使其昏迷2秒。"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_3419 = "强化格挡"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_3419 =
+        "格挡几率提高75%，持续6秒。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1717 = "哈姆霍克"
     IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1717 =
         "一些谣言在暴风城流传，说哈姆霍克是从暮色森林捕获的食人魔，这可能使他成为裂拳食人魔。如果这是真的，他可能会受到扎克沃尔的指挥，扎克沃尔是沃尔戈尔食人魔土丘的氏族领袖。或者，他可能是迪菲亚兄弟会的一名被俘成员。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_NAME_6742 = "嗜血术"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_6742 = "哈姆霍克陷入嗜血，使他和盟友的攻击速度提高 30%，持续 30 秒。"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_6742 =
+        "使目标的攻击速度提高30%，持续30秒。驱散此魔法增益效果。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_NAME_421 = "闪电链"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_421 = "哈姆霍克向一名敌人发射一道闪电，跳到另外两个目标上，对每个目标造成 190 到 220 点自然伤害。"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_421 =
+        "以闪电造成自然伤害，最多在3个目标之间跳跃。每次跳跃伤害降低30%。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1716 = "巴基尔·斯瑞德"
     IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1716 =
         "巴齐尔·斯雷德是埃德温·范克里夫的中尉和最值得信赖的助手。他在导致蒂芬女王死亡的骚乱中被捕并入狱，后来领导了寨子里迪菲亚兄弟会的强盗。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_9128 = "战斗怒吼"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_9128 = "巴兹尔·斯雷德大喊，赋予他和其他盟友额外的近战攻击力，持续 2 分钟。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_7964 = "烟雾弹"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_7964 = "巴兹尔·斯雷德投掷烟雾弹，使附近所有敌人昏迷 4 秒。"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_7964 =
+        "使附近的敌人昏迷4秒。驱散此魔法效果。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1720 = "布鲁戈·艾尔克纳寇"
     IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1720 =
         "一个难以捉摸的矮人，在暴风城监狱的一般囚犯中很少见到。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
     IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1663 = "迪克斯特·瓦德"
     IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1663 = "沃德因从乌鸦山公墓偷走尸体并将其卖给莫本特·费尔而被捕，这一犯罪行为最终导致他被捕并声名狼藉。"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_5246 = "破胆怒吼"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_5246 =
-        "德克斯特伦·沃德对附近的敌人大喊大叫，导致他们在恐惧中逃跑 6 秒。\n \n确保清理遭遇战周围的房间，否则你可能会在害怕时意外过度拉力！"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_19134 = "破胆怒吼"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_19134 =
+        "使目标因恐惧而畏缩，并使附近的敌人逃跑，持续8秒。\n\n开战前清理附近的房间，以免在恐惧期间引来更多敌人。"
     IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_11976 = "打击"
-    IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_11976 = "德克斯特伦·沃德 (迪克斯特·瓦德) 攻击目标时会造成额外物理伤害。"
+    IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_11976 =
+        "对一名敌人造成物理伤害。"
 
     -- Stockades Loot
     IJ_LOOT_NAME_80721 = "重型监狱镣铐"
@@ -559,67 +577,113 @@ if GetLocale() == "zhCN" then
         "死亡矿井曾经是人类土地上最大的黄金生产中心，但在第一次战争期间部落夷平暴风城后，死亡矿井就被废弃了。现在迪菲亚兄弟会已经占据了住所，并将黑暗的隧道变成了他们的私人圣所。有传言说，盗贼们征召了聪明的妖精来帮助他们在矿井底部建造一些可怕的东西——但这可能是什么仍然不确定。有传言说，进入死亡矿井的道路位于安静、低调的月溪村。"
 
     -- Deadmines Bosses
+
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_3815 = "毒云"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_3815 =
+        "每5秒对附近的敌人造成一次自然伤害，持续45秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13298 = "毒药"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13298 =
+        "每3秒造成一次自然伤害，持续30秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13884 = "凋零毒药"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13884 =
+        "每3秒造成一次自然伤害，并降低力量和敏捷，持续180秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_7357 = "毒性刺伤"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_7357 =
+        "每3秒造成一次自然伤害，并降低攻击速度和移动速度，持续15秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_shredder = "斯尼德的伐木机"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_7399 = "恐吓"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_7399 =
+        "使一名敌人因恐惧而逃跑，持续4秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_3603 = "扰乱之痛"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_3603 =
+        "使目标的施法速度降低35%，持续15秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_5141 = "弹出斯尼德"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_5141 =
+        "将斯尼德从伐木机中弹出，使其加入战斗。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_sneed = "斯尼德"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3391 =
+        "发动两次额外攻击。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3391 =
+        "发动两次额外攻击。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61961 = "杰里德·维斯"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61961 =
         "贾里德·沃斯是威廉·沃斯的儿子，威廉·沃斯是一位著名的炼金术士，他的商店和房屋在暴风城被烧毁后再也没有重建，导致他的家人无家可归，并对负责的贵族怀有怨恨。贾里德在父亲去世前成为石匠会的学徒，继承了他的炼金术天赋和强烈的怨恨。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_644 = "拉克佐"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_644 = "作为死亡矿井迪菲亚兄弟会的首席工头，拉克佐监督并“激励”工人们。他的方法虽然非常规，但却非常有效。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_NAME_6304 = "拉克佐猛击"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 = "拉克佐尔猛击一名敌人，造成 64 到 86 点物理伤害，并使他们昏迷 3 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 =
+        "对一名敌人造成物理伤害，并使其昏迷3秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_3586 = "矿工约翰森"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_3586 =
         "一位难以捉摸的矿工，在死亡矿井的普通居民中很少见到。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_6016 = "刺穿护甲"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_6016 = "矿工约翰逊将他的镐刺向敌人，刺穿他们的护甲并使其护甲值降低 10%，持续 10 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_12097 = "刺穿护甲"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_12097 =
+        "降低目标的护甲。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_643 = "斯尼德"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_643 =
         "斯尼德因其冷酷的效率而被聘为伐木工。他的目标很简单：以尽可能低的成本建造一个庞然大物。通过使用他自己制造的碎纸机来领导生产，他取得了惊人的快速结果。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_6713 = "缴械"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 = "斯尼德解除了敌人的武装，迫使他们停止使用武器 5 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 =
+        "缴械一名敌人，持续6秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_1763 = "基尔尼格"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_1763 =
         "格林尼德是一位出色的工程师，也是迪菲亚兄弟会运营的首席冶炼师。他确保这艘巨无霸装载了足够的大炮和弹药，并且在工作完成之前不允许有任何休息。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_NAME_5213 = "熔铁之水"
     IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_EFFECT_5213 =
-        "格林尼德向敌人投掷熔化的金属，每 3 秒造成一次火焰伤害，使敌人的攻击间隔时间增加 54%，并使其移动速度减少 50%，持续 15 秒。"
+        "每3秒造成一次火焰伤害，并降低攻击速度和移动速度，持续15秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61963 = "收割者-最后杰作"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61963 = "迪菲亚的妖精机械师为他们最伟大的创造而自豪：杰作收割机。它建在他们隐藏的车间深处，是他们生产过的最好的收获傀儡。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_646 = "重拳先生"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_646 =
         "作为绿皮船长的大副，史密特的任务是让船员保持警惕。神之浩劫是一位熟练的武器大师，接受过各种切割、猛击和偶尔的穿刺射击的训练。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6264 = "迅捷反射"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 = "重击先生灵活的反应使他的格挡几率提高 75%，持续 8 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 =
+        "使招架几率提高75%，持续8秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6435 = "重拳猛击"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 = "重击先生猛击敌人，造成 50 点物理伤害并使其昏迷 3 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 =
+        "对一名敌人造成物理伤害，并使其昏迷3秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6432 = "重拳先生践踏"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 = "重击先生跺脚，击晕所有敌人 10 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 =
+        "使45码内的敌人昏迷10秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3417 = "痛击"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 = "重击先生有机会进行两次额外攻击。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 =
+        "有几率发动额外攻击。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_647 = "绿皮队长"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_647 = "格林斯金是这艘正在发展的主宰舰的船长，他来自藏宝海湾，他曾在那里领导一支海盗船队。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_5208 = "毒性鱼叉"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 = "格林斯金船长用他的毒鱼叉刺向敌人，每 10 秒造成 30 点物理伤害，然后每 10 秒额外造成 45 点自然伤害，持续 1 分钟。"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_845 = "顺劈斩"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_845 = "格林斯金队长将面前的所有敌人劈成两半。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 =
+        "对一名敌人造成物理伤害，随后每10秒造成一次自然伤害，持续60秒。\n\n解除此中毒效果。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_15584 = "顺劈斩"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_15584 =
+        "对一名敌人及其附近的盟友造成物理伤害，最多影响3个目标。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_639 = "艾德温·范克里夫"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_639 =
         "范克里夫曾是石匠公会的领袖，与贵族院的纠纷导致范克里夫离开暴风城并创建了迪菲亚兄弟会。范克里夫随后声称死亡矿井是他建造主宰的行动基地，并开始了他的报复。"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 = "痛击"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 = "埃德温·范克里夫有机会进行两次额外的攻击。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 =
+        "痛击"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 =
+        "有几率发动额外攻击。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_5200 = "范克里夫的盟友"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 = "艾德温·范克里夫召集了他的盟友，召唤了一对迪菲亚暗黑卫士在战斗中协助他。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 =
+        "召唤两名迪菲亚黑衣卫兵协助战斗。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_645 = "曲奇"
     IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_645 = "除了埃德温·范克里夫之外，没有人知道库奇如何或为何被提升为船上的厨师。但对于海盗来说，一顿饭就是一顿饭。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_6306 = "酸液溅射"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 = "曲奇 向敌人投掷一些酸性粘液，使附近的每个人每 5 秒受到自然伤害，持续 30 秒。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 =
+        "每5秒对附近的敌人造成一次自然伤害，持续30秒。"
     IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_5174 = "烹制甜点"
-    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 = "饼干吃了他的一些食物，治愈了他 111 到 129 点生命值。"
+    IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 =
+        "恢复施法者的生命值。"
 
     -- Deadmines Loot
     IJ_LOOT_NAME_55377 = "化学家披风"
     IJ_LOOT_NAME_55375 = "腐蚀性小瓶"
     IJ_LOOT_NAME_55376 = "混合装置"
     IJ_LOOT_NAME_9496 = "迪菲亚法师披风"
+    IJ_LOOT_NAME_910010 = "重拳的强力鱼竿"
+    IJ_LOOT_NAME_910021 = "煤烟圆盾"
     IJ_LOOT_NAME_872 = "切石者"
     IJ_LOOT_NAME_5187 = "拉克佐之锤"
     IJ_LOOT_NAME_80706 = "食人魔力量手套"
@@ -629,6 +693,8 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_5195 = "金斑手套"
     IJ_LOOT_NAME_80707 = "操作者靴子"
     IJ_LOOT_NAME_5194 = "工头战斧"
+    IJ_LOOT_NAME_1937 = "电锯"
+    IJ_LOOT_NAME_2169 = "蜂鸣之刃"
     IJ_LOOT_NAME_5199 = "铁匠短裤"
     IJ_LOOT_NAME_1156 = "豪华珠宝戒指"
     IJ_LOOT_NAME_55380 = "工匠皮裤"
@@ -749,7 +815,8 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_NAME_17234 = "暗影震击"
     IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_17234 = "对一个目标造成暗影伤害。"
     IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_NAME_16096 = "威吓咆哮"
-    IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_16096 = "使10码内的敌人昏迷5秒。"
+    IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_16096 =
+        "使10码内的敌人昏迷5秒。\n\n防护恐惧结界可以防止此效果。"
     IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_NAME_28131 = "激怒"
     IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_28131 = "生命值降至约20%时，造成的伤害提高25%，攻击速度提高40%。\n\n治疗应准备应对坦克受到的更高伤害。"
     IJ_DB_DUNGEON_BM_BOSS_NAME_65122 = "腐烂之喉"
@@ -832,6 +899,9 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_3983 = "审讯员韦沙斯"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_3983 =
         "詹姆斯·维沙斯是血色十字军在血色修道院的首席审讯官。他喜欢折磨任何被捕获的不死生物，并对自己的工作感到非常自豪。维沙斯以其无情的虐待狂、残酷的专业知识和高亢的声音而闻名。"
+    IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_NAME_2767 = "暗言术：痛"
+    IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_EFFECT_2767 =
+        "每3秒造成一次暗影伤害，持续18秒。驱散此魔法效果。"
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_61972 = "达德摩尔公爵"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_61972 = "关于德雷德摩尔公爵，人们知之甚少。他是来自纳克萨玛斯的死亡骑士，最近被血色十字军俘虏并被囚禁在修道院的监狱里。"
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_6489 = "铁脊死灵"
@@ -846,6 +916,18 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMGY_BOSS_NAME_4543 = "血法师萨尔诺斯"
     IJ_DB_DUNGEON_SMGY_BOSS_STORY_4543 =
         "萨尔诺斯因用残酷的酷刑方法“净化”新兵而在血色十字军中赢得了声誉。最终，这位虐待狂法师感染了亡灵瘟疫，并成为了可怕的骷髅生物。复仇心切的萨尔诺斯在修道院的墓地中徘徊，指挥幽灵和僵尸生物攻击任何侵入他邪恶领地的人。"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8053 = "烈焰震击"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8053 =
+        "立即造成火焰伤害，此后每3秒造成一次火焰伤害，持续12秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8814 = "烈焰之刺"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8814 =
+        "立即灼烧选定区域内的敌人，此后每3秒灼烧一次，持续9秒。离开受影响区域。"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_9613 = "暗影箭"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_9613 =
+        "对一名敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_12470 = "火焰新星"
+    IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_12470 =
+        "对附近的敌人造成火焰伤害。"
 
     -- SMGY Loot
     IJ_LOOT_NAME_7682 = "烙铁棍"
@@ -878,12 +960,42 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_3974 = "驯犬者洛克希"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_3974 =
         "猎犬大师洛克西是血色修道院的四位领袖之一，也是负责训练血色十字军用来追踪敌人的猎犬的队长。洛克西指挥着可怕的狗的忠诚，它们可以在几分钟内将受害者肢解。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_6742 = "嗜血"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_6742 =
+        "使一个友方目标的攻击速度提高30%，持续30秒。驱散此魔法增益效果。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_trackinghounds = "血色追踪犬"
+    IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_trackinghounds =
+        "洛克希身边有血色追踪犬。"
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_61983 = "威斯坦修士"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_61983 =
         "威斯坦修士担任修道院档案的看门人，狂热地保护十字军从外界夺取的“异端”物品。他的收藏中有一个钍调谐伺服系统，这是一个复杂的工程，他认为这是对圣光的侮辱。虽然许多像埃利亚斯这样的法师在目睹了精英们陷入疯狂和死灵魔法后逃离了组织，但维斯坦仍然是一个坚定的盾牌，确保“不自然”的影响不会离开图书馆的墙壁。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_8402 = "火球术"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_8402 =
+        "立即造成火焰伤害，此后每2秒造成一次火焰伤害，持续8秒。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_15618 = "瞬发踢"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_15618 =
+        "造成物理伤害并使目标昏迷2秒。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_22916 = "上勾拳"
+    IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_22916 =
+        "对一名敌人造成物理伤害并将其击退。"
     IJ_DB_DUNGEON_SMLIB_BOSS_NAME_6487 = "秘法师杜安"
     IJ_DB_DUNGEON_SMLIB_BOSS_STORY_6487 =
         "多安担任血色修道院图书馆的管理员；传闻这位奥术守护者并不受血色十字军信任。但他确实是远征军中值得信赖的官员，持有一把至关重要的钥匙，使他得以参与瘟疫之地的血色行动。奥术师多安相信，奥术魔法是消灭洛丹伦天灾军团的唯一方法。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_8988 = "沉默"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_8988 =
+        "使附近的敌人沉默10秒，无法施法。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9433 = "魔爆术"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9433 =
+        "对附近的敌人造成奥术伤害。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_13323 = "变形术"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_13323 =
+        "使一名敌人变成绵羊，最多持续20秒，无法攻击或施法，但会快速恢复生命值。受到伤害会打破效果。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9438 = "奥术气泡"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9438 =
+        "免疫物理和魔法伤害，持续8秒。杜安在此保护下施放爆炸。"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9435 = "爆炸"
+    IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9435 =
+        "施法5秒后，对30码内的敌人造成火焰伤害。在施法结束前离开范围。"
 
     -- SMLIB Loot
     IJ_LOOT_NAME_7710 = "洛克希的教鞭"
@@ -907,8 +1019,32 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMARM_BOSS_NAME_61982 = "军械库军需官达格海姆"
     IJ_DB_DUNGEON_SMARM_BOSS_STORY_61982 =
         "达海姆曾经是铁匠大师巴兹尔·弗莱的一名很有前途的学徒，当天灾袭击时，达海姆选择留在修道院，而他的导师则逃到了幽暗城的淤泥中。多年的孤立和狂热让他变成了一个疯狂的狂热分子，痴迷于在圣光的“祝福”下锻造盔甲。他仍然带着导师用光铸锭写的日记，拒绝放弃这些珍贵的笔记，即使他所服务的远征在他周围陷入腐败。"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_8380 = "破甲攻击"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_8380 =
+        "降低目标的护甲，持续30秒，最多叠加5层。"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_15588 = "雷霆一击"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_15588 =
+        "对附近的敌人造成自然伤害，并降低其攻击和移动速度，持续10秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_28810 = "信仰护甲"
+    IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_28810 =
+        "吸收伤害，最多持续30秒。驱散此魔法增益效果。"
     IJ_DB_DUNGEON_SMARM_BOSS_NAME_3975 = "赫洛德"
     IJ_DB_DUNGEON_SMARM_BOSS_STORY_3975 = "希律是血色修道院的四位血色十字军领袖之一。作为血色十字军的冠军，他以野蛮的名声而闻名。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8260 = "急速冲锋"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8260 =
+        "提高移动速度，持续4秒，并提高首次攻击的伤害。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8269 =
+        "提高造成的物理伤害和攻击速度，持续2分钟。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15496 = "顺劈斩"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15496 =
+        "对一名敌人及其最近的友方单位造成物理伤害。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8989 = "旋风斩"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8989 =
+        "引导旋风斩10秒，免疫魔法伤害并攻击附近的敌人。引导期间远离首领。"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15578 = "旋风斩"
+    IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15578 =
+        "引导旋风斩期间，每2秒对附近的敌人造成一次物理伤害。"
 
     -- SMARM Loot
     IJ_LOOT_NAME_55474 = "平衡锋利飞刀"
@@ -929,11 +1065,53 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_4542 = "大检察官法尔班克斯"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_4542 =
         "他曾经是一名牧师和白银之手骑士团成员，是莫格莱尼大领主最亲密的顾问，也是前血色十字军的高级审判官。他因对赛丹·达索汉和雷诺·莫格莱尼的亵渎指控而被十字军处决，最终成为不死族。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_8282 = "血之诅咒"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_8282 =
+        "使受到的物理伤害提高，持续10分钟。解除此诅咒。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_11647 = "真言术：盾"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_11647 =
+        "吸收物理和魔法伤害，最多持续30秒。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_12039 = "治疗术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_12039 =
+        "治疗一个友方目标。"
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3976 = "血色十字军指挥官莫格莱尼"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3976 =
         "年轻时，雷诺是白银之手骑士团的成员，也是他们的领袖亚历山德罗斯·莫格莱尼大领主的儿子。雷诺被巴纳扎尔通过赛丹·达索汉附身的尸体操纵，并嫉妒他的兄弟达里安·莫格莱尼受到的关注，他接受了大十字军的提议，并带领他的父亲陷入伏击，然后用灰烬使者谋杀了他。雷诺按照约定，成为了血色修道院的血色指挥官。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_14518 = "十字军打击"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_14518 =
+        "造成物理伤害，并使受到的神圣伤害提高，持续30秒，最多叠加5层。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_5589 = "制裁之锤"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_5589 =
+        "使目标昏迷5秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_8990 = "惩戒光环"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_8990 =
+        "使附近的友方单位被光环包围，对近战攻击者造成神圣伤害。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_1020 = "圣盾术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_1020 =
+        "免疫物理和魔法伤害，持续12秒，但攻击速度降低。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_9257 = "圣疗术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_9257 =
+        "在怀特迈恩复活莫格莱尼后治疗她。"
     IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3977 = "大检察官怀特迈恩"
     IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3977 = "莎莉·怀特迈恩是一名圣光女祭司，也是血色十字军的高级审判官。她在血色修道院大教堂内指挥他们的活动。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9481 = "神圣惩击"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9481 =
+        "对一名敌人造成神圣伤害。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_12039 = "治疗术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_12039 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_22187 = "真言术：盾"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_22187 =
+        "吸收物理和魔法伤害，最多持续30秒。驱散此魔法增益效果。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9256 = "沉睡"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9256 =
+        "使附近的敌人沉睡，最多持续10秒。受到伤害会醒来。怀特迈恩随后施放血色复活术。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9232 = "血色复活术"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9232 =
+        "复活莫格莱尼，使其重新加入战斗，与怀特迈恩并肩作战。"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_14515 = "支配心智"
+    IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_14515 =
+        "控制一名敌人，最多持续15秒。驱散此魔法效果。"
 
     -- SMCATH Loot
     IJ_LOOT_NAME_19507 = "审讯者披肩"
@@ -955,36 +1133,220 @@ if GetLocale() == "zhCN" then
     -- ZF Bosses
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10082 = "泽雷利斯"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10082 =
-        "难以捉摸的巨魔，在祖尔法拉克城中很少见。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
+        "泽雷利斯是一名罕见的沙地巨魔，在祖尔法拉克的街道上巡逻。他用网和冰霜射击困住入侵者，然后从远处发起攻击。"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_6533 = "投网"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_6533 =
+        "使一个目标定身10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_12551 = "冰霜射击"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_12551 =
+        "射击一个目标，使其移动速度降低60%，持续10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_15547 = "射击"
+    IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_15547 =
+        "射击一个目标，造成物理伤害。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7272 = "殉教者塞卡"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7272 =
-        "很久以前，烈士塞卡在其拉虫族与巨魔之间的残酷战争中被杀。祖尔法拉克由于他的英勇牺牲而至今仍屹立不倒。即使在死后，他仍然对他心爱的城市守夜，据说杀死他的数十名昆虫战士被诅咒，成为无意识的圣甲虫，在烈士的身边疾驰。"
+        "很久以前，烈士塞卡在其拉虫族与巨魔之间的残酷战争中被杀。祖尔法拉克由于他的英勇牺牲而至今仍屹立不倒。即使在死后，他仍然对他心爱的城市守夜，据说杀死他的数十名昆虫战士被诅咒，成为无意识的圣甲虫，在烈士的身边疾驰。\n\n塞卡守护着一块摩沙鲁石板，石板上的预言记述了如何封存哈卡的精华。他的墓中还刻有一段铭文，揭示了枯木巨魔蜘蛛之神的真名：艾罗萨·诺·沙德拉。"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_NAME_8600 = "热疫"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_EFFECT_8600 =
+        "对一个目标造成自然伤害，之后每5秒造成额外自然伤害，持续180秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_NAME_11089 = "塞卡变形"
+    IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_EFFECT_11089 =
+        "变为圣甲虫30秒，免疫物理和暗影伤害。\n\n变形期间使用其他法术学派攻击。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_8127 = "安图苏尔"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_8127 =
         "安图苏尔更喜欢他的苏利兹石化蜥蜴，它们强大而无情。他对待这些有鳞的野兽就像家人一样，众所周知，他会击杀任何伤害他宝贝孩子的人，甚至是巨魔同伴。安图苏尔并没有给他的对手一个适当的埋葬，而是让石化蜥蜴吃掉任何胆敢侵犯他的人。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_10413 = "地震术"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_10413 =
+        "对一个目标造成自然伤害，打断其施法，并使其在2秒内无法施放该学派的法术。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11314 = "火焰新星图腾"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11314 =
+        "召唤一个图腾，短暂延迟后爆炸，对10码内的敌人造成火焰伤害。\n\n在图腾爆炸前将其摧毁。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_8376 = "陷地图腾"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_8376 =
+        "召唤一个图腾，周期性地使10码内的敌人定身4秒。\n\n摧毁图腾。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11894 = "安图苏尔的爪牙"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11894 =
+        "召唤一个安图苏尔的仆从协助战斗。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11020 = "石化"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11020 =
+        "使一个目标昏迷8秒，但其护甲提高30%。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_10915 = "快速治疗"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_10915 =
+        "施法1.5秒后治疗一个友方目标。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11895 = "安图苏尔的治疗波"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11895 =
+        "施法1秒后治疗一个目标。"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11899 = "治疗结界"
+    IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11899 =
+        "召唤一个结界，周期性地治疗附近的盟友。\n\n摧毁结界。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7271 = "巫医祖穆拉恩"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7271 =
         "强大的神灵邦桑迪守护着暗矛巨魔的灵魂，但许多沙怒部落的阵亡成员死后并没有得到这样的庇护。这些饱受折磨的灵魂服从祖穆拉恩的命令。祖穆拉恩是一位残酷的巫医，他用黑暗魔法逼迫这座城市的死者永无休止地服役。"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_12739 = "暗影箭"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_12739 =
+        "施法3秒后对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_15245 = "暗影箭雨"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_15245 =
+        "施法3秒后对30码内的敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_12491 = "治疗波"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_12491 =
+        "施法3秒后治疗一个盟友。"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_11086 = "祖穆拉恩的结界"
+    IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_11086 =
+        "召唤一个结界，周期性地制造骷髅仆从。\n\n摧毁结界。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7275 = "暗影祭司塞瑟斯"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7275 =
         "耐克鲁姆神秘地活过了他的自然寿命，但他腐烂的身体仍然强大到足以协助塞瑟斯。这两个巨魔一起为沉睡在城市中心的神话野兽加兹瑞拉收集祭品。许多巨魔追随者热切地等待着这个可怕生物的苏醒，他们会不惜一切代价完成仪式。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_15537 = "暗影箭"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_15537 =
+        "施法3秒后对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_12039 = "治疗术"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_12039 =
+        "施法3秒后治疗一个盟友。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_8362 = "恢复"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_8362 =
+        "每3秒治疗一个盟友，持续20秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_13704 = "心灵尖啸"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_13704 =
+        "使附近最多五个敌人因恐惧而逃跑，持续6秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_7796 = "耐克鲁姆"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_7796 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_8600 = "热疫"
+    IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_8600 =
+        "对一个目标造成自然伤害，之后每5秒造成额外自然伤害，持续180秒。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7267 = "乌克兹·沙顶"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7267 =
-        "酋长乌科兹·沙卡普一心想让他的部落恢复昔日的辉煌。他从小就听着这样的故事长大：巨魔统治着他们古老的土地，不受妖精、侏儒、海盗、食人魔和其他外来入侵者的干扰。沙顶呼吁他信任的战友鲁兹鲁帮助他以他们部落所知道的唯一方式开启沙怒历史的新篇章：迅速而致盲的暴力。"
+        "酋长乌科兹·沙卡普一心想让他的部落恢复昔日的辉煌。他从小就听着这样的故事长大：巨魔统治着他们古老的土地，不受妖精、侏儒、海盗、食人魔和其他外来入侵者的干扰。沙顶呼吁他信任的战友鲁兹鲁帮助他以他们部落所知道的唯一方式开启沙怒历史的新篇章：迅速而致盲的暴力。\n\n乌克兹曾是一位前途光明的领袖，但他与追随者修习的魔法扭曲了他的心智。如今，为祖尔法拉克谋求未来的人们要求杀死这位酋长和卢兹鲁。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_11837 = "横扫"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_11837 =
+        "对乌克兹·沙顶前方的敌人造成物理伤害。\n\n使其背对队伍。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_15496 = "顺劈斩"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_15496 =
+        "对一个目标及其最近的盟友造成物理伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_7366 = "狂暴姿态"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_7366 =
+        "进入攻击性姿态。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_8269 = "狂怒"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_8269 =
+        "提高攻击速度和物理伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_7268 = "卢兹鲁"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_7268 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_3391 =
+        "获得两次额外攻击。"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_13518 = "毒药"
+    IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_13518 =
+        "使一个目标中毒，每3秒造成自然伤害，持续15秒。"
     IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_gahzrillasummoning = "召唤"
     IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_gahzrillasummoning =
         "使用祖尔法拉克之槌敲响加兹瑞拉水池旁的锣，以召唤她。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_7273 = "加兹瑞拉"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_7273 =
         "传说加兹里拉是上古之神的宠爱宠物，甚至本身就是半神。不管真相是什么，沙怒巨魔几千年来一直崇拜这种可怕的九头蛇。巨魔们时刻警惕着这头野兽冰冷的愤怒，只有当他们有足够的祭品来满足这个贪婪生物的胃口时，他们才会唤醒加兹里拉。"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11836 = "冰冻"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11836 =
+        "使一个目标昏迷10秒，每3秒造成冰霜伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11902 = "加兹瑞拉猛击"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11902 =
+        "对附近的敌人造成物理伤害，并将其击退。"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11131 = "冰锥"
+    IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11131 =
+        "对一个目标造成冰霜伤害，使其移动速度降低50%，持续10秒。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_62495 = "年迈的泽尔杰布"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_62495 =
-        "虽然酋长乌科兹·沙卡普曾经是一位很有前途的领导者，但他的思想最终被黑魔法扭曲了，而泽尔杰布则代表了沙怒部落古老而挥之不去的阴影。这个古老的巨魔残酷地提醒人们，是魔法开始了城市领导层的腐败，助长了如今酋长内部密室的残酷和冷酷本性。当祖尔法拉克的沙子移动时，泽尔杰布与部落最狂热的战士并肩作战，确保他们留下的扭曲力量不会像沙丘上的沙子一样随风飘散。"
+        "泽尔杰布曾是法拉基最德高望重的军阀之一，即使以族人的标准衡量也极为古老。他借助黑暗防腐术和邪恶魔法重返祖尔法拉克。他的存在污染了塔纳利斯的沙丘，激怒了灵魂，因此流浪者扎尔苏寻求让他不安的灵魂安息。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_52694 = "远古防腐术"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_52694 =
+        "受到的除火焰以外的各学派伤害降低90%。\n\n造成火焰伤害以打破防腐效果。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_8147 = "雷霆一击"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_8147 =
+        "对附近的敌人造成自然伤害，降低其移动和攻击速度，持续10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_11876 = "战争践踏"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_11876 =
+        "对附近的敌人造成物理伤害，并使其昏迷5秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_22678 = "恐惧术"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_22678 =
+        "使一个目标因恐惧而逃跑，持续6秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_52695 = "岁月诅咒"
+    IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_52695 =
+        "诅咒附近的敌人60秒，周期性地造成自然伤害并吸取法力值。"
     IJ_DB_DUNGEON_ZF_BOSS_NAME_62498 = "法拉基竞技场"
-    IJ_DB_DUNGEON_ZF_BOSS_STORY_62498 = "法拉基竞技场是一个著名的战场，来自祖尔法拉克市各地的巨魔都会来这里参加血腥的死亡比赛。"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_62498 = "法拉基竞技场举办祖尔法拉克战士之间的血腥角斗。挑战者将面对残暴者卡兹恩、狡诈者尤萨，以及城市的勇士——迅捷的拉兹贾尔。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62496 = "残暴者卡兹恩"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62496 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_16095 = "恶毒撕裂"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_16095 =
+        "使一个目标流血，每3秒造成物理伤害，持续15秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_21553 = "致死打击"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_21553 =
+        "对一个目标造成物理伤害，使其受到的治疗降低50%，持续10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_15716 = "狂怒"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_15716 =
+        "提高攻击速度和物理伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62497 = "狡诈者尤萨"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62497 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_6533 = "投网"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_6533 =
+        "使一个目标定身10秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_12540 = "凿击"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_12540 =
+        "造成物理伤害，并使一个目标瘫痪最多4秒。伤害会打破此效果。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_15656 = "毒性刺伤"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_15656 =
+        "使一个目标中毒，每3秒造成自然伤害，并降低其攻击和移动速度，持续15秒。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62498 = "迅捷的勇士拉兹贾尔"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62498 =
+        "与此战斗中的其他敌人并肩作战。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_22886 = "狂暴冲锋"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_22886 =
+        "向一个目标冲锋，造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_45 = "战争践踏"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_45 =
+        "击退附近的敌人。"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_11684 = "地狱烈焰"
+    IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_11684 =
+        "引导法术，每秒对自身及附近的敌人造成火焰伤害，最多持续15秒。"
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_7795 = "水占师维蕾萨"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_7795 =
+        "水占师维蕾萨居住在加兹瑞拉的圣池旁，持有第二块摩沙鲁石板。她觊觎塔贝萨的深渊皇冠所蕴含的力量，派遣盗贼从这位法师的家中偷走了它。"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12491 = "治疗波"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12491 =
+        "施法3秒后治疗一个盟友。"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12739 = "暗影箭"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12739 =
+        "施法3秒后对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_11086 = "祖穆拉恩的结界"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_11086 =
+        "召唤一个结界，周期性地制造骷髅仆从。\n\n摧毁结界。"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_15245 = "暗影箭雨"
+    IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_15245 =
+        "施法3秒后对30码内的敌人造成暗影伤害。"
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_10080 = "杉达尔·沙掠者"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_10080 =
+        "杉达尔·沙掠者是一名罕见的沙地巨魔，出没于祖尔法拉克西侧的通道。他用强力打击和威慑怒吼阻碍闯入者。"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_11976 = "打击"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_11976 =
+        "对一个目标造成物理伤害。"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_12555 = "拳击"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_12555 =
+        "对一个目标造成物理伤害，打断其施法，并使其在5秒内无法施放该学派的法术。"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_13730 = "挫志怒吼"
+    IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_13730 =
+        "降低10码内敌人的近战攻击强度，持续30秒。"
+
+    IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "灰尘怨灵"
+    IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
+        "灰尘怨灵是祖尔法拉克中一名罕见的沙地巨魔。他携带着沙漠行者藤杖。\n\n据玩家报告，他曾出现在祖穆拉恩的墓地附近、金字塔下方的小屋旁以及加兹瑞拉的水池附近。地图标记以墓地作为参考位置。"
 
     -- ZF Loot
     IJ_LOOT_NAME_12470 = "沙行者护足"
+    IJ_LOOT_NAME_12471 = "沙漠行者藤杖"
     IJ_LOOT_NAME_9379 = "反击者桑萨斯"
     IJ_LOOT_NAME_9639 = "安图苏尔之手"
     IJ_LOOT_NAME_9640 = "虎钳夹口"
@@ -1024,41 +1386,161 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_atalalarionsummoning =
         "按以下顺序激活六座蛇形雕像：南、北、西南、东南、西北、东北。阿塔拉利恩随后会出现在下方的深坑中。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_8580 = "阿塔拉利恩"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "阿塔拉里昂是神殿最底层神像的宣誓保护者。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "阿塔拉利恩是一名巨型巨魔，誓死守护沉没的神庙最深处的哈卡神像。他看守着这座神圣的雕像，以及藏在其中的阿塔莱宝藏。"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_12887 = "横扫猛击"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_12887 =
+        "对阿塔拉利恩前方的敌人造成物理伤害，并将其击退。"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_6524 = "大地震颤"
+    IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_6524 =
+        "使20码范围内的敌人昏迷2秒。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5708 = "哈卡的后代"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "哈卡的众多重生之一，在沉没神庙的大厅里徘徊……"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "哈卡的后代是一条风蛇，在阿塔哈卡神庙下层的毒蛇大厅中游荡。"
+    IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_NAME_12280 = "哈卡酸液"
+    IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_EFFECT_12280 =
+        "每2秒对一个目标造成自然伤害，持续60秒。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5713 = "加什尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "加什尔是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。加什尔以直接的近战攻击迎战入侵者。"
+    IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_NAME_15580 = "打击"
+    IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_EFFECT_15580 =
+        "对一个目标造成物理伤害。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5717 = "米杉"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "米杉是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。米杉以治疗魔法和防护图腾支援守卫。"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8362 = "恢复"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8362 =
+        "每3秒治疗一名盟友，持续20秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_12492 = "治疗波"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_12492 =
+        "施法3秒后治疗一名盟友。"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_11899 = "治疗结界"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_11899 =
+        "召唤一个治疗结界，周期性治疗附近的盟友。\n\n摧毁结界。"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8148 = "荆棘光环"
+    IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8148 =
+        "使附近盟友被荆棘环绕，对击中他们的攻击者造成自然伤害。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5712 = "祖罗"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "祖罗是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。祖罗运用闪电，并通过阿塔莱图腾召唤骷髅仆从。"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12058 = "闪电链"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12058 =
+        "造成自然伤害，并在最多三名附近敌人之间跳跃。"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12506 = "阿塔莱骷髅图腾"
+    IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12506 =
+        "召唤一个图腾，周期性唤起阿塔莱骷髅。\n\n摧毁图腾以阻止继续召唤。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5716 = "祖罗尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "祖罗尔是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。祖罗尔以衰弱魔法削弱入侵者。"
+    IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_NAME_12530 = "虚弱"
+    IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_EFFECT_12530 =
+        "降低10码内敌人的所有属性，持续60秒。\n\n驱散此魔法效果。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5715 = "胡库"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "胡库是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。胡库统御恶魔守卫并运用黑暗魔法。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12471 = "暗影箭"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12471 =
+        "对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_9081 = "暗影箭雨"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_9081 =
+        "对30码内的敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12279 = "血之诅咒"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12279 =
+        "提高一个目标受到的物理伤害，持续10分钟。\n\n移除此诅咒。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12790 = "胡库的卫士"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12790 =
+        "召唤一名虚空行者、一名魅魔和一名小鬼协助胡库。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11779 = "剧痛鞭笞"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11779 =
+        "魅魔对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11762 = "火焰箭"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11762 =
+        "小鬼施法2秒后对一个目标造成火焰伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_134 = "火焰之盾"
+    IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_134 =
+        "小鬼为一名盟友施加护盾，每3秒对其周围5码内的敌人造成火焰伤害，持续60秒。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5714 = "洛若尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "六名巨魔保护者之一，让做梦者保持睡眠......"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "洛若尔是六名阿塔莱露台守卫之一，他们合力维持魔法屏障，保护预言者迦玛兰。洛若尔持盾作战，强化自身防御以抵御入侵者。"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_3639 = "强化格挡"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_3639 =
+        "使格挡几率提高85%，持续6秒。"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_8242 = "盾牌猛击"
+    IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_8242 =
+        "对一个目标造成物理伤害，并使其昏迷2秒。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5710 = "预言者迦玛兰"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5710 =
-        "贾玛兰是阿塔莱派的现任领袖，阿塔莱派是一个由狂热崇拜哈卡的祭司组成的极端教派。在深度冥想中，迦玛兰收到了如何使用他的龙族敌人绿龙军团的鲜血复活哈卡的指示。迦玛兰和他的亡灵保镖悲惨者奥戈姆随时准备对抗任何阻止哈卡回归的人，尽管先知的行为可能会向艾泽拉斯释放出更可怕的力量：翡翠梦魇。"
+        "贾玛兰是阿塔莱派的现任领袖，阿塔莱派是一个由狂热崇拜哈卡的祭司组成的极端教派。在深度冥想中，迦玛兰收到了如何使用他的龙族敌人绿龙军团的鲜血复活哈卡的指示。迦玛兰和他的亡灵保镖悲惨者奥戈姆随时准备对抗任何阻止哈卡回归的人，尽管先知的行为可能会向艾泽拉斯释放出更可怕的力量：翡翠梦魇。\n\n迦玛兰相信哈卡归来将赐予阿塔莱永生。一名曾质疑这则预言的流放者如今寻求杀死预言者，希望让部族摆脱他的影响。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12468 = "烈焰风暴"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12468 =
+        "对选定区域造成火焰伤害，随后每2秒造成额外火焰伤害，持续8秒。\n\n离开受影响区域。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12492 = "治疗波"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12492 =
+        "施法3秒后治疗一名盟友。\n\n打断施法。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12479 = "迦玛兰的妖术"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12479 =
+        "标记一名玩家，10秒后使其变形。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12480 = "迦玛兰的妖术"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12480 =
+        "使被标记的玩家变形，大幅提高其物理伤害，并使其攻击盟友，最多持续15秒。\n\n移除此诅咒。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8376 = "陷地图腾"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8376 =
+        "召唤一个陷地图腾，最多持续30秒。\n\n摧毁图腾。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8377 = "陷地"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8377 =
+        "周期性使10码内的敌人无法移动，持续4秒。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_5711 = "悲惨者奥戈姆"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_5711 =
+        "与迦玛兰一同作战。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12471 = "暗影箭"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12471 =
+        "对一个目标造成暗影伤害。"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_11639 = "暗言术：痛"
+    IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_11639 =
+        "每3秒对一个目标造成暗影伤害，持续18秒。\n\n驱散此魔法效果。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5721 = "德姆塞卡尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "梦想家伊兰尼库斯直接麾下的四龙之一。他们监视着他，防止任何潜在的入侵者把他从睡梦中吵醒。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "德姆塞卡尔是效命于伊兰尼库斯的绿龙之一。与沉没的神庙中其他堕落的守卫一样，这位昔日的保卫者在翡翠梦境沉睡期间遭到腐化，变得扭曲。"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12884 = "酸性吐息"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12884 =
+        "对正面锥形区域内的敌人造成自然伤害，随后每5秒造成额外自然伤害，持续45秒。\n\n使巨龙背对队伍。"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12882 =
+        "击退正面锥形区域内的敌人。\n\n除坦克外，其他玩家应站在巨龙身后。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5720 = "德拉维沃尔"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "梦想家伊兰尼库斯直接麾下的四龙之一。他们监视着他，防止任何潜在的入侵者把他从睡梦中吵醒。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "德拉维沃尔是伊兰尼库斯麾下被腐化的绿龙之一。从这位堕落守卫身上取得的沉睡者碎片，能够向梦境的守卫隐藏旅人的踪迹，因此对寻求进入那个领域的人十分珍贵。"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12884 = "酸性吐息"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12884 =
+        "对正面锥形区域内的敌人造成自然伤害，随后每5秒造成额外自然伤害，持续45秒。\n\n使巨龙背对队伍。"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12882 =
+        "击退正面锥形区域内的敌人。\n\n除坦克外，其他玩家应站在巨龙身后。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5719 = "摩弗拉斯"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "梦想家伊兰尼库斯直接麾下的四龙之一。他们监视着他，防止任何潜在的入侵者把他从睡梦中吵醒。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "摩弗拉斯是伊兰尼库斯麾下守卫沉没的神庙的绿龙之一。塞纳里奥议会希望用他的血液制作帮助费伍德森林恢复生机的药剂，因为据说他能免疫毒药和疾病。"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12884 = "酸性吐息"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12884 =
+        "对正面锥形区域内的敌人造成自然伤害，随后每5秒造成额外自然伤害，持续45秒。\n\n使巨龙背对队伍。"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12882 =
+        "击退正面锥形区域内的敌人。\n\n除坦克外，其他玩家应站在巨龙身后。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5722 = "哈扎斯"
-    IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "梦想家伊兰尼库斯直接麾下的四龙之一。他们监视着他，防止任何潜在的入侵者把他从睡梦中吵醒。"
+    IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "哈扎斯是一条强大的绿龙，在守卫们于翡翠梦境中漫长沉睡期间遭到腐化。尼雷米乌斯·暗风很久以前就认识他，如今请求冒险者结束他的痛苦并取回他的心脏。"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12884 = "酸性吐息"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12884 =
+        "对正面锥形区域内的敌人造成自然伤害，随后每5秒造成额外自然伤害，持续45秒。\n\n使巨龙背对队伍。"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12882 =
+        "击退正面锥形区域内的敌人。\n\n除坦克外，其他玩家应站在巨龙身后。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_5709 = "伊兰尼库斯的阴影"
     IJ_DB_DUNGEON_ST_BOSS_STORY_5709 =
-        "伊瑟拉的前配偶伊兰尼库斯被派去守卫阿塔哈卡的废墟并阻止哈卡的出现。一旦进入圣殿，他和他的随从就被黑暗力量所腐蚀，他变成了一个阴影，被拉扯在翡翠梦境和物理位面之间。尽管被腐化，伊兰尼库斯仍然可以召唤他作为绿龙的力量向他的敌人喷出腐蚀性酸液或将他们困在深度睡眠中。"
+        "伊瑟拉的前配偶伊兰尼库斯被派去守卫阿塔哈卡的废墟并阻止哈卡的出现。一旦进入圣殿，他和他的随从就被黑暗力量所腐蚀，他变成了一个阴影，被拉扯在翡翠梦境和物理位面之间。尽管被腐化，伊兰尼库斯仍然可以召唤他作为绿龙的力量向他的敌人喷出腐蚀性酸液或将他们困在深度睡眠中。\n\n就连他巢穴中的精华之泉也遭到了污染。当人们怀着净化的希望将他的灵魂碎片放入其中时，腐化的魔法却撕裂了他的精华，使他承受更深的痛苦。"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_reinforcements = "援军"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_reinforcements =
+        "开怪前，清掉前一间房和中央房间里的所有怪群。伊兰尼库斯的阴影会把这两个房间里还活着的敌人叫进战斗。"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876 = "战争践踏"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876 =
+        "对5码内的敌人造成物理伤害，并使其昏迷5秒。"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_12890 = "深度睡眠"
+    IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_12890 =
+        "使一名玩家沉睡，最多持续15秒，期间无法行动且免疫伤害。"
     IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_NAME_avatarsummoning = "召唤"
     IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_EFFECT_avatarsummoning =
         "在堕落之神的圣地使用哈卡之卵开始仪式。击败哈卡莱护血者，收集哈卡莱之血，并用其熄灭全部四处永恒之火，以召唤哈卡的化身。"
     IJ_DB_DUNGEON_ST_BOSS_NAME_8443 = "哈卡的化身"
     IJ_DB_DUNGEON_ST_BOSS_STORY_8443 =
-        "哈卡因要求追随者做出牺牲而臭名昭著。几千年前，他指示阿塔莱带来这个化身，用仪式上从活体受害者身上抽取的血液来喂养他。阿塔莱祭司现在寻求通过这一仪式的修改版本来提升哈卡的化身，其中包括牺牲绿龙。如果阿塔莱成功，哈卡化身的重新出现可能会给艾泽拉斯带来毁灭。"
+        "哈卡因要求追随者做出牺牲而臭名昭著。几千年前，他指示阿塔莱带来这个化身，用仪式上从活体受害者身上抽取的血液来喂养他。阿塔莱祭司现在寻求通过这一仪式的修改版本来提升哈卡的化身，其中包括牺牲绿龙。如果阿塔莱成功，哈卡化身的重新出现可能会给艾泽拉斯带来毁灭。\n\n这个化身是通过鲜血仪式降临世间的哈卡显现。它的精华可以被封存在哈卡之卵中。"
 
     -- ST Loot
     IJ_LOOT_NAME_10798 = "阿塔拉利恩的牙环"
@@ -1111,25 +1593,79 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4887 = "加摩拉"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4887 =
         "当暮光之锤邪教到来时，它的追随者唤醒并囚禁了艾露恩神殿中最后的和平生物之一。该邪教多年来以折磨这只巨龟为乐，剥削它的思想和身体，直到它陷入疯狂。邪教徒将这只野兽命名为加穆拉，训练它攻击外来者并保卫上古之神的神殿。"
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_NAME_5568 = "践踏"
+    IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_EFFECT_5568 =
+        "对附近的敌人造成物理伤害。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4831 = "萨利维丝女士"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4831 =
         "暮光之锤授予萨瑞维斯女士位于黑暗深渊的私人海湾，不断为她送来新鲜的祭品。信徒们希望她的仪式和研究能够带来魔法保护，让他们能够崇拜深渊核心的可怕九头蛇，而不必担心成为他的下一顿美餐。"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_8435 = "叉状闪电"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_8435 =
+        "对施法者前方锥形区域内的敌人造成自然伤害。"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_246 = "减速术"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_246 =
+        "降低目标的攻击和移动速度，持续10秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_865 = "冰霜新星"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_865 =
+        "对附近的敌人造成冰霜伤害并使其定身，最多持续8秒。伤害可能打破定身效果。驱散此魔法效果。"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_6660 = "射击"
+    IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_6660 =
+        "射击一名敌人，造成物理伤害。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_6243 = "格里哈斯特"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_6243 =
         "上古之神呼唤，吉利哈斯特回应，强行闯入黑暗深渊，用他的双剑屠杀了近十几名令暮光之锤信徒大吃一惊的人。邪教对他的凶残和残暴印象深刻，允许他留下来，并建造了自己的神殿来祭祀并接受寺庙废墟中不祥之物的祝福。"
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_NAME_12024 = "投网"
+    IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_EFFECT_12024 =
+        "使一名敌人无法移动，持续5秒。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_12902 = "洛古斯·杰特"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_12902 = "暮光之锤的神秘成员，据说虽然是人类却拥有萨满能力。有传言说他在加入暮光之锤之前曾是白银之手骑士的成员。"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12167 = "闪电箭"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12167 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12550 = "闪电之盾"
+    IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550 =
+        "使施法者被3层闪电护盾包围，可能对攻击者造成自然伤害。每次反击消耗一层。驱散此魔法效果。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "污染者维尔塞拉克斯"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "一位远古萨特，潜伏在艾露恩的古老神殿中。"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807 = "精神鞭笞"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807 =
+        "对一名敌人引导3秒，持续造成暗影伤害，并使其移动速度降低50%。"
+    IJ_DB_DUNGEON_BFD_BOSS_NAME_12876 = "阿奎尼斯男爵"
+    IJ_DB_DUNGEON_BFD_BOSS_STORY_12876 =
+        "阿奎尼斯是潜伏在月神殿遗迹水下的腐化水元素。大地之环的耶努·萨克雷想研究他携带的奇怪水球，查明腐化的源头。"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning = "召唤"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning =
+        "在任务“废墟之间”期间，从月神殿遗迹水下的深渊之石中取出深渊之核，即可召唤阿奎尼斯男爵。"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043 = "寒冰箭"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043 =
+        "对一名敌人造成冰霜伤害，并使其移动速度降低，持续4秒。"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907 = "冰霜新星"
+    IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907 =
+        "对附近的敌人造成冰霜伤害，并使其无法移动，最多持续8秒。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "老瑟拉吉斯"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
         "在暮光之锤邪教定居后，许多在月神殿废墟下游泳的生物都被杀死作为食物，但事实证明水中最大的长尾鲨是无法捕获的，那些坚持狩猎它的人不可避免地会在尝试中死亡。"
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_NAME_8433 = "吸血脉冲"
+    IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_EFFECT_8433 =
+        "周期性吸取附近敌人的生命值，造成暗影伤害并治疗施法者。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4832 = "梦游者克尔里斯"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4832 =
         "当信徒们在黑暗深渊的腹地发现了一种奇怪的三头生物时，暮光领主凯里斯确信这只九头蛇是上古之神重返艾泽拉斯的先驱……也是他永生的门票。凯里斯亲自监督怪物的成长，甚至喂养他自己的臣民来满足他的疯狂饥饿。"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_15587 = "心灵震爆"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_15587 =
+        "对一名敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_8399 = "催眠术"
+    IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_8399 =
+        "使附近的敌人沉睡，最多持续10秒。受到伤害会醒来。驱散此魔法效果。"
     IJ_DB_DUNGEON_BFD_BOSS_NAME_4829 = "阿库麦尔"
     IJ_DB_DUNGEON_BFD_BOSS_STORY_4829 =
         "阿库麦是一种古老的邪恶力量，她体内携带着一小部分上古之神的力量。这种三头九头蛇因其无意识的野蛮行为和对活生生的贪得无厌而令人恐惧，但暮光之锤崇拜她，将其视为上古之神即将回归的神圣标志。"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815 = "毒云"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815 =
+        "每5秒对附近的敌人造成一次自然伤害，持续45秒。解除此中毒效果。"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "狂暴之怒"
+    IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
+        "攻击速度提高75%，持续5秒，但造成的物理伤害降低。"
 
     -- BFD Loot
     IJ_LOOT_NAME_6907 = "海龟护甲"
@@ -1165,21 +1701,78 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7361 = "格鲁比斯"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7361 =
         "淹没城市的放射性气体是为了激怒穴居人并杀死侏儒，而瑟玛普拉格的计划非常有效。然而，一名穴居人对这种物质的反应很奇怪：格鲁比斯长大了。并且成长了。这是西科没有预料到的副作用，但他从来都不是一个浪费宝贵（和危险）资源的人。这个巨大的穴居人现在在诺莫瑞根的隧道中巡逻。他忠诚的蛇怪宠物 咀嚼者 帮助格鲁比斯嗅出煤气泄漏、美味的真菌，甚至更美味的入侵者。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_NAME_grubbisevent = "召唤"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_EFFECT_grubbisevent =
+        "与爆破专家艾米交谈，在她封锁隧道时保护她，击退一波波穴居人。格鲁比斯会和他的石化蜥蜴咀嚼者一起出现。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7079 = "粘性辐射尘"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7079 =
         "诺莫瑞根曾经坚固而优雅复杂的水道现在变成了充满有毒粘液的受辐射混乱。居住在侏儒含水层中的孤独水元素被困在污染之中，而污染破坏了其纯粹的形态。它目前在愤怒和痛苦中徘徊在诺莫瑞根的大厅里，是瑟玛普拉格背叛的邪恶毒药的液体化身。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_NAME_21687 = "毒液箭雨"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_EFFECT_21687 =
+        "使附近的敌人中毒，立即造成自然伤害，并在之后持续造成自然伤害。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6235 = "电刑器6000型"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6235 =
         "制造者瑟玛普拉格 并不是一个有耐心的侏儒。他没有对他的发明进行一系列测试以确定其安全性和有效性，而是将它们匆忙投入该领域并继续进行下一个项目。 电刑器6000型 是他首次尝试通过增压机械坦克利用电力作为武器。汤姆·“嘶嘶”·克兰克尔中尉是唯一一位驾驶电刑者幸存的士兵，现在已成为麻风侏儒中的英雄。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11082 = "百万伏特"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11082 =
+        "对电刑器前方锥形范围内的敌人造成自然伤害。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11085 = "闪电链"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11085 =
+        "释放一道造成自然伤害的闪电，在附近敌人之间跳跃，最多命中三个目标。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_15605 = "震击"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_15605 =
+        "对一名敌人造成自然伤害。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6229 = "群体打击者9-60"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6229 =
         "在诺莫瑞根的鼎盛时期，发明家们会让各自的造物互相较量，以争夺地位。机械师奥格索普·奥布诺提斯打造了一台无可匹敌的机器人，并因此赢得了高级修补匠廷中的尊敬。希科·瑟玛普拉格偷走了奥布诺提斯的设计图，又制造出这台机器的巨型版本。他放出了这件赝品，而可怕的后果导致统治委员会放逐了无辜的奥布诺提斯。群体打击者9-60 至今仍是瑟玛普拉格最喜爱的偷来发明之一。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_5568 = "践踏"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_5568 =
+        "对附近的敌人造成物理伤害。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_8374 = "弧形重击"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_8374 =
+        "对前方锥形范围内的敌人造成物理伤害。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_10887 = "群体重击"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_10887 =
+        "对附近敌人造成物理伤害并将其击退，还可能打断施法。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6228 = "黑铁大师"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6228 =
         "没有人知道为什么黑铁矮人的大使被派往沦陷的首都诺莫瑞根。有传言称，黑铁军团与瑟玛普拉格达成协议，将穴居人从他们在奥达曼的行动中引导至诺莫瑞根，那里是穴居人的发源地。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_9053 = "火球术"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_9053 =
+        "向一名敌人发射火球，造成火焰伤害。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_12544 = "霜甲术"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_12544 =
+        "提高大使的护甲，并可能使近战攻击他的敌人受到冰冷效果。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_6136 = "冰冷"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_6136 =
+        "降低移动速度和近战攻击速度。"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7800 = "制造者瑟玛普拉格"
     IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7800 =
         "机械师西科·瑟玛普拉格是杀人犯、叛徒，自称为侏儒之王，他用失效的铁拳统治着诺莫瑞根的放射性大厅。他的臣民人数众多，凶恶且疯狂，足以保卫他们疯狂的国王免受来自上层世界的任何入侵。正是瑟玛普拉格的疯狂让他变得如此危险。他拥有狡猾的能力，可以摧毁周围的一切，而不顾自己的生命。即使是诺莫瑞根的怪物也害怕他，这是有原因的。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stageone = "第一阶段"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stageone =
+        "战斗开始时，瑟玛普拉格会击退单个目标并启动炸弹投放装置。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_10101 = "击飞"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_10101 =
+        "对一名敌人造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11511 = "启动炸弹 A"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11511 =
+        "启动一台投放装置，定期释放行走炸弹。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stagetwo = "第二阶段"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stagetwo =
+        "生命值降至约50%时，瑟玛普拉格改为击退附近敌人，并更频繁地启动炸弹投放装置。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11130 = "击飞"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11130 =
+        "对附近的敌人造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11795 = "启动炸弹 B"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11795 =
+        "继续启动行走炸弹投放装置，间隔比之前更短。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_walkingbombs = "行走炸弹"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_walkingbombs =
+        "战斗期间，运行中的装置会释放行走炸弹。按下运行中装置的按钮即可将其关闭。"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11504 = "行走炸弹效果"
+    IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11504 =
+        "炸弹爆炸，对附近的敌人造成伤害。"
 
     -- Gnomeregan Loot
     IJ_LOOT_NAME_9445 = "格鲁比斯的爪子"
@@ -1191,6 +1784,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_9454 = "酸性长靴"
     IJ_LOOT_NAME_9446 = "电刑器的腿"
     IJ_LOOT_NAME_9447 = "电刑器腿杆"
+    IJ_LOOT_NAME_6893 = "车间钥匙"
     IJ_LOOT_NAME_9448 = "蜘蛛坦克油布"
     IJ_LOOT_NAME_9449 = "手动惩戒器"
     IJ_LOOT_NAME_9450 = "侏儒机械人操作靴"
@@ -1202,6 +1796,17 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_9459 = "瑟玛普拉格的左臂"
     IJ_LOOT_NAME_9461 = "充能齿轮"
     IJ_LOOT_NAME_9492 = "电磁熔合激活器"
+    IJ_LOOT_NAME_910011 = "小型打击者"
+    IJ_LOOT_NAME_910089 = "咀嚼者的大锤"
+    IJ_LOOT_NAME_910090 = "石化蜥蜴爆破枪"
+    IJ_LOOT_NAME_910092 = "剧毒火钳"
+    IJ_LOOT_NAME_910093 = "电刑器的手臂"
+    IJ_LOOT_NAME_910094 = "格鲁比斯的眼球棒"
+    IJ_LOOT_NAME_910097 = "使者魔杖"
+    IJ_LOOT_NAME_910099 = "瑟玛普拉格的左下核心"
+    IJ_LOOT_NAME_910103 = "水占师的宝石"
+    IJ_LOOT_NAME_910117 = "充能伺服器"
+    IJ_LOOT_NAME_910118 = "手动惩戒器的打孔卡"
     IJ_LOOT_NAME_40084 = "结构图：精密珠宝工具包"
     IJ_LOOT_NAME_4411 = "结构图：火焰偏斜器"
     IJ_LOOT_NAME_4413 = "结构图：退化射线"
@@ -1216,28 +1821,112 @@ if GetLocale() == "zhCN" then
     -- Uldaman Bosses
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_6906 = "失踪的矮人"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_6906 =
-        "为了寻求名誉，更重要的是为了财富，埃里克、奥拉夫和贝洛格三兄弟接受了探险家联盟的一份合同，深入奥达曼的大厅，为一群研究人员扫清道路。然而，对于这三个矮人来说，“扫清道路”不幸地意味着“绝望地迷失在古老的迷宫中”。作为骄傲的矮人，他们坚持到底，为防止奥达曼和探险者联盟的秘密落入部落手中而奋斗。"
+        "为了寻求名誉，更重要的是为了财富，埃里克、奥拉夫和贝洛格三兄弟接受了探险家联盟的一份合同，深入奥达曼的大厅，为一群研究人员扫清道路。然而，对于这三个矮人来说，“扫清道路”不幸地意味着“绝望地迷失在古老的迷宫中”。作为骄傲的矮人，他们坚持到底，为防止奥达曼和探险者联盟的秘密落入部落手中而奋斗。\n\n勘察员雷矛担心巴尔洛戈和他的同伴被困在穴居人的防线后方，于是派冒险者去寻找他们。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_baelog = "巴尔洛戈"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_baelog =
+        "在本场战斗中与其他矮人并肩作战。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_14516 = "打击"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_14516 =
+        "对一个目标造成提高的物理伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_15620 = "射击"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_15620 =
+        "射击一个目标，造成物理伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_eric = "艾瑞克「迅捷」"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_eric =
+        "在本场战斗中与其他矮人并肩作战。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_6268 = "急速冲锋"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_6268 =
+        "移动速度提高60%，持续3秒，并提高下一次攻击的伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_olaf = "奥拉夫"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_olaf =
+        "在本场战斗中与其他矮人并肩作战。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_8242 = "盾牌猛击"
+    IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_8242 =
+        "对一个目标造成物理伤害并使其昏迷2秒。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_6910 = "鲁维罗什"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_6910 =
-        "铁炉堡久负盛名的探险者联盟中的一些名人提出了他们的人民和穴居人之间祖先联系的理论，并指出穴居人囤积泰坦文物反映了矮人对这种奇妙装置的崇敬。如果这是真的，那么被称为 鲁维罗什 的穴居人就可以被认为是相当于考古学家的穴居人，尽管任何有历史头脑的冒险家遇到他会更倾向于称他为小偷。"
+        "铁炉堡久负盛名的探险者联盟中的一些名人提出了他们的人民和穴居人之间祖先联系的理论，并指出穴居人囤积泰坦文物反映了矮人对这种奇妙装置的崇敬。如果这是真的，那么被称为 鲁维罗什 的穴居人就可以被认为是相当于考古学家的穴居人，尽管任何有历史头脑的冒险家遇到他会更倾向于称他为小偷。\n\n鲁维罗什携带着索尔之杖，可以与尼基夫徽章组合成史前法杖，在奥达曼的地图室中使用。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_15801 = "闪电箭"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_15801 =
+        "施法3秒后，对一个目标造成自然伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_16006 = "闪电链"
+    IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_16006 =
+        "施法3秒后，对一个目标造成自然伤害，并跳向附近敌人，最多影响三个目标。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7228 = "艾隆纳亚"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7228 =
         "泰坦们并没有直接建造奥达曼建筑群，而是利用各种仆人来建造其巨石大厅。万神殿委托观察者伊罗纳亚监督奥达曼的建造和维护，但随着时间的流逝，这座曾经令人敬畏的金库逐渐变成了废墟。在地图室内，艾诺纳亚以一种停滞状态度过了数千年，分析卡兹格罗斯最初制定的总体规划，并试图找到一种方法来恢复该建筑群的原始功能。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_8374 = "圆弧斩"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_8374 =
+        "对艾隆纳亚前方的敌人造成物理伤害。\n\n让她背对队伍。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_11876 = "战争践踏"
+    IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_11876 =
+        "对附近敌人造成物理伤害并使其昏迷5秒。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7023 = "黑曜石哨兵"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7023 =
-        "黑曜石哨兵负责守护奥达曼的秘密，直到它受到未知力量的腐败影响。这个守护者最初是用与奥达曼大厅相同的石头制成的，它的大部分身体都被能够反射法术的深色玻璃所取代。无论是什么导致了黑曜石哨兵的转变，都必须非常强大，因为改变泰坦构造体的魔法石并不容易。"
+        "黑曜石哨兵负责守护奥达曼的秘密，直到它受到未知力量的腐败影响。这个守护者最初是用与奥达曼大厅相同的石头制成的，它的大部分身体都被能够反射法术的深色玻璃所取代。无论是什么导致了黑曜石哨兵的转变，都必须非常强大，因为改变泰坦构造体的魔法石并不容易。\n\n塔贝萨派遣一位法师取回哨兵强大的能量源，用于她的工作。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_9941 = "法术反射"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_9941 =
+        "使黑曜石哨兵有20%的几率将法术反射给施法者。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_10061 = "召唤黑曜石碎片"
+    IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_10061 =
+        "召唤黑曜石碎片协助哨兵作战。\n\n与哨兵战斗时控制好这些碎片。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7206 = "古代的石头看守者"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7206 =
         "远古石像守护者是负责管理和操作巨大泰坦穹顶的众多傀儡之一，他是一个小团体的一部分，该团体充当控制该设施的观察者和他们的众多仆人之间的中间人。随着黑曜石哨兵的腐化，远古石守者成为同类中的最后一个，通过尽最大努力保护泰坦的秘密来履行其职责，直到其不可避免的关闭。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_7291 = "加加恩·火锤"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_7291 =
         "铜须矮人发现奥达曼后，黑铁氏族发起了对金库的入侵，以阻止他们的祖先敌人获取其中强大的神器。影炉城的参议员加尔甘·火锤被派去监督奥达曼的持续挖掘工作，以便皇帝能够利用这些文物的破坏潜力来对抗黑铁的敌人。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_3356 = "烈焰鞭笞"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_3356 =
+        "对一个目标造成火焰伤害，并使其火焰抗性降低10点，持续45秒。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_8053 = "烈焰震击"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_8053 =
+        "对一个目标造成火焰伤害，随后每3秒造成额外火焰伤害，持续12秒。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_11969 = "火焰新星"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_11969 =
+        "对10码范围内的敌人造成火焰伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_9482 = "火焰增效"
+    IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_9482 =
+        "使一个目标受到的火焰伤害提高100点，持续30秒。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_4854 = "格瑞姆洛克"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_4854 =
-        "在穴居人社会中，最大、最强、最凶恶的穴居人常常通过展示权力成为酋长。格里姆洛克是一个比较天才的人，因为他通过恐吓和可能被认为是粗暴的心理战来维持对石穴穴居人的控制。在训练了一只致命的蛇怪后，格里姆洛克利用他的野兽石化的威胁来阻止任何潜在的篡夺者。"
+        "在穴居人社会中，最大、最强、最凶恶的穴居人常常通过展示权力成为酋长。格里姆洛克是一个比较天才的人，因为他通过恐吓和可能被认为是粗暴的心理战来维持对石穴穴居人的控制。在训练了一只致命的蛇怪后，格里姆洛克利用他的野兽石化的威胁来阻止任何潜在的篡夺者。\n\n格瑞姆洛克还持有修复一条破碎魔法项链所需的蓝宝石。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_9532 =
+        "施法3秒后，对一个目标造成自然伤害。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8292 = "链状闪电"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8292 =
+        "施法2.5秒后，对一个目标造成自然伤害，并跳向附近敌人，最多影响三个目标。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8143 = "战栗图腾"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8143 =
+        "召唤一个图腾，周期性地移除30码范围内友方单位的恐惧、魅惑和睡眠效果。\n\n摧毁图腾。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_6742 = "嗜血术"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_6742 =
+        "使格瑞姆洛克的攻击速度提高30%，持续30秒。"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_11892 = "缩小"
+    IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_11892 =
+        "使附近敌人体型缩小，并降低其力量和耐力，持续120秒。"
     IJ_DB_DUNGEON_ULDA_BOSS_NAME_2748 = "阿扎达斯"
     IJ_DB_DUNGEON_ULDA_BOSS_STORY_2748 =
-        "奥达曼深处有一个密室，里面藏有泰坦最伟大的宝藏之一，由诺甘农亲自创造。然而，到目前为止，还没有任何探险家能够成功进入该遗迹，因为任何这样做的尝试都会激活伟大的观察者阿凯达斯，他是一个巨大的守护者，可以通过他强大的攻击和名副其实的仆人军队轻易地消灭寻宝者。阿凯达斯由奥达曼深处最古老、最坚固的石头制成，是一个既古老又可怕的敌人。"
+        "奥达曼深处有一个密室，里面藏有泰坦最伟大的宝藏之一，由诺甘农亲自创造。然而，到目前为止，还没有任何探险家能够成功进入该遗迹，因为任何这样做的尝试都会激活伟大的观察者阿凯达斯，他是一个巨大的守护者，可以通过他强大的攻击和名副其实的仆人军队轻易地消灭寻宝者。阿凯达斯由奥达曼深处最古老、最坚固的石头制成，是一个既古老又可怕的敌人。\n\n他的房间深处存放着诺甘农圆盘，记录了土灵的创造过程，以及他们与穴居人和矮人之间的历史联系。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_6524 = "大地震颤"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_6524 =
+        "使20码范围内的敌人昏迷2秒。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10259 = "唤醒土灵矮人"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10259 =
+        "周期性地唤醒一个土灵看守或土灵塑像师加入战斗。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10260 = "重建"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10260 =
+        "土灵看守引导一个法术，在20秒内治疗阿扎达斯。\n\n击败看守，阻止他们修复首领。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10252 = "唤醒土灵守卫"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10252 =
+        "随着战斗进行，唤醒六个土灵守卫加入战斗。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10258 = "唤醒地窟看守者"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10258 =
+        "随着战斗进行，唤醒两个地窟看守者加入战斗。"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_5568 = "践踏"
+    IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_5568 =
+        "地窟看守者对10码范围内的敌人造成物理伤害。"
 
     -- Uldaman Loot
     IJ_LOOT_NAME_9399 = "精准之箭"
@@ -1426,6 +2115,10 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_18464 = "戈多克鼻环"
     IJ_LOOT_NAME_18493 = "巨大的铁护肩"
     IJ_LOOT_NAME_18494 = "洞穴守卫护肩"
+    IJ_LOOT_NAME_18490 = "洞悉兜帽"
+    IJ_LOOT_NAME_18483 = "法力引导魔杖"
+    IJ_LOOT_NAME_18485 = "观察者盾牌"
+    IJ_LOOT_NAME_18484 = "克鲁什之刃"
     IJ_LOOT_NAME_18496 = "紫罗兰披风"
     IJ_LOOT_NAME_18497 = "雄伟护腕"
     IJ_LOOT_NAME_18498 = "修剪器"
@@ -1841,6 +2534,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_18301 = "蕾瑟塔蒂丝的魔杖"
     IJ_LOOT_NAME_18302 = "活力指环"
     IJ_LOOT_NAME_18311 = "奎尔多雷导能魔杖"
+    IJ_LOOT_NAME_18354 = "匹姆吉布的项圈"
     IJ_LOOT_NAME_18325 = "魔皮软帽"
     IJ_LOOT_NAME_18309 = "恢复手套"
     IJ_LOOT_NAME_18310 = "恶魔弯刀"
@@ -2276,6 +2970,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_22256 = "法术塑能裹手"
     IJ_LOOT_NAME_22205 = "黑钢护腕"
     IJ_LOOT_NAME_22254 = "永恒光明指环"
+    IJ_LOOT_NAME_22255 = "岩浆指环"
     IJ_LOOT_NAME_11839 = "大石匠的眼镜"
     IJ_LOOT_NAME_11841 = "高级设计师的长裤"
     IJ_LOOT_NAME_11842 = "首席测量员的衬肩"
@@ -2878,33 +3573,108 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_WC_BOSS_NAME_3669 = "考布莱恩领主"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3669 =
         "贾拉克斯拉驾驭动物形态的技巧为他在塞纳里奥议会的德鲁伊中赢得了声誉。然而，哀嚎洞穴的腐败扭曲了他独特的能力。现在，贾拉克斯拉已经完善了致命的蛇形形态，并将自己重新命名为科布拉恩，以反映他新发现的邪恶力量。"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_9532 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_8040 = "德鲁伊的睡眠"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_8040 =
+        "使一名敌人沉睡，最多持续15秒。敌对行为会将其唤醒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_7965 = "考布莱恩毒蛇形态"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_7965 =
+        "变成毒蛇，提高攻击伤害，但攻击速度降低。"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_17330 = "毒药"
+    IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_17330 =
+        "每2秒造成一次自然伤害，持续20秒。解除此中毒效果。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_5912 = "变异精灵龙"
     IJ_DB_DUNGEON_WC_BOSS_STORY_5912 =
         "一条难以捉摸的精灵龙，在哀嚎洞穴的居民中很少见到。据说它拥有许多令人垂涎的物品，很多人都希望能亲手得到它们，如果他们能一开始就遇到它就好了……"
     IJ_DB_DUNGEON_WC_BOSS_NAME_61968 = "赞达拉·风蹄"
     IJ_DB_DUNGEON_WC_BOSS_STORY_61968 =
         "就像阴影本身一样滑溜，科卡半人马通过最狭窄的裂缝进入了蜿蜒峡谷的一个隐藏分支。领导这次入侵的是热心的赞达拉·风蹄，她大胆地宣称哀嚎洞穴是她与生俱来的权利。她的存在是对大地母亲的直接侮辱，只会给这个已经因纳拉雷克斯失败的梦想而遭受重压的地方带来毁灭。"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_15659 = "闪电链"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_15659 =
+        "以闪电造成自然伤害，最多在3个目标之间跳跃。"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_6982 = "阵风"
+    IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_6982 =
+        "使附近的敌人昏迷4秒。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3670 = "皮萨斯领主"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3670 =
         "战士艾林是纳拉雷克斯儿时的朋友，他对德鲁伊教的研究很快。尽管受过训练，这位侍僧对于那些会剥夺他理智的腐败毫无防御能力。艾林化名为皮萨斯，将他令人印象深刻的近战能力与德鲁伊武库相结合，以击败入侵者。"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_9532 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_5187 = "治疗之触"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_5187 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_700 = "催眠术"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_700 =
+        "使一名敌人沉睡，最多持续20秒。受到伤害会醒来。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_8147 = "雷霆一击"
+    IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_8147 =
+        "对附近的敌人造成自然伤害，并降低其攻击和移动速度，持续10秒。驱散此魔法效果。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3674 = "斯卡姆"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3674 =
         "斯库姆第一次前往哀嚎洞穴是为了摆脱贫瘠之地的恶劣环境。和洞穴里的许多其他居民一样，他很快就陷入了腐败。他的血管现在充满了黑暗能量，这使他变成了一个强大而残酷的野兽，无法救赎。"
+    IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_NAME_6254 = "链状闪电"
+    IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_EFFECT_6254 =
+        "以闪电造成自然伤害，最多在3个目标之间跳跃。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_61965 = "范格罗斯"
     IJ_DB_DUNGEON_WC_BOSS_STORY_61965 =
         "纳拉雷克斯恢复贫瘠之地的尝试无意中引发了一场噩梦，对卡利姆多的平衡造成了无法挽回的损害。 范格罗斯 证明了这些非自愿权力的波动性。这是在石头迷宫中开始自行移动的猖獗、暴力的过度生长的表现。这种生物散发着腐化的德鲁伊魔法，对任何试图穿越被诅咒的迷宫并将梦想家从永恒的沉睡中解放出来的人来说是一种危险的对策。"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_18670 = "击飞"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_18670 =
+        "对一名敌人造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_21055 = "碾碎护甲"
+    IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_21055 =
+        "降低目标的护甲，持续30秒，最多叠加5层。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3673 = "瑟芬迪斯领主"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3673 =
         "尖牙德鲁伊的领袖曾经是纳拉雷克斯最出色的学生。他的悲剧性堕落，源于他渴望成为一位杉多，也就是像纳拉雷克斯那样受人尊敬的老师。随着疯狂蔓延，蛇王将他的兄弟们召集到自己麾下，并组建了尖牙德鲁伊。"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_9532 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_6778 = "治疗之触"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_6778 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_700 = "催眠术"
+    IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_700 =
+        "使一名敌人沉睡，最多持续20秒。受到伤害会醒来。驱散此魔法效果。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_5775 = "永生者沃尔丹"
     IJ_DB_DUNGEON_WC_BOSS_STORY_5775 =
         "在纳拉雷克斯抵达哀嚎洞穴之前，人们对这种生物知之甚少。永生者维尔丹被认为是洞穴最初的守护者，但他无法逃脱降临到其家园的腐化。维尔丹与疯狂的德鲁伊结盟，并对那些侵入其领地的人保持警惕。"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_8142 = "缠绕藤蔓"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_8142 =
+        "对附近的敌人造成物理伤害，将其击倒并定身10秒。驱散此魔法定身效果。"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_5164 = "击倒"
+    IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_5164 =
+        "缠绕藤蔓还会使受影响的敌人昏迷2秒。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3671 = "安娜科德拉女士"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3671 =
         "红叶是第一个自愿参加纳拉雷克斯自封的贫瘠之地任务的人。在主人的噩梦击碎了她的心智之后，这位年轻的学徒抛弃了自己的名字，现在正在为艾泽拉斯设想一个险恶的爬行动物未来。"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_9532 =
+        "以闪电击中一名敌人，造成自然伤害。"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_5187 = "治疗之触"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_5187 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_700 = "催眠术"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_700 =
+        "使一名敌人沉睡，最多持续20秒。受到伤害会醒来。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_8148 = "荆棘光环"
+    IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_8148 =
+        "使附近的友方单位被荆棘包围，对近战攻击者造成自然伤害。"
     IJ_DB_DUNGEON_WC_BOSS_NAME_3654 = "吞噬者穆坦努斯"
     IJ_DB_DUNGEON_WC_BOSS_STORY_3654 =
         "从纳拉雷克斯扭曲心灵的最黑暗角落，困扰翡翠梦境的腐败以德鲁伊最大的敌人：鱼人的形式显现出来。被称为“穆塔努斯”的异兽来到了现实世界，吞噬了所有试图将纳拉雷克斯从梦魇魔掌中解放出来的人。"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_8150 = "雷霆震裂"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_8150 =
+        "对附近的敌人造成自然伤害并使其昏迷。"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7399 = "恐吓"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7399 =
+        "使一名敌人因恐惧而逃跑4秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7967 = "纳拉雷克斯的梦魇"
+    IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7967 =
+        "使一名敌人沉睡，最多持续15秒。敌对行为会将其唤醒。驱散此魔法效果。"
 
     -- WC Loot
     IJ_LOOT_NAME_13245 = "克雷什之背"
@@ -2912,6 +3682,12 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_6447 = "破旧的龟壳盾牌"
     IJ_LOOT_NAME_6460 = "考布莱恩的腰带"
     IJ_LOOT_NAME_6465 = "水蛇法袍"
+    IJ_LOOT_NAME_910027 = "克雷什的腹甲"
+    IJ_LOOT_NAME_910029 = "吞噬者的曲杖"
+    IJ_LOOT_NAME_910036 = "永生莲花"
+    IJ_LOOT_NAME_910040 = "浅水指环"
+    IJ_LOOT_NAME_2190 = "群蛇长袍"
+    IJ_LOOT_NAME_2189 = "蛇鳞披风"
     IJ_LOOT_NAME_10410 = "尖牙护腿"
     IJ_LOOT_NAME_5243 = "彩火魔杖"
     IJ_LOOT_NAME_6632 = "灵鳞披风"
@@ -2952,31 +3728,106 @@ if GetLocale() == "zhCN" then
     -- MARA Bosses
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13282 = "诺克赛恩"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13282 =
-        "诺克森是腐败的活生生的化身。瑟莱德丝命令她的盟友维尔舌领主创造这个腐烂的元素，使其成为强大的仆人和忠诚的宠物，以缓解公主的孤独。诺克西恩将其有毒精华散布到玛拉顿地区，这些地区在瑟莱德丝的邪恶影响下尚未枯萎。"
+        "诺克森是腐败的活生生的化身。瑟莱德丝命令她的盟友维尔舌领主创造这个腐烂的元素，使其成为强大的仆人和忠诚的宠物，以缓解公主的孤独。诺克西恩将其有毒精华散布到玛拉顿地区，这些地区在瑟莱德丝的邪恶影响下尚未枯萎。\n\n诺克赛恩与维利塔恩一起偷走了塞雷布拉斯节杖的两个部件。"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21687 = "毒性箭雨"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21687 =
+        "对附近的敌人造成自然伤害并施加毒药，每3秒造成额外自然伤害，持续15秒。\n\n移除此毒药。"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_22916 = "上钩拳"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_22916 =
+        "对一个目标造成物理伤害，并将其击退。"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21707 = "召唤诺克赛恩的爪牙"
+    IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21707 =
+        "在战斗中召唤五个诺克赛恩的爪牙。\n\n先处理这些小型元素生物，再继续攻击诺克赛恩。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12258 = "锐刺鞭笞者"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12258 =
         "剃刀鞭是为了陪伴诺克西恩穿越玛拉顿。随着时间的推移，这个新创造的人成为了公主最珍惜的仆人之一。剃刀鞭不断地与诺克西恩一起在洞穴中游荡，用带刺的卷须撕碎它能找到的任何未受污染的植物。"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15584 = "顺劈斩"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15584 =
+        "对一个目标及其附近的盟友造成物理伤害，最多影响三个目标。\n\n使锐刺鞭笞者背对队伍。"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15976 = "穿刺"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15976 =
+        "使一个目标流血，每2秒造成物理伤害，持续10秒。"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_3391 =
+        "获得两次额外攻击。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12237 = "收割者麦什洛克"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12237 =
-        "一种难以捉摸的沼泽野兽，在玛拉顿的居民中很少见到。据说它拥有许多令人垂涎的物品，很多人都希望能亲手得到它们，如果他们能一开始就遇到它就好了……"
+        "收割者麦什洛克是一只罕见的沼泽兽，出没于玛拉顿橙色和紫色路线交汇的毒水瀑布附近。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12236 = "维利塔恩"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12236 =
-        "萨特领主维勒舌在听说玛拉顿的腐败后，踏入了它的深处。瑟莱德拉斯一开始对这个阴险的恶魔很警惕，但维勒舌通过为公主创造了一系列可怜的爪牙（例如诺克西恩和剃刀拉什）证明了自己的价值。"
+        "萨特领主维勒舌在听说玛拉顿的腐败后，踏入了它的深处。瑟莱德拉斯一开始对这个阴险的恶魔很警惕，但维勒舌通过为公主创造了一系列可怜的爪牙（例如诺克西恩和剃刀拉什）证明了自己的价值。\n\n他的腐化侵蚀心智，阻碍玛拉顿植物的生长。即使维利藤蔓得到净化，他仍然控制着它们。"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_7964 = "烟雾弹"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_7964 =
+        "使5码内的敌人昏迷4秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21655 = "闪现术"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21655 =
+        "使维利塔恩向前传送，并解除其受到的定身效果。"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21390 = "多重射击"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21390 =
+        "射击一个目标及其附近的盟友，最多影响五个目标。"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_16100 = "射击"
+    IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_16100 =
+        "射击一个目标，造成物理伤害。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12225 = "被诅咒的塞雷布拉斯"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12225 =
-        "得知叔叔的悲惨命运后，高贵的塞勒布拉斯发誓要释放扎尔塔的灵魂。然而，树林的守护者并没有准备好面对玛拉顿阴暗走廊里等待着他的恐怖。弥漫在这片区域的黑暗能量很快就征服了塞勒布拉斯，让他心中充满了无法控制的愤怒。"
+        "得知叔叔的悲惨命运后，高贵的塞勒布拉斯发誓要释放扎尔塔的灵魂。然而，树林的守护者并没有准备好面对玛拉顿阴暗走廊里等待着他的恐怖。弥漫在这片区域的黑暗能量很快就征服了塞勒布拉斯，让他心中充满了无法控制的愤怒。\n\n他的姐妹凯雯莉派遣冒险者找回节杖散落的部件。摆脱诅咒后，塞雷布拉斯协助将杖杆和钻石重新结合，恢复节杖穿行洞穴的力量。"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21807 = "愤怒"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21807 =
+        "施法2秒后对一个目标造成自然伤害。\n\n打断此法术。"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_12747 = "纠缠根须"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_12747 =
+        "使一个目标定身，最多持续10秒，每3秒造成自然伤害。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21968 = "堕落的自然之力"
+    IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21968 =
+        "召唤三个堕落的自然之力协助塞雷布拉斯，最多持续60秒。\n\n控制或消灭召唤的生物。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13601 = "工匠吉兹洛克"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13601 =
         "修补匠吉兹洛克和其他五名宝石猎人潜入玛拉顿开采其珍贵的水晶。当萨特们屠杀了队伍中除了吉兹洛克之外的所有人时，他们的计划出了严重的错误。被困在洞穴中并被逼到疯狂边缘的妖精将自己视为地下区域的新统治者。"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_9143 = "炸弹"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_9143 =
+        "向一片区域投掷炸弹，对5码范围内的敌人造成火焰伤害。"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_16100 = "射击"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_16100 =
+        "射击一个目标，造成物理伤害。"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_21833 = "地精龙枪"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_21833 =
+        "引导火焰攻击，每秒造成火焰伤害，持续8秒。\n\n吉兹洛克使用龙枪时，避免站在他前方。"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_29419 = "闪光雷"
+    IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_29419 =
+        "使5码范围内的野兽因恐惧而逃跑，持续10秒。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12203 = "兰斯利德"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12203 =
-        "多年来，被称为“滑坡”的古老山地巨人在玛拉顿培育了辉煌的水晶花园，但当瑟莱德丝在那里定居时，她被这个庞然大物迷住了。这个曾经坚忍的巨人现在活着只是为了服务他暴虐的新主人。"
+        "多年来，被称为“滑坡”的古老山地巨人在玛拉顿培育了辉煌的水晶花园，但当瑟莱德丝在那里定居时，她被这个庞然大物迷住了。这个曾经坚忍的巨人现在活着只是为了服务他暴虐的新主人。\n\n他的身体由大理石构成，工匠们寻求取得其中的碎块，用来锻造强大的武器。"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_5568 = "践踏"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_5568 =
+        "对10码内的敌人造成物理伤害。"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_18670 = "击飞"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_18670 =
+        "对一个目标造成物理伤害，并将其击退。"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_21808 = "召唤碎片"
+    IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_21808 =
+        "使附近的敌人昏迷8秒，期间每2秒召唤一个瑟莱德丝碎片。\n\n处理召唤的元素生物。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_13596 = "洛特格里普"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_13596 =
         "有传言说，罗特格里普已经在玛拉顿的地下水中居住了数千年。著名的矮人猎人赫米特·奈辛瓦里曾宣称无法找到这种野兽，许多业余追踪者接受了寻找这种传奇生物的挑战。他们都没有回来。"
+    IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_NAME_15976 = "穿刺"
+    IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_EFFECT_15976 =
+        "使一个目标流血，每2秒造成物理伤害，持续10秒。"
     IJ_DB_DUNGEON_MARA_BOSS_NAME_12201 = "瑟莱德丝公主"
     IJ_DB_DUNGEON_MARA_BOSS_STORY_12201 =
         "土元素瑟莱德丝是石母瑟拉赞恩的唯一女儿，居住在玛拉顿的内部圣所中。受到上古之神的影响，公主将她的家变成了腐败和痛苦的巢穴。有些人认为她的邪恶力量与她死去的爱人扎尔塔的灵魂有关。如果是这样，释放倒下的树林守护者可能是净化玛拉顿的唯一希望。"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_3391 =
+        "获得两次额外攻击。"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21832 = "投石"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21832 =
+        "向一个目标投掷巨石，造成物理伤害，打断其施法并使其昏迷2秒。"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21869 = "恐惧凝视"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21869 =
+        "使附近的敌人因恐惧而逃跑，持续8秒。"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21909 = "尘埃力场"
+    IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21909 =
+        "用尘埃包围瑟莱德丝公主8秒，每秒对20码内的敌人造成自然伤害并将其击退。\n\n尘埃力场持续期间远离公主。"
 
     -- MARA Loot
     IJ_LOOT_NAME_17746 = "诺克赛恩的镣铐"
@@ -3028,7 +3879,7 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_EFFECT_plaguemawevent =
         "在剃刀高地的奔尼斯特拉兹处开始“封印神像”任务。护送他前往神像，并在仪式期间保护他；腐烂的普雷莫尔会在此任务事件中出现。"
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7356 = "腐烂的普雷莫尔"
-    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "一个腐烂的怪物被派去杀死任何胆敢进入剃刀高地的冒险者。"
+    IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "腐烂的普雷莫尔是贝尼斯特拉兹试图熄灭剃刀高地野猪人神像时出现的憎恶。仪式引来了神像的守卫，冒险者必须保护贝尼斯特拉兹并击败普雷莫尔，让他完成任务。"
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_NAME_tutenkashsummoning = "召唤"
     IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_EFFECT_tutenkashsummoning =
         "敲响锣三次，每次敲击后先击败出现的敌人。前两次召来一波波蜘蛛，第三次则召来图特卡什。"
@@ -3038,9 +3889,21 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7357 = "火眼莫德雷斯"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7357 =
         "通过死灵魔法，死言者黑刺李能够重新点燃莫德雷什火眼的灵魂之火，使他恢复不死状态。作为一名前萨满，莫德雷什对元素施加了扭曲的控制。他烧毁了所有威胁死言者工作的人。"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466 = "火球术"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466 =
+        "施法3秒后，对一个目标造成火焰伤害。"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470 = "火焰新星"
+    IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470 =
+        "对10码范围内的敌人造成火焰伤害。"
     IJ_DB_DUNGEON_RFD_BOSS_NAME_8567 = "暴食者"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_8567 =
         "名副其实，这个巨大的可憎之物在剃刀丘陵度过了大部分时间，狼吞虎咽地吃着野猪和野猪人主人的腐烂尸体。他肠道内的大量腐肉散发出一团有毒烟雾和致残疾病，让走得太近的不幸冒险者窒息。"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626 = "疾病之云"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626 =
+        "周期性地对5码范围内的敌人造成自然伤害。\n\n远程输出和治疗者应远离首领。"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795 = "激怒"
+    IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795 =
+        "随着暴食者的生命值降低，使其攻击速度提高30%。"
     IJ_DB_DUNGEON_RFD_BOSS_NAME_62679 = "死亡预言者拉卡梅格"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_62679 =
         "随着寒冷使者阿门纳尔的影响力不断扩大，他任命死亡先知拉卡梅格来监督巫妖最邪恶的魔法所需的黑曜石的收集。拉卡梅格充当了流经唐斯的邪恶本质的管道，向流离失所的野猪人传播不死福音。他极力保护黑暗堡垒中的黑曜石文物，将它们视为确保他的主人的不朽本质不受那些寻求修补世界裂缝的人攻击的关键。"
@@ -3049,7 +3912,19 @@ if GetLocale() == "zhCN" then
         "难以捉摸的野猪人，在剃刀高地的居民中很少见到。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
     IJ_DB_DUNGEON_RFD_BOSS_NAME_7358 = "寒冰之王亚门纳尔"
     IJ_DB_DUNGEON_RFD_BOSS_STORY_7358 =
-        "巫妖阿门纳尔开始计划建立一个基地来攻击奥格瑞玛和塞拉摩。为此，阿门纳尔着眼于招募最近流离失所且绝望的野猪人，向他们承诺战胜死亡的力量，以便他们能够击退他们土地上的入侵者。"
+        "巫妖阿门纳尔开始计划建立一个基地来攻击奥格瑞玛和塞拉摩。为此，阿门纳尔着眼于招募最近流离失所且绝望的野猪人，向他们承诺战胜死亡的力量，以便他们能够击退他们土地上的入侵者。\n\n根据送至幽暗城的报告，亚门纳尔与耐奥祖保持着直接的心灵感应联系。他不朽的灵魂被束缚在一个黑曜石护命匣中，黑暗主教莫德伦正寻找它来修复一柄受损的权杖。"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530 = "寒冰箭"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530 =
+        "对一个目标造成冰霜伤害，并使其移动速度降低50%，持续4秒。"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531 = "冰霜新星"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531 =
+        "对10码范围内的敌人造成冰霜伤害，并使其定身，最多持续8秒。"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009 = "亚门纳尔之怒"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009 =
+        "击退一个附近的敌人。\n\n注意站位，避免被击退到其他敌人附近。"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642 = "召唤冰霜亡魂"
+    IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642 =
+        "随着生命值降低，召唤冰霜亡魂协助作战。\n\n坦克应接住亡魂，避免它们攻击治疗者。"
 
     -- RFD Loot
     IJ_LOOT_NAME_10760 = "野猪之拳"
@@ -3083,30 +3958,110 @@ if GetLocale() == "zhCN" then
         "传说，半神阿迦玛甘倒下的地方，他的血液长出了大团带刺的藤蔓。许多野猪人已经在最大的巨荆棘丛中定居下来，剃刀沼泽，他们将这里视为阿迦玛甘的安息之所。"
 
     -- RFK Bosses
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_6168 = "鲁古格"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_6168 = "鲁古格是一名野猪人施法者，位于剃刀沼泽入口附近的一条岔路。战士们需要他的燃素之瓶来打造护甲。"
+    IJ_DB_DUNGEON_RFK_BOSS_6168_ABILITY_EFFECT_stonerumbler = "一个石行者协助鲁古格作战。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4428 = "亡语者贾格巴"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4428 =
         "死亡之头部落的死亡语者有两个职能：传播宣传和惩戒那些拒绝服从查尔加·拉佐尔弗兰克以及她神秘的新盟友的人。贾格巴通过控制持不同政见者的思想，迫使他们接受领导人的意志，在死言者中赢得了声誉。"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_9613 = "暗影箭"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_9613 =
+        "对目标造成暗影伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_14515 = "支配心灵"
+    IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_14515 =
+        "控制一名玩家15秒。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4424 = "阿格姆·荆棘诅咒"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4424 =
-        "拉姆图斯克是剃刀沼泽军队的指挥官，他是一头年迈体型巨大的野猪人，厚厚的皮毛上刻满了与半人马、鹰身女妖、兽人甚至牛头人的多次战斗留下的伤痕。在他的晚年，拉姆图斯克与野猪人精神领袖为伴。阿格姆·刺咒和死言者贾格巴从精神领域引导他的思想。"
+        "阿格姆是剃刀沼泽野猪人的精神领袖。他召唤野猪之魂与自己并肩作战。"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_6192 = "战斗怒吼"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_6192 =
+        "提高附近盟友的近战攻击强度。"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_8286 = "召唤野猪之魂"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_8286 =
+        "召唤一个野猪之魂协助战斗。"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_14900 = "治疗链"
+    IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_14900 =
+        "治疗一名盟友并跳向附近的盟友，最多影响三个目标。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4420 = "主宰拉姆塔斯"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4420 =
         "拉姆图斯克大王是死亡之头军队的指挥官，他是一头体型巨大、年迈的野猪人，厚厚的皮肤上刻满了与半人马、鹰身女妖、兽人甚至牛头人多次战斗的伤痕。拉姆图斯克并没有因年事已高而放慢脚步，而是以身经百战的老兵般迅速而自信的权威指挥着他的部队。将他击倒，对死神头颅来说，绝对是重创。"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_9128 = "战斗怒吼"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_9128 =
+        "提高附近盟友的近战攻击强度。"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_15548 = "雷霆一击"
+    IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_15548 =
+        "对附近敌人造成自然伤害，并降低其攻击和移动速度。"
+
+    IJ_DB_DUNGEON_RFK_BOSS_NAME_4438 = "剃刀沼泽刺枪兵"
+    IJ_DB_DUNGEON_RFK_BOSS_STORY_4438 =
+        "一名罕见的野猪人战士，可在剃刀沼泽的主宰拉姆塔斯克附近遇到。"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8148 = "荆棘光环"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8148 =
+        "用荆棘保护附近盟友，对攻击者造成自然伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8259 = "旋风猛击"
+    IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8259 =
+        "对附近敌人造成物理伤害。"
+    IJ_LOOT_NAME_6841 = "燃素之瓶"
+    IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841 = "战士护甲任务“弗伦的铠甲”和“野蛮护甲”的任务物品。"
+    IJ_LOOT_NAME_6679 = "穿甲之矛"
+    IJ_LOOT_NAME_6681 = "棘刺"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4842 = "唤地者哈穆加"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4842 =
         "难以捉摸的野猪人，在剃刀沼泽的居民中很少见到。据说她拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到她就好了……"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_9532 = "闪电箭"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_9532 =
+        "对目标造成自然伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_2484 = "地缚图腾"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_2484 =
+        "召唤一个减速附近敌人的图腾。\n\n摧毁图腾以消除减速来源。"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_stonerumbler = "石行者"
+    IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_stonerumbler =
+        "一个石行者协助哈尔姆加作战。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_62503 = "罗特索恩"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_62503 =
-        "罗特霍恩是粗糙自然魔法的活生生体现，它已将剃刀沼泽的秩序扭曲成一片混乱的荆棘和荆棘。最初被认为是原始野猪人魔法的产物，这个黑莓皮元素实际上是被潜伏在巢穴中的一个更黑暗、更险恶的存在逼疯的。现在它以一种永恒的愤怒状态显现，它的心脏——被污染的荆棘之心——充满了一种外来能量，即使是最有经验的德鲁伊也会感到难以理解和深感不安。"
+        "腐棘是剃刀沼泽扭曲荆棘魔法的活化身。寻找受污染的荆棘之心，源于对野猪人魔法使荆棘更易受到腐化的怀疑。沼泽中也有人感受到一股陌生的气息。"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_7102 = "腐烂传染"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_7102 =
+        "一种降低目标攻击和施法速度的疾病。目标被击中时，疾病可能传染给附近的盟友。"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_8272 = "心灵震颤"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_8272 =
+        "降低目标的施法速度。"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_21748 = "荆棘齐射"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_21748 =
+        "对附近敌人造成自然伤害并将其击倒2秒。"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_25311 = "腐蚀术"
+    IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_25311 =
+        "持续造成暗影伤害。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4422 = "暴怒的阿迦赛罗斯"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4422 =
         "野猪在野猪人文化中受到崇敬，特别大且顽强的野猪被视为阿伽马甘的恩惠。阿加瑟洛斯已经是一种强大的生物，他被喂食了克劳尔蝙蝠粪便，这会产生令人发狂的效果，从而增加耐力和力量。死亡之首计划利用阿加瑟洛斯作为强大的武器来粉碎所有反对他们的人。"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8260 = "急速冲锋"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8260 =
+        "短暂提高阿迦赛罗斯的移动速度和下一次攻击的伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8269 =
+        "阿迦赛罗斯在生命值下降时会激怒两次，提高攻击速度和物理伤害。"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8285 = "暴怒"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8285 =
+        "对附近敌人造成物理伤害并使其昏迷2.5秒。"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8555 = "弃之不顾"
+    IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8555 =
+        "对一个目标造成物理伤害，并强迫其装死。"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4425 = "盲眼猎手"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4425 =
         "一种难以捉摸的蝙蝠，在剃刀沼泽的居民中很少见到。据说它拥有许多令人垂涎的物品，很多人都希望能亲手得到它们，如果他们能一开始就遇到它就好了……"
     IJ_DB_DUNGEON_RFK_BOSS_NAME_4421 = "卡尔加·刺肋"
     IJ_DB_DUNGEON_RFK_BOSS_STORY_4421 =
-        "剃刀部落的首领（或“老太婆”）是查尔加·剃刀翼，一位野猪人，其实验性和强大的风水实践是首屈一指的。她的迅速崛起和野猪人部落成员之间迅速增加的暴力只能导致一件事：战争。"
+        "剃刀部落的首领（或“老太婆”）是查尔加·剃刀翼，一位野猪人，其实验性和强大的风水实践是首屈一指的。她的迅速崛起和野猪人部落成员之间迅速增加的暴力只能导致一件事：战争。\n\n卡尔加在剃刀沼泽集结军队。一名被逐出贫瘠之地南部的牛头人为了复仇，想要夺取她的心脏。"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8292 = "链状闪电"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8292 =
+        "造成自然伤害并跳向附近敌人，最多命中三个目标。"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8361 = "纯净"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8361 =
+        "使卡尔加免疫攻击和法术2秒。"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_6077 = "恢复"
+    IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_6077 =
+        "在15秒内持续治疗目标。"
 
     -- RFK Loot
     IJ_LOOT_NAME_2816 = "亡语者节杖"
@@ -3513,6 +4468,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_13938 = "噬骨铁针"
     IJ_LOOT_NAME_13944 = "墓碑胸甲"
     IJ_LOOT_NAME_13951 = "活钢臂甲"
+    IJ_LOOT_NAME_13950 = "拘禁束带"
     IJ_LOOT_NAME_13953 = "沉默之牙"
     IJ_LOOT_NAME_13964 = "女巫之刃"
     IJ_LOOT_NAME_22433 = "莫里希奥的统御指环"
@@ -3538,30 +4494,87 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3914 = "雷希戈尔"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3914 =
         "雷斯戈尔是最凶恶的狼人之一，受大法师阿鲁高委托看守闯入影牙城堡的囚犯。其中包括死亡猎手阿达曼特、巫师阿什克罗姆和兰登·史迪威。"
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_NAME_7295 = "灵魂吸取"
+    IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_EFFECT_7295 =
+        "吸取一名敌人的生命值并转移给施法者，使目标定身10秒。驱散此魔法效果。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3886 = "屠夫拉佐克劳"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3886 = "利爪栖息在影牙城堡的前厨房里。当他被主人阿鲁高带入影牙城堡时，他屠杀了许多无辜的人类，因此获得了他的绰号。"
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_NAME_7485 = "屠夫吸取"
+    IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_EFFECT_7485 =
+        "吸取目标的能量。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3887 = "席瓦莱恩男爵"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3887 =
         "西尔弗莱恩是影牙城堡的前任领主，但在大法师阿鲁高和他的狼人为了他们自己的邪恶计划而占领要塞时被杀。他现在和他的一些仆人一起在餐厅里出没。"
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_NAME_7068 = "暗影迷雾"
+    IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_EFFECT_7068 =
+        "使受到的治疗效果降低75%，持续15秒。尽快解除此诅咒。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_61969 = "艾隆迈恩主教"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_61969 =
         "铁鬃主教曾经是一位信仰无与伦比的人，他以布道而闻名，他的布道如此感人，即使是最虔诚的圣人也能感动不已。虽然他的朋友布莱特科普夫神父在巫妖王的影响力减弱后设法恢复了自由意志，但铁鬃就没那么幸运了。被影牙城堡的黑暗和阿鲁高的血魔法所吞噬，他仍然是墙内疯狂的忠实仆人。他是堕落恩典的悲剧纪念碑，挥舞着他曾经宣扬的圣光作为恐怖武器来对付任何试图结束城堡诅咒的人。"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6060 = "惩击"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6060 =
+        "对一名敌人造成神圣伤害。"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6226 = "吸取法力"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6226 =
+        "引导5秒，每秒将目标的法力值转移给施法者。驱散此魔法效果。"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_11711 = "痛苦诅咒"
+    IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_11711 =
+        "在24秒内造成暗影伤害，伤害随时间增加。解除此诅咒。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4278 = "指挥官斯普林瓦尔"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4278 = "斯普林维尔指挥官的鬼魂是一位忠诚的士兵，他的鬼魂出没于议事厅，使用邪恶的攻击为他的领主西尔弗莱恩男爵报仇。"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_1026 = "圣光术"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_1026 =
+        "治疗一个友方目标。"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_498 = "圣佑术"
+    IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_498 =
+        "免疫物理和魔法伤害，持续6秒，但在此期间无法攻击或使用物理技能。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4279 = "盲眼守卫奥杜"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4279 =
         "奥多和两只宠物蝙蝠（一只寻血者和一只邪恶蝙蝠）住在摇摇欲坠地悬挂在城堡一侧的破旧木结构里。尽管他很久以前就失去了视力（因此有了他的绰号），但他已经适应了使用他的其他感官，就像他的宠物一样。"
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_NAME_7483 = "嚎叫之怒"
+    IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_EFFECT_7483 =
+        "提高造成的物理伤害并增大体型，更强的版本会进一步增强这些效果。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3872 = "死亡之誓队长"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3872 =
         "难以捉摸的人类幽灵，在影牙城堡的普通居民中很少见到。据说他拥有许多令人垂涎的物品，许多人都希望能够亲手得到这些物品，如果他们能首先遇到他就好了……"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_15584 = "顺劈斩"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_15584 =
+        "对一名敌人及其附近的友方单位造成物理伤害，最多影响3个目标。"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_9080 = "断筋"
+    IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_9080 =
+        "造成物理伤害，并使目标的移动速度降低60%，持续10秒。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4274 = "吞噬者芬鲁斯"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4274 =
         "芬鲁斯是影牙城堡大法师阿鲁高的宠物。芬鲁斯在阿鲁高房间的主要书房里徘徊。他的体型大得令人难以置信，而且这只座狼很可能受到了阿鲁高或狼人手中的黑魔法的影响。"
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_NAME_7125 = "毒性唾液"
+    IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_EFFECT_7125 =
+        "每6秒造成一次自然伤害并将目标的法力值转移给施法者，持续2分钟。解除此中毒效果。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_3927 = "狼王南杜斯"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_3927 = "他是小狼的狼人主人，并且拥有自己的狼群，可以在英雄与他交战之前与他们战斗。他是阿鲁高最后一个阻碍道路的追随者。"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7487 = "召唤灰色座狼"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7487 =
+        "召唤一只灰色座狼协助战斗。"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7488 = "召唤血牙座狼"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7488 =
+        "召唤一只血牙座狼协助战斗。"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7489 = "召唤狼型恐魔"
+    IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7489 =
+        "召唤一只狼型恐魔协助战斗。"
     IJ_DB_DUNGEON_SFK_BOSS_NAME_4275 = "大法师阿鲁高"
     IJ_DB_DUNGEON_SFK_BOSS_STORY_4275 =
         "大法师阿鲁高是达拉然的前法师，住在影牙城堡的废墟中，后来为天灾军团复活。他最为臭名昭著的是他将狼人从翡翠梦境中解放出来，再次将他们释放到了世界上。"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7588 = "虚空箭"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7588 =
+        "对一名敌人造成暗影伤害。"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7621 = "阿鲁高的诅咒"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7621 =
+        "将一名敌人变成影牙暴食者并控制目标10秒。解除此诅咒。"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7803 = "雷霆震击"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7803 =
+        "对附近的敌人造成自然伤害并使其昏迷5秒。"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7586 = "暗影传送"
+    IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7586 =
+        "传送到另一个位置。"
 
     -- SFK Quests
     IJ_QUEST_NAME_1654 = "正义的考验"
@@ -3605,6 +4618,13 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_9607 = "暴风壁垒"
     IJ_LOOT_NAME_80713 = "保护守卫软甲"
     IJ_LOOT_NAME_80714 = "束缚之链"
+    IJ_LOOT_NAME_5254 = "皱褶肩甲"
+    IJ_LOOT_NAME_910013 = "先祖布道经文"
+    IJ_LOOT_NAME_910015 = "主教的神圣典籍"
+    IJ_LOOT_NAME_910081 = "结实的披风"
+    IJ_LOOT_NAME_910083 = "屠夫指环"
+    IJ_LOOT_NAME_910084 = "席瓦莱恩的传家宝"
+    IJ_LOOT_NAME_910101 = "奥杜的悔恨"
     IJ_LOOT_NAME_1292 = "屠夫的切肉刀"
     IJ_LOOT_NAME_6226 = "鲜血围裙"
     IJ_LOOT_NAME_6633 = "屠夫的剔骨刀"
@@ -3997,7 +5017,7 @@ if GetLocale() == "zhCN" then
 
     -- GC Bosses
     IJ_DB_DUNGEON_GC_BOSS_NAME_61419 = "马蒂亚斯·霍尔茨"
-    IJ_DB_DUNGEON_GC_BOSS_STORY_61419 = "虽然关于马蒂亚斯·霍尔茨的记录很少，但他在吉尔尼斯城的防御墙内的住所却有充分的记录。"
+    IJ_DB_DUNGEON_GC_BOSS_STORY_61419 = "狼人灾祸爆发后，霍尔茨和他的分遣队对已被攻陷的城市入口区域实施了严格封锁，试图隔离该区，遏制混乱。尽管人们对他本人知之甚少，但他在那些危急时刻的职责，见证了为保住吉尔尼斯残存秩序而采取的严酷措施。"
     IJ_DB_DUNGEON_GC_BOSS_NAME_61420 = "兽群首领怒牙"
     IJ_DB_DUNGEON_GC_BOSS_STORY_61420 = "除了吉尔尼斯城的致命居民身份之外，人们对这位名为“狂齿狼”的掠夺者知之甚少。"
     IJ_DB_DUNGEON_GC_BOSS_NAME_61421 = "萨瑟兰法官"
@@ -4009,13 +5029,13 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_GC_BOSS_NAME_61423 = "元帅马格努斯·格雷斯通"
     IJ_DB_DUNGEON_GC_BOSS_STORY_61423 = "马格努斯·格雷斯通元帅的历史基本上没有被记载，这使得他成为吉尔尼斯城街道上的一个神秘人物。"
     IJ_DB_DUNGEON_GC_BOSS_NAME_61605 = "御马司莱文"
-    IJ_DB_DUNGEON_GC_BOSS_STORY_61605 = "目前关于马术大师莱文的信息还很有限，尽管他被认为是戒备森严的吉尔尼斯城的居民。"
+    IJ_DB_DUNGEON_GC_BOSS_STORY_61605 = "马术大师莱文负责照料吉尔尼斯城格雷迈恩塔的马厩。"
     IJ_DB_DUNGEON_GC_BOSS_NAME_61263 = "哈洛家族"
     IJ_DB_DUNGEON_GC_BOSS_STORY_61263 =
-        "摄政夫人西莉亚和摄政勋爵莫蒂默·哈洛是王国衰落的秘密策划者。事实上，他们是黑龙军团的龙族，长期操纵吉尔尼斯的骄傲来煽动内战和冲突。他们的邪恶阴谋是龙类影响力的根源，为了拯救这片土地，必须消除这种影响力。"
+        "摄政夫人西莉亚和摄政勋爵莫蒂默·哈洛是王国衰落的秘密策划者。事实上，他们是黑龙军团的龙族，长期操纵吉尔尼斯的骄傲来煽动内战和冲突。他们的邪恶阴谋是龙类影响力的根源，为了拯救这片土地，必须消除这种影响力。\n\n哈洛家族还与狼人血法师莱坎神父密谋合作，只要他的黑暗行径符合他们的野心，他们便予以纵容。西莉亚的日记提供了有关其活动的线索。"
     IJ_DB_DUNGEON_GC_BOSS_NAME_61418 = "吉恩·格雷迈恩"
     IJ_DB_DUNGEON_GC_BOSS_STORY_61418 =
-        "固执而骄傲的吉尔尼斯国王曾经是联盟中的传奇力量，但现在他统治着一个摇摇欲坠的王国。在格雷迈恩塔内，他守护着午夜碎片——普雷斯托大人赐予他的一件腐化神器。尽管他对国家的控制已经减弱，但他的权力和骄傲使他成为任何试图结束他统治的人的危险猎物。"
+        "固执而骄傲的吉尔尼斯国王曾经是联盟中的传奇力量，但现在他统治着一个摇摇欲坠的王国。在格雷迈恩塔内，他守护着午夜碎片——普雷斯托大人赐予他的一件腐化神器。尽管他对国家的控制已经减弱，但他的权力和骄傲使他成为任何试图结束他统治的人的危险猎物。\n\n围绕王冠的争夺将敌对势力引入城中。吉尔尼斯叛军希望拥立利亚姆·格雷迈恩为王，而被遗忘者的特工则奉命取回吉恩的头颅，阻止他重新掌权。"
 
     -- GC Loot
     IJ_LOOT_NAME_61305 = "黑暗哨兵长裤"
@@ -4076,13 +5096,36 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_CG_BOSS_NAME_92109 = "守护者拉纳苏斯"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92109 =
         "守护者拉纳托斯最初驻扎在树林中，以击退不断蔓延的污染，但他自己飘忽不定的报告最终预示着一场悲剧性的失败。现在，他已经完全腐化和扭曲，体现了他曾经与之战斗的邪恶，这是对密斯特拉湖瀑布下方的黑暗的严酷警告。"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_derangedancients = "召唤失常的古树"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_derangedancients =
+        "拉纳索斯会召唤附近的失常古树参战。\n\n开怪前先清理周围的敌人。"
+    IJ_DB_DUNGEON_CG_BOSS_NAME_92128 = "生命之根与树影"
+    IJ_DB_DUNGEON_CG_BOSS_STORY_92128 = "生命之根和树影是新月林地的精英守卫。这里曾是德鲁伊宁静的隐居之所。腐化在林地中蔓延之际，他们与两棵扭曲的古树并肩作战。"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_twistedancients = "扭曲的古树"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_twistedancients = "两棵扭曲的古树协助守卫作战。"
+    IJ_LOOT_NAME_83230 = "守卫外衣"
+    IJ_LOOT_NAME_83231 = "新月林地法杖"
+    IJ_LOOT_NAME_83232 = "荆棘腰带"
+    IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS = "生命之根或树影均可掉落。所示概率适用于每位守卫。"
     IJ_DB_DUNGEON_CG_BOSS_NAME_92108 = "高阶女祭司阿勒西"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92108 = "目前塞纳里奥议会的研究中并没有关于高阶女祭司阿拉西娅的信息，这让她成为一个只居住在新月丛林深处的神秘人物。"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_starfire = "星火术"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
+        "对一个目标造成奥术伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "月火术"
+    IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
+        "对所有玩家造成奥术伤害，并持续造成伤害。"
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "欺诈者弗纳克提斯"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "除了在树林中充满敌意和狡猾的存在之外，欺骗者费内克提斯对学者和冒险家来说仍然是一个谜。"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "剑刃乱舞"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_bladeflurry =
+        "芬克提斯在战斗初期使用剑刃乱舞。\n\n无需近战的玩家应与他保持距离。"
     IJ_DB_DUNGEON_CG_BOSS_NAME_92110 = "拉克西斯大师"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
         "拉克西斯大师被认为是新月丛林腐烂的核心，他是该地区衰落的邪恶建筑师。他靠在熊怪和德鲁伊守护者中播下的痛苦和疯狂而茁壮成长，而除掉他是防止腐败蔓延到莫高雷的唯一希望。"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "全队昏迷"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
+        "拉克西斯的生命值降至50%时，会使所有玩家昏迷。"
 
     -- CG Loot
     IJ_LOOT_NAME_83220 = "林域部族项链"
@@ -4112,7 +5155,7 @@ if GetLocale() == "zhCN" then
     -- HQ
     IJ_DB_DUNGEON_HQ_NAME = "仇恨熔炉采石场"
     IJ_DB_DUNGEON_HQ_STORY =
-        "仇恨熔炉采石场位于燃烧平原深处，最初是奥瓦克·斯特恩洛克的创意，旨在扩大黑铁矿工联盟的影响力。然而，卑鄙的欺骗行为导致奥尔瓦克被解除了高级工头的职务，取而代之的是欺诈性的巴古尔·黑锤。从那时起，采石场就成了非法活动的聚集地。有传言称，一种挥发性的“憎恨之酒”正在秘密配制，而酸生元素则出现在强效的径流池中。麦格尼·铜须国王和部落最关心的是暮光之锤的到来，他们已经进入深处，利用黑铁的劳动力来达到自己的世界末日目的。"
+        "在燃烧平原深处，巴古尔·黑锤向黑铁议会提议开凿仇恨熔炉采石场。他在议会的支持下夺走了奥瓦克·斯特恩洛克的总工头职位，仍然效忠奥瓦克的矿工则沦为奴隶。如今，采石场流传着秘密酿造仇恨之酒的传闻，暮光之锤也在矿道深处利用黑铁矮人的劳力。"
 
     -- HQ Bosses
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60735 = "高级工头巴古·黑锤"
@@ -4123,9 +5166,10 @@ if GetLocale() == "zhCN" then
         "工程师菲格尔斯的自负可以与黑石塔的大师相媲美，他是一位傲慢的策划者，坚持为每一件机械创造物打上自己的名字。他负责监督采石场的复杂机械以及涉及龙幼崽的神秘计划。他的技术天才与他的自恋相匹配，使他成为黑石氏族寻求阻止黑铁技术扩张的主要目标。"
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60829 = "腐蚀西斯"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60829 =
-        "仇恨熔炉采石场内的酸池极其强大，最终催生了纯粹溶解的恶意实体。腐蚀源自黑铁秘密酿造过程中的化学径流，是一种不断变化的腐蚀性液体。它的本质是像弗里格·雷铸这样的铁匠大师所追求的，他们相信元素的核心掌握着淬炼具有难以想象力量的武器的关键。"
+        "腐蚀西斯诞生于仇恨熔炉采石场的强酸池中。弗里格·雷铸想取得它的精华，与兰斯利德的心脏一起锻造成武器。"
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60734 = "憎恨歼灭者"
-    IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 = "虽然已被确认为憎恨熔炉采石场的居民，但人们对憎恨毁灭者或其在挖掘过程中所扮演的角色知之甚少。"
+    IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 =
+        "憎恨歼灭者是一具黑铁战争魔像，负责守卫仇恨熔炉采石场内部的矿道。"
     IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "哈格什末日召唤者"
     IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
         "哈格什末日召唤者是黑铁辛劳背后的阴影，从采石场的最深处监督暮光之锤的行动。他的存在对王国的安全构成了直接威胁，促使联盟和部落都要求将他除掉，以防止邪教的影响力进一步蔓延。"
@@ -4252,7 +5296,8 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62066 =
         "龙喉兽人使用他们的黑暗艺术来奴役并神奇地增强了生活在格瑞姆巴托矿井内的蜘蛛。洞网巢母是这些仪式的可怕产物，拥有无与伦比的剧毒，能引起剧痛。她和她的强化后裔充当了致命的防御机制，保护撤退的更深处免受任何破坏氏族行动的人的侵害。"
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62067 = "织网大师托尔康"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 = "关于网络大师托肯的信息很少，尽管他的存在被认为是龙喉居所的重要居民。"
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 =
+        "托尔康是龙喉氏族的兽人，栖身于居所内遍布蜘蛛的隧道中。他随身携带阿尔戈隆碎片，这是启动联合基座所需的两块石片之一。"
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62071 = "卡洛克·护火者"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62071 =
         "加尔洛克是一位强大的焚火大师，他培育“永恒之火”，这是兽人原始魔法隐藏的强大能量源泉。他以狂热的奉献精神保护这个古老的魔法，利用火焰为龙喉的阴谋提供动力。对于那些想要破坏氏族或夺取黑暗女士遗物的人来说，加尔洛克就像一堵燃烧的热墙。"
@@ -4266,7 +5311,8 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62070 =
         "黑心大王是一个彻头彻尾的真正怪物，他是肆虐湿地的邪恶劫掠队伍的策划者。他对米奈希尔港许多居民的绑架和死亡负有责任，他是龙喉老兵的铁腕人物。作为撤退中的主要军事领导人，他的死亡对于确保南部土地的安全至关重要。"
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62038 = "长者空血"
-    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 = "关于空血长老的记录非常稀少，除了他是龙喉居所地的确认居民这一事实之外。"
+    IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 =
+        "空血是龙喉氏族的一位长老，能够驾驭元素之力。他召唤闪电，并借助图腾引导火焰与大地的力量。"
     IJ_DB_DUNGEON_DMR_BOSS_NAME_62072 = "希瑞斯塔兹"
     IJ_DB_DUNGEON_DMR_BOSS_STORY_62072 =
         "希瑞斯塔兹 是 尼迪赞兹 的兄弟，是一条高贵的红龙，目前正遭受着“屈服的困境”。他被龙喉族利用恶魔之魂的力量奴役，被迫在古老的矿井中听从他们令人发指的命令。他痛苦的叫声在洞穴中回响，这是兽人继续征服红龙军团的悲惨证明。"
@@ -4287,6 +5333,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_58043 = "洞穴丝绸长裤"
     IJ_LOOT_NAME_37009 = "穴织幼蛛"
     IJ_LOOT_NAME_41874 = "阿尔戈隆碎片"
+    IJ_LOOT_NAME_41875 = "达斯罗纳格碎片"
     IJ_LOOT_NAME_41566 = "织网大师之戒"
     IJ_LOOT_NAME_41567 = "洞岩践踏者"
     IJ_LOOT_NAME_41568 = "托尔康的腰带"
@@ -4357,17 +5404,17 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62652 = "除了他在风暴锻造城堡废墟中的存在之外，人们对征服者哈萨斯·沙德克莱斯特的过去或具体动机知之甚少。"
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62664 = "麦塞拉克斯"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62664 =
-        "麦塞拉克斯 是一种巨大的活真菌，起源于废弃城堡深处的污染源。它的核心散发出一种黑暗、扭曲的魔法，使周围的真菌陷入了非自然的生命状态。作为该岛的主要感染者，必须对其进行净化以阻止其坏死组织的扩散。"
+        "巴洛尔岛上的活体真菌带有黑暗魔法的痕迹。调查者检查样本后推测，它们可能都源自城堡废墟下的一株大型真菌。迈塞拉科斯可能就是源头。"
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62661 = "原始的老喉巨鳄"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62661 = "这种被称为“长老之喉”的原始野兽对学者们来说仍然是个谜，没有任何文献可以解释它在风暴熔铸废墟中的栖息地。"
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62665 = "德拉扎尔女士"
-    IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "关于德拉扎尔女士的历史记载只字未提。她仅被认为是居住在巴洛尔废墟中的强大实体之一。"
-    IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "伊加尔弗"
+    IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "德拉扎蕾女士是一名长有双翼的女恶魔，负责监督风铸城堡深处的实验。她掌握着巴洛尔的亚瑟的一块灵魂碎片，使他的灵魂无法离开昔日的家园。"
+    IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "伊加尔弗与梅尔戈希德"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62673 =
-        "伊哈尔福是暗影议会的一位高级而强大的术士，是疯狂的古加尔的弟子。他挥舞着破碎的血石吊坠来引导虚空能量并从虚空之外召唤异象。他对恶魔领主的狂热忠诚使他成为城堡内目前正在发生的恐怖事件的主要设计师。"
+        "伊加尔弗是暗影议会的术士，也是古加尔的弟子。他用破损的血石吊坠将梅尔戈希德召唤到艾泽拉斯。这只眼魔正是议会试图从虚空彼端召来的恶魔。"
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "无辜者的遗骸"
     IJ_DB_DUNGEON_SWR_BOSS_STORY_62670 =
-        "这种令人难以忘怀的憎恶源于暗影议会的残酷意图，表现为一群饱受折磨的年轻灵魂。奥金和其他敏感的灵魂可以听到这些可怜的孩子的哭声，他们被用作委员会邪恶实验的原材料。只有杀死这个可憎之物，无辜的灵魂才能最终获得自由，就像小提摩太一样。"
+        "这种令人难以忘怀的憎恶源于暗影议会的残酷意图，表现为一群饱受折磨的年轻灵魂。奥金和其他敏感的灵魂可以听到这些可怜的孩子的哭声，他们被用作委员会邪恶实验的原材料。只有杀死这个可憎之物，无辜的灵魂才能最终获得自由，就像小提摩太一样。\n\n这只怪物留下了一把被黏液严重腐蚀的小木剑，剑柄上刻着的名字仍能辨认出一部分。"
 
     -- SWR Loot
     IJ_LOOT_NAME_58135 = "疯狂低语匕首"
@@ -4427,37 +5474,52 @@ if GetLocale() == "zhCN" then
         "霜鬃峡谷坐落在丹莫罗的冰冻山峰深处，早在矮人在山上凿出宏伟的大厅之前，霜鬃峡谷就一直是霜鬃部落的据点。霜鬃人曾经是一个骄傲而扩张的民族，但由于铁炉堡的无情扩张，他们已被推入越来越寒冷的境地。他们的狩猎场被占领，他们的神殿被玷污。部落的残余力量变得狂暴起来，他们对矮人的定居点进行袭击，其凶猛不是出于野蛮，而是出于绝望。对于霜鬃来说，这不是战争。这是生存。"
 
     -- FH Bosses
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_3143 = "冰川咆哮"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_3143 =
+        "对10码内的敌人造成冰霜伤害，并使5码内的敌人昏迷3秒。\n\n驱散此魔法效果。"
     IJ_DB_DUNGEON_FH_BOSS_NAME_tansha = "灵动的坦莎"
-    IJ_DB_DUNGEON_FH_BOSS_STORY_tansha = "霜鬃峡谷保守着它的秘密，圆滑的坦莎就是其中之一。"
+    IJ_DB_DUNGEON_FH_BOSS_STORY_tansha =
+        "坦莎是一只雪豹，在霜鬃峡谷与训练师奥博卡一同出现。尚德拉·塞希斯想要它完美无瑕的白色毛皮，为日誓家族的阿斯塔洛制作一件披风。"
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tansha = "灵动的坦莎"
-    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tanshaintimidatingshout = "破胆怒吼"
-    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_tanshaintimidatingshout = "坦莎对附近的敌人大喊，使他们惊慌失措，持续 8 秒。"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_19134 = "破胆怒吼"
+    IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_19134 =
+        "使主要目标因恐惧而蜷缩，并使附近的敌人逃跑，持续8秒。"
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_oboka = "训练师奥博卡"
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_obokamendpet = "治疗宠物"
     IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_obokamendpet = "奥博卡停止战斗以治愈坦莎。"
     IJ_DB_DUNGEON_FH_BOSS_NAME_ubukaz = "战场主宰乌布卡兹"
-    IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz = "没有编年史，没有记录，没有记载——战帅乌布卡兹的存在完全超出了历史的范围。"
-    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_enrage = "激怒"
-    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_enrage = "剩余生命值 20% 时，乌布卡兹变得愤怒，对敌人造成的伤害显着增加。"
+    IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz =
+        "乌布卡兹是备受尊敬的霜鬃斗士，正召集部落的战士投入战斗。铁炉堡的斥候追查丹莫罗的巨魔威胁，找到了他位于霜鬃峡谷的据点。"
+    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_28131 = "激怒"
+    IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_28131 =
+        "生命值降至20%时进入激怒状态，攻击速度提高40%，造成的伤害提高25%。"
     IJ_DB_DUNGEON_FH_BOSS_NAME_kanza = "先知坎扎"
     IJ_DB_DUNGEON_FH_BOSS_STORY_kanza = "那些进入霜鬃峡谷并活着谈论先知坎扎的人，如果他们确实存在的话，对此事保持沉默。"
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaadds = "坎扎的援兵"
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaadds = "坎扎在战斗开始时会派出两名霜鬃唤雪者来协助他。\n \n这些附加内容应该由伤害经销商优先于 首领"
     IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaaddsfrostbolt = "寒冰箭"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt = "霜鬃唤雪者向目标施放冰箭，造成冰霜伤害并减速目标。"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzablizzard = "暴风雪"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzablizzard = "坎扎施放寒冷的暴风雪，对一定范围内造成冰霜伤害。"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzafrostbolt = "寒冰箭"
-    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzafrostbolt = "坎扎向目标施放冰箭，造成冰霜伤害并减速目标。"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt =
+        "造成冰霜伤害，并使目标的移动速度降低40%，持续6秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_6141 = "暴风雪"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_6141 =
+        "引导法术，在一片区域内造成冰霜伤害，持续8秒。\n\n离开受影响的区域。"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_837 = "寒冰箭"
+    IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_837 =
+        "造成冰霜伤害，并使目标的移动速度降低40%，持续6秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_41592 = "霜鬃仪式"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_41592 =
+        "仪祭师每秒引导治疗海拉尔。击杀他们以停止治疗。"
     IJ_DB_DUNGEON_FH_BOSS_NAME_hailar = "冰冷的海乐"
     IJ_DB_DUNGEON_FH_BOSS_STORY_hailar = "霜鬃峡谷的冰冻深处夺去了许多人的生命；他们中是否有人知道寒冷海拉尔的真实身份仍然未知。"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailaradds = "霜鬃仪祭师"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailaradds =
         "海拉尔与五名霜鬃仪式师开始战斗，只要他们还活着，他们就会继续治疗他。\n \n该组织需要先杀死这些小怪，然后才能杀死海拉尔。"
     IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_16803 = "冰霜速冻"
-    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_16803 = "海拉尔施展急速冻结，对 10 码内的所有敌人造成 56 点冰霜伤害，并将其冻结在原地长达 5 秒。"
-    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailarfrostbolt = "寒冰箭"
-    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailarfrostbolt = "海拉尔向目标施放冰箭，造成冰霜伤害并减速目标。"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_16803 =
+        "对10码内的敌人造成冰霜伤害，并使其昏迷，最多持续5秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_8406 = "寒冰箭"
+    IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_8406 =
+        "造成冰霜伤害，并使目标的移动速度降低40%，持续7秒。\n\n驱散此魔法效果。"
     IJ_LOOT_NAME_213 = "冰缝护腕"
 
     -- FH Loot
@@ -4480,25 +5542,86 @@ if GetLocale() == "zhCN" then
 
     -- WHC Bosses
     IJ_DB_DUNGEON_WHC_BOSS_NAME_vortalus = "沃尔塔卢斯大使"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus = "风角峡谷没有沃塔罗斯大使的记录——只有头衔和它所暗示的威胁。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus =
+        "沃尔塔卢斯大使是空气元素与占据风角峡谷的黑风牛头人联盟的核心人物。大地之环追查到的一份敕令揭示，元素趁组织防御薄弱之际策划了协同攻击。盟约的目的仍不明确，舒沃因此派遣一名萨满祭司前去放逐沃塔鲁斯，以阻止他们进一步推进计划。"
     IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "阵风"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 = "沃塔洛斯随机击晕一名敌人，使其在 4 秒内无法移动或攻击。"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_vortaluschainlightning = "闪电链"
-    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_vortaluschainlightning = "沃塔勒斯制造出一道闪电，将所有敌人束缚在一起。"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 =
+        "使附近的敌人昏迷4秒。"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_22355 = "闪电链"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_22355 =
+        "以闪电造成自然伤害，最多在3个目标之间跳跃。"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_36578 = "吞噬漩涡"
+    IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_36578 =
+        "每3秒对附近的敌人造成一次自然伤害，并使其命中几率降低10%。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_pathun = "帕斯恩・暮皮"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun = "到底是什么让巴吞·暮色来到了峡谷，却没有被记录下来。无论是什么让他留在那里，甚至更不如此。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun =
+        "帕斯恩・暮皮是风角峡谷的狩猎大师。他以钩网和猎人的蛮力为武器，将被占领的峡谷化作自己的猎场，用沉重的践踏击倒闯入者。"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_14030 = "钩网"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_14030 =
+        "对一名敌人造成物理伤害并使其定身10秒。"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_11554 = "挫志怒吼"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_11554 =
+        "降低附近敌人的近战攻击强度，持续30秒。"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_6266 = "科多兽践踏"
+    IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_6266 =
+        "对附近的敌人造成物理伤害并使其昏迷3秒。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_ahgktos = "纯洁者阿格图斯"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos = "纯粹在什么方面，以及以谁的标准来衡量——那些可能回答的人早已从风角峡谷消失了。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos =
+        "纯洁者阿格图斯是一条栖息在风角峡谷的风蛇。闪电在它周围聚集，形成抵御攻击者的护盾，以及肆虐附近地面的雷云。其称号的由来仍不为人知。"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_23105 = "闪电之云"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_23105 =
+        "制造闪电之云，立即造成自然伤害，此后每5秒造成一次自然伤害，持续15秒。离开受影响区域。"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_12882 = "振翅"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_12882 =
+        "击退施法者前方锥形区域内的敌人。"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_945 = "闪电之盾"
+    IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_945 =
+        "使施法者被3层闪电护盾包围，对攻击者造成自然伤害。每次反击消耗一层。驱散此魔法增益效果。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_walgan = "瓦尔根・唤血者"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan = "沃尔根·唤血者这个名字没有出现在编年史中，没有留下任何痕迹——除了名字本身，什么也没有。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan =
+        "瓦尔根・唤血者担任风角峡谷的武器大师。他的顺劈攻击和沉重践踏使他成为穿越这座被占领要塞者的强敌。当受到挑战时，愤怒会驱使他施展更加凶暴的攻击。"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16044 = "顺劈斩"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16044 =
+        "对一名敌人及其附近的友方单位造成物理伤害。"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16727 = "战争践踏"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16727 =
+        "对附近的敌人造成物理伤害并使其昏迷5秒。"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_28131 = "激怒"
+    IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_28131 =
+        "提高造成的伤害和攻击速度。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_narlgom = "骨语者纳尔格姆"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom = "在占领风角峡谷的恐怖图腾中，骨语者纳尔戈姆也被算在内——这就是我们所知的全部范围。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom =
+        "骨语者纳尔格姆在风角峡谷施展白骨护甲和毁灭性的火焰魔法。他的咒语呼唤罗塔格，将这个名字与被占领要塞中的黑暗仪式联系起来。挑战他的人既要应对他的防护法术，也要躲避从天而降的火雨。"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_11445 = "白骨护甲"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_11445 =
+        "使施法者被白骨护甲包围，吸收伤害，最多持续60秒。驱散此魔法增益效果。"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_57747 = "火焰之雨"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_57747 =
+        "引导火焰之雨，每3秒对区域内的敌人造成一次火焰伤害，持续9秒。离开受影响区域。"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_42004 = "召唤罗塔格"
+    IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_42004 =
+        "施法5秒，呼唤罗塔格。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_stormhoof = "雷角"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof = "先知谈论将要发生的事情。如果先知暴蹄真的这么做了，也没有人会把它写下来。"
-    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_stormhoofcorruption = "腐蚀术"
-    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_stormhoofcorruption = "暴蹄会腐化一名随机敌人，随着时间的推移造成暗影伤害。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof =
+        "雷角领导着死亡图腾，这是恐怖图腾中一个通过与黑暗势力交易来追求力量的秘密分支。他的追随者从风角峡谷出发，威胁着牛头人部族之间脆弱的和平。当凯恩·血蹄得知这个教派的消息后，大酋长要求消灭风暴蹄，以终结其阴谋并维护部族的团结。"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11672 = "腐蚀术"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11672 =
+        "腐蚀一名随机敌人，每3秒造成一次暗影伤害，持续18秒。驱散此魔法效果。"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11712 = "痛苦诅咒"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11712 =
+        "在24秒内造成暗影伤害，伤害随时间增加。解除此诅咒。"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_57748 = "灵魂哀嚎"
+    IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_57748 =
+        "对附近的敌人造成暗影伤害，燃烧其法力值并将其击退。"
     IJ_DB_DUNGEON_WHC_BOSS_NAME_shalk = "酋长沙尔克・黑风"
-    IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk = "他征服了。他统治。除此之外，峡谷中没有任何酋长沙克·黑风的踪影。"
+    IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk =
+        "酋长沙尔克・黑风统治着占据风角峡谷的黑风牛头人，这里曾是风角部族的家园和避难所。恐怖图腾的征服迫使原住民流亡，也使其祖传遗物面临危险。当冒险者深入这座被夺取的要塞时，沙尔克在忠诚血卫的支持下，成为其最后的守卫。"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_19471 = "狂暴冲锋"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_19471 =
+        "向一名敌人冲锋，造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_41121 = "沙尔克之焰"
+    IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_41121 =
+        "每5秒造成一次火焰伤害，并使受到的治疗效果降低50%，持续60秒。"
     IJ_LOOT_NAME_33048 = "风角之心"
     IJ_LOOT_NAME_70243 = "图样：恐怖图腾护腕"
     IJ_LOOT_NAME_70242 = "图鉴：科多之心项链"
@@ -6000,6 +7123,8 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_33083 = "源质砥石"
     IJ_LOOT_NAME_33084 = "纯净的彩色龙鳞"
     IJ_LOOT_NAME_33085 = "超改透镜"
+    IJ_LOOT_NAME_33090 = "远震图腾"
+    IJ_LOOT_NAME_33097 = "酸蚀神像"
     IJ_LOOT_NAME_16904 = "怒风护腕"
     IJ_LOOT_NAME_16911 = "血牙护腕"
     IJ_LOOT_NAME_16918 = "灵风束腕"
@@ -6632,6 +7757,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_61192 = "图样：魔符雕刻护腕"
     IJ_LOOT_NAME_61219 = "公式：附魔靴子-卓越耐力"
     IJ_LOOT_NAME_61739 = "公式：附魔鞋子-吸血"
+    IJ_LOOT_NAME_61674 = "过载魔法能量"
     IJ_LOOT_NAME_70001 = "公式：附魔手套-奥术能量"
     IJ_LOOT_NAME_61256 = "雾境沼泽护腿"
     IJ_LOOT_NAME_61257 = "盘云腕甲"
@@ -7813,7 +8939,8 @@ if GetLocale() == "zhCN" then
 
     -- Quest 41774
     IJ_QUEST_NAME_41774 = "联合基座"
-    IJ_QUEST_OBJECTIVE_41774 = ""
+    IJ_QUEST_OBJECTIVE_41774 =
+        "从织网大师托尔康身上取得阿尔戈隆碎片，并从达斯罗纳格的箱子里取得达斯罗纳格碎片。将两块碎片放入联合基座，即可获得能打开下层保护区大门的下层保护区钥匙。"
     IJ_NPC_NAME_2020220 = "联合基座"
     IJ_LOOT_NAME_41876 = "下层保护区钥匙"
 

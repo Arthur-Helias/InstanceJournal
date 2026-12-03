@@ -47,7 +47,7 @@ CG.Bosses = {
             [6] = {IJDB.I[51217], DropChance = 1}
         }
     },
-    [2] = { -- NOTE: Missing abilities
+    [2] = {
         Id = "92109",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "ranathos" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "ranathos" .. IMPF,
@@ -55,6 +55,14 @@ CG.Bosses = {
         Story = IJ_DB_DUNGEON_CG_BOSS_STORY_92109,
         MapCoordinateX = 43.3,
         MapCoordinateY = 43.5,
+        Abilities = {
+            [1] = {
+                Id = "derangedancients",
+                Icon = "Ability_Druid_ChallangingRoar",
+                Name = IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_derangedancients,
+                Effect = IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_derangedancients
+            }
+        },
         Loot = {
             [1] = {IJDB.I[83225], DropChance = 24},
             [2] = {IJDB.I[83226], DropChance = 24},
@@ -64,7 +72,29 @@ CG.Bosses = {
             [6] = {IJDB.I[51217], DropChance = 1}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = { -- Warden Liferoot (92128) and Warden Treeshade (92129). Map marker is provisional.
+        Id = "92128",
+        Portrait = IMP .. IMPD .. instanceMediaAcronym .. "wardens" .. IMPP,
+        Frame = IMP .. IMPD .. instanceMediaAcronym .. "wardens" .. IMPF,
+        Name = IJ_DB_DUNGEON_CG_BOSS_NAME_92128,
+        Story = IJ_DB_DUNGEON_CG_BOSS_STORY_92128,
+        MapCoordinateX = 50.5,
+        MapCoordinateY = 55.8,
+        Abilities = {
+            [1] = {
+                Id = "twistedancients",
+                Icon = "Spell_Nature_ForceOfNature",
+                Name = IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_twistedancients,
+                Effect = IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_twistedancients
+            }
+        },
+        Loot = {
+            [1] = {IJDB.I[83230], DropChance = 33.3, Note = IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS},
+            [2] = {IJDB.I[83231], DropChance = 33.3, Note = IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS},
+            [3] = {IJDB.I[83232], DropChance = 33.3, Note = IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS}
+        }
+    },
+    [4] = {
         Id = "92108",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "alathea" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "alathea" .. IMPF,
@@ -72,6 +102,20 @@ CG.Bosses = {
         Story = IJ_DB_DUNGEON_CG_BOSS_STORY_92108,
         MapCoordinateX = 57.6,
         MapCoordinateY = 68.1,
+        Abilities = {
+            [1] = {
+                Id = "starfire",
+                Icon = "Spell_Arcane_StarFire",
+                Name = IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_starfire,
+                Effect = IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire
+            },
+            [2] = {
+                Id = "moonfire",
+                Icon = "Spell_Nature_StarFall",
+                Name = IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire,
+                Effect = IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire
+            }
+        },
         Loot = {
             [1] = {IJDB.I[51217], DropChance = 1}, 
             [2] = {IJDB.I[83210], DropChance = 10}, 
@@ -80,7 +124,7 @@ CG.Bosses = {
             [5] = {IJDB.I[83208], DropChance = 30}
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [5] = {
         Id = "92111",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "fenektis" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "fenektis" .. IMPF,
@@ -88,6 +132,14 @@ CG.Bosses = {
         Story = IJ_DB_DUNGEON_CG_BOSS_STORY_92111,
         MapCoordinateX = 44.0,
         MapCoordinateY = 78.9,
+        Abilities = {
+            [1] = {
+                Id = "bladeflurry",
+                Icon = "Ability_Warrior_PunishingBlow",
+                Name = IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry,
+                Effect = IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_bladeflurry
+            }
+        },
         Loot = {
             [1] = {IJDB.I[83212], DropChance = 25}, 
             [2] = {IJDB.I[83213], DropChance = 25}, 
@@ -96,7 +148,7 @@ CG.Bosses = {
             [5] = {IJDB.I[51217], DropChance = 1}
         }
     },
-    [5] = { -- NOTE: Missing abilities
+    [6] = {
         Id = "92110",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "raxxieth" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "raxxieth" .. IMPF,
@@ -104,6 +156,14 @@ CG.Bosses = {
         Story = IJ_DB_DUNGEON_CG_BOSS_STORY_92110,
         MapCoordinateX = 60.3,
         MapCoordinateY = 88.6,
+        Abilities = {
+            [1] = {
+                Id = "halfhealthstun",
+                Icon = "Spell_Frost_Stun",
+                Name = IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun,
+                Effect = IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun
+            }
+        },
         Loot = {
             [1] = {IJDB.I[60258], DropChance = 1},
             [2] = {IJDB.I[51217], DropChance = 5},

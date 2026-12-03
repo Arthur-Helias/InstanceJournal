@@ -68,6 +68,7 @@ IJ_NOTES_KRI = "Lord Kri has to die last."
 IJ_NOTES_YAUJ = "Princess Yauj has to die last."
 IJ_NOTES_EMP = "Emperor Dagran Thaurissan has to die last."
 IJ_NOTES_TRIBUTE = "Only drops from a tribute run."
+IJ_NOTES_BURNINGBLADEGRIMOIRE = "Drops from Searing Blade Warlocks within Ragefire Chasm."
 
 -- Challenges
 IJ_CHALLENGES_LEVELONELUNATIC = "Level One Lunatic"
@@ -236,26 +237,32 @@ IJ_DB_DUNGEON_RFC_STORY =
 -- RFC Bosses
 IJ_DB_DUNGEON_RFC_BOSS_NAME_11517 = "Oggleflint"
 IJ_DB_DUNGEON_RFC_BOSS_STORY_11517 = "Oggleflint and the other troggs retreated to the upper levels of Ragefire Chasm once the Searing Blade cultists moved in."
-IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_845 = "Cleave"
-IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_845 = "Oggleflint cleaves all enemies in front of him."
+IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_NAME_15584 = "Cleave"
+IJ_DB_DUNGEON_RFC_BOSS_11517_ABILITY_EFFECT_15584 =
+    "Deals Physical damage to an enemy and nearby allies, hitting up to 3 targets."
 IJ_DB_DUNGEON_RFC_BOSS_NAME_11520 = "Taragaman the Hungerer"
 IJ_DB_DUNGEON_RFC_BOSS_STORY_11520 =
     "Thought to be the leader of the Searing Blade, Taragaman can be found hiding in the fiery depths of Ragefire Chasm and using his demonic influence to corrupt the citizens of Orgrimmar."
 IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_11970 = "Fire Nova"
-IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 = "Taragaman the Hungerer inflicts fire damage to nearby enemies."
+IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_11970 =
+    "Deals Fire damage to enemies within 10 yards."
 IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_NAME_18072 = "Uppercut"
-IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 = "Taragaman the Hungerer punches an enemy, knocking them back."
+IJ_DB_DUNGEON_RFC_BOSS_11520_ABILITY_EFFECT_18072 =
+    "Deals Physical damage to an enemy and knocks them back."
 IJ_DB_DUNGEON_RFC_BOSS_NAME_11518 = "Jergosh the Invoker"
 IJ_DB_DUNGEON_RFC_BOSS_STORY_11518 =
     "Jergosh the Invoker has rejected the ideals of the orcs and practices the dark and demonic arts of the warlock. A leader of the Searing Blade cultists, Jergosh dwells within Ragefire Chasm, concocting a scheme dangerous enough to draw the attention of Thrall himself."
-IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_348 = "Immolate"
-IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_348 = "Jergosh the Invoker burns an enemy, inflicting fire damage over time."
-IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_702 = "Curse of Weakness"
-IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_702 = "Jergosh the Invoker curses an enemy, reducing their physical damage dealt for 30 seconds."
+IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_20800 = "Immolate"
+IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_20800 =
+    "Deals Fire damage immediately and every 3 sec. for 21 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_NAME_18267 = "Curse of Weakness"
+IJ_DB_DUNGEON_RFC_BOSS_11518_ABILITY_EFFECT_18267 =
+    "Reduces an enemy’s Physical damage dealt for 30 sec.\n\nRemove the curse."
 IJ_DB_DUNGEON_RFC_BOSS_NAME_11519 = "Bazzalan"
 IJ_DB_DUNGEON_RFC_BOSS_STORY_11519 = "Bazzalan leads the Searing Blade cultists along with Jergosh the Invoker. His motives are unclear, but like all satyr, he is a swift and cunning foe."
 IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_744 = "Poison"
-IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 = "Bazzalan poisons an enemy, dealing nature damage over time."
+IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_744 =
+    "Deals Nature damage every 3 sec. for 30 sec.\n\nRemove this Poison effect."
 IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_NAME_14873 = "Sinister Strike"
 IJ_DB_DUNGEON_RFC_BOSS_11519_ABILITY_EFFECT_14873 = "Bazzalan strikes an enemy, dealing physical damage."
 
@@ -264,6 +271,7 @@ IJ_LOOT_NAME_80700 = "Tribal Trogg Club"
 IJ_LOOT_NAME_80701 = "Dusty Leather Pants"
 IJ_LOOT_NAME_80702 = "Stitched Cloth Vest"
 IJ_LOOT_NAME_17041 = "The Blazing Pan"
+IJ_LOOT_NAME_12862 = "Burning Blade Grimoire"
 IJ_LOOT_NAME_14145 = "Cursed Felblade"
 IJ_LOOT_NAME_14148 = "Crystalline Cuffs"
 IJ_LOOT_NAME_14149 = "Subterranean Cape"
@@ -290,40 +298,50 @@ IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1696 =
 IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_8599 = "Enrage"
 IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_8599 = "Targorr the Dread becomes enraged, increasing his physical damage and attack speed for 2 minutes."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3417 = "Thrash"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3417 = "Targorr the Dread gains a chance to do two additional attacks."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3417 =
+    "Gains a chance to perform two additional melee attacks."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_STOCKADES_BOSS_1696_ABILITY_EFFECT_3391 =
+    "Performs two additional melee attacks when Thrash triggers."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1666 = "Kam Deepfury"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1666 =
     "Kam Deepfury, according to Alliance intelligence in Dun Modr, has been determined as the organizer of the explosion that destroyed one of the bridges in the Thandol Span, as well as the death of one of Longbraid the Grim's kin. Unlike most other prisoners in the Stockade, he is not a member of the Defias Brotherhood."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_7164 = "Defensive Stance"
 IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_7164 = "Kam Deepfury assumes a defensive stance, reducing incoming damage."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_8242 = "Shield Slam"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_8242 = "Kam Deepfury slams his shield against an enemy, dealing damage and stunning them for 2 seconds."
-IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_871 = "Shield Wall"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_871 = "Kam Deepfury raises his shield, reducing all incoming damage by 60% for 12 seconds."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_8242 =
+    "Deals Physical damage to an enemy and stuns them for 2 sec."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_NAME_3419 = "Improved Blocking"
+IJ_DB_DUNGEON_STOCKADES_BOSS_1666_ABILITY_EFFECT_3419 =
+    "Increases block chance by 75% for 6 sec."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1717 = "Hamhock"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1717 =
     "Some rumors spread throughout Stormwind that Hamhock was a captured ogre from Duskwood, possibly making him a Splinter Fist Ogre. If this were true, he would fall under the possible command of Zzarc'Vul, leader of the clan at Vul'Gol Ogre Mound. Alternatively, he could be a captured member of the Defias Brotherhood."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_NAME_6742 = "Bloodlust"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_6742 = "Hamhock is taken by bloodlust, increasing him and his allies' attack speed by 30% for 30 seconds."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_6742 =
+    "Increases the target’s attack speed by 30% for 30 sec. Dispel this Magic buff."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_NAME_421 = "Chain Lightning"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_421 = "Hamhock casts a lightning bolt at an enemy, jumping to two other targets and dealing 190 to 220 nature damage to each."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1717_ABILITY_EFFECT_421 =
+    "Deals Nature damage with lightning that jumps between up to 3 targets. Each jump reduces the damage by 30%."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1716 = "Bazil Thredd"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1716 =
     "Bazil Thredd is the lieutenant and most trusted assistant of Edwin VanCleef. He was caught during the riots leading to the death of Queen Tiffin and imprisoned, later taking lead over the bandits of the Defias Brotherhood in the Stockade."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_9128 = "Battle Shout"
 IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_9128 = "Bazil Thredd shouts, empowering him and other allies granting them extra melee attack power for 2 minutes."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_NAME_7964 = "Smoke Bomb"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_7964 = "Bazil Thredd throws a smoke bomb, stunning all nearby enemies for 4 seconds."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1716_ABILITY_EFFECT_7964 =
+    "Stuns nearby enemies for 4 sec. Dispel this Magic effect."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1720 = "Bruegal Ironknuckle"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1720 =
     "An elusive dwarf, rarely seen among the general incarcerated population of Stormwind's Stockades. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
 IJ_DB_DUNGEON_STOCKADES_BOSS_NAME_1663 = "Dextren Ward"
 IJ_DB_DUNGEON_STOCKADES_BOSS_STORY_1663 = "Ward had been caught stealing bodies from Raven Hill Cemetery and selling them to Morbent Fel, a crime that ultimately led to his capture and grim notoriety."
-IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_5246 = "Frightening Shout"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_5246 =
-    "Dextren Ward shouts at nearby enemies, causing them to flee in fear for 6 seconds.\n\nMake sure to clear the rooms around the encounter or you might accidentally overpull while feared!"
+IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_19134 = "Intimidating Shout"
+IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_19134 =
+    "Causes the targeted enemy to cower in fear and nearby enemies to flee for 8 sec.\n\nClear the nearby rooms before engaging to avoid pulling additional enemies while feared."
 IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_NAME_11976 = "Strike"
-IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_11976 = "Dextren Ward strikes his target for additional physical damage."
+IJ_DB_DUNGEON_STOCKADES_BOSS_1663_ABILITY_EFFECT_11976 =
+    "Deals Physical damage to an enemy."
 
 -- Stockades Loot
 IJ_LOOT_NAME_80721 = "Heavy Prison Cuffs"
@@ -462,67 +480,113 @@ IJ_DB_DUNGEON_DEADMINES_STORY =
     "Once the greatest gold production center in the human lands, the Deadmines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook."
 
 -- Deadmines Bosses
+
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_3815 = "Poison Cloud"
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_3815 =
+    "Deals Nature damage to nearby enemies every 5 sec. for 45 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13298 = "Poison"
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13298 =
+    "Deals Nature damage every 3 sec. for 30 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_13884 = "Withering Poison"
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_13884 =
+    "Deals Nature damage every 3 sec. and reduces Strength and Agility for 180 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_NAME_7357 = "Poisonous Stab"
+IJ_DB_DUNGEON_DEADMINES_BOSS_61961_ABILITY_EFFECT_7357 =
+    "Deals Nature damage every 3 sec. and slows attack and movement speed for 15 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_shredder = "Sneed’s Shredder"
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_7399 = "Terrify"
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_7399 =
+    "Causes an enemy to flee in fear for 4 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_3603 = "Distracting Pain"
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_3603 =
+    "Slows the target’s casting speed by 35% for 15 sec."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_5141 = "Eject Sneed"
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_5141 =
+    "Releases Sneed from the Shredder to join the battle."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_sneed = "Sneed"
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3391 =
+    "Performs two additional attacks."
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3391 =
+    "Performs two additional attacks."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61961 = "Jared Voss"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61961 =
     "Jared Voss is the son of William Voss, a renowned alchemist whose shop and home were burned down with Stormwind and never rebuilt, leaving his family homeless and bitter toward the nobility responsible. Jared, apprenticed to the Stonemasons before his father's death, inherited both his alchemical talents and his burning resentment."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_644 = "Rhahk'Zor"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_644 = "As the Defias Brotherhood's head foreman of the Deadmines, Rhahk'Zor supervises and \"motivates\" the laborers. His methods, though unconventional, are quite effective."
 IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_NAME_6304 = "Rhahk'Zor Slam"
-IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 = "Rhahk'Zor slams an enemy, dealing 64 to 86 physical damage and stunning them for 3 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_644_ABILITY_EFFECT_6304 =
+    "Deals Physical damage to an enemy and stuns them for 3 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_3586 = "Miner Johnson"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_3586 =
     "An elusive miner, rarely seen among the general population of the Deadmines. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
-IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_6016 = "Pierce Armor"
-IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_6016 = "Miner Johnson lunges his pickaxe into his enemy, piercing their armor and reducing its armor value by 10% for 10 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_NAME_12097 = "Pierce Armor"
+IJ_DB_DUNGEON_DEADMINES_BOSS_3586_ABILITY_EFFECT_12097 =
+    "Reduces the target’s armor."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_643 = "Sneed"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_643 =
     "Sneed was hired as a lumbermaster for his ruthless efficiency. His goal is simple: construct a juggernaut as cheaply as possible. By using the shredder he built himself to lead production, he achieves terrifyingly fast results."
 IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_NAME_6713 = "Disarm"
-IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 = "Sneed disarms his enemy, forcing them to stop wielding their weapon for 5 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_643_ABILITY_EFFECT_6713 =
+    "Disarms an enemy for 6 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_1763 = "Gilnid"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_1763 =
     "Glinid is a masterful engineer and head smelter of the Defias Brotherhood's operations. He ensures the juggernaut is loaded with sufficient cannons and ammunition and will tolerate no breaks until the work is complete."
 IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_NAME_5213 = "Molten Metal"
 IJ_DB_DUNGEON_DEADMINES_BOSS_1763_ABILITY_EFFECT_5213 =
-    "Glinid throws molten metal to an enemy, inflicting fire damage every 3 seconds, increasing the time between their attacks by 54%, and reducing their movement by 50% for 15 seconds."
+    "Deals Fire damage every 3 sec. and slows attack and movement speed for 15 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_61963 = "Masterpiece Harvester"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_61963 =
     "The goblin mechanics of the Defias pride themselves on their greatest creation: the Masterpiece Harvester. Built deep within their hidden workshop, it is the finest harvest golem they have ever produced."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_646 = "Mr. Smite"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_646 = "As Captain Greenskin's first mate, Smite is tasked with keeping the crew on their toes. Smite is a skilled weaponmaster, trained in all manner of slicing and bashing."
 IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6264 = "Nimble Reflexes"
-IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 = "Mr. Smite's nimble reflexes allows him to increase his chance to parry by 75% for 8 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6264 =
+    "Increases parry chance by 75% for 8 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6435 = "Smite Slam"
-IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 = "Mr. Smite slam his enemy, inflicting 50 physical damage and stunning them for 3 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6435 =
+    "Deals Physical damage to an enemy and stuns them for 3 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_6432 = "Smite Stomp"
-IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 = "Mr. Smite stomps the ground, stunning all enemies for 10 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_6432 =
+    "Stuns enemies within 45 yards for 10 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_NAME_3417 = "Thrash"
-IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 = "Mr. Smite gains a chance to do two additional attacks."
+IJ_DB_DUNGEON_DEADMINES_BOSS_646_ABILITY_EFFECT_3417 =
+    "Grants a chance to make extra attacks."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_647 = "Captain Greenskin"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_647 = "Captain of the juggernaut-in-progress, Greenskin hails from Booty Bay where he formerly led a fleet of pirate vessels."
 IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_5208 = "Poisoned Harpoon"
-IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 = "Captain Greenskin stabs his enemy with his poisoned harpoon, inflicting physical damage plus 30, then an additional 45 nature damage every 10 seconds for 1 minute."
-IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_845 = "Cleave"
-IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_845 = "Captain Greenskin cleaves all enemies in front of him."
+IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_5208 =
+    "Deals Physical damage to an enemy, then Nature damage every 10 sec. for 60 sec.\n\nRemove this Poison effect."
+IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_NAME_15584 = "Cleave"
+IJ_DB_DUNGEON_DEADMINES_BOSS_647_ABILITY_EFFECT_15584 =
+    "Deals Physical damage to an enemy and nearby allies, hitting up to 3 targets."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_639 = "Edwin VanCleef"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_639 =
     "Formerly the leader of the Stonemasons Guild, disputes with the House of Nobles led VanCleef to leave Stormwind City and create the Defias Brotherhood. VanCleef then claimed the Deadmines as a base of operations to construct the juggernaut that would begin his retribution."
-IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 = "Trash"
-IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 = "Edwin VanCleef gains a chance to do two additional attacks."
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_3417 =
+    "Thrash"
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_3417 =
+    "Grants a chance to make extra attacks."
 IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_NAME_5200 = "VanCleef's Allies"
-IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 = "Edwin VanCleef call upon his allies, summoning a pair of Defias Blackguards to assist him during the battle."
+IJ_DB_DUNGEON_DEADMINES_BOSS_639_ABILITY_EFFECT_5200 =
+    "Summons two Defias Blackguards to assist in battle."
 IJ_DB_DUNGEON_DEADMINES_BOSS_NAME_645 = "Cookie"
 IJ_DB_DUNGEON_DEADMINES_BOSS_STORY_645 = "No one except Edwin VanCleef knows how or why Cookie was promoted to be the ship's cook. For pirates, though, a meal is a meal."
 IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_6306 = "Acid Splash"
-IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 = "Cookie throws some acidic goop onto his enemies, cause everyone nearby to receive nature damage every 5 seconds for 30 seconds."
+IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_6306 =
+    "Deals Nature damage to nearby enemies every 5 sec. for 30 sec."
 IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_NAME_5174 = "Cookie's Cooking"
-IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 = "Cookie eats some of his food, healing him for 111 to 129 health."
+IJ_DB_DUNGEON_DEADMINES_BOSS_645_ABILITY_EFFECT_5174 =
+    "Restores the caster’s health."
 
 -- Deadmines Loot
 IJ_LOOT_NAME_55377 = "Chemist's Shawl"
 IJ_LOOT_NAME_55375 = "Corrosive Vial"
 IJ_LOOT_NAME_55376 = "Mixologist"
 IJ_LOOT_NAME_9496 = "Defias Mage Drape"
+IJ_LOOT_NAME_910010 = "Smite's Mighty Fishing Pole"
+IJ_LOOT_NAME_910021 = "Lampblack Buckler"
 IJ_LOOT_NAME_872 = "Rockslicer"
 IJ_LOOT_NAME_5187 = "Rhahk'Zor's Hammer"
 IJ_LOOT_NAME_80706 = "Ogremight Gauntlets"
@@ -532,6 +596,8 @@ IJ_LOOT_NAME_50256 = "Fractured Sword"
 IJ_LOOT_NAME_5195 = "Gold-flecked Gloves"
 IJ_LOOT_NAME_80707 = "Operator Boots"
 IJ_LOOT_NAME_5194 = "Taskmaster Axe"
+IJ_LOOT_NAME_1937 = "Buzz Saw"
+IJ_LOOT_NAME_2169 = "Buzzer Blade"
 IJ_LOOT_NAME_5199 = "Smelting Pants"
 IJ_LOOT_NAME_1156 = "Lavishly Jeweled Ring"
 IJ_LOOT_NAME_55380 = "Craftsman's Pants"
@@ -652,7 +718,8 @@ IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_21919 = "Grants an extra attack on An
 IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_NAME_17234 = "Shadow Shock"
 IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_17234 = "Deals Shadow damage to a target."
 IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_NAME_16096 = "Cowering Roar"
-IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_16096 = "Stuns enemies within 10 yards for 5 seconds."
+IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_16096 =
+    "Stuns enemies within 10 yards for 5 seconds.\n\nFear Ward can prevent this effect."
 IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_NAME_28131 = "Enrage"
 IJ_DB_DUNGEON_BM_BOSS_65125_ABILITY_EFFECT_28131 = "At approximately 20% health, increases damage dealt by 25% and attack speed by 40%.\n\nHealers should prepare for increased damage on the tank."
 IJ_DB_DUNGEON_BM_BOSS_NAME_65122 = "Rotmaw"
@@ -735,6 +802,9 @@ IJ_DB_DUNGEON_SMGY_STORY =
 IJ_DB_DUNGEON_SMGY_BOSS_NAME_3983 = "Interrogator Vishas"
 IJ_DB_DUNGEON_SMGY_BOSS_STORY_3983 =
     "James Vishas is the Scarlet Crusade's lead interrogator at the Scarlet Monastery. He enjoys torturing any captured undead and takes great pride in his work. Vishas is known for his unrelenting sadism, cruel expertise, and high pitched voice."
+IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_NAME_2767 = "Shadow Word: Pain"
+IJ_DB_DUNGEON_SMGY_BOSS_3983_ABILITY_EFFECT_2767 =
+    "Deals Shadow damage every 3 sec. for 18 sec. Dispel this Magic effect."
 IJ_DB_DUNGEON_SMGY_BOSS_NAME_61972 = "Duke Dreadmoore"
 IJ_DB_DUNGEON_SMGY_BOSS_STORY_61972 =
     "Not much is known about Duke Dreadmoore, a death knight believed to be a harbinger of Naxxramas. Recently captured by the Scarlet Crusade, he lies imprisoned within the monastery’s underground cells beneath the torture chambers, where he is subjected to relentless experimentation. Though bound and studied, Dreadmoore remains far from broken, biding his time and awaiting the moment to unleash the full extent of his dark power upon his captors."
@@ -750,6 +820,18 @@ IJ_DB_DUNGEON_SMGY_BOSS_STORY_6488 =
 IJ_DB_DUNGEON_SMGY_BOSS_NAME_4543 = "Bloodmage Thalnos"
 IJ_DB_DUNGEON_SMGY_BOSS_STORY_4543 =
     "Thalnos earned repute in the Scarlet Crusade for the brutal torture methods he used to \"purify\" new recruits. Ultimately the sadistic mage contracted the plague of undeath and arose as a fearsome skeletal being. The vengeful Thalnos prowled the monastery's graveyard commanding apparitions and zombified creatures to attack anyone who trespasses on his unholy domain."
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8053 = "Flame Shock"
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8053 =
+    "Deals Fire damage immediately and every 3 sec. for 12 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_8814 = "Flame Spike"
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_8814 =
+    "Burns enemies in a selected area immediately and every 3 sec. for 9 sec. Move out of the affected area."
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_9613 = "Shadow Bolt"
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_9613 =
+    "Deals Shadow damage to an enemy."
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_NAME_12470 = "Fire Nova"
+IJ_DB_DUNGEON_SMGY_BOSS_4543_ABILITY_EFFECT_12470 =
+    "Deals Fire damage to nearby enemies."
 
 -- SMGY Loot
 IJ_LOOT_NAME_7682 = "Torturing Poker"
@@ -782,12 +864,42 @@ IJ_DB_DUNGEON_SMLIB_STORY =
 IJ_DB_DUNGEON_SMLIB_BOSS_NAME_3974 = "Houndmaster Loksey"
 IJ_DB_DUNGEON_SMLIB_BOSS_STORY_3974 =
     "Houndmaster Loksey is one of the four leaders of the Scarlet Monastery, and the captain in charge of training the hounds that the Scarlet Crusade uses to track down their enemies. Loksey commands the loyalty of fearsome dogs that can tear their victims apart limb by limb within minutes."
+IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_6742 = "Bloodlust"
+IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_6742 =
+    "Increases an ally’s attack speed by 30% for 30 sec. Dispel this Magic buff."
+IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_NAME_trackinghounds = "Scarlet Tracking Hounds"
+IJ_DB_DUNGEON_SMLIB_BOSS_3974_ABILITY_EFFECT_trackinghounds =
+    "Loksey is accompanied by Scarlet Tracking Hounds."
 IJ_DB_DUNGEON_SMLIB_BOSS_NAME_61983 = "Brother Wystan"
 IJ_DB_DUNGEON_SMLIB_BOSS_STORY_61983 =
     "Brother Wystan serves as a gatekeeper of the Monastery's archives, fanatically protecting the 'heretical' objects the Crusade has seized from the outside world. Among his collection is a Thorium Tuned Servo, a complex piece of engineering he considers an affront to the Light. While many mages like Elias have fled the order after witnessing the elite's descent into madness and necromancy, Wystan remains a stalwart shield, ensuring no 'unnatural' influence leaves the Library's walls."
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_8402 = "Fireball"
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_8402 =
+    "Deals Fire damage immediately and every 2 sec. for 8 sec."
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_15618 = "Snap Kick"
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_15618 =
+    "Deals Physical damage and stuns the target for 2 sec."
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_NAME_22916 = "Uppercut"
+IJ_DB_DUNGEON_SMLIB_BOSS_61983_ABILITY_EFFECT_22916 =
+    "Deals Physical damage to an enemy and knocks them back."
 IJ_DB_DUNGEON_SMLIB_BOSS_NAME_6487 = "Arcanist Doan"
 IJ_DB_DUNGEON_SMLIB_BOSS_STORY_6487 =
     "Doan acts as the keeper of the Scarlet Monastery's library; a guardian of the arcane that the Scarlet Crusade is rumored to distrust. Yet he is indeed a trusted official of the Crusade, keeping a vital key that granted access to Scarlet operations across the Plaguelands. Arcanist Doan believes that arcane magic is the only way to rid Lordaeron of the Scourge."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_8988 = "Silence"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_8988 =
+    "Silences nearby enemies for 10 sec., preventing spellcasting. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9433 = "Arcane Explosion"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9433 =
+    "Deals Arcane damage to nearby enemies."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_13323 = "Polymorph"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_13323 =
+    "Transforms an enemy into a sheep for up to 20 sec., preventing attacks and spellcasting while rapidly restoring health. Damage breaks the effect. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9438 = "Arcane Bubble"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9438 =
+    "Becomes immune to Physical and magical damage for 8 sec. Doan casts Detonation during this protection."
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_NAME_9435 = "Detonation"
+IJ_DB_DUNGEON_SMLIB_BOSS_6487_ABILITY_EFFECT_9435 =
+    "After a 5 sec. cast, deals Fire damage to enemies within 30 yards. Move out of range before the cast finishes."
 
 -- SMLIB Loot
 IJ_LOOT_NAME_7710 = "Loksey's Training Stick"
@@ -811,8 +923,32 @@ IJ_DB_DUNGEON_SMARM_STORY =
 IJ_DB_DUNGEON_SMARM_BOSS_NAME_61982 = "Armory Quartermaster Daghelm"
 IJ_DB_DUNGEON_SMARM_BOSS_STORY_61982 =
     "Once a promising apprentice to the master blacksmith Basil Frye, Daghelm chose to stay at the Monastery when the Scourge hit, while his mentor fled to the muck of the Undercity. The years of isolation and fanaticism have turned him into a psychotic zealot, obsessed with forging armor within the 'blessings' of the Light. He still carries his mentor's journal on Lightforge ingots, refusing to relinquish the precious notes even as the Crusade he serves crumbles into corruption around him."
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_8380 = "Sunder Armor"
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_8380 =
+    "Reduces the target’s armor for 30 sec. Stacks up to 5 times."
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_15588 = "Thunderclap"
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_15588 =
+    "Deals Nature damage to nearby enemies and slows their attacks and movement for 10 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_NAME_28810 = "Armor of Faith"
+IJ_DB_DUNGEON_SMARM_BOSS_61982_ABILITY_EFFECT_28810 =
+    "Absorbs damage for up to 30 sec. Dispel this Magic buff."
 IJ_DB_DUNGEON_SMARM_BOSS_NAME_3975 = "Herod"
 IJ_DB_DUNGEON_SMARM_BOSS_STORY_3975 = "Herod is one of the four Scarlet Crusade leaders in the Scarlet Monastery. A champion of the Scarlet Crusade, he is known for his brutish reputation."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8260 = "Rushing Charge"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8260 =
+    "Increases movement speed for 4 sec. and the damage of the first attack."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8269 =
+    "Increases Physical damage dealt and attack speed for 2 min."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15496 = "Cleave"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15496 =
+    "Deals Physical damage to an enemy and their nearest ally."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_8989 = "Whirlwind"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_8989 =
+    "Channels a whirlwind for 10 sec., becoming immune to Magic damage and striking nearby enemies. Move away during the channel."
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_NAME_15578 = "Whirlwind"
+IJ_DB_DUNGEON_SMARM_BOSS_3975_ABILITY_EFFECT_15578 =
+    "Deals Physical damage to nearby enemies every 2 sec. while Whirlwind is channeled."
 
 -- SMARM Loot
 IJ_LOOT_NAME_55474 = "Balanced Razor Shivs"
@@ -833,11 +969,53 @@ IJ_DB_DUNGEON_SMCATH_STORY =
 IJ_DB_DUNGEON_SMCATH_BOSS_NAME_4542 = "High Inquisitor Fairbanks"
 IJ_DB_DUNGEON_SMCATH_BOSS_STORY_4542 =
     "Once a priest and member of the Knights of the Silver Hand, as the closest advisor to Highlord Mograine, he was also the former High Inquisitor of the Scarlet Crusade. Executed by the crusaders for his blasphemous accusations against Saidan Dathrohan and Renault Mograine, he eventually became an undead."
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_8282 = "Curse of Blood"
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_8282 =
+    "Increases Physical damage taken for 10 min. Remove this Curse."
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_11647 = "Power Word: Shield"
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_11647 =
+    "Absorbs Physical and magical damage for up to 30 sec."
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_NAME_12039 = "Heal"
+IJ_DB_DUNGEON_SMCATH_BOSS_4542_ABILITY_EFFECT_12039 =
+    "Heals a friendly target."
 IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3976 = "Scarlet Commander Mograine"
 IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3976 =
     "In his youth, Renault was a member of the Knights of the Silver Hand and the son of their leader, Highlord Alexandros Mograine. Manipulated by Balnazzar through the possessed corpse of Saidan Dathrohan, and jealous of the attention given to his brother Darion Mograine, Renault accepted the offer of the Grand Crusader and led his father into an ambush before murdering him with the Ashbringer. As promised, Renault became the Scarlet Commander of the Scarlet Monastery."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_14518 = "Crusader Strike"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_14518 =
+    "Deals Physical damage and increases Holy damage taken for 30 sec. Stacks up to 5 times. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_5589 = "Hammer of Justice"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_5589 =
+    "Stuns the target for 5 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_8990 = "Retribution Aura"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_8990 =
+    "Surrounds nearby allies with an aura that deals Holy damage to melee attackers."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_1020 = "Divine Shield"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_1020 =
+    "Becomes immune to Physical and magical damage for 12 sec., but attacks more slowly."
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_NAME_9257 = "Lay on Hands"
+IJ_DB_DUNGEON_SMCATH_BOSS_3976_ABILITY_EFFECT_9257 =
+    "Heals Whitemane after she revives Mograine."
 IJ_DB_DUNGEON_SMCATH_BOSS_NAME_3977 = "High Inquisitor Whitemane"
 IJ_DB_DUNGEON_SMCATH_BOSS_STORY_3977 = "Sally Whitemane is a priestess of the Light and the High Inquisitor of the Scarlet Crusade. She directs their activities from within the Scarlet Monastery's Cathedral."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9481 = "Holy Smite"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9481 =
+    "Deals Holy damage to an enemy."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_12039 = "Heal"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_12039 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_22187 = "Power Word: Shield"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_22187 =
+    "Absorbs Physical and magical damage for up to 30 sec. Dispel this Magic buff."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9256 = "Deep Sleep"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9256 =
+    "Puts nearby enemies to sleep for up to 10 sec. Damage awakens them. Whitemane then casts Scarlet Resurrection."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_9232 = "Scarlet Resurrection"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_9232 =
+    "Revives Mograine, returning him to combat alongside Whitemane."
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_NAME_14515 = "Dominate Mind"
+IJ_DB_DUNGEON_SMCATH_BOSS_3977_ABILITY_EFFECT_14515 =
+    "Takes control of an enemy for up to 15 sec. Dispel this Magic effect."
 
 -- SMCATH Loot
 IJ_LOOT_NAME_19507 = "Inquisitor's Shawl"
@@ -859,36 +1037,220 @@ IJ_DB_DUNGEON_ZF_STORY =
 -- ZF Bosses
 IJ_DB_DUNGEON_ZF_BOSS_NAME_10082 = "Zerillis"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_10082 =
-    "An elusive troll, rarely seen accross the city of Zul'Farrak. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
+    "Zerillis is a rarely encountered sand troll who patrols the streets of Zul'Farrak. He snares intruders with nets and frost-tipped shots before attacking from range."
+IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_6533 = "Net"
+IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_6533 =
+    "Roots a target for 10 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_12551 = "Frost Shot"
+IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_12551 =
+    "Shoots a target and reduces its movement speed by 60% for 10 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_NAME_15547 = "Shoot"
+IJ_DB_DUNGEON_ZF_BOSS_10082_ABILITY_EFFECT_15547 =
+    "Shoots at a target, dealing Physical damage."
 IJ_DB_DUNGEON_ZF_BOSS_NAME_7272 = "Theka the Martyr"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_7272 =
-    "Long ago, the martyr Theka was slain in the brutal war between the qiraji and the trolls. Zul'Farrak still stands because of his brave sacrifice. Even in death he maintains a vigil over his beloved city, and it is said that the dozens of insectoid warriors who killed him were cursed to live as mindless scarabs, scuttling at the martyr's side."
+    "Long ago, the martyr Theka was slain in the brutal war between the qiraji and the trolls. Zul'Farrak still stands because of his brave sacrifice. Even in death he maintains a vigil over his beloved city, and it is said that the dozens of insectoid warriors who killed him were cursed to live as mindless scarabs, scuttling at the martyr's side.\n\nTheka guards one of the Mosh'aru tablets, whose prophecy describes how to contain Hakkar's essence. His tomb also holds an inscription revealing the true name of the Witherbark spider god, Elortha no Shadra."
+IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_NAME_8600 = "Fevered Plague"
+IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_EFFECT_8600 =
+    "Deals Nature damage to a target, followed by additional Nature damage every 5 seconds for 180 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_NAME_11089 = "Theka Transform"
+IJ_DB_DUNGEON_ZF_BOSS_7272_ABILITY_EFFECT_11089 =
+    "Transforms into a scarab for 30 seconds, becoming immune to Physical and Shadow damage.\n\nUse other schools of magic while the transformation is active."
 IJ_DB_DUNGEON_ZF_BOSS_NAME_8127 = "Antu'sul"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_8127 =
     "Antu'sul prefers his sul'lithuz basilisks strong and ruthless. He treats these scaled beasts like family, and he is known to strike down anyone--even fellow trolls--who harm his precious children. Rather than give his opponents a proper burial, Antu'sul allows the basilisks to feast on whoever dares cross him."
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_10413 = "Earth Shock"
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_10413 =
+    "Deals Nature damage to a target, interrupts its spellcast, and prevents spells from that school for 2 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11314 = "Fire Nova Totem"
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11314 =
+    "Summons a totem that explodes after a short delay, dealing Fire damage to enemies within 10 yards.\n\nDestroy the totem before it explodes."
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_8376 = "Earthgrab Totem"
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_8376 =
+    "Summons a totem that periodically roots enemies within 10 yards for 4 seconds.\n\nDestroy the totem."
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11894 = "Antu'sul's Minion"
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11894 =
+    "Summons a Servant of Antu'sul to aid him in battle."
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11020 = "Petrify"
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11020 =
+    "Stuns a target for 8 seconds but increases its armor by 30%."
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_10915 = "Flash Heal"
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_10915 =
+    "Heals a friendly target after a 1.5-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11895 = "Healing Wave of Antu'sul"
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11895 =
+    "Heals a target after a 1-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_NAME_11899 = "Healing Ward"
+IJ_DB_DUNGEON_ZF_BOSS_8127_ABILITY_EFFECT_11899 =
+    "Summons a ward that periodically heals nearby allies.\n\nDestroy the ward."
 IJ_DB_DUNGEON_ZF_BOSS_NAME_7271 = "Witch Doctor Zum'rah"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_7271 =
     "The powerful loa Bwonsamdi watches over the spirits of the Darkspear trolls, but many of the Sandfury tribe's fallen members are offered no such protection after death. These tortured spirits obey Zum'rah, a cruel witch doctor who uses his dark magic to force the city's dead into unending service."
+IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_12739 = "Shadow Bolt"
+IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_12739 =
+    "Deals Shadow damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_15245 = "Shadow Bolt Volley"
+IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_15245 =
+    "Deals Shadow damage to enemies within 30 yards after a 3-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_12491 = "Healing Wave"
+IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_12491 =
+    "Heals an ally after a 3-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_NAME_11086 = "Ward of Zum'rah"
+IJ_DB_DUNGEON_ZF_BOSS_7271_ABILITY_EFFECT_11086 =
+    "Summons a ward that periodically creates skeletal servants.\n\nDestroy the ward."
 IJ_DB_DUNGEON_ZF_BOSS_NAME_7275 = "Shadowpriest Sezz'ziz"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_7275 =
     "Nekrum Gutchewer has mysteriously lived well past his natural life, but his decaying body remains strong enough to aid Sezz'ziz. Together, these two trolls have gathered sacrifices to the mythic beast Gahz'rilla, who slumbers at the city's heart. Many troll followers eagerly await the terrifying creature's awakening, and they will do anything to see the ritual through."
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_15537 = "Shadow Bolt"
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_15537 =
+    "Deals Shadow damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_12039 = "Heal"
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_12039 =
+    "Heals an ally after a 3-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_8362 = "Renew"
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_8362 =
+    "Heals an ally every 3 seconds for 20 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_13704 = "Psychic Scream"
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_13704 =
+    "Causes up to five nearby enemies to flee in fear for 6 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_7796 = "Nekrum Gutchewer"
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_7796 =
+    "Fights alongside the other combatants in this encounter."
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_NAME_8600 = "Fevered Plague"
+IJ_DB_DUNGEON_ZF_BOSS_7275_ABILITY_EFFECT_8600 =
+    "Deals Nature damage to a target, followed by additional Nature damage every 5 seconds for 180 seconds."
 IJ_DB_DUNGEON_ZF_BOSS_NAME_7267 = "Chief Ukorz Sandscalp"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_7267 =
-    "Chief Ukorz Sandscalp is obsessed with restoring his tribe to its former glory. He was raised on stories of a time when trolls lorded over their ancient lands without interference from goblins, gnomes, pirates, ogres, and other foreign interlopers. Sandscalp has called on his trusted comrade Ruuzlu to help him begin a new chapter in Sandfury history in the only way their tribe knows how: with swift and blinding violence."
+    "Chief Ukorz Sandscalp is obsessed with restoring his tribe to its former glory. He was raised on stories of a time when trolls lorded over their ancient lands without interference from goblins, gnomes, pirates, ogres, and other foreign interlopers. Sandscalp has called on his trusted comrade Ruuzlu to help him begin a new chapter in Sandfury history in the only way their tribe knows how: with swift and blinding violence.\n\nUkorz was once a promising leader, but the magic he and his followers practiced warped his mind. Those who seek a future for Zul'Farrak now call for the deaths of both the chief and Ruuzlu."
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_11837 = "Wide Slash"
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_11837 =
+    "Deals Physical damage to enemies in front of Chief Ukorz Sandscalp.\n\nKeep him facing away from the group."
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_15496 = "Cleave"
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_15496 =
+    "Deals Physical damage to a target and its nearest ally."
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_7366 = "Berserker Stance"
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_7366 =
+    "Assumes an aggressive stance."
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_8269 =
+    "Increases attack speed and Physical damage."
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_7268 = "Ruuzlu"
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_7268 =
+    "Fights alongside the other combatants in this encounter."
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_3391 =
+    "Grants two extra attacks."
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_NAME_13518 = "Poison"
+IJ_DB_DUNGEON_ZF_BOSS_7267_ABILITY_EFFECT_13518 =
+    "Poisons a target, dealing Nature damage every 3 seconds for 15 seconds."
 IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_gahzrillasummoning = "Summoning"
 IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_gahzrillasummoning =
     "Use the Mallet of Zul’Farrak to ring the gong beside Gahz’rilla’s pool and summon her."
 IJ_DB_DUNGEON_ZF_BOSS_NAME_7273 = "Gahz'rilla"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_7273 =
     "Legend has it that Gahz'rilla was an adored pet of the Old Gods, or even a demigod in her own right. Whatever the truth is, the Sandfury trolls have worshiped this monstrous hydra for thousands of years. Ever wary of the beast's icy wrath, the trolls will only rouse Gahz'rilla when they have plentiful sacrifices to sate the ravenous creature's appetite."
+IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11836 = "Freeze Solid"
+IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11836 =
+    "Stuns a target for 10 seconds, dealing Frost damage every 3 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11902 = "Gahz'rilla Slam"
+IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11902 =
+    "Deals Physical damage to nearby enemies and knocks them back."
+IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_NAME_11131 = "Icicle"
+IJ_DB_DUNGEON_ZF_BOSS_7273_ABILITY_EFFECT_11131 =
+    "Deals Frost damage to a target and reduces its movement speed by 50% for 10 seconds."
 IJ_DB_DUNGEON_ZF_BOSS_NAME_62495 = "Zel'jeb the Ancient"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_62495 =
-    "While Chief Ukorz Sandscalp was once a promising leader whose mind was eventually warped by dark magics, Zel'jeb represents the older, lingering shadows of the Sandfury tribe. This ancient troll serves as a grim reminder of the magic that began the corruption of the city's leadership, helping to fuel the brutal and cold nature that now defines the chief's inner sanctum. As the sands of Zul'Farrak shift, Zel'jeb stands alongside the tribe's most fanatical warriors, ensuring that the legacy of their warped power does not simply drift away like sand on the dunes."
+    "Zel'jeb was one of the most venerable warlords of the Farraki, ancient even by the standards of his people. Empowered by dark embalming and foul magic, he has returned within Zul'Farrak. His presence taints the dunes of Tanaris and angers the spirits, leading Zalsu the Wanderer to seek an end to his restless soul."
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_52694 = "Ancient Embalming"
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_52694 =
+    "Reduces damage taken from schools other than Fire by 90%.\n\nDeal Fire damage to break the embalming."
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_8147 = "Thunderclap"
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_8147 =
+    "Deals Nature damage to nearby enemies, slows movement, and reduces attack speed for 10 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_11876 = "War Stomp"
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_11876 =
+    "Deals Physical damage to nearby enemies and stuns them for 5 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_22678 = "Fear"
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_22678 =
+    "Causes a target to flee in fear for 6 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_NAME_52695 = "Curse of Years"
+IJ_DB_DUNGEON_ZF_BOSS_62495_ABILITY_EFFECT_52695 =
+    "Curses nearby enemies for 60 seconds, periodically dealing Nature damage and draining mana."
 IJ_DB_DUNGEON_ZF_BOSS_NAME_62498 = "Farraki Arena"
-IJ_DB_DUNGEON_ZF_BOSS_STORY_62498 = "The Farraki Arena is a reputed battleground where trolls from all accross the city of Zul'Farrak come and compete in bloody death matches."
+IJ_DB_DUNGEON_ZF_BOSS_STORY_62498 = "The Farraki Arena hosts bloody contests between the warriors of Zul'Farrak. Challengers face Kath'zen the Brutal and Juthza the Cunning, as well as the city's champion, Razjal the Quick."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62496 = "Kath'zen the Brutal"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62496 =
+    "Fights alongside the other combatants in this encounter."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_16095 = "Vicious Rend"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_16095 =
+    "Causes a target to bleed, dealing Physical damage every 3 seconds for 15 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_21553 = "Mortal Strike"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_21553 =
+    "Deals Physical damage to a target and reduces healing received by 50% for 10 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_15716 = "Enrage"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_15716 =
+    "Increases attack speed and Physical damage."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62497 = "Juthza the Cunning"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62497 =
+    "Fights alongside the other combatants in this encounter."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_6533 = "Net"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_6533 =
+    "Roots a target for 10 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_12540 = "Gouge"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_12540 =
+    "Deals Physical damage and incapacitates a target for up to 4 seconds. Damage breaks the effect."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_15656 = "Poisonous Stab"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_15656 =
+    "Poisons a target, dealing Nature damage every 3 seconds and reducing attack and movement speed for 15 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_62498 = "Champion Razjal the Quick"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_62498 =
+    "Fights alongside the other combatants in this encounter."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_22886 = "Berserker Charge"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_22886 =
+    "Charges a target, dealing Physical damage and knocking it back."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_45 = "War Stomp"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_45 =
+    "Knocks back nearby enemies."
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_NAME_11684 = "Hellfire"
+IJ_DB_DUNGEON_ZF_BOSS_62498_ABILITY_EFFECT_11684 =
+    "Channels Fire damage to himself and nearby enemies every second for up to 15 seconds."
+
+IJ_DB_DUNGEON_ZF_BOSS_NAME_7795 = "Hydromancer Velratha"
+IJ_DB_DUNGEON_ZF_BOSS_STORY_7795 =
+    "Hydromancer Velratha dwells beside the sacred pool of Gahz'rilla and holds the second Mosh'aru tablet. Coveting the power of Tabetha's Tiara of the Deep, she sent thieves to steal it from the mage's home."
+IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12491 = "Healing Wave"
+IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12491 =
+    "Heals an ally after a 3-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_12739 = "Shadow Bolt"
+IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_12739 =
+    "Deals Shadow damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_11086 = "Ward of Zum'rah"
+IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_11086 =
+    "Summons a ward that periodically creates skeletal servants.\n\nDestroy the ward."
+IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_NAME_15245 = "Shadow Bolt Volley"
+IJ_DB_DUNGEON_ZF_BOSS_7795_ABILITY_EFFECT_15245 =
+    "Deals Shadow damage to enemies within 30 yards after a 3-second cast."
+
+IJ_DB_DUNGEON_ZF_BOSS_NAME_10080 = "Sandarr Dunereaver"
+IJ_DB_DUNGEON_ZF_BOSS_STORY_10080 =
+    "Sandarr Dunereaver is a rarely encountered sand troll in Zul'Farrak's western passages. His powerful strikes and intimidating shouts hinder intruders who cross his path."
+IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_11976 = "Strike"
+IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_11976 =
+    "Deals Physical damage to a target."
+IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_12555 = "Pummel"
+IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_12555 =
+    "Deals Physical damage to a target, interrupts its spellcast, and prevents spells from that school for 5 seconds."
+IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_NAME_13730 = "Demoralizing Shout"
+IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_13730 =
+    "Reduces the melee attack power of enemies within 10 yards for 30 seconds."
+
+IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Dustwraith"
+IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
+    "Dustwraith is a rarely encountered sand troll within Zul'Farrak. He carries the Desertwalker Cane.\n\nReported sightings place him near Zum'rah's graveyard, the huts below the pyramid, and Gahz'rilla's pool. The map marker uses the graveyard as a reference."
 
 -- ZF Loot
 IJ_LOOT_NAME_12470 = "Sandstalker Ankleguards"
+IJ_LOOT_NAME_12471 = "Desertwalker Cane"
 IJ_LOOT_NAME_9379 = "Sang'thraze the Deflector"
 IJ_LOOT_NAME_9639 = "The Hand of Antu'sul"
 IJ_LOOT_NAME_9640 = "Vice Grips"
@@ -928,41 +1290,161 @@ IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_atalalarionsummoning = "Summoning"
 IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_atalalarionsummoning =
     "Activate the six serpent statues in this order: south, north, southwest, southeast, northwest, northeast. Atal’alarion appears in the pit below."
 IJ_DB_DUNGEON_ST_BOSS_NAME_8580 = "Atal'alarion"
-IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "Atal'alarion is the sworn protector of the idol found on the lowest level of the temple."
+IJ_DB_DUNGEON_ST_BOSS_STORY_8580 = "Atal'alarion is a dire troll sworn to defend the Idol of Hakkar in the lowest depths of the Sunken Temple. He guards the sacred idol and the Atal'ai treasure concealed within it."
+IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_12887 = "Sweeping Slam"
+IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_12887 =
+    "Deals Physical damage to enemies in front of Atal'alarion and knocks them back."
+IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_NAME_6524 = "Ground Tremor"
+IJ_DB_DUNGEON_ST_BOSS_8580_ABILITY_EFFECT_6524 =
+    "Stuns enemies within 20 yards for 2 seconds."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5708 = "Spawn of Hakkar"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "One of the many spawns of Hakkar, wandering through the halls of the sunken temple..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5708 = "Spawn of Hakkar is a wind serpent that prowls the Hall of Serpents in the lower reaches of the Temple of Atal'Hakkar."
+IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_NAME_12280 = "Acid of Hakkar"
+IJ_DB_DUNGEON_ST_BOSS_5708_ABILITY_EFFECT_12280 =
+    "Deals Nature damage to a target every 2 seconds for 60 seconds."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5713 = "Gasher"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5713 = "Gasher is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Gasher confronts intruders with direct melee attacks."
+IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_NAME_15580 = "Strike"
+IJ_DB_DUNGEON_ST_BOSS_5713_ABILITY_EFFECT_15580 =
+    "Deals Physical damage to a target."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5717 = "Mijan"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5717 = "Mijan is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Mijan supports the defenders with healing magic and protective totems."
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8362 = "Renew"
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8362 =
+    "Heals an ally every 3 seconds for 20 seconds.\n\nRemove this magic effect."
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_12492 = "Healing Wave"
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_12492 =
+    "Heals an ally after a 3-second cast."
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_11899 = "Healing Ward"
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_11899 =
+    "Summons a Healing Ward that periodically heals nearby allies.\n\nDestroy the ward."
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_NAME_8148 = "Thorns Aura"
+IJ_DB_DUNGEON_ST_BOSS_5717_ABILITY_EFFECT_8148 =
+    "Surrounds nearby allies with thorns, dealing Nature damage to attackers who strike them."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5712 = "Zolo"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5712 = "Zolo is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Zolo wields lightning and summons skeletal servants through an Atal'ai totem."
+IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12058 = "Chain Lightning"
+IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12058 =
+    "Deals Nature damage that jumps between up to three nearby enemies."
+IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_NAME_12506 = "Atal'ai Skeleton Totem"
+IJ_DB_DUNGEON_ST_BOSS_5712_ABILITY_EFFECT_12506 =
+    "Summons a totem that periodically raises Atal'ai Skeletons.\n\nDestroy the totem to stop further summons."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5716 = "Zul'Lor"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5716 = "Zul'Lor is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Zul'Lor weakens intruders with debilitating magic."
+IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_NAME_12530 = "Frailty"
+IJ_DB_DUNGEON_ST_BOSS_5716_ABILITY_EFFECT_12530 =
+    "Reduces all attributes of enemies within 10 yards for 60 seconds.\n\nDispel this magic effect."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5715 = "Hukku"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5715 = "Hukku is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Hukku commands demonic guardians and dark magic."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12471 = "Shadow Bolt"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12471 =
+    "Deals Shadow damage to a target."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_9081 = "Shadow Bolt Volley"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_9081 =
+    "Deals Shadow damage to enemies within 30 yards."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12279 = "Curse of Blood"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12279 =
+    "Increases Physical damage taken by a target for 10 minutes.\n\nRemove this curse."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_12790 = "Hukku's Guardians"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_12790 =
+    "Summons a voidwalker, a succubus, and an imp to assist Hukku."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11779 = "Lash of Pain"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11779 =
+    "The succubus deals Shadow damage to a target."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_11762 = "Firebolt"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_11762 =
+    "The imp deals Fire damage to a target after a 2-second cast."
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_NAME_134 = "Fire Shield"
+IJ_DB_DUNGEON_ST_BOSS_5715_ABILITY_EFFECT_134 =
+    "The imp shields an ally, dealing Fire damage to enemies within 5 yards every 3 seconds for 60 seconds."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5714 = "Loro"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "One of the six trolls protectors, keeping the dreamer asleep..."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5714 = "Loro is one of six Atal'ai balcony guardians whose combined magic shields Jammal'an the Prophet. Loro fights with a shield and strengthens his defenses against intruders."
+IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_3639 = "Improved Blocking"
+IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_3639 =
+    "Increases block chance by 85% for 6 seconds."
+IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_NAME_8242 = "Shield Slam"
+IJ_DB_DUNGEON_ST_BOSS_5714_ABILITY_EFFECT_8242 =
+    "Deals Physical damage to a target and stuns it for 2 seconds."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5710 = "Jammal'an the Prophet"
 IJ_DB_DUNGEON_ST_BOSS_STORY_5710 =
-    "Jammal'an is the current leader of the Atal'ai, the extremist sect of priests who fanatically worship Hakkar. While in deep meditation, Jammal'an received instructions on how to resurrect Hakkar by using the blood of his draconic foes, the green dragonflight. Jammal'an and his undead bodyguard Ogom the Wretched stand ready to oppose any who would prevent Hakkar's return, though the prophet's actions may unleash upon Azeroth an even more terrible force: the Emerald Nightmare."
+    "Jammal'an is the current leader of the Atal'ai, the extremist sect of priests who fanatically worship Hakkar. While in deep meditation, Jammal'an received instructions on how to resurrect Hakkar by using the blood of his draconic foes, the green dragonflight. Jammal'an and his undead bodyguard Ogom the Wretched stand ready to oppose any who would prevent Hakkar's return, though the prophet's actions may unleash upon Azeroth an even more terrible force: the Emerald Nightmare.\n\nJammal'an believes that Hakkar's return will grant immortality to the Atal'ai. An exile who questioned this prophecy now seeks the prophet's death, hoping to free the tribe from his influence."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12468 = "Flamestrike"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12468 =
+    "Deals Fire damage in a selected area, followed by additional Fire damage every 2 seconds for 8 seconds. Move out of the affected area."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12492 = "Healing Wave"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12492 =
+    "Heals an ally after a 3-second cast.\n\nInterrupt the cast."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12479 = "Hex of Jammal'an"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12479 =
+    "Marks a player for 10 seconds before transforming them."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12480 = "Hex of Jammal'an"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12480 =
+    "Transforms the marked player, greatly increasing their Physical damage and turning them against their allies for up to 15 seconds.\n\nRemove this curse."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8376 = "Earthgrab Totem"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8376 =
+    "Summons an Earthgrab Totem that lasts up to 30 seconds.\n\nDestroy the totem."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_8377 = "Earthgrab"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_8377 =
+    "Periodically immobilizes enemies within 10 yards for 4 seconds."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_5711 = "Ogom the Wretched"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_5711 =
+    "Accompanies Jammal'an in battle."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_12471 = "Shadow Bolt"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_12471 =
+    "Deals Shadow damage to a target."
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_NAME_11639 = "Shadow Word: Pain"
+IJ_DB_DUNGEON_ST_BOSS_5710_ABILITY_EFFECT_11639 =
+    "Deals Shadow damage to a target every 3 seconds for 18 seconds.\n\nDispel this magic effect."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5721 = "Dreamscythe"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "One of the four drake under the direct command of Eranikus, the Dreamer. They are watching over him and prevent any potential intruder from waking him from his slumber."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5721 = "Dreamscythe is one of the green drakes serving under Eranikus. Like the other fallen wardens of the Sunken Temple, this former defender has been twisted by the corruption that took hold during their slumber in the Emerald Dream."
+IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12884 = "Acid Breath"
+IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12884 =
+    "Deals Nature damage to enemies in a frontal cone, followed by additional Nature damage every 5 seconds for 45 seconds.\n\nKeep the dragon facing away from the group."
+IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_ST_BOSS_5721_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a frontal cone.\n\nStay behind the dragon unless you are tanking it."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5720 = "Weaver"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "One of the four drake under the direct command of Eranikus, the Dreamer. They are watching over him and prevent any potential intruder from waking him from his slumber."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5720 = "Weaver is one of Eranikus's corrupted green drakes. A Slumberer's Shard taken from this fallen defender can conceal a traveler's presence from the guardians of the Dream, making it valuable to those seeking passage into that realm."
+IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12884 = "Acid Breath"
+IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12884 =
+    "Deals Nature damage to enemies in a frontal cone, followed by additional Nature damage every 5 seconds for 45 seconds.\n\nKeep the dragon facing away from the group."
+IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_ST_BOSS_5720_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a frontal cone.\n\nStay behind the dragon unless you are tanking it."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5719 = "Morphaz"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "One of the four drake under the direct command of Eranikus, the Dreamer. They are watching over him and prevent any potential intruder from waking him from his slumber."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5719 = "Morphaz is one of the green drakes guarding the Sunken Temple under Eranikus. The Cenarion Circle seeks his blood for a cure to help restore Felwood, citing his reputed immunity to poisons and diseases."
+IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12884 = "Acid Breath"
+IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12884 =
+    "Deals Nature damage to enemies in a frontal cone, followed by additional Nature damage every 5 seconds for 45 seconds.\n\nKeep the dragon facing away from the group."
+IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_ST_BOSS_5719_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a frontal cone.\n\nStay behind the dragon unless you are tanking it."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5722 = "Hazzas"
-IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "One of the four drake under the direct command of Eranikus, the Dreamer. They are watching over him and prevent any potential intruder from waking him from his slumber."
+IJ_DB_DUNGEON_ST_BOSS_STORY_5722 = "Hazzas is a powerful green drake corrupted during the defenders' long slumber in the Emerald Dream. Niremius Darkwind knew him long ago and now asks adventurers to end his torment and recover his heart."
+IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12884 = "Acid Breath"
+IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12884 =
+    "Deals Nature damage to enemies in a frontal cone, followed by additional Nature damage every 5 seconds for 45 seconds.\n\nKeep the dragon facing away from the group."
+IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_ST_BOSS_5722_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a frontal cone.\n\nStay behind the dragon unless you are tanking it."
 IJ_DB_DUNGEON_ST_BOSS_NAME_5709 = "Shade of Eranikus"
 IJ_DB_DUNGEON_ST_BOSS_STORY_5709 =
-    "Eranikus, former consort to Ysera the Dreamer, was sent to guard the ruins of Atal'Hakkar and prevent Hakkar's emergence. Once within the temple, he and his retinue were corrupted by its dark forces, and he became a shade, pulled between the realms of the Emerald Dream and the physical plane. Despite his corruption, Eranikus may still call upon his powers as a green dragon to spew corrosive acid at his enemies or trap them in a deep slumber."
+    "Eranikus, former consort to Ysera the Dreamer, was sent to guard the ruins of Atal'Hakkar and prevent Hakkar's emergence. Once within the temple, he and his retinue were corrupted by its dark forces, and he became a shade, pulled between the realms of the Emerald Dream and the physical plane. Despite his corruption, Eranikus may still call upon his powers as a green dragon to spew corrosive acid at his enemies or trap them in a deep slumber.\n\nEven the essence font in his lair has been tainted. When a fragment of his spirit is placed within it in the hope of purification, the corrupted magic instead tears at his essence and deepens his torment."
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_reinforcements = "Reinforcements"
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_reinforcements =
+    "Clear every pack in the previous room and the central room before pulling Shade of Eranikus. Any enemies left alive in either room will be called into the fight."
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_11876 = "War Stomp"
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_11876 =
+    "Deals Physical damage to enemies within 5 yards and stuns them for 5 seconds."
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_NAME_12890 = "Deep Slumber"
+IJ_DB_DUNGEON_ST_BOSS_5709_ABILITY_EFFECT_12890 =
+    "Puts a player to sleep for up to 15 seconds, preventing them from acting and making them immune to damage."
 IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_NAME_avatarsummoning = "Summoning"
 IJ_DB_DUNGEON_ST_BOSS_8443_ABILITY_EFFECT_avatarsummoning =
     "Use the Egg of Hakkar in the Sanctum of the Fallen God to begin the ritual. Defeat the Hakkari Bloodkeepers, collect their Hakkari Blood, and use it to extinguish all four eternal flames to summon the Avatar of Hakkar."
 IJ_DB_DUNGEON_ST_BOSS_NAME_8443 = "Avatar of Hakkar"
 IJ_DB_DUNGEON_ST_BOSS_STORY_8443 =
-    "Hakkar was notorious for demanding sacrifices from his followers. Many millennia ago, he instructed the Atal'ai to bring for this avatar, using blood ritually drained from living victims to feed him. The Atal'ai priests now seek to raise Hakkar's avatar with a modified version of this ritual, one that involves sacrificing green dragons. If the Atal'ai succeed, the re-emergence of Hakkar's avatar could spell doom for Azeroth."
+    "Hakkar was notorious for demanding sacrifices from his followers. Many millennia ago, he instructed the Atal'ai to bring for this avatar, using blood ritually drained from living victims to feed him. The Atal'ai priests now seek to raise Hakkar's avatar with a modified version of this ritual, one that involves sacrificing green dragons. If the Atal'ai succeed, the re-emergence of Hakkar's avatar could spell doom for Azeroth.\n\nThis avatar is a manifestation of Hakkar brought into the world through blood rites. Its essence can be captured within the Egg of Hakkar."
 
 -- ST Loot
 IJ_LOOT_NAME_10798 = "Atal'alarion's Tusk Ring"
@@ -1015,26 +1497,80 @@ IJ_DB_DUNGEON_BFD_STORY =
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4887 = "Ghamoo-ra"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4887 =
     "When the Twilight's Hammer cult arrived, its followers roused and imprisoned one of the last peaceful creatures living in Elune's temple. The cult delighted in tormenting the giant turtle for years, flaying its mind and body until it succumbed to madness. Naming the beast Ghamoo-Ra, the cultists trained it to attack outsiders and defend the Old Gods' shrine."
+IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_NAME_5568 = "Trample"
+IJ_DB_DUNGEON_BFD_BOSS_4887_ABILITY_EFFECT_5568 =
+    "Deals Physical damage to nearby enemies."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4831 = "Lady Sarevess"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4831 =
     "The Twilight's Hammer granted Lady Sarevess her own private cove within Blackfathom Deeps, continuously sending her fresh sacrifices. The cultists hope that her rituals and research will result in magical protection that will allow them to worship the terrifying hydra at the deeps' core without fear of becoming his next meal."
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_8435 = "Forked Lightning"
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_8435 =
+    "Deals Nature damage to enemies in a cone in front of the caster."
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_246 = "Slow"
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_246 =
+    "Slows the target’s attacks and movement for 10 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_865 = "Frost Nova"
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_865 =
+    "Deals Frost damage to nearby enemies and roots them for up to 8 sec. Damage may break the root. Dispel this Magic effect."
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_NAME_6660 = "Shoot"
+IJ_DB_DUNGEON_BFD_BOSS_4831_ABILITY_EFFECT_6660 =
+    "Shoots an enemy, dealing Physical damage."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_6243 = "Gelihast"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_6243 =
     "The Old Gods called, and Gelihast answered, forcing his way into Blackfathom Deeps and slaughtering nearly a dozen surprised Twilight's Hammer cultists with his twin swords. Impressed by his ferocity and brutality, the cult allowed him to stay, and he built his own shrine to offer sacrifices and receive blessings from the ominous presence in the temple ruins."
+IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_NAME_12024 = "Net"
+IJ_DB_DUNGEON_BFD_BOSS_6243_ABILITY_EFFECT_12024 =
+    "Immobilizes an enemy for 5 sec."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_12902 = "Lorgus Jett"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_12902 =
     "A mysterious member of the Twilight's Hammer, said to possess shamanic abilities depsite being a human. Rumors says he was a member of the Knight of the Silver Hand before deserting and joining the Twilight's Hammer."
+IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12167 = "Lightning Bolt"
+IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12167 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_NAME_12550 = "Lightning Shield"
+IJ_DB_DUNGEON_BFD_BOSS_12902_ABILITY_EFFECT_12550 =
+    "Surrounds the caster with 3 charges of lightning that can deal Nature damage to attackers. Each retaliation consumes a charge. Dispel this Magic effect."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_62530 = "Velthelaxx the Defiler"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_62530 = "An ancient satyr, skulking in the ancient temple to Elune."
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807 = "Mind Flay"
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807 =
+    "Channels Shadow damage into an enemy over 3 seconds and reduces their movement speed by 50%."
+IJ_DB_DUNGEON_BFD_BOSS_NAME_12876 = "Baron Aquanis"
+IJ_DB_DUNGEON_BFD_BOSS_STORY_12876 =
+    "Aquanis is a corrupted water elemental found beneath the flooded Moonshrine Ruins. Je'neu Sancrea of the Earthen Ring seeks the strange globe he carries to learn what corrupted him."
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_aquanissummoning = "Summoning"
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_aquanissummoning =
+    "While on Amongst the Ruins, take the Fathom Core from the submerged Fathom Stone in the Moonshrine Ruins to summon Baron Aquanis."
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_15043 = "Frostbolt"
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_15043 =
+    "Deals Frost damage to an enemy and slows their movement for 4 seconds."
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_NAME_14907 = "Frost Nova"
+IJ_DB_DUNGEON_BFD_BOSS_12876_ABILITY_EFFECT_14907 =
+    "Deals Frost damage to nearby enemies and roots them for up to 8 seconds."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4830 = "Old Serra'kis"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4830 =
     "Many of the creatures swimming beneath the Moonshrine Ruins were killed for food after the Twilight's Hammer cult took up residence, but the largest thresher in the water proved to be uncatchable, and those who persisted in hunting it inevitably died in the attempt."
+IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_NAME_8433 = "Leech Pulse"
+IJ_DB_DUNGEON_BFD_BOSS_4830_ABILITY_EFFECT_8433 =
+    "Periodically drains health from nearby enemies, dealing Shadow damage and healing the caster."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4832 = "Twilight Lord Kelris"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4832 =
     "When the cultists found a strange three-headed creature in the belly of Blackfathom Deeps, Twilight Lord Kelris was convinced the hydra was a herald of the Old Gods' return to Azeroth... and his ticket to immortality. Kelris personally supervises the growth of the monster, even feeding him his own subjects to satisfy his wild hunger."
+IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_15587 = "Mind Blast"
+IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_15587 =
+    "Deals Shadow damage to an enemy."
+IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_NAME_8399 = "Sleep"
+IJ_DB_DUNGEON_BFD_BOSS_4832_ABILITY_EFFECT_8399 =
+    "Puts nearby enemies to sleep for up to 10 sec. Damage awakens them. Dispel this Magic effect."
 IJ_DB_DUNGEON_BFD_BOSS_NAME_4829 = "Aku'mai"
 IJ_DB_DUNGEON_BFD_BOSS_STORY_4829 =
     "Aku'mai, an ancient evil, carries within her a small measure of the Old Gods' power. This three-headed hydra is greatly feared for her mindless savagery and insatiable hunger for living flesh, but the Twilight's Hammer worships her as a divine sign that the Old Gods will soon return."
+IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815 = "Poison Cloud"
+IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815 =
+    "Deals Nature damage to nearby enemies every 5 sec. for 45 sec. Remove this Poison effect."
+IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "Frenzied Rage"
+IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
+    "Increases attack speed by 75% for 5 sec., but reduces Physical damage dealt."
 
 -- BFD Loot
 IJ_LOOT_NAME_6907 = "Tortoise Armor"
@@ -1070,21 +1606,78 @@ IJ_DB_DUNGEON_GNOMEREGAN_STORY =
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7361 = "Grubbis"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7361 =
     "The radioactive gas that flooded the city was meant to anger the troggs and kill the gnomes, and Thermaplugg's plan was brutally effective. One trogg, however, reacted oddly to the substance: Grubbis grew. And grew. It was a side effect that Sicco had not anticipated, but he's never been one to waste valuable (and dangerous) resources. This giant trogg now patrols the tunnels of Gnomeregan. His loyal basilisk pet, Chomper, helps Grubbis sniff out gas leaks, tasty fungi, and even tastier intruders."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_NAME_grubbisevent = "Summoning"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7361_ABILITY_EFFECT_grubbisevent =
+    "Speak to Blastmaster Emi Shortfuse and protect her from waves of troggs while she seals the tunnels. Grubbis emerges with his basilisk, Chomper."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7079 = "Viscous Fallout"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7079 =
     "The formerly robust and elegantly complex waterways of Gnomeregan are now an irradiated mess filled with toxic slime. A lone water elemental who had dwelt in the gnomes' aquifer became trapped in the contamination, and the pollution corrupted its pure form. It currently wanders the halls of Gnomeregan in anger and agony, a liquid embodiment of the vile poison of Thermaplugg's betrayal."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_NAME_21687 = "Toxic Volley"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7079_ABILITY_EFFECT_21687 =
+    "Poisons nearby enemies, dealing Nature damage immediately and additional Nature damage over time."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6235 = "Electrocutioner 6000"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6235 =
     "Mekgineer Thermaplugg is not a patient gnome. Rather than putting his inventions through a battery of tests to determine their safety and effectiveness, he rushes them into the field and moves on to the next project. The Electrocutioner 6000 was his first attempt at harnessing electricity as a weapon via a super-charged mechano-tank. Lieutenant Tom \"Sizzlepants\" Crankle, the only soldier to survive piloting the Electrocutioner, is now something of a hero among the leper gnomes."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11082 = "Megavolt"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11082 =
+    "Deals Nature damage to enemies in a cone in front of the Electrocutioner."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_11085 = "Chain Bolt"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_11085 =
+    "Deals Nature damage with a bolt that jumps to nearby enemies, hitting up to three targets."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_NAME_15605 = "Shock"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6235_ABILITY_EFFECT_15605 =
+    "Deals Nature damage to a single enemy."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6229 = "Crowd Pummeler 9-60"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6229 =
     "In Gnomeregan's heyday, inventors would compete for status by pitting their creations against one another. The mekgineer Oglethorpe Obnoticus built an unbeatable robot, and this earned his respect in the high tinker's court. Sicco Thermaplugg stole Obnoticus's blueprints and then made a giant version of the machine. He set his forgery loose, and the horrific results drove the ruling council to banish the innocent Obnoticus. The Crowd Pummeler 9-60 is still one of Thermaplugg's favorite (stolen) inventions."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_5568 = "Trample"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_5568 =
+    "Deals physical damage to nearby enemies."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_8374 = "Arcing Smash"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_8374 =
+    "Deals physical damage to enemies in a frontal cone."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_NAME_10887 = "Crowd Pummel"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6229_ABILITY_EFFECT_10887 =
+    "Deals physical damage to nearby enemies, knocks them back, and can interrupt spellcasting."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_6228 = "Dark Iron Ambassador"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_6228 =
     "Nobody knows why an ambassador of the Dark Iron dwarves was sent to the fallen capital city of Gnomeregan. Some rumors spread that the Dark Irons had a deal with Thermaplugg to direct the troggs to Gnomeregan from their operations in Uldaman where the troggs originated."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_9053 = "Fireball"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_9053 =
+    "Hurls a fireball that deals Fire damage to an enemy."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_12544 = "Frost Armor"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_12544 =
+    "Increases the Ambassador's armor and can chill enemies who strike him in melee."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_NAME_6136 = "Chilled"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_6228_ABILITY_EFFECT_6136 =
+    "Reduces movement speed and melee attack speed."
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_NAME_7800 = "Mekgineer Thermaplugg"
 IJ_DB_DUNGEON_GNOMEREGAN_BOSS_STORY_7800 =
     "Murderer, traitor, and self-proclaimed king of the gnomes, the mekgineer Sicco Thermaplugg rules over the radioactive halls of Gnomeregan with a malfunctioning iron fist. His subjects are numerous, vicious, and insane enough to defend their crazed king against any intrusion from the upper world. It is Thermaplugg's madness that makes him so dangerous; he possesses the cunning to destroy everything around him, with no thought for his own life. There is a reason that even the monsters of Gnomeregan fear him."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stageone = "Stage One"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stageone =
+    "Thermaplugg starts the fight with a single-target knockback and activates bomb dispensers."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_10101 = "Knock Away"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_10101 =
+    "Deals physical damage to an enemy and knocks them back."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11511 = "Activate Bomb A"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11511 =
+    "Activates a dispenser that periodically releases Walking Bombs."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_stagetwo = "Stage Two"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_stagetwo =
+    "At about 50% health, Thermaplugg switches to an area knockback and activates bomb dispensers more often."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11130 = "Knock Away"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11130 =
+    "Deals physical damage to nearby enemies and knocks them back."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11795 = "Activate Bomb B"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11795 =
+    "Continues activating Walking Bomb dispensers at shorter intervals."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_walkingbombs = "Walking Bombs"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_walkingbombs =
+    "Walking Bombs emerge from active dispensers throughout the fight. Press the button on an active dispenser to shut it off."
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_NAME_11504 = "Walking Bomb Effect"
+IJ_DB_DUNGEON_GNOMEREGAN_BOSS_7800_ABILITY_EFFECT_11504 =
+    "The bomb detonates, dealing damage to nearby enemies."
 
 -- Gnomeregan Loot
 IJ_LOOT_NAME_9445 = "Grubbis Paws"
@@ -1096,6 +1689,7 @@ IJ_LOOT_NAME_9453 = "Toxic Revenger"
 IJ_LOOT_NAME_9454 = "Acidic Walkers"
 IJ_LOOT_NAME_9446 = "Electrocutioner Leg"
 IJ_LOOT_NAME_9447 = "Electrocutioner Lagnut"
+IJ_LOOT_NAME_6893 = "Workshop Key"
 IJ_LOOT_NAME_9448 = "Spidertank Oilrag"
 IJ_LOOT_NAME_9449 = "Manual Crowd Pummeler"
 IJ_LOOT_NAME_9450 = "Gnomebot Operating Boots"
@@ -1107,6 +1701,17 @@ IJ_LOOT_NAME_9458 = "Thermaplugg's Central Core"
 IJ_LOOT_NAME_9459 = "Thermaplugg's Left Arm"
 IJ_LOOT_NAME_9461 = "Charged Gear"
 IJ_LOOT_NAME_9492 = "Electromagnetic Gigaflux Reactivator"
+IJ_LOOT_NAME_910011 = "Little Pummeler"
+IJ_LOOT_NAME_910089 = "Chomper's Chunker"
+IJ_LOOT_NAME_910090 = "Basilisk Blaster"
+IJ_LOOT_NAME_910092 = "Toxic Poker"
+IJ_LOOT_NAME_910093 = "Electrocutioner's Arm"
+IJ_LOOT_NAME_910094 = "Grubbis's Eye on a Stick"
+IJ_LOOT_NAME_910097 = "Emissary Shooter"
+IJ_LOOT_NAME_910099 = "Thermaplugg's Lower Left Core"
+IJ_LOOT_NAME_910103 = "Hydromancer Gemstones"
+IJ_LOOT_NAME_910117 = "Charged Servo"
+IJ_LOOT_NAME_910118 = "Manual Crowd Pummeler's Punch-Card"
 IJ_LOOT_NAME_40084 = "Schematic: Precision Jewelers Kit"
 IJ_LOOT_NAME_4411 = "Schematic: Flame Deflector"
 IJ_LOOT_NAME_4413 = "Schematic: Discombobulator Ray"
@@ -1121,28 +1726,112 @@ IJ_DB_DUNGEON_ULDA_STORY =
 -- Uldaman Bosses
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_6906 = "The Lost Dwarves"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_6906 =
-    "Seeking fame and, more importantly, fortune, the three brothers Eric, Olaf, and Baelog took on a contract from the Explorers' League to delve deep into the halls of Uldaman and clear a path for a group of researchers. For these three dwarves, however, \"clearing a path\" unfortunately entailed \"getting hopelessly lost in an ancient labyrinth.\" Proud dwarves to the end, they fight to prevent the secrets of Uldaman and the Explorers' League from falling into the hands of the Horde."
+    "Seeking fame and, more importantly, fortune, the three brothers Eric, Olaf, and Baelog took on a contract from the Explorers' League to delve deep into the halls of Uldaman and clear a path for a group of researchers. For these three dwarves, however, \"clearing a path\" unfortunately entailed \"getting hopelessly lost in an ancient labyrinth.\" Proud dwarves to the end, they fight to prevent the secrets of Uldaman and the Explorers' League from falling into the hands of the Horde.\n\nProspector Stormpike fears that Baelog and his companions were trapped behind the trogg lines and sends adventurers to find them."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_baelog = "Baelog"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_baelog =
+    "Fights alongside the other dwarves in this encounter."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_14516 = "Strike"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_14516 =
+    "Deals increased Physical damage to a target."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_15620 = "Shoot"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_15620 =
+    "Shoots at a target, dealing Physical damage."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_eric = "Eric \"The Swift\""
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_eric =
+    "Fights alongside the other dwarves in this encounter."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_6268 = "Rushing Charge"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_6268 =
+    "Increases movement speed by 60% for 3 seconds and increases the damage of his next attack."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_olaf = "Olaf"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_olaf =
+    "Fights alongside the other dwarves in this encounter."
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_NAME_8242 = "Shield Slam"
+IJ_DB_DUNGEON_ULDA_BOSS_6906_ABILITY_EFFECT_8242 =
+    "Deals Physical damage to a target and stuns it for 2 seconds."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_6910 = "Revelosh"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_6910 =
-    "Some luminaries in Ironforge's prestigious Explorers' League have theorized an ancestral link between their people and the troggs, and pointed towards the troggs' hoarding of titan artifacts as a reflection of the dwarves' own reverence for such wondrous devices. If that is true, the trogg known as Revelosh can be considered the trogg equivalent of an archaeologist, although any historically minded adventurers who encounter him would be more inclined to call him a thief."
+    "Some luminaries in Ironforge's prestigious Explorers' League have theorized an ancestral link between their people and the troggs, and pointed towards the troggs' hoarding of titan artifacts as a reflection of the dwarves' own reverence for such wondrous devices. If that is true, the trogg known as Revelosh can be considered the trogg equivalent of an archaeologist, although any historically minded adventurers who encounter him would be more inclined to call him a thief.\n\nRevelosh carries the Shaft of Tsol, which can be joined with the Gni'kiv Medallion to form the Staff of Prehistoria used in Uldaman's map room."
+IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_15801 = "Lightning Bolt"
+IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_15801 =
+    "Deals Nature damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_NAME_16006 = "Chain Lightning"
+IJ_DB_DUNGEON_ULDA_BOSS_6910_ABILITY_EFFECT_16006 =
+    "Deals Nature damage to a target and chains to nearby enemies, affecting up to three targets after a 3-second cast."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_7228 = "Ironaya"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_7228 =
     "The titans did not construct the Uldaman complex directly but utilized various servants to create its megalithic halls. The Pantheon entrusted the watcher Ironaya with overseeing the construction and maintenance of Uldaman, but as time passed, the once awe-inspiring vault fell to ruin. Within the map chamber, Ironaya has spent millennia in a form of stasis, analyzing the original master plan drawn up by Khaz'goroth and attempting to find a way to restore the complex to its original functionality."
+IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_8374 = "Arcing Smash"
+IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_8374 =
+    "Deals Physical damage to enemies in front of Ironaya.\n\nKeep her facing away from the group."
+IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_NAME_11876 = "War Stomp"
+IJ_DB_DUNGEON_ULDA_BOSS_7228_ABILITY_EFFECT_11876 =
+    "Deals Physical damage to nearby enemies and stuns them for 5 seconds."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_7023 = "Obsidian Sentinel"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_7023 =
-    "The Obsidian Sentinel was responsible for guarding Uldaman's secrets until it was affected by corruption by an unknown force. Originally crafted from the same stone as the halls of Uldaman itself, this keeper has had the majority of its body replaced with dark glass capable of reflecting spells. Whatever was responsible for the Obsidian Sentinel's transformation must be incredibly potent, for it is not easy to alter the enchanted stone of a titan construct."
+    "The Obsidian Sentinel was responsible for guarding Uldaman's secrets until it was affected by corruption by an unknown force. Originally crafted from the same stone as the halls of Uldaman itself, this keeper has had the majority of its body replaced with dark glass capable of reflecting spells. Whatever was responsible for the Obsidian Sentinel's transformation must be incredibly potent, for it is not easy to alter the enchanted stone of a titan construct.\n\nTabetha sends a mage to recover the sentinel's powerful energy source for her work."
+IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_9941 = "Spell Reflection"
+IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_9941 =
+    "Gives the Obsidian Sentinel a 20% chance to reflect spells back at their caster."
+IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_NAME_10061 = "Summon Obsidian Shard"
+IJ_DB_DUNGEON_ULDA_BOSS_7023_ABILITY_EFFECT_10061 =
+    "Summons Obsidian Shards to aid the sentinel in battle.\n\nKeep the shards under control while fighting the sentinel."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_7206 = "Ancient Stone Keeper"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_7206 =
     "One of many golems that staffed and operated the great titan vault, the Ancient Stone Keeper was part of a small group that served as an intermediary between the watchers left in control of the facility and their many servants. With the corruption of the Obsidian Sentinel, the Ancient Stone Keeper is the last of its kind, performing its duty by protecting the secrets of the titans as best it can until its inevitable shutdown."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_7291 = "Galgann Firehammer"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_7291 =
     "Reacting to the discovery of Uldaman by Bronzebeard dwarves, the Dark Iron clan mounted an invasion of the vault to stop their ancestral foes from accessing the powerful artifacts within. Galgann Firehammer, a senator from Shadowforge City, was sent to oversee the continued excavation of Uldaman so that the emperor may harness the artifacts' destructive potential against the Dark Irons' enemies."
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_3356 = "Flame Lash"
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_3356 =
+    "Deals Fire damage to a target and reduces its Fire resistance by 10 for 45 seconds."
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_8053 = "Flame Shock"
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_8053 =
+    "Deals Fire damage to a target, followed by additional Fire damage every 3 seconds for 12 seconds."
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_11969 = "Fire Nova"
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_11969 =
+    "Deals Fire damage to enemies within 10 yards."
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_NAME_9482 = "Amplify Flames"
+IJ_DB_DUNGEON_ULDA_BOSS_7291_ABILITY_EFFECT_9482 =
+    "Increases the Fire damage taken by a target by 100 for 30 seconds."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_4854 = "Grimlok"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_4854 =
-    "In trogg society, the biggest, strongest, and most vicious trogg often becomes chieftain through displays of power. Grimlok is a comparative genius in that he has maintained control of the Stonevault troggs through intimidation and what might be considered crude psychological warfare. Having trained a deadly basilisk, Grimlok uses the threat of petrification by his beast to keep any would-be usurpers in line."
+    "In trogg society, the biggest, strongest, and most vicious trogg often becomes chieftain through displays of power. Grimlok is a comparative genius in that he has maintained control of the Stonevault troggs through intimidation and what might be considered crude psychological warfare. Having trained a deadly basilisk, Grimlok uses the threat of petrification by his beast to keep any would-be usurpers in line.\n\nGrimlok also possesses the sapphire needed to restore a shattered magical necklace."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_9532 =
+    "Deals Nature damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8292 = "Chain Bolt"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8292 =
+    "Deals Nature damage to a target and chains to nearby enemies, affecting up to three targets after a 2.5-second cast."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_8143 = "Tremor Totem"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_8143 =
+    "Summons a totem that periodically removes Fear, Charm, and Sleep effects from allies within 30 yards.\n\nDestroy the totem."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_6742 = "Bloodlust"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_6742 =
+    "Increases Grimlok's attack speed by 30% for 30 seconds."
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_NAME_11892 = "Shrink"
+IJ_DB_DUNGEON_ULDA_BOSS_4854_ABILITY_EFFECT_11892 =
+    "Shrinks nearby enemies and reduces their Strength and Stamina for 120 seconds."
 IJ_DB_DUNGEON_ULDA_BOSS_NAME_2748 = "Archaedas"
 IJ_DB_DUNGEON_ULDA_BOSS_STORY_2748 =
-    "Deep within Uldaman is a chamber containing one of the greatest treasures of the titans, created by Norgannon himself. However, thus far no explorers have managed to gain access to the relic, for any attempt at doing so activates the great watcher Archaedas, an immense guardian who easily dispatches treasure seekers through his powerful attacks and a veritable army of servants. Crafted from some of the oldest, strongest stone taken from Uldaman's depths, Archaedas is a foe as formidable as he is ancient."
+    "Deep within Uldaman is a chamber containing one of the greatest treasures of the titans, created by Norgannon himself. However, thus far no explorers have managed to gain access to the relic, for any attempt at doing so activates the great watcher Archaedas, an immense guardian who easily dispatches treasure seekers through his powerful attacks and a veritable army of servants. Crafted from some of the oldest, strongest stone taken from Uldaman's depths, Archaedas is a foe as formidable as he is ancient.\n\nBeyond his chamber lie the Discs of Norgannon, a record of the creation of the earthen and the history linking them to troggs and dwarves."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_6524 = "Ground Tremor"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_6524 =
+    "Stuns enemies within 20 yards for 2 seconds."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10259 = "Awaken Earthen Dwarf"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10259 =
+    "Periodically awakens an Earthen Custodian or Earthen Hallshaper to join the fight."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10260 = "Reconstruct"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10260 =
+    "Earthen Custodians channel a spell that heals Archaedas over 20 seconds.\n\nDefeat the custodians to prevent them from repairing the boss."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10252 = "Awaken Earthen Guardians"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10252 =
+    "Awakens six Earthen Guardians to join the fight as the battle progresses."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_10258 = "Awaken Vault Warder"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_10258 =
+    "Awakens two Vault Warders to join the fight as the battle progresses."
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_NAME_5568 = "Trample"
+IJ_DB_DUNGEON_ULDA_BOSS_2748_ABILITY_EFFECT_5568 =
+    "Vault Warders deal Physical damage to enemies within 10 yards."
 
 -- Uldaman Loot
 IJ_LOOT_NAME_9399 = "Precision Arrow"
@@ -1331,6 +2020,10 @@ IJ_LOOT_NAME_18463 = "Ogre Pocket Knife"
 IJ_LOOT_NAME_18464 = "Gordok Nose Ring"
 IJ_LOOT_NAME_18493 = "Bulky Iron Spaulders"
 IJ_LOOT_NAME_18494 = "Denwatcher's Shoulders"
+IJ_LOOT_NAME_18490 = "Insightful Hood"
+IJ_LOOT_NAME_18483 = "Mana Channeling Wand"
+IJ_LOOT_NAME_18485 = "Observer's Shield"
+IJ_LOOT_NAME_18484 = "Cho'Rush's Blade"
 IJ_LOOT_NAME_18496 = "Heliotrope Cloak"
 IJ_LOOT_NAME_18497 = "Sublime Wristguards"
 IJ_LOOT_NAME_18498 = "Hedgecutter"
@@ -1747,6 +2440,7 @@ IJ_LOOT_NAME_18323 = "Satyr's Bow"
 IJ_LOOT_NAME_18301 = "Lethtendris's Wand"
 IJ_LOOT_NAME_18302 = "Band of Vigor"
 IJ_LOOT_NAME_18311 = "Quel'dorei Channeling Rod"
+IJ_LOOT_NAME_18354 = "Pimgib's Collar"
 IJ_LOOT_NAME_18325 = "Felhide Cap"
 IJ_LOOT_NAME_18309 = "Gloves of Restoration"
 IJ_LOOT_NAME_18310 = "Fiendish Machete"
@@ -2183,6 +2877,7 @@ IJ_LOOT_NAME_22242 = "Verek's Leash"
 IJ_LOOT_NAME_22256 = "Mana Shaping Handwraps"
 IJ_LOOT_NAME_22205 = "Black Steel Bindings"
 IJ_LOOT_NAME_22254 = "Wand of Eternal Light"
+IJ_LOOT_NAME_22255 = "Magma Forged Band"
 IJ_LOOT_NAME_11839 = "Chief Architect's Monocle"
 IJ_LOOT_NAME_11841 = "Senior Designer's Pantaloons"
 IJ_LOOT_NAME_11842 = "Lead Surveyor's Mantle"
@@ -2785,33 +3480,108 @@ IJ_DB_DUNGEON_WC_BOSS_STORY_3653 =
 IJ_DB_DUNGEON_WC_BOSS_NAME_3669 = "Lord Cobrahn"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3669 =
     "Jarlaxla's skill at harnessing animal forms earned him renown among the druids of the Cenarion Circle. However, the Wailing Caverns' corruption twisted his unique abilities. Now, Jarlaxla has perfected a deadly serpentine form, renaming himself Cobrahn to reflect his vicious new found power."
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_9532 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_8040 = "Druid's Slumber"
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_8040 =
+    "Puts an enemy to sleep for up to 15 sec. Hostile actions awaken the target. Dispel this Magic effect."
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_7965 = "Cobrahn Serpent Form"
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_7965 =
+    "Transforms into a serpent, increasing attack damage but attacking more slowly."
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_NAME_17330 = "Poison"
+IJ_DB_DUNGEON_WC_BOSS_3669_ABILITY_EFFECT_17330 =
+    "Deals Nature damage every 2 sec. for 20 sec. Remove this Poison effect."
 IJ_DB_DUNGEON_WC_BOSS_NAME_5912 = "Deviate Faerie Dragon"
 IJ_DB_DUNGEON_WC_BOSS_STORY_5912 =
     "An elusive faerie dragon, rarely seen among the denizens of Wailing Caverns. It is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter it in the first place..."
 IJ_DB_DUNGEON_WC_BOSS_NAME_61968 = "Zandara Windhoof"
 IJ_DB_DUNGEON_WC_BOSS_STORY_61968 =
     "As slippery as the shadows themselves, the Kolkar centaur found their way into a hidden branch of the Winding Chasm through the narrowest of cracks. Leading this invasion is the zealous Zandara Windhoof, who has audaciously claimed the Wailing Caverns as her own birthright. Her presence is a direct insult to the Earthmother, bringing nothing but destruction to a place already suffering under the weight of Naralex's failed dream."
+IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_15659 = "Chain Lightning"
+IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_15659 =
+    "Deals Nature damage with lightning that arcs between up to 3 targets."
+IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_NAME_6982 = "Gust of Wind"
+IJ_DB_DUNGEON_WC_BOSS_61968_ABILITY_EFFECT_6982 =
+    "Stuns nearby enemies for 4 sec."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3670 = "Lord Pythas"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3670 =
     "A childhood friend of Naralex, the warrior Aryn was a quick study in druidism. Despite his training, the acolyte was defenseless against the corruption that would strip away his sanity. Aryn has taken on the name Pythas, combining his impressive melee prowess with his druidic arsenal to vanquish intruders."
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_9532 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_5187 = "Healing Touch"
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_5187 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_700 = "Sleep"
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_700 =
+    "Puts an enemy to sleep for up to 20 sec. Damage awakens the target. Dispel this Magic effect."
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_NAME_8147 = "Thunderclap"
+IJ_DB_DUNGEON_WC_BOSS_3670_ABILITY_EFFECT_8147 =
+    "Deals Nature damage to nearby enemies and slows their attacks and movement for 10 sec. Dispel this Magic effect."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3674 = "Skum"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3674 =
     "Skum first journeyed to the Wailing Caverns for relief from the Barrens' hostile environment. Like many of the caves' other inhabitants, he quickly succumbed to corruption. His veins now pulse with dark energies that have transformed him into a mighty and ruthless beast beyond redemption."
+IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_NAME_6254 = "Chained Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3674_ABILITY_EFFECT_6254 =
+    "Deals Nature damage with lightning that arcs between up to 3 targets."
 IJ_DB_DUNGEON_WC_BOSS_NAME_61965 = "Vangros"
 IJ_DB_DUNGEON_WC_BOSS_STORY_61965 =
     "Naralex's attempt to restore the Barrens inadvertently birthed a waking nightmare, causing irreparable damage to the balance of Kalimdor. Vangros is a testament to the volatility of these involuntary powers; a manifestation of the rampant, violent overgrowths that have begun to move of their own accord within the stone labyrinth. This creature radiates a corrupted druidic magic, serving as a dangerous countermeasure against any who seek to navigate the cursed maze and free the Dreamer from his eternal slumber."
+IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_18670 = "Knock Away"
+IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_18670 =
+    "Deals Physical damage to an enemy and knocks it back."
+IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_NAME_21055 = "Crush Armor"
+IJ_DB_DUNGEON_WC_BOSS_61965_ABILITY_EFFECT_21055 =
+    "Reduces the target’s armor for 30 sec. Stacks up to 5 times."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3673 = "Lord Serpentis"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3673 =
     "The Druids of the Fang's leader was once Naralex's finest student. His tragic downfall stemmed from his desire to become a shan'do, or honored teacher like Naralex. As insanity took root, Serpentis rallied his brethren to his side and formed the Druids of the Fang."
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_9532 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_6778 = "Healing Touch"
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_6778 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_NAME_700 = "Sleep"
+IJ_DB_DUNGEON_WC_BOSS_3673_ABILITY_EFFECT_700 =
+    "Puts an enemy to sleep for up to 20 sec. Damage awakens the target. Dispel this Magic effect."
 IJ_DB_DUNGEON_WC_BOSS_NAME_5775 = "Verdan the Everliving"
 IJ_DB_DUNGEON_WC_BOSS_STORY_5775 =
     "Little is known about this creature prior to Naralex's arrival at the Wailing Caverns. Thought to be the caves' original guardian, Verdan the Everliving could not escape the corruption that befell its home. Verdan is allied with the insane druids and maintains its vigil against those who trespass into its domain."
+IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_8142 = "Grasping Vines"
+IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_8142 =
+    "Deals Physical damage to nearby enemies, knocks them down and roots them for 10 sec. Dispel the Magic root."
+IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_NAME_5164 = "Knockdown"
+IJ_DB_DUNGEON_WC_BOSS_5775_ABILITY_EFFECT_5164 =
+    "Grasping Vines also stuns affected enemies for 2 sec."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3671 = "Lady Anacondra"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3671 =
     "Scarletleaf was the first to volunteer for Naralex's self-appointed mission to the Barrens. After her master's nightmare shattered her mind, the young acolyte cast aside her name, now envisioning a sinister reptilian future for Azeroth."
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_9532 =
+    "Blasts an enemy with lightning, dealing Nature damage."
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_5187 = "Healing Touch"
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_5187 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_700 = "Sleep"
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_700 =
+    "Puts an enemy to sleep for up to 20 sec. Damage awakens the target. Dispel this Magic effect."
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_NAME_8148 = "Thorns Aura"
+IJ_DB_DUNGEON_WC_BOSS_3671_ABILITY_EFFECT_8148 =
+    "Surrounds nearby allies with thorns that deal Nature damage to melee attackers."
 IJ_DB_DUNGEON_WC_BOSS_NAME_3654 = "Mutanus the Devourer"
 IJ_DB_DUNGEON_WC_BOSS_STORY_3654 =
     "From the darkest corners of Naralex's twisted mind, the corruption plaguing the Emerald Dream has manifested in the form of the druid's worst enemy: murlocs. The aberration known as Mutanus has come to the waking world to devour any who seek to liberate Naralex from the Nightmare's clutches."
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_8150 = "Thundercrack"
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_8150 =
+    "Deals Nature damage to nearby enemies and stuns them."
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7399 = "Terrify"
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7399 =
+    "Causes an enemy to flee in fear for 4 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_NAME_7967 = "Naralex's Nightmare"
+IJ_DB_DUNGEON_WC_BOSS_3654_ABILITY_EFFECT_7967 =
+    "Puts an enemy to sleep for up to 15 sec. Hostile actions awaken the target. Dispel this Magic effect."
 
 -- WC Loot
 IJ_LOOT_NAME_13245 = "Kresh's Back"
@@ -2819,6 +3589,12 @@ IJ_LOOT_NAME_80710 = "Turtle Scale Shoulderguards"
 IJ_LOOT_NAME_6447 = "Worn Turtle Shell Shield"
 IJ_LOOT_NAME_6460 = "Cobrahn's Grasp"
 IJ_LOOT_NAME_6465 = "Robe of the Moccasin"
+IJ_LOOT_NAME_910027 = "Kresh's Plastron"
+IJ_LOOT_NAME_910029 = "Devourer's Crook"
+IJ_LOOT_NAME_910036 = "Everliving Lotus"
+IJ_LOOT_NAME_910040 = "Shallow Fathom Ring"
+IJ_LOOT_NAME_2190 = "Snakeswarm Robe"
+IJ_LOOT_NAME_2189 = "Serpent Scale Mantle"
 IJ_LOOT_NAME_10410 = "Leggings of the Fang"
 IJ_LOOT_NAME_5243 = "Firebelcher"
 IJ_LOOT_NAME_6632 = "Feyscale Cloak"
@@ -2859,31 +3635,106 @@ IJ_DB_DUNGEON_MARA_STORY =
 -- MARA Bosses
 IJ_DB_DUNGEON_MARA_BOSS_NAME_13282 = "Noxxion"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_13282 =
-    "Noxxion is a living embodiment of corruption. Theradras ordered her ally Lord Vyletongue to create this putrid elemental to be a powerful servant and a loyal pet to ease the princess's loneliness. Noxxion spreads its toxic essence into areas of Maraudon that have not yet withered under Theradras's malign influence."
+    "Noxxion is a living embodiment of corruption. Theradras ordered her ally Lord Vyletongue to create this putrid elemental to be a powerful servant and a loyal pet to ease the princess's loneliness. Noxxion spreads its toxic essence into areas of Maraudon that have not yet withered under Theradras's malign influence.\n\nTogether with Lord Vyletongue, Noxxion stole the two halves of Celebras's scepter."
+IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21687 = "Toxic Volley"
+IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21687 =
+    "Deals Nature damage to nearby enemies and applies a poison that deals additional Nature damage every 3 seconds for 15 seconds.\n\nRemove the poison."
+IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_22916 = "Uppercut"
+IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_22916 =
+    "Deals Physical damage to a target and knocks it back."
+IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_NAME_21707 = "Summon Noxxion's Spawns"
+IJ_DB_DUNGEON_MARA_BOSS_13282_ABILITY_EFFECT_21707 =
+    "Summons five Noxxion Spawns during the fight.\n\nDeal with the smaller elementals before resuming attacks on Noxxion."
 IJ_DB_DUNGEON_MARA_BOSS_NAME_12258 = "Razorlash"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_12258 =
     "Razorlash was made to accompany Noxxion through Maraudon. In time, this new creation became one of the princess's most cherished servants. Razorlash constantly wanders the caves alongside Noxxion, using thorny tendrils to shred any untainted plant life it can find."
+IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15584 = "Cleave"
+IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15584 =
+    "Deals Physical damage to a target and nearby allies, affecting up to three targets.\n\nKeep Razorlash facing away from the group."
+IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_15976 = "Puncture"
+IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_15976 =
+    "Causes a target to bleed, dealing Physical damage every 2 seconds for 10 seconds."
+IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_MARA_BOSS_12258_ABILITY_EFFECT_3391 =
+    "Grants two extra attacks."
 IJ_DB_DUNGEON_MARA_BOSS_NAME_12237 = "Meshlok the Harvester"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_12237 =
-    "An elusive bog beast, rarely seen among the denizens of Maraudon. It is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter it in the first place..."
+    "Meshlok the Harvester is a rare bog beast found near Poison Falls, where Maraudon's orange and purple routes converge."
 IJ_DB_DUNGEON_MARA_BOSS_NAME_12236 = "Lord Vyletongue"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_12236 =
-    "The satyr lord Vyletongue journeyed into Maraudon's depths after hearing of its corruption. Theradras was wary of the conniving demon at first, but Vyletongue proved his worth by creating an array of wretched minions, such as Noxxion and Razorlash, for the princess."
+    "The satyr lord Vyletongue journeyed into Maraudon's depths after hearing of its corruption. Theradras was wary of the conniving demon at first, but Vyletongue proved his worth by creating an array of wretched minions, such as Noxxion and Razorlash, for the princess.\n\nHis corruption poisons minds and stunts the plants of Maraudon. Even after Vylestem vines are cleansed, he retains control over them."
+IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_7964 = "Smoke Bomb"
+IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_7964 =
+    "Stuns enemies within 5 yards for 4 seconds.\n\nRemove this magic effect."
+IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21655 = "Blink"
+IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21655 =
+    "Teleports Lord Vyletongue forward and frees him from immobilizing effects."
+IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_21390 = "Multi-Shot"
+IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_21390 =
+    "Shoots a target and nearby allies, affecting up to five targets."
+IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_NAME_16100 = "Shoot"
+IJ_DB_DUNGEON_MARA_BOSS_12236_ABILITY_EFFECT_16100 =
+    "Shoots at a target, dealing Physical damage."
 IJ_DB_DUNGEON_MARA_BOSS_NAME_12225 = "Celebras the Cursed"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_12225 =
-    "Upon learning of his uncle's tragic fate, the noble Celebras swore to free Zaetar's spirit. Yet the keeper of the grove was not prepared for the horrors that awaited him in Maraudon's shadowy corridors. The dark energies permeating the area quickly overcame Celebras, filling his heart with uncontrollable rage."
+    "Upon learning of his uncle's tragic fate, the noble Celebras swore to free Zaetar's spirit. Yet the keeper of the grove was not prepared for the horrors that awaited him in Maraudon's shadowy corridors. The dark energies permeating the area quickly overcame Celebras, filling his heart with uncontrollable rage.\n\nHis sister Cavindra sends adventurers to recover the scattered pieces of his scepter. Freed from his curse, Celebras helps reunite the rod and diamond, restoring the scepter's power to travel through the caverns."
+IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21807 = "Wrath"
+IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21807 =
+    "Deals Nature damage to a target after a 2-second cast.\n\nInterrupt this spell."
+IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_12747 = "Entangling Roots"
+IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_12747 =
+    "Roots a target for up to 10 seconds, dealing Nature damage every 3 seconds.\n\nRemove this magic effect."
+IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_NAME_21968 = "Corrupt Forces of Nature"
+IJ_DB_DUNGEON_MARA_BOSS_12225_ABILITY_EFFECT_21968 =
+    "Summons three Corrupt Forces of Nature to aid Celebras for up to 60 seconds.\n\nControl or defeat the summoned creatures."
 IJ_DB_DUNGEON_MARA_BOSS_NAME_13601 = "Tinkerer Gizlock"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_13601 =
     "Tinkerer Gizlock and five other gem hunters snuck into Maraudon to mine its highly prized crystals. Their plan went horribly wrong when satyrs slaughtered everyone in the party save for Gizlock. The goblin, trapped within the caves and driven to the brink of madness, sees himself as the subterranean region's new ruler."
+IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_9143 = "Bomb"
+IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_9143 =
+    "Throws a bomb at an area, dealing Fire damage to enemies within 5 yards."
+IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_16100 = "Shoot"
+IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_16100 =
+    "Shoots at a target, dealing Physical damage."
+IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_21833 = "Goblin Dragon Gun"
+IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_21833 =
+    "Channels bursts of Fire damage every second for 8 seconds.\n\nAvoid standing in front of Gizlock while he uses the gun."
+IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_NAME_29419 = "Flash Bomb"
+IJ_DB_DUNGEON_MARA_BOSS_13601_ABILITY_EFFECT_29419 =
+    "Causes beasts in a 5-yard radius to flee in fear for 10 seconds."
 IJ_DB_DUNGEON_MARA_BOSS_NAME_12203 = "Landslide"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_12203 =
-    "For years, the ancient mountain giant known as Landslide cultivated brilliant crystal gardens in Maraudon, but Theradras enthralled the behemoth when she took up residence there. This once-stoic giant now lives only to serve his tyrannical new master."
+    "For years, the ancient mountain giant known as Landslide cultivated brilliant crystal gardens in Maraudon, but Theradras enthralled the behemoth when she took up residence there. This once-stoic giant now lives only to serve his tyrannical new master.\n\nHis body is made of marble stone, and craftspeople seek pieces of it to forge powerful weapons."
+IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_5568 = "Trample"
+IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_5568 =
+    "Deals Physical damage to enemies within 10 yards."
+IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_18670 = "Knock Away"
+IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_18670 =
+    "Deals Physical damage to a target and knocks it back."
+IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_NAME_21808 = "Summon Shardlings"
+IJ_DB_DUNGEON_MARA_BOSS_12203_ABILITY_EFFECT_21808 =
+    "Stuns nearby enemies for 8 seconds and summons Theradrim Shardlings every 2 seconds during that time.\n\nDeal with the summoned elementals."
 IJ_DB_DUNGEON_MARA_BOSS_NAME_13596 = "Rotgrip"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_13596 =
     "Rumor has it that Rotgrip has dwelled in Maraudon's subterranean waters for millennia. The famed dwarven hunter Hemet Nesingwary once proclaimed that the beast could not be found, and a number of amateur trackers accepted the challenge of seeking out the legendary creature. None of them ever returned."
+IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_NAME_15976 = "Puncture"
+IJ_DB_DUNGEON_MARA_BOSS_13596_ABILITY_EFFECT_15976 =
+    "Causes a target to bleed, dealing Physical damage every 2 seconds for 10 seconds."
 IJ_DB_DUNGEON_MARA_BOSS_NAME_12201 = "Princess Theradras"
 IJ_DB_DUNGEON_MARA_BOSS_STORY_12201 =
     "The earth elemental Theradras, Therazane the Stonemother's sole daughter, resides in Maraudon's inner sanctum. Influenced by the Old Gods, the princess transformed her home into a den of corruption and suffering. Some believe that her foul powers are tied to the spirit of her dead lover, Zaetar. If so, liberating the fallen keeper of the grove might be the only hope of cleansing Maraudon."
+IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_3391 =
+    "Grants two extra attacks."
+IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21832 = "Boulder"
+IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21832 =
+    "Throws a boulder at a target, dealing Physical damage, interrupting its spellcast, and stunning it for 2 seconds."
+IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21869 = "Repulsive Gaze"
+IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21869 =
+    "Causes nearby enemies to flee in fear for 8 seconds."
+IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_NAME_21909 = "Dust Field"
+IJ_DB_DUNGEON_MARA_BOSS_12201_ABILITY_EFFECT_21909 =
+    "Surrounds Princess Theradras with dust for 8 seconds, dealing Nature damage and knocking back enemies within 20 yards every second.\n\nMove away while Dust Field is active."
 
 -- MARA Loot
 IJ_LOOT_NAME_17746 = "Noxxion's Shackles"
@@ -2935,7 +3786,7 @@ IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_NAME_plaguemawevent = "Quest Event"
 IJ_DB_DUNGEON_RFD_BOSS_7356_ABILITY_EFFECT_plaguemawevent =
     "Begin Extinguishing the Idol with Belnistrasz in Razorfen Downs. Escort him to the idol and protect him during the ritual; Plaguemaw the Rotting appears during this quest event."
 IJ_DB_DUNGEON_RFD_BOSS_NAME_7356 = "Plaguemaw the Rotting"
-IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "A rotting abomination sent to kill any adventurers that dares enter Razorfen Downs."
+IJ_DB_DUNGEON_RFD_BOSS_STORY_7356 = "Plaguemaw the Rotting is an abomination encountered during Belnistrasz's attempt to extinguish the quilboar idol in Razorfen Downs. As the ritual draws the attention of the idol's defenders, adventurers must protect Belnistrasz and defeat Plaguemaw to see his work through."
 IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_NAME_tutenkashsummoning = "Summoning"
 IJ_DB_DUNGEON_RFD_BOSS_7355_ABILITY_EFFECT_tutenkashsummoning =
     "Ring the gong three times, defeating the enemies between activations. The first two summon waves of spiders; the third brings Tuten’kash."
@@ -2945,9 +3796,21 @@ IJ_DB_DUNGEON_RFD_BOSS_STORY_7355 =
 IJ_DB_DUNGEON_RFD_BOSS_NAME_7357 = "Mordresh Fire Eye"
 IJ_DB_DUNGEON_RFD_BOSS_STORY_7357 =
     "Through necromantic magic Death Speaker Blackthorn was able to rekindle the flames of Mordresh Fire Eye's soul, returning him to undeath. As a former shaman, Mordresh has exerted his twisted control over the elements. He burns and scorches all those who threaten the Death Speaker's work."
+IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12466 = "Fireball"
+IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12466 =
+    "Deals Fire damage to a target after a 3-second cast."
+IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_NAME_12470 = "Fire Nova"
+IJ_DB_DUNGEON_RFD_BOSS_7357_ABILITY_EFFECT_12470 =
+    "Deals Fire damage to enemies within 10 yards."
 IJ_DB_DUNGEON_RFD_BOSS_NAME_8567 = "Glutton"
 IJ_DB_DUNGEON_RFD_BOSS_STORY_8567 =
     "Living up to his name, this massive abomination has spent much of his time in Razorfen Downs gorging himself on the spoiled corpses of boars and their quilboar masters. The mass of rancid meat within his gut emanates a cloud of noxious fumes and crippling diseases, choking unfortunate adventurers who stray too close."
+IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12626 = "Disease Cloud"
+IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12626 =
+    "Periodically deals Nature damage to enemies within 5 yards.\n\nKeep ranged damage dealers and healers away from the boss."
+IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_NAME_12795 = "Enrage"
+IJ_DB_DUNGEON_RFD_BOSS_8567_ABILITY_EFFECT_12795 =
+    "Increases Glutton's attack speed by 30% as his health falls."
 IJ_DB_DUNGEON_RFD_BOSS_NAME_62679 = "Death Prophet Rakameg"
 IJ_DB_DUNGEON_RFD_BOSS_STORY_62679 =
     "As Amnennar the Coldbringer's influence expands, he has appointed Death Prophet Rakameg to oversee the collection of dark obsidian required for the Lich's most nefarious sorceries. Rakameg acts as a conduit for the malevolent essence surging through the Downs, preaching a gospel of undeath to the displaced quilboar. He is fiercely protective of the obsidian artifacts within the bastion of darkness, viewing them as the key to ensuring his master's immortal essence remains unassailable by those who seek to mend the world's fractures."
@@ -2956,7 +3819,19 @@ IJ_DB_DUNGEON_RFD_BOSS_STORY_7354 =
     "An elusive quillboar, rarely seen among the denizens of Razorfen Downs. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
 IJ_DB_DUNGEON_RFD_BOSS_NAME_7358 = "Amnennar the Coldbringer"
 IJ_DB_DUNGEON_RFD_BOSS_STORY_7358 =
-    "The lich Amnennar began plans to create a base from which to strike at Orgrimmar and Theramore. To that end, Amnennar has set his sights on recruiting the recently displaced and desperate quilboar people, promising them power over death so they can repel invaders in their lands."
+    "The lich Amnennar began plans to create a base from which to strike at Orgrimmar and Theramore. To that end, Amnennar has set his sights on recruiting the recently displaced and desperate quilboar people, promising them power over death so they can repel invaders in their lands.\n\nAccording to the reports brought to the Undercity, Amnennar maintains a direct telepathic link to Ner'zhul. His immortal essence is bound to an obsidian phylactery sought by Dark Bishop Mordren to restore a damaged scepter."
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15530 = "Frostbolt"
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15530 =
+    "Deals Frost damage to a target and reduces its movement speed by 50% for 4 seconds."
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_15531 = "Frost Nova"
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_15531 =
+    "Deals Frost damage to enemies within 10 yards and roots them for up to 8 seconds."
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_13009 = "Amnennar's Wrath"
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_13009 =
+    "Knocks a nearby enemy back.\n\nPosition yourself so the knockback does not send you into additional enemies."
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_NAME_12642 = "Summon Frost Spectres"
+IJ_DB_DUNGEON_RFD_BOSS_7358_ABILITY_EFFECT_12642 =
+    "Summons Frost Spectres to aid him as his health falls.\n\nPick up the spectres and keep them off healers."
 
 -- RFD Loot
 IJ_LOOT_NAME_10760 = "Swine Fists"
@@ -2990,30 +3865,110 @@ IJ_DB_DUNGEON_RFK_STORY =
     "Legends state that where the demigod Agamaggan fell, his blood gave rise to great masses of thorny vines. Many quilboar have taken up residence in the largest cluster of giant thorns, the Razorfen, which they revere as Agamaggan's resting place."
 
 -- RFK Bosses
+IJ_DB_DUNGEON_RFK_BOSS_NAME_6168 = "Roogug"
+IJ_DB_DUNGEON_RFK_BOSS_STORY_6168 = "Roogug is a quilboar spellcaster encountered in a side passage near the entrance to Razorfen Kraul. Warriors seek his Vial of Phlogiston to have a suit of armor made."
+IJ_DB_DUNGEON_RFK_BOSS_6168_ABILITY_EFFECT_stonerumbler = "A Stone Rumbler joins Roogug in combat."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4428 = "Death Speaker Jargba"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4428 =
     "The Death Speakers of the Death's Head tribe serve two functions: to disseminate propaganda and to discipline those who refuse to obey Charlga Razorflank and, by extension, her mysterious new allies. Jargba has made a name for himself among the Death Speakers by dominating the very minds of dissidents, forcing them to accept the will of their leaders."
+IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_9613 = "Shadow Bolt"
+IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_9613 =
+    "Deals Shadow damage to the target."
+IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_NAME_14515 = "Dominate Mind"
+IJ_DB_DUNGEON_RFK_BOSS_4428_ABILITY_EFFECT_14515 =
+    "Takes control of a player for 15 seconds."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4424 = "Aggem Thorncurse"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4424 =
-    "The commander of the Razorfen military forces, Warlord Ramtusk is a massive aging Quilboar whose thick hide bears the scars of many battles with centaur, harpies, orcs, and even tauren. In his later years, Ramtusk has embraced the company of Quilboar spirit leaders; Aggem Thorncurse and Death Speaker Jargba guide his thoughts from the spirit realm."
+    "Aggem Thorncurse is a quilboar spiritual leader in Razorfen Kraul. He calls upon a boar spirit to fight beside him."
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_6192 = "Battle Shout"
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_6192 =
+    "Increases the melee attack power of nearby allies."
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_8286 = "Summon Boar Spirit"
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_8286 =
+    "Summons a Boar Spirit to assist in combat."
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_NAME_14900 = "Chain Heal"
+IJ_DB_DUNGEON_RFK_BOSS_4424_ABILITY_EFFECT_14900 =
+    "Heals an ally and jumps to nearby allies, affecting up to three targets."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4420 = "Overlord Ramtusk"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4420 =
     "The commander of the Death's Head military forces, Overlord Ramtusk is a massive aging quilboar whose thick hide bears the scars of many battles with centaur, harpies, orcs, and even tauren. Rather than being slowed by his advanced years, Ramtusk directs his troops with the swift and confident authority of a battle-forged veteran. Striking him down would surely deal a crippling blow to the Death's Head."
+IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_9128 = "Battle Shout"
+IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_9128 =
+    "Increases the melee attack power of nearby allies."
+IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_NAME_15548 = "Thunderclap"
+IJ_DB_DUNGEON_RFK_BOSS_4420_ABILITY_EFFECT_15548 =
+    "Deals Nature damage to nearby enemies and slows their attacks and movement."
+
+IJ_DB_DUNGEON_RFK_BOSS_NAME_4438 = "Razorfen Spearhide"
+IJ_DB_DUNGEON_RFK_BOSS_STORY_4438 =
+    "A rare quilboar fighter found near Overlord Ramtusk in Razorfen Kraul."
+IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8148 = "Thorns Aura"
+IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8148 =
+    "Protects nearby allies with thorns that deal Nature damage to attackers."
+IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_NAME_8259 = "Whirling Barrage"
+IJ_DB_DUNGEON_RFK_BOSS_4438_ABILITY_EFFECT_8259 =
+    "Deals Physical damage to nearby enemies."
+IJ_LOOT_NAME_6841 = "Vial of Phlogiston"
+IJ_DB_DUNGEON_RFK_LOOT_NOTE_6841 = "Quest item for the warrior quests Fire Hardened Mail and Brutal Armor."
+IJ_LOOT_NAME_6679 = "Armor Piercer"
+IJ_LOOT_NAME_6681 = "Thornspike"
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4842 = "Earthcaller Halmgar"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4842 =
     "An elusive quillboar, rarely seen among the denizens of Razorfen Kraul. She is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter her in the first place..."
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_9532 = "Lightning Bolt"
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_9532 =
+    "Deals Nature damage to the target."
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_2484 = "Earthbind Totem"
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_2484 =
+    "Summons a totem that slows nearby enemies.\n\nDestroy the totem to remove the source of the slow."
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_NAME_stonerumbler = "Stone Rumbler"
+IJ_DB_DUNGEON_RFK_BOSS_4842_ABILITY_EFFECT_stonerumbler =
+    "A Stone Rumbler joins Halmgar in combat."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_62503 = "Rotthorn"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_62503 =
-    "Rotthorn is the living embodiment of the gnarled natural magic that has twisted the order of Razorfen Kraul into a mess of bramble and thorn. Originally thought to be a product of primitive quilboar magic, this Bramblehide elemental was actually driven to madness by a much darker, sinister presence lurking within the lair. It now manifests in a state of perpetual anger, its very heart-the Tainted Brambleheart-pulsating with a foreign energy that even the most experienced druids find inscrutable and deeply unsettling."
+    "Rotthorn is a living manifestation of the twisted thorn magic in Razorfen Kraul. The quest for the Tainted Brambleheart follows the suspicion that the quilboar’s magic has brought the thorns closer to corruption, while a strange, foreign presence has also been felt in the Kraul."
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_7102 = "Contagion of Rot"
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_7102 =
+    "A disease that slows the target’s attacks and casting. It can spread to a nearby ally when the target is hit."
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_8272 = "Mind Tremor"
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_8272 =
+    "Reduces the target’s casting speed."
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_21748 = "Thorn Volley"
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_21748 =
+    "Deals Nature damage to nearby enemies and knocks them down for 2 seconds."
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_NAME_25311 = "Corruption"
+IJ_DB_DUNGEON_RFK_BOSS_62503_ABILITY_EFFECT_25311 =
+    "Deals Shadow damage over time."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4422 = "Agathelos the Raging"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4422 =
     "Boars are revered within quilboar culture, and particularly large and tenacious ones are seen as a favor from Agamaggan. Already a powerful creature, Agathelos has been fed Kraul bat guano, which produces a maddening effect, resulting in increased stamina and strength. The Death's Head plan to utilize Agathelos as a powerful weapon to crush all who oppose them."
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8260 = "Rushing Charge"
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8260 =
+    "Briefly increases Agathelos’s movement speed and the damage of his next attack."
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8269 =
+    "Agathelos enrages twice as his health falls, increasing his attack speed and Physical damage."
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8285 = "Rampage"
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8285 =
+    "Deals Physical damage to nearby enemies and stuns them for 2.5 seconds."
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_NAME_8555 = "Left for Dead"
+IJ_DB_DUNGEON_RFK_BOSS_4422_ABILITY_EFFECT_8555 =
+    "Deals Physical damage to a target and forces it to feign death."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4425 = "Blind Hunter"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4425 =
     "An elusive bat, rarely seen among the denizens of Razorfen Kraul. It is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter it in the first place..."
 IJ_DB_DUNGEON_RFK_BOSS_NAME_4421 = "Charlga Razorflank"
 IJ_DB_DUNGEON_RFK_BOSS_STORY_4421 =
-    "The leader (or \"crone\") of the Razorfen tribes is Charlga Razorflank, a quilboar whose experimental and powerful Geomancy practices are second to none. Her meteoric rise to power and the rapidly increasing violence between quilboar tribesmen can only lead to one thing: war."
+    "The leader (or \"crone\") of the Razorfen tribes is Charlga Razorflank, a quilboar whose experimental and powerful Geomancy practices are second to none. Her meteoric rise to power and the rapidly increasing violence between quilboar tribesmen can only lead to one thing: war.\n\nFrom within Razorfen Kraul, Charlga is gathering an army. A tauren driven from the southern Barrens seeks her heart in vengeance."
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8292 = "Chain Bolt"
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8292 =
+    "Deals Nature damage that jumps to nearby enemies, striking up to three targets."
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_8361 = "Purity"
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_8361 =
+    "Makes Charlga immune to attacks and spells for 2 seconds."
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_NAME_6077 = "Renew"
+IJ_DB_DUNGEON_RFK_BOSS_4421_ABILITY_EFFECT_6077 =
+    "Heals the target over 15 seconds."
 
 -- RFK Loot
 IJ_LOOT_NAME_2816 = "Death Speaker Scepter"
@@ -3420,6 +4375,7 @@ IJ_LOOT_NAME_13398 = "Boots of the Shrieker"
 IJ_LOOT_NAME_13938 = "Bonecreeper Stylus"
 IJ_LOOT_NAME_13944 = "Tombstone Breastplate"
 IJ_LOOT_NAME_13951 = "Vigorsteel Vambraces"
+IJ_LOOT_NAME_13950 = "Detention Strap"
 IJ_LOOT_NAME_13953 = "Silent Fang"
 IJ_LOOT_NAME_13964 = "Witchblade"
 IJ_LOOT_NAME_22433 = "Don Mauricio's Band of Domination"
@@ -3445,36 +4401,100 @@ IJ_DB_DUNGEON_SFK_STORY =
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3914 = "Rethilgore"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3914 =
     "Rethilgore is one of the most vicious worgen, entrusted by Archmage Arugal to guard the prisoners who have been caught breaking into Shadowfang Keep. These include Deathstalker Adamant, Sorcerer Ashcrombe and Landen Stilwell."
+IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_NAME_7295 = "Soul Drain"
+IJ_DB_DUNGEON_SFK_BOSS_3914_ABILITY_EFFECT_7295 =
+    "Drains health from an enemy to the caster and immobilizes the target for 10 sec. Dispel this Magic effect."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3886 = "Razorclaw the Butcher"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3886 = "Razorclaw inhabits the former kitchen of Shadowfang Keep. He slaughtered many innocent humans in Shadowfang Keep when brought in by his master Arugal, hence his nickname."
+IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_NAME_7485 = "Butcher Drain"
+IJ_DB_DUNGEON_SFK_BOSS_3886_ABILITY_EFFECT_7485 =
+    "Drains the target’s power."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3887 = "Baron Silverlaine"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3887 =
     "Silverlaine was the former lord of Shadowfang Keep, but was killed when Archmage Arugal and his worgen took over the keep for their own sinister plans. He now haunts the dining room with some of his servants."
+IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_NAME_7068 = "Veil of Shadow"
+IJ_DB_DUNGEON_SFK_BOSS_3887_ABILITY_EFFECT_7068 =
+    "Reduces healing received by 75% for 15 sec. Remove this Curse promptly."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_61969 = "Prelate Ironmane"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_61969 =
     "Once a man of peerless faith, Prelate Ironmane was renowned for sermons so moving they stirred the hearts of even the most devout holy men. While his friend Father Brightcopf managed to regain his free will after the Lich King's influence waned, Ironmane was not so fortunate. Consumed by the darkness of Shadowfang Keep and the blood magic of Arugal, he remains a loyal servant to the madness within the walls. He stands as a tragic monument to fallen grace, wielding the Light he once preached as a weapon of terror against any who seek to end the Keep's curse."
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6060 = "Smite"
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6060 =
+    "Deals Holy damage to an enemy."
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_6226 = "Drain Mana"
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_6226 =
+    "Channels for 5 sec., transferring mana from the target to the caster every second. Dispel this Magic effect."
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_NAME_11711 = "Curse of Agony"
+IJ_DB_DUNGEON_SFK_BOSS_61969_ABILITY_EFFECT_11711 =
+    "Deals Shadow damage over 24 sec., with damage increasing over time. Remove this Curse."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_4278 = "Commander Springvale"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_4278 = "A loyal soldier, the ghost of Commander Springvale haunts the council room, using unholy strikes to avenge his lord, Baron Silverlaine."
+IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_1026 = "Holy Light"
+IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_1026 =
+    "Heals a friendly target."
+IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_NAME_498 = "Divine Protection"
+IJ_DB_DUNGEON_SFK_BOSS_4278_ABILITY_EFFECT_498 =
+    "Becomes immune to Physical and magical damage for 6 sec., but cannot attack or use Physical abilities during this time."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_4279 = "Odo the Blindwatcher"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_4279 =
     "Odo lives in the dilapidated wooden structure hanging precariously off the side of the keep with two pet bats, a Blood Seeker and a Vile Bat. Although he lost his eyesight long ago (hence his nickname), he has adapted to using his other senses, much like his pets."
+IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_NAME_7483 = "Howling Rage"
+IJ_DB_DUNGEON_SFK_BOSS_4279_ABILITY_EFFECT_7483 =
+    "Increases Physical damage dealt and grows in size, with stronger versions increasing these effects further."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3872 = "Deathsworn Captain"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3872 =
     "An elusive human ghost, rarely seen among the general population of Shadowfang Keep. He is said to possess lots of coveted items that many wish they could lay their hands on, if only they could encounter him in the first place..."
+IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_15584 = "Cleave"
+IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_15584 =
+    "Deals Physical damage to an enemy and nearby allies, affecting up to 3 targets."
+IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_NAME_9080 = "Hamstring"
+IJ_DB_DUNGEON_SFK_BOSS_3872_ABILITY_EFFECT_9080 =
+    "Deals Physical damage and reduces the target’s movement speed by 60% for 10 sec."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_4274 = "Fenrus the Devourer"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_4274 =
     "Fenrus is the pet of Arugal, Archmage of Shadowfang Keep. Fenrus prowls the main study of Arugal's chambers. He is unbelievably large, and it is possible the worg was subject to dark magic at the hands of Arugal or the worgen."
+IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_NAME_7125 = "Toxic Saliva"
+IJ_DB_DUNGEON_SFK_BOSS_4274_ABILITY_EFFECT_7125 =
+    "Deals Nature damage and transfers mana from the target to the caster every 6 sec. for 2 min. Remove this Poison effect."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_3927 = "Wolf Master Nandos"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_3927 = "He is the worgen master of the lesser worgs, and has his own pack which will fight heroes before they engage him. He is the last henchman of Arugal to obstruct the path."
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7487 = "Call Bleak Worg"
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7487 =
+    "Summons a Bleak Worg to aid in battle."
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7488 = "Call Slavering Worg"
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7488 =
+    "Summons a Slavering Worg to aid in battle."
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_NAME_7489 = "Call Lupine Horror"
+IJ_DB_DUNGEON_SFK_BOSS_3927_ABILITY_EFFECT_7489 =
+    "Summons a Lupine Horror to aid in battle."
 IJ_DB_DUNGEON_SFK_BOSS_NAME_4275 = "Archmage Arugal"
 IJ_DB_DUNGEON_SFK_BOSS_STORY_4275 =
     "Archmage Arugal is a former mage of Dalaran who lived within the ruins of Shadowfang Keep and was later raised from the dead in the service of the Scourge. He is most notorious for having unleashed the worgen once more unto the world by freeing them from the Emerald Dream."
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7588 = "Void Bolt"
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7588 =
+    "Deals Shadow damage to an enemy."
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7621 = "Arugal's Curse"
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7621 =
+    "Transforms an enemy into a Shadowfang Glutton and controls the target for 10 sec. Remove this Curse."
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7803 = "Thundershock"
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7803 =
+    "Deals Nature damage to nearby enemies and stuns them for 5 sec."
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_NAME_7586 = "Shadow Port"
+IJ_DB_DUNGEON_SFK_BOSS_4275_ABILITY_EFFECT_7586 =
+    "Teleports to another location."
 
 -- SFK Loot
 IJ_LOOT_NAME_6953 = "Verigan's Fist"
 IJ_LOOT_NAME_6776 = "Tome of Valor"
 IJ_LOOT_NAME_80713 = "Padded Keeper Tunic"
 IJ_LOOT_NAME_80714 = "Binding Chain"
+IJ_LOOT_NAME_5254 = "Rugged Spaulders"
+IJ_LOOT_NAME_910013 = "Scripture of Ancestral Sermons"
+IJ_LOOT_NAME_910015 = "Prelate's Sacred Texts"
+IJ_LOOT_NAME_910081 = "Rugged Drape"
+IJ_LOOT_NAME_910083 = "Butcher's Band"
+IJ_LOOT_NAME_910084 = "Silverlaine's Family Jewel"
+IJ_LOOT_NAME_910101 = "Odo's Remorse"
 IJ_LOOT_NAME_1292 = "Butcher's Cleaver"
 IJ_LOOT_NAME_6226 = "Bloody Apron"
 IJ_LOOT_NAME_6633 = "Butcher's Slicer"
@@ -3868,7 +4888,7 @@ IJ_DB_DUNGEON_GC_STORY =
 -- GC Bosses
 IJ_DB_DUNGEON_GC_BOSS_NAME_61419 = "Matthias Holtz"
 IJ_DB_DUNGEON_GC_BOSS_STORY_61419 =
-    "WhiIn the wake of the worgen outbreak, Holtz and his detachment enforced a strict lockdown over the city’s entrance district after it was overrun, sealing it off in a desperate attempt to contain the chaos. Though little is known of the man himself, his role in those frantic hours endures as a testament to the grim measures taken to preserve what remained of Gilneas."
+    "In the wake of the worgen outbreak, Holtz and his detachment enforced a strict lockdown over the city’s entrance district after it was overrun, sealing it off in a desperate attempt to contain the chaos. Though little is known of the man himself, his role in those frantic hours endures as a testament to the grim measures taken to preserve what remained of Gilneas."
 IJ_DB_DUNGEON_GC_BOSS_NAME_61420 = "Packmaster Ragetooth"
 IJ_DB_DUNGEON_GC_BOSS_STORY_61420 =
     "As leader of the Darkpelt pack, he spearheaded the worgen assault that overran the city’s entrance, turning once-guarded streets into hunting grounds. His ferocity forced the crown’s soldiers to seal the district under strict lockdown, dispatching royalist detachments to contain the spread and cull the beasts within."
@@ -3882,13 +4902,13 @@ IJ_DB_DUNGEON_GC_BOSS_NAME_61423 = "Marshal Magnus Greystone"
 IJ_DB_DUNGEON_GC_BOSS_STORY_61423 =
     "The history of Marshal Magnus Greystone remains largely unwritten, yet what little is known speaks of a life spent in constant war. A veteran of the Second War, he served as Marshal throughout the orcish incursions, standing as a steadfast defender of Gilneas in its darkest hours. Years later, as civil war consumed the kingdom, Greystone commanded the defenses of Gilneas City, holding the line not only against invaders, but against the very people he once fought to protect. Even so, his deeds were never fully recorded, leaving behind only the memory of a soldier who never abandoned his post."
 IJ_DB_DUNGEON_GC_BOSS_NAME_61605 = "Horsemaster Levvin"
-IJ_DB_DUNGEON_GC_BOSS_STORY_61605 = "Information on Horsemaster Levvin is currently limited, though he is recognized as a confirmed dweller of the heavily fortified Gilneas City."
+IJ_DB_DUNGEON_GC_BOSS_STORY_61605 = "Horsemaster Levvin tends the stables of Greymane Tower in Gilneas City."
 IJ_DB_DUNGEON_GC_BOSS_NAME_61263 = "Harlow Family"
 IJ_DB_DUNGEON_GC_BOSS_STORY_61263 =
-    "Regent-Lady Celia and Regent-Lord Mortimer Harlow are the secret architects of the kingdom's decay. In truth, they are Dragonkin of the Black Dragonflight who have long manipulated the pride of Gilneas to stoke civil war and conflict. Their evil machinations are the root of the draconic influence that must be undone to save the land."
+    "Regent-Lady Celia and Regent-Lord Mortimer Harlow are the secret architects of the kingdom's decay. In truth, they are Dragonkin of the Black Dragonflight who have long manipulated the pride of Gilneas to stoke civil war and conflict. Their evil machinations are the root of the draconic influence that must be undone to save the land.\n\nThe Harlows also conspired with Father Lycan, a worgen bloodmage whose dark practices they tolerated when these served their ambitions. Celia's journal offers a clue to his activities."
 IJ_DB_DUNGEON_GC_BOSS_NAME_61418 = "Genn Greymane"
 IJ_DB_DUNGEON_GC_BOSS_STORY_61418 =
-    "The stubborn and proud King of Gilneas was once a legendary force within the Alliance, but he now presides over a crumbling kingdom. Within the Greymane Tower, he guards the Shard of Midnight-a corrupting artifact bestowed upon him by Lord Prestor. Though his grip on the nation has slipped, his power and pride make him a dangerous quarry for any who seek to end his reign."
+    "The stubborn and proud King of Gilneas was once a legendary force within the Alliance, but he now presides over a crumbling kingdom. Within the Greymane Tower, he guards the Shard of Midnight-a corrupting artifact bestowed upon him by Lord Prestor. Though his grip on the nation has slipped, his power and pride make him a dangerous quarry for any who seek to end his reign.\n\nThe struggle for his crown has drawn opposing powers into the city. Gilnean rebels seek to name Liam Greymane king, while agents of the Forsaken are sent to take Genn's head and prevent him from regaining control."
 
 -- GC Loot
 IJ_LOOT_NAME_61305 = "Darkwatch Pants"
@@ -3949,14 +4969,33 @@ IJ_DB_DUNGEON_CG_BOSS_STORY_92107 =
 IJ_DB_DUNGEON_CG_BOSS_NAME_92109 = "Keeper Ranathos"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92109 =
     "Keeper Ranathos was originally stationed at the grove to repel the spreading taint, but his own erratic reports eventually signaled a tragic failure. Now fully corrupted and warped, he embodies the very evil he once fought, serving as a grim warning of the darkness that has taken hold beneath the waterfalls of Mystral Lake."
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_derangedancients = "Call Deranged Ancients"
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_derangedancients =
+    "Ranathos calls nearby Deranged Ancients into the fight.\n\nClear the surrounding area before pulling him."
+IJ_DB_DUNGEON_CG_BOSS_NAME_92128 = "Liferoot and Treeshade"
+IJ_DB_DUNGEON_CG_BOSS_STORY_92128 = "Liferoot and Treeshade are elite wardens in the Crescent Grove, once a quiet retreat for druids. They fight alongside two Twisted Ancients while corruption spreads through the grove."
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_twistedancients = "Twisted Ancients"
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_twistedancients = "Two Twisted Ancients assist the wardens in combat."
 IJ_DB_DUNGEON_CG_BOSS_NAME_92108 = "High Priestess A'lathea"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92108 =
     "Information regarding High Priestess A'lathea is absent from current Cenarion Circle research, leaving her as a shadowy figure known only to reside within the deeper reaches of the Crescent Grove."
+IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_starfire = "Starfire"
+IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
+    "Deals Arcane damage to a target."
+IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Moonfire"
+IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
+    "Deals Arcane damage to all players and continues to damage them over time."
 IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis the Deceiver"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Beyond his reputation as a hostile and cunning presence inside the grove, Fenektis the Deceiver remains a total enigma to scholars and adventurers alike."
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Blade Flurry"
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_bladeflurry =
+    "Fenektis uses Blade Flurry early in the fight.\n\nKeep players who do not need to be in melee away from him."
 IJ_DB_DUNGEON_CG_BOSS_NAME_92110 = "Master Raxxieth"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
     "Identified as the core of the rot within the Crescent Grove, Master Raxxieth is the sinister architect of the region's downfall. He thrives on the misery and madness he has sown among both the furbolg and the druidic keepers, and his removal is the only hope for preventing the corruption from spreading as far as Mulgore."
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "Group Stun"
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
+    "Raxxieth stuns all players when he reaches 50% health."
 
 -- CG Loot
 IJ_LOOT_NAME_83220 = "Groveweald Tribal Necklace"
@@ -3969,6 +5008,10 @@ IJ_LOOT_NAME_83226 = "Bands of Ranathos"
 IJ_LOOT_NAME_83227 = "Glademender's Robes"
 IJ_LOOT_NAME_83228 = "Treads of the Keeper"
 IJ_LOOT_NAME_83229 = "Circlet of Cenarius"
+IJ_LOOT_NAME_83230 = "Warden's Vest"
+IJ_LOOT_NAME_83231 = "Crescent Grove Staff"
+IJ_LOOT_NAME_83232 = "Thornstrand Sash"
+IJ_DB_DUNGEON_CG_LOOT_NOTE_WARDENS = "Drops from either Warden Liferoot or Warden Treeshade. The chance shown is per warden."
 IJ_LOOT_NAME_83210 = "Crescent Sigil"
 IJ_LOOT_NAME_83211 = "Moontouched Shoulders"
 IJ_LOOT_NAME_83209 = "Sentinel's Moonslicer"
@@ -3986,7 +5029,7 @@ IJ_LOOT_NAME_83216 = "Blood-Spattered Helm"
 -- HQ
 IJ_DB_DUNGEON_HQ_NAME = "Hateforge Quarry"
 IJ_DB_DUNGEON_HQ_STORY =
-    "Excavated deep within the Burning Steppes, the Hateforge Quarry was originally the brainchild of Orvak Sternrock, designed to expand the reach of the Dark Iron Miners Union. However, underhanded deceit led to Orvak's removal as High Foreman, replaced by the fraudulent Bargul Blackhammer. Since then, the quarry has become a hive of illicit activity; rumors swirl of a volatile 'Hateforge Brew' being concocted in secret, while acid-born elementals manifest in the potent runoff pools. Most concerning to King Magni Bronzebeard and the Horde alike is the arrival of the Twilight's Hammer, who have moved into the depths to exploit the Dark Iron's labor for their own apocalyptic ends."
+    "Deep in the Burning Steppes, Bargul Blackhammer proposed the Hateforge Quarry to the Dark Iron Senate. With its backing, he ousted High Foreman Orvak Sternrock, and the miners who stayed loyal to Orvak were enslaved. Rumors of a secret Hateforge Brew now circulate as the Twilight's Hammer exploits the Dark Iron's work in the depths."
 
 -- HQ Bosses
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60735 = "High Foreman Bargul Blackhammer"
@@ -3997,9 +5040,10 @@ IJ_DB_DUNGEON_HQ_BOSS_STORY_60736 =
     "With an ego that rivals the masters of Blackrock Spire, Engineer Figgles is an arrogant mastermind who insists on branding every mechanical creation with his own name. He oversees the quarry's complex machinery and the mysterious plans involving dragon whelpings. His technical genius is matched only by his narcissism, making him a primary target for the Blackrock Clan who seek to halt the Dark Iron's technological expansion."
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60829 = "Corrosis"
 IJ_DB_DUNGEON_HQ_BOSS_STORY_60829 =
-    "The acid pools within the Hateforge Quarry are so incredibly potent that they eventually gave birth to a malevolent entity of pure dissolution. Manifested from the chemical runoff of the Dark Iron's secret brewing process, Corrosis is a being of shifting, corrosive liquid. Its very essence is sought by master smiths like Frig Thunderforge, who believe the elemental's core holds the key to tempering weapons of unimaginable power."
+    "Corrosis emerged from the potent acid pools of Hateforge Quarry. Frig Thunderforge seeks its essence to forge a weapon together with the Heart of Landslide."
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60734 = "Hatereaver Annihilator"
-IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 = "While confirmed to be a resident of the Hateforge Quarry, little else is known about the Hatereaver Annihilator or the role it plays within the excavation."
+IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 =
+    "The Hatereaver Annihilator is a Dark Iron war golem that guards the inner passages of Hateforge Quarry."
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "Har'gesh Doomcaller"
 IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
     "Har'gesh Doomcaller is the shadow behind the Dark Iron's toil, overseeing the Twilight's Hammer's operations from the deepest reaches of the quarry. His presence is a direct threat to the safety of the kingdom, prompting both the Alliance and the Horde to demand his removal to prevent the cult's influence from spreading further."
@@ -4126,7 +5170,8 @@ IJ_DB_DUNGEON_DMR_BOSS_NAME_62066 = "Cavernweb Broodmother"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62066 =
     "The Dragonmaw orcs have used their dark arts to enslave and magically enhance the arachnids living within the mining shafts of Grim Batol. The Cavernweb Broodmother is the terrifying result of these rituals, possessing an unparalleled poison that causes agonizing pain. She and her enhanced brood act as a lethal defense mechanism, protecting the deeper reaches of the retreat from any who would disrupt the clan's operations."
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62067 = "Web Master Torkon"
-IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 = "Little information is available regarding Web Master Torkon, though his presence has been noted as a significant inhabitant of the Dragonmaw Retreat."
+IJ_DB_DUNGEON_DMR_BOSS_STORY_62067 =
+    "A Dragonmaw orc in the spider-infested tunnels of the retreat, Torkon carries the Fragment of Algoron, one of the two stone fragments needed to activate the Pedestal of Unity."
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62071 = "Garlok Flamekeeper"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62071 =
     "Garlok is a powerful pyremaster who nurtures the 'Eternal Flame,' a source of potent energy kept hidden by the orcs' primitive sorcery. He protects this ancient magic with a fanatical devotion, using the flame to power the Dragonmaw's machinations. For those seeking to undermine the clan or claim the relic for the Dark Lady, Garlok stands as a wall of incinerating heat."
@@ -4140,7 +5185,8 @@ IJ_DB_DUNGEON_DMR_BOSS_NAME_62070 = "Overlord Blackheart"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62070 =
     "A true monster through and through, Overlord Blackheart is the architect of the vicious raiding parties that plague the Wetlands. Responsible for the abduction and death of many citizens of Menethil Harbor, he is the iron fist of the Dragonmaw veterans. As the primary military leader within the retreat, his demise is essential to ensuring the safety of the southern lands."
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62038 = "Elder Hollowblood"
-IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 = "Records regarding Elder Hollowblood are remarkably scarce, aside from the fact that he is a confirmed denizen of the Dragonmaw Retreat."
+IJ_DB_DUNGEON_DMR_BOSS_STORY_62038 =
+    "Hollowblood is a Dragonmaw elder who wields the elements. He calls down lightning and uses totems to harness fire and earth."
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62072 = "Searistrasz"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62072 =
     "The brother of Nydiszanz, Searistrasz is a noble red dragon currently suffering the 'plight of submission.' Enslaved by the Dragonmaw using the power of the Demon Soul, he is forced to follow their heinous bidding within the ancient mines. His painful cries echo through the caverns, a tragic testament to the orcs' continued subjugation of the Red Dragonflight."
@@ -4161,6 +5207,7 @@ IJ_LOOT_NAME_58042 = "Venomtouched Gloves"
 IJ_LOOT_NAME_58043 = "Cavern Silk Trousers"
 IJ_LOOT_NAME_37009 = "Cavernweb Hatchling"
 IJ_LOOT_NAME_41874 = "Fragment of Algoron"
+IJ_LOOT_NAME_41875 = "Fragment of Dathronag"
 IJ_LOOT_NAME_41566 = "Webmaster's Ring"
 IJ_LOOT_NAME_41567 = "Cavernrock Stompers"
 IJ_LOOT_NAME_41568 = "Torkon's Belt"
@@ -4232,17 +5279,17 @@ IJ_DB_DUNGEON_SWR_BOSS_NAME_62652 = "Subjugator Halthas Shadecrest"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62652 = "Aside from his established presence within the ruins of Stormwrought Castle, very little is known about the past or the specific motives of Subjugator Halthas Shadecrest."
 IJ_DB_DUNGEON_SWR_BOSS_NAME_62664 = "Mycellakos"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62664 =
-    "Mycellakos is a massive, living fungus that originated from a source of contamination deep beneath the ruined castle. Its core radiates a dark, twisted magic that has brought the surrounding fungi into a state of unnatural life. As the primary infector of the isle, it must be purged to stop the spread of its necrotic tissue."
+    "The living fungi found on Balor bear traces of dark magic. After examining samples, the investigator suspects that they all sprang from a larger fungus beneath the ruined castle. Mycellakos may be that source."
 IJ_DB_DUNGEON_SWR_BOSS_NAME_62661 = "Eldermaw the Primordial"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62661 = "The primordial beast known as Eldermaw remains an enigma to scholars, with no documentation existing to explain its habitation within the Stormwrought Ruins."
 IJ_DB_DUNGEON_SWR_BOSS_NAME_62665 = "Lady Drazare"
-IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Historical accounts are silent regarding Lady Drazare; she is recognized solely as one of the powerful entities dwelling within the ruins of Balor."
-IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for"
+IJ_DB_DUNGEON_SWR_BOSS_STORY_62665 = "Lady Drazare is a winged demon who oversees the experiments carried out deep within Stormwrought Castle. She holds a fragment of Arthur of Balor's soul, keeping his spirit bound to his former home."
+IJ_DB_DUNGEON_SWR_BOSS_NAME_62673 = "Ighal'for and Mergothid"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62673 =
-    "A high-ranking and powerful warlock of the Shadow Council, Ighal'for is a disciple of the deranged Cho'gall. He wields a broken Bloodstone Pendant to channel void energies and summon aberrations from beyond the Nether. His fanatical devotion to his demon overlords makes him the primary architect of the horrors currently unfolding within the castle."
+    "Ighal'for, a warlock of the Shadow Council and disciple of Cho'gall, used the broken Bloodstone Pendant to summon Mergothid into Azeroth. The beholder is the demon the Council sought to bring through from beyond the Nether."
 IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Remains of the Innocent"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62670 =
-    "This haunting abomination was born from the cruel intent of the Shadow Council, manifesting as a mass of tormented young souls. O'jin and other sensitive spirits can hear the cries of these poor children, who were used as raw materials for the Council's vile experiments. Only by slaying this abomination can the innocent souls finally be set free."
+    "This haunting abomination was born from the cruel intent of the Shadow Council, manifesting as a mass of tormented young souls. O'jin and other sensitive spirits can hear the cries of these poor children, who were used as raw materials for the Council's vile experiments. Only by slaying this abomination can the innocent souls finally be set free.\n\nThe creature leaves behind a small wooden sword, badly corroded by the ooze. Part of the name engraved on its hilt can still be read."
 
 -- SWR Loot
 IJ_LOOT_NAME_58135 = "Dagger of Whispered Madness"
@@ -4302,37 +5349,52 @@ IJ_DB_DUNGEON_FH_STORY =
     "Nestled deep within the frozen peaks of Dun Morogh, Frostmane Hollow has been the stronghold of the Frostmane tribe since long before the dwarves carved their great halls into the mountain. Once a proud and expansive people, the Frostmane have been pushed further and further into the cold by Ironforge's relentless expansion; their hunting grounds seized, their shrines defiled. What remains of the tribe has grown feral with fury, conducting raids on dwarven settlements with a ferocity born not of savagery, but of desperation. To the Frostmane, this is not war. It is survival."
 
 -- FH Bosses
+IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_3143 = "Glacial Roar"
+IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_3143 =
+    "Deals Frost damage to enemies within 10 yards and stuns those within 5 yards for 3 sec.\n\nDispel this Magic effect."
 IJ_DB_DUNGEON_FH_BOSS_NAME_tansha = "Tan'sha the Sleek"
-IJ_DB_DUNGEON_FH_BOSS_STORY_tansha = "Frostmane Hollow keeps its secrets well - Tan'sha the Sleek among them."
+IJ_DB_DUNGEON_FH_BOSS_STORY_tansha =
+    "Tan’sha is a snow leopard found alongside Handler Oboka in Frostmane Hollow. Shandlar Thethis seeks its flawless white pelt for a mantle commissioned by Astalor of House Sunsworn."
 IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tansha = "Tan'sha the Sleek"
-IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_tanshaintimidatingshout = "Intimidating Shout"
-IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_tanshaintimidatingshout = "Tan'sha shouts at nearby enemies, causing them to flee in fear for 8 seconds."
+IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_19134 = "Intimidating Shout"
+IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_19134 =
+    "Causes the primary target to cower in fear and nearby enemies to flee for 8 sec."
 IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_oboka = "Handler Oboka"
 IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_NAME_obokamendpet = "Mend Pet"
 IJ_DB_DUNGEON_FH_BOSS_tansha_ABILITY_EFFECT_obokamendpet = "Oboka stops fighting to heal Tan'sha."
 IJ_DB_DUNGEON_FH_BOSS_NAME_ubukaz = "Battlemaster Ubukaz"
-IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz = "No chronicle, no record, no account - Battlemaster Ubukaz exists beyond the reach of history entirely."
-IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_enrage = "Enrage"
-IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_enrage = "At 20% remaining health, Ubukaz becomes enraged, increasing the damage he deals to his enemies significantly."
+IJ_DB_DUNGEON_FH_BOSS_STORY_ubukaz =
+    "Ubukaz is a revered Frostmane fighter who rallies the tribe’s warriors to battle. Ironforge’s scouts have traced the troll threat in Dun Morogh to his stronghold in Frostmane Hollow."
+IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_NAME_28131 = "Enrage"
+IJ_DB_DUNGEON_FH_BOSS_ubukaz_ABILITY_EFFECT_28131 =
+    "At 20% health, becomes enraged, increasing attack speed by 40% and damage dealt by 25%."
 IJ_DB_DUNGEON_FH_BOSS_NAME_kanza = "Kan'za the Seer"
 IJ_DB_DUNGEON_FH_BOSS_STORY_kanza = "Those who have entered Frostmane Hollow and lived to speak of Kan'za the Seer are, if they exist at all, silent on the matter."
 IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaadds = "Kan'za's Adds"
 IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaadds = "Kan'za starts the fight with two Frostmane Snowcaller that will assist him.\n\nThese adds should be prioritized by the damage dealers over the boss"
 IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzaaddsfrostbolt = "Frostbolt"
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt = "The Frostmane Snowcaller casts a frostbolt at his target, dealing frost damage and slowing them."
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzablizzard = "Blizzard"
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzablizzard = "Kan'za casts a chilling blizzard, dealing frost damage in an area of effect."
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_kanzafrostbolt = "Frostbolt"
-IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzafrostbolt = "Kan'za casts a frostbolt at his target, dealing frost damage and slowing them."
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_kanzaaddsfrostbolt =
+    "Deals Frost damage and reduces the target’s movement speed by 40% for 6 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_6141 = "Blizzard"
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_6141 =
+    "Channels Frost damage into an area for 8 sec.\n\nMove out of the affected area."
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_NAME_837 = "Frostbolt"
+IJ_DB_DUNGEON_FH_BOSS_kanza_ABILITY_EFFECT_837 =
+    "Deals Frost damage and reduces the target’s movement speed by 40% for 6 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_41592 = "Frostmane Ritual"
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_41592 =
+    "The Ritualists channel healing into Hailar every second. Kill them to stop the healing."
 IJ_DB_DUNGEON_FH_BOSS_NAME_hailar = "Hailar the Frigid"
 IJ_DB_DUNGEON_FH_BOSS_STORY_hailar = "The frozen depths of Frostmane Hollow have claimed many lives; whether any of them ever learned who Hailar the Frigid truly was remains unknown."
 IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailaradds = "Frostmane Ritualists"
 IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailaradds =
     "Hailar starts the fight with five Frostmane Ritualists that will keep on healing him as long as they are alive.\n\nThe group needs to kill these adds before being able to kill Hailar."
 IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_16803 = "Flash Freeze"
-IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_16803 = "Hailar casts a flash freeze, blasting all enemies within 10 yards for 56 frost damage and freezing them in place for up to 5 seconds."
-IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_hailarfrostbolt = "Frostbolt"
-IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_hailarfrostbolt = "Hailar casts a frostbolt at his target, dealing frost damage and slowing them."
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_16803 =
+    "Deals Frost damage to enemies within 10 yards and stuns them for up to 5 sec.\n\nDispel this Magic effect."
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_NAME_8406 = "Frostbolt"
+IJ_DB_DUNGEON_FH_BOSS_hailar_ABILITY_EFFECT_8406 =
+    "Deals Frost damage and reduces the target’s movement speed by 40% for 7 sec.\n\nDispel this Magic effect."
 
 -- FH Loot
 IJ_LOOT_NAME_213 = "Ice-Stitched Cuffs"
@@ -4355,25 +5417,86 @@ IJ_DB_DUNGEON_WHC_STORY =
 
 -- WHC Bosses
 IJ_DB_DUNGEON_WHC_BOSS_NAME_vortalus = "Ambassador Vortalus"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus = "Windhorn Canyon holds no record of Ambassador Vortalus - only the title, and the threat it implies."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_vortalus =
+    "Ambassador Vortalus stands at the center of an alliance between air elementals and the Blackwind tauren occupying Windhorn Canyon. An edict traced by the Earthen Ring reveals that the elementals coordinated an attack while the order’s defenses were weakened. The purpose of their pact remains uncertain, prompting Shovu to send a shaman to banish Vortalus before their designs can advance."
 IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_6982 = "Gust of Wind"
-IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 = "Vortalus stuns a random enemy, rendering them unable to move or attack for 4 seconds."
-IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_vortaluschainlightning = "Chain Lightning"
-IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_vortaluschainlightning = "Vortalus creates a lightning bolt that chains between all enemies."
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_6982 =
+    "Stuns nearby enemies for 4 sec."
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_22355 = "Chain Lightning"
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_22355 =
+    "Deals Nature damage with lightning that arcs between up to 3 targets."
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_NAME_36578 = "Engulfing Vortex"
+IJ_DB_DUNGEON_WHC_BOSS_vortalus_ABILITY_EFFECT_36578 =
+    "Deals Nature damage to nearby enemies every 3 sec. and reduces their chance to hit by 10%."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_pathun = "Pathun Duskhide"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun = "Whatever brought Pathun Duskhide to the canyon, it was not recorded. Whatever kept him there, even less so."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_pathun =
+    "Pathun Duskhide is the Master of Hunt within Windhorn Canyon. Armed with hooked nets and a hunter’s brutal strength, he turns the occupied canyon into his hunting ground and brings down intruders with crushing stomps."
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_14030 = "Hooked Net"
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_14030 =
+    "Deals Physical damage to an enemy and roots them for 10 sec."
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_11554 = "Demoralizing Shout"
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_11554 =
+    "Reduces the melee attack power of nearby enemies for 30 sec."
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_NAME_6266 = "Kodo Stomp"
+IJ_DB_DUNGEON_WHC_BOSS_pathun_ABILITY_EFFECT_6266 =
+    "Deals Physical damage to nearby enemies and stuns them for 3 sec."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_ahgktos = "Ahgk'tos the Pure"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos = "Pure in what regard, and by whose measure - those who might have answered are long gone from Windhorn Canyon."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_ahgktos =
+    "Ahgk’tos the Pure is a wind serpent found within Windhorn Canyon. Lightning gathers around the creature, forming a shield against attackers and storm clouds that scour the surrounding ground. The origin of its title remains unknown."
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_23105 = "Lightning Cloud"
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_23105 =
+    "Creates a lightning cloud that deals Nature damage immediately and every 5 sec. for 15 sec. Move out of the affected area."
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_12882 =
+    "Knocks back enemies in a cone in front of the caster."
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_NAME_945 = "Lightning Shield"
+IJ_DB_DUNGEON_WHC_BOSS_ahgktos_ABILITY_EFFECT_945 =
+    "Surrounds the caster with 3 charges of lightning that deal Nature damage to attackers. Each retaliation consumes a charge. Dispel this Magic buff."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_walgan = "Walgan Bloodcaller"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan = "The name Walgan Bloodcaller has passed through no chronicle, left no mark - nothing but the name itself."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_walgan =
+    "Walgan Bloodcaller serves as the Master of Arms within Windhorn Canyon. His cleaving strikes and crushing stomps make him a formidable opponent for anyone seeking passage through the occupied stronghold, while his fury drives him to even greater violence when challenged."
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16044 = "Cleave"
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16044 =
+    "Deals Physical damage to an enemy and nearby allies."
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_16727 = "War Stomp"
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_16727 =
+    "Deals Physical damage to nearby enemies and stuns them for 5 sec."
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_NAME_28131 = "Enrage"
+IJ_DB_DUNGEON_WHC_BOSS_walgan_ABILITY_EFFECT_28131 =
+    "Increases damage dealt and attack speed."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_narlgom = "Bonespeaker Narlgom"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom = "Among the Grimtotem who seized Windhorn Canyon, Bonespeaker Narlgom is counted - and that is, in full, the extent of what is known."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_narlgom =
+    "Bonespeaker Narlgom wields bone armor and destructive fire magic within Windhorn Canyon. His incantations call upon Rotag, binding his name to the dark rites practiced in the occupied stronghold. Those who confront him must contend with both his protective sorcery and the fire he rains upon them."
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_11445 = "Bone Armor"
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_11445 =
+    "Surrounds the caster with bone armor that absorbs damage for up to 60 sec. Dispel this Magic buff."
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_57747 = "Rain of Fire"
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_57747 =
+    "Channels a rain of fire that deals Fire damage in an area every 3 sec. for 9 sec. Move out of the affected area."
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_NAME_42004 = "Summon Rotag"
+IJ_DB_DUNGEON_WHC_BOSS_narlgom_ABILITY_EFFECT_42004 =
+    "Calls upon Rotag with a 5 sec. cast."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_stormhoof = "Prophet Stormhoof"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof = "Prophets speak of things to come. If Prophet Stormhoof ever did, no one was left to write it down."
-IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_stormhoofcorruption = "Corruption"
-IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_stormhoofcorruption = "Stormhoof corrupts a random enemy, dealing shadow damage over time."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_stormhoof =
+    "Prophet Stormhoof leads the Deathtotem, a secretive branch of the Grimtotem that seeks power through dealings with dark forces. From Windhorn Canyon, his followers threaten the fragile peace between the tauren tribes. When reports of the cult reach Cairne Bloodhoof, the High Chieftain calls for Stormhoof’s death to end its schemes and preserve the tribes’ unity."
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11672 = "Corruption"
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11672 =
+    "Corrupts a random enemy, dealing Shadow damage every 3 sec. for 18 sec. Dispel this Magic effect."
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_11712 = "Curse of Agony"
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_11712 =
+    "Deals Shadow damage over 24 sec., with damage increasing over time. Remove this Curse."
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_NAME_57748 = "Wail of Souls"
+IJ_DB_DUNGEON_WHC_BOSS_stormhoof_ABILITY_EFFECT_57748 =
+    "Deals Shadow damage to nearby enemies, burns their mana and knocks them back."
 IJ_DB_DUNGEON_WHC_BOSS_NAME_shalk = "Chieftain Shalk Blackwind"
-IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk = "He conquered. He rules. Beyond that, the canyon offers nothing of Chieftain Shalk Blackwind."
+IJ_DB_DUNGEON_WHC_BOSS_STORY_shalk =
+    "Chieftain Shalk Blackwind rules the Blackwind tauren occupying Windhorn Canyon, once a home and sanctuary of the Windhorn tribe. The Grimtotem conquest drove the former inhabitants into exile and left their ancestral relics at risk. As adventurers push into the seized stronghold, Shalk stands as its final defender, backed by his loyal bloodguards."
+IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_19471 = "Berserker Charge"
+IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_19471 =
+    "Charges at an enemy, dealing Physical damage and knocking them back."
+IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_NAME_41121 = "Flame of Shalk"
+IJ_DB_DUNGEON_WHC_BOSS_shalk_ABILITY_EFFECT_41121 =
+    "Deals Fire damage every 5 sec. and reduces healing received by 50% for 60 sec."
 
 -- WHC Loot
 IJ_LOOT_NAME_33048 = "Heart of Windhorn"
@@ -5886,6 +7009,8 @@ IJ_LOOT_NAME_33087 = "Libram of Ardour"
 IJ_LOOT_NAME_33083 = "Elementium Sharpening Stone"
 IJ_LOOT_NAME_33084 = "Pristine Chromatic Scale"
 IJ_LOOT_NAME_33085 = "Over-Tinkered Lens"
+IJ_LOOT_NAME_33090 = "Totem of Distant Tremors"
+IJ_LOOT_NAME_33097 = "Idol of Acidity"
 IJ_LOOT_NAME_16904 = "Stormrage Bracers"
 IJ_LOOT_NAME_16911 = "Bloodfang Bracers"
 IJ_LOOT_NAME_16918 = "Netherwind Bindings"
@@ -6519,6 +7644,7 @@ IJ_LOOT_NAME_61191 = "Schematic: Intricate Gyroscope Goggles"
 IJ_LOOT_NAME_61192 = "Pattern: Inscribed Runic Bracers"
 IJ_LOOT_NAME_61219 = "Formula: Enchant Boots - Superior Stamina"
 IJ_LOOT_NAME_61739 = "Formula: Enchant Boots - Vampirism"
+IJ_LOOT_NAME_61674 = "Overcharged Ley Energy"
 IJ_LOOT_NAME_70001 = "Formula: Enchant Gloves - Arcane Power"
 IJ_LOOT_NAME_61256 = "Leggings of the Misty Marsh"
 IJ_LOOT_NAME_61257 = "Cloudplate Wristguards"
@@ -7703,7 +8829,8 @@ IJ_LOOT_NAME_41830 = "Mosshide Ring"
 
 -- Quest 41774
 IJ_QUEST_NAME_41774 = "Pedestal of Unity"
-IJ_QUEST_OBJECTIVE_41774 = ""
+IJ_QUEST_OBJECTIVE_41774 =
+    "Collect the Fragment of Algoron from Web Master Torkon and the Fragment of Dathronag from the Chest of Dathronag. Place both fragments into the Pedestal of Unity to obtain the Lower Reserve Key, which opens the Lower Reserve Gate."
 IJ_NPC_NAME_2020220 = "Pedestal of Unity"
 IJ_LOOT_NAME_41876 = "Lower Reserve Key"
 
