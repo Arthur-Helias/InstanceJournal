@@ -7678,28 +7678,244 @@ if GetLocale() == "zhCN" then
     -- AQ40 Bosses
     IJ_DB_RAID_AQ40_BOSS_NAME_15263 = "预言者斯克拉姆"
     IJ_DB_RAID_AQ40_BOSS_STORY_15263 = "先知斯克拉姆是安其拉重要的宗教领袖，也是《克苏恩预言》的作者。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_747 = "召唤镜像"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_747 =
+        "斯克拉姆在生命值约为75%、50%和25%时召唤两个镜像。镜像出现后立即接住。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_785 = "真正的实现"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_785 =
+        "精神控制一名玩家。对该玩家使用控制技能，直到效果结束。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_4801 = "传送"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_4801 =
+        "斯克拉姆和镜像会在平台之间传送。坦克应在新位置接住它们。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26192 = "魔爆术"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26192 =
+        "对附近的敌人造成奥术伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26194 = "地震术"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26194 =
+        "对一名玩家造成自然伤害。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15544 = "异种虫皇族"
     IJ_DB_RAID_AQ40_BOSS_STORY_15544 =
         "异种蝎王族由克里领主、亚乌吉公主和维姆组成。这个致命的三人组通过协调昆虫群来为其拉帝国服务。他们作为一个有凝聚力的整体进行战斗，如果自己的一个人在战斗中倒下，他们就会陷入血腥的愤怒之中。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_lordkri = "克里勋爵"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_lordkri =
+        "克里勋爵会使团队中毒。远离他死亡时留下的毒云。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25812 = "毒性箭雨"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25812 =
+        "使多名玩家中毒并持续受到自然伤害。毒药效果可叠加。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19983 = "顺劈斩"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19983 =
+        "对目标和克里勋爵前方附近的敌人造成物理伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_3391 =
+        "获得两次额外攻击。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25786 = "毒性蒸汽"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25786 =
+        "克里勋爵死亡时会留下毒云。离开毒云以免受到自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_princessyauj = "亚尔基公主"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_princessyauj =
+        "打断强效治疗，并准备接住亚尔基死亡时出现的幼虫。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19408 = "恐慌"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19408 =
+        "使附近的玩家陷入恐惧。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_24213 = "毁灭"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_24213 =
+        "对目标造成物理伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25807 = "强效治疗"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25807 =
+        "对自己或三人组中的另一名成员施放大量治疗。打断施法。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_vem = "维姆"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_vem =
+        "维姆会冲锋并击退玩家。三名首领中最后死亡的一位决定掉落。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_26561 = "狂暴冲锋"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_26561 =
+        "冲向一名玩家。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_18813 = "击飞"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_18813 =
+        "击退目标。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19128 = "击倒"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19128 =
+        "击倒目标。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25790 = "复仇"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25790 =
+        "维姆死亡时，三人组中仍存活的成员会提高攻击速度和物理伤害。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15516 = "沙尔图拉"
     IJ_DB_RAID_AQ40_BOSS_STORY_15516 = "战斗卫士萨图拉是其拉战斗卫士的领袖。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26084 = "旋风斩"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26084 =
+        "沙尔图拉旋转时反复对附近玩家造成物理伤害。避开她的移动路线。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_25174 = "破甲顺劈"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_25174 =
+        "对目标及附近敌人造成物理伤害，并降低其护甲。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_8269 =
+        "沙尔图拉的生命值低于20%后会激怒，提高伤害和攻击速度。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_royalguards = "沙尔图拉的皇家卫士"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_royalguards =
+        "沙尔图拉开战时带有三名卫士。优先击杀卫士以减少场上的旋风斩。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26686 = "旋风斩"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26686 =
+        "皇家卫士旋转，反复对附近的玩家造成物理伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_19813 = "击退"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_19813 =
+        "皇家卫士击退它的目标。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15510 = "顽强的范克瑞斯"
     IJ_DB_RAID_AQ40_BOSS_STORY_15510 =
         "不屈者范克里斯是一只巨大的沙掠食者，也是传说中欧鲁的后裔，它居住在安其拉神庙的隧道深处。他凶猛地守卫着神殿的地下通道，与无尽的异种虫幼体一起伏击闯入者。"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_25646 = "致死创伤"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_25646 =
+        "每层都会降低受到的治疗效果。当前坦克叠层过多前换坦。"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_720 = "纠缠"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_720 =
+        "将一名玩家传送到侧边隧道并限制其移动。接住冲向团队的幼虫。"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_spawnoffankriss = "范克瑞斯的爪牙"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_spawnoffankriss =
+        "沙虫会加入战斗。在它们进入狂暴前尽快击杀。"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_26662 = "狂暴"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_26662 =
+        "存活的沙虫会进入狂暴，大幅提高造成的伤害。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15299 = "维希度斯"
     IJ_DB_RAID_AQ40_BOSS_STORY_15299 =
         "粘液是一种巨大的有毒粘液，潜伏在神殿的黑暗深处。据信，它是其拉人保管的一种古老的凝胶状实体，它几乎不会受到物理伤害，必须先冻结成固体，然后才能粉碎成易碎的碎片。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25991 = "毒箭之雨"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25991 =
+        "对多名玩家造成自然伤害并使其中毒。驱散毒药可停止持续伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25993 = "剧毒震击"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25993 =
+        "对附近的玩家造成自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25989 = "毒素"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25989 =
+        "地面上会出现毒池。离开毒池以免受到伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25937 = "冻结"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25937 =
+        "用冰霜攻击命中维希度斯，使其减速直至冻结。冻结后迅速进行近战攻击，将其击碎。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25938 = "碎裂"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25938 =
+        "维希度斯每剩余整5%的生命值，就会分裂出一个水滴。每击杀一个水滴，维希度斯就会失去5%的最大生命值。在水滴到达中央并重新融合前消灭它们。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15509 = "哈霍兰公主"
     IJ_DB_RAID_AQ40_BOSS_STORY_15509 =
         "胡胡兰公主是一只巨大、剧毒的异种虫黄蜂，驻扎在安其拉神庙深处。她不懈地保卫蜂巢，释放毁灭性的酸性毒药和疯狂的攻击，融化任何敢于威胁其拉虫族的人的盔甲。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26050 = "酸液喷吐"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26050 =
+        "对目标施加可叠加的毒药，持续造成自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26051 = "狂乱"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26051 =
+        "哈霍兰的攻击速度提高。猎人应使用宁神射击移除狂乱。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26053 = "剧毒"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26053 =
+        "使一名玩家及其附近的盟友中毒，造成自然伤害并使其沉默。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26180 = "翼龙钉刺"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26180 =
+        "使最多10个目标沉睡，持续最多12秒。受到伤害时可能提前醒来。驱散毒药会立即对受影响的目标造成一阵自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26052 = "毒箭"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26052 =
+        "向多个目标发射毒箭，造成自然伤害并留下持续造成额外伤害的毒药。狂暴期间，哈霍兰大约每2秒发射一轮毒箭。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26068 = "狂暴"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26068 =
+        "哈霍兰在生命值约为30%时进入狂暴。为战斗最后阶段的持续自然伤害做好准备。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "双子皇帝"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "聪明的维克洛尔和维克尼拉斯兄弟被称为“双子皇帝”。他们在其神庙的圣殿中统治其拉人。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "双子传送"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
+        "两位皇帝交换位置。坦克应留在各自负责的一侧，并对传送过来的皇帝建立仇恨。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_7393 = "治疗兄弟"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_7393 =
+        "两位皇帝共享生命值，靠得太近时会互相治疗。将他们拉开。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veknilash = "维克尼拉斯大帝"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veknilash =
+        "维克尼拉斯使用近战攻击。用物理和神圣伤害攻击他，并让他远离维克洛尔。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26613 = "重压打击"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26613 =
+        "造成大量物理伤害，并暂时降低目标的防御技能。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26007 = "上勾拳"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26007 =
+        "击中并击飞附近的一名玩家。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veklor = "维克洛尔大帝"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veklor =
+        "维克洛尔使用远程法术攻击。穿戴暗影抗性装备的术士可以远程坦住他，降低暗影箭造成的伤害。让他远离维克尼拉斯。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26006 = "暗影箭"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26006 =
+        "向目标发射暗影箭，造成暗影伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26607 = "暴风雪"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26607 =
+        "向一片区域降下冰雨，造成冰霜伤害。离开受影响的区域。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_568 = "奥术爆发"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_568 =
+        "对维克洛尔附近的玩家造成奥术伤害并将其击退。尽量保持在近战范围外。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_qirajibugs = "其拉虫"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_qirajibugs =
+        "圣甲虫和蝎子会在战斗中攻击。将它们拉离容易受到伤害的玩家。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26050 = "酸液喷吐"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26050 =
+        "其拉虫对目标施加可叠加的毒药，持续造成自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_6016 = "刺破护甲"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_6016 =
+        "其拉虫降低目标的护甲。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26059 = "爆炸"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26059 =
+        "其拉虫爆炸时会死亡，并对附近玩家造成火焰伤害。远离爆炸的其拉虫。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15517 = "奥罗"
     IJ_DB_RAID_AQ40_BOSS_STORY_15517 =
         "远古沙虫奥鲁是一种拥有传奇力量的生物。据传他是上古之神克苏恩亲自创造的，作为对生命的嘲弄。他的脸皮异常厚重，几乎坚不可摧。它很灵活，可以让他像一个小得多的生物一样以速度和优雅的方式移动。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26103 = "横扫"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26103 =
+        "对附近的玩家造成物理伤害并将其击退。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26102 = "沙尘冲击"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26102 =
+        "对奥罗前方的玩家造成自然伤害并使其昏迷。团队应避开首领正面。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26063 = "钻地"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26063 =
+        "奥罗钻入地下，随后重新出现。留意移动的土堆并避开其路线。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26060 = "召唤奥罗甲虫"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26060 =
+        "奥罗重新钻出地面时，可能出现奥罗甲虫。在它们接近团队前将其拉住。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26617 = "召唤奥罗土堆"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26617 =
+        "战斗中可能出现土堆。远离土堆以躲避地震。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26093 = "地震"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26093 =
+        "土堆震动地面，对附近的玩家造成伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26616 = "巨石"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26616 =
+        "狂暴期间，奥罗可能向一名玩家投掷巨石。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26615 = "狂暴"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26615 =
+        "奥罗在生命值约为20%时进入狂暴，不再钻入地下。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15727 = "克苏恩"
     IJ_DB_RAID_AQ40_BOSS_STORY_15727 =
         "克苏恩是疯狂与混乱的上古之神，是很久以前统治艾泽拉斯世界的四大古老而强大的生物之一，后来被泰坦的仆人击败并囚禁。克苏恩创造了其拉并居住在希利苏斯的安其拉城内。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stageone = "第一阶段：克苏恩之眼"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stageone =
+        "分散站位以减少眼棱弹跳，并绕着眼球移动以避开黑暗闪耀。击败眼球后进入第二阶段。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26134 = "眼棱"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26134 =
+        "造成自然伤害并弹跳至附近玩家，每次弹跳都会提高伤害。第二阶段的巨眼触须也会施放眼棱。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26029 = "黑暗闪耀"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26029 =
+        "眼球用致命光束横扫房间。沿光束扫动的方向移动，保持在光束前方。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26143 = "精神鞭笞"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26143 =
+        "眼球触须引导暗影伤害并使目标减速。打断引导。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26141 = "断筋"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26141 =
+        "利爪触须使目标减速。第二阶段的巨型利爪触须也会使用此技能。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stagetwo = "第二阶段：克苏恩"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stagetwo =
+        "控制巨型触须，同时由胃内的玩家击杀血肉触须，使克苏恩进入易伤状态。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26156 = "克苏恩的甲壳"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26156 =
+        "受到甲壳保护时，克苏恩受到的伤害降低99%。击杀胃中的血肉触须以打开输出窗口。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_6524 = "大地震颤"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_6524 =
+        "巨型利爪触须使附近玩家昏迷2秒。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26332 = "召唤巨口触须"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26332 =
+        "巨口触须吞下一名玩家，将其送入克苏恩的胃中。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26476 = "消化酸液"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26476 =
+        "随着消化酸液层数增加，胃中的玩家会受到越来越高的自然伤害。在伤害变得致命前使用出口平台。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26235 = "虚弱"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26235 =
+        "击杀胃中的两条血肉触须，使克苏恩进入约45秒的易伤状态。在此期间集中攻击克苏恩。"
 
     -- AQ40 Loot
     IJ_LOOT_NAME_22222 = "设计图：厚重黑曜石胸甲"

@@ -6,6 +6,7 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added boss abilities and encounter guidance for `Temple of Ahn'Qiraj`
 - Added boss abilities and encounter guidance for `Ruins of Ahn'Qiraj`
 - Added the second step and reward for `Seal of Ascension`
 - Added boss abilities and encounter guidance for `Emerald Sanctum`, including Hard Mode and debuffs to avoid dispelling

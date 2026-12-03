@@ -7564,28 +7564,244 @@ IJ_DB_RAID_AQ40_LINK_AQ = "Temple of Ahn'Qiraj"
 -- AQ40 Bosses
 IJ_DB_RAID_AQ40_BOSS_NAME_15263 = "The Prophet Skeram"
 IJ_DB_RAID_AQ40_BOSS_STORY_15263 = "The Prophet Skeram is an important religious leader in Ahn'Qiraj, and author of The Prophecy of C'Thun."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_747 = "Summon Images"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_747 =
+    "At about 75%, 50%, and 25% health, Skeram creates two copies of himself. Pick up the images as soon as they appear."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_785 = "True Fulfillment"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_785 =
+    "Mind-controls a player. Use crowd control on the affected player until the effect ends."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_4801 = "Teleport"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_4801 =
+    "Skeram and his images teleport between platforms. Tanks should pick them up at their new positions."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26192 = "Arcane Explosion"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26192 =
+    "Deals Arcane damage to nearby enemies."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26194 = "Earth Shock"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26194 =
+    "Strikes a player with Nature damage."
 IJ_DB_RAID_AQ40_BOSS_NAME_15544 = "Silithid Royalty"
 IJ_DB_RAID_AQ40_BOSS_STORY_15544 =
     "The Silithid Royalty consists of Lord Kri, Princess Yauj, and Vem. This deadly trio serves the Qiraji empire by coordinating the insectoid swarms. They fight as one cohesive unit, flying into a blood-frenzied rage if one of their own falls in combat."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_lordkri = "Lord Kri"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_lordkri =
+    "Lord Kri poisons the raid. Move away from the cloud he leaves on death."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25812 = "Toxic Volley"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25812 =
+    "Poisons multiple players, dealing Nature damage over time. The poison stacks."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19983 = "Cleave"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19983 =
+    "Deals Physical damage to the target and nearby enemies in front of Lord Kri."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_3391 =
+    "Grants two extra attacks."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25786 = "Toxic Vapors"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25786 =
+    "Lord Kri leaves a poison cloud on death. Move out of the cloud to avoid Nature damage."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_princessyauj = "Princess Yauj"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_princessyauj =
+    "Interrupt Great Heal and be ready to pick up the brood that spawns when Yauj dies."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19408 = "Panic"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19408 =
+    "Fears nearby players."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_24213 = "Ravage"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_24213 =
+    "Deals Physical damage to the target."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25807 = "Great Heal"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25807 =
+    "Casts a large heal on herself or another member of the trio. Interrupt the cast."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_vem = "Vem"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_vem =
+    "Vem charges and knocks players away. The last member of the trio to die determines its loot."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_26561 = "Berserker Charge"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_26561 =
+    "Charges a player."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_18813 = "Knock Away"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_18813 =
+    "Knocks the target away."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19128 = "Knockdown"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19128 =
+    "Knocks the target down."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25790 = "Vengeance"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25790 =
+    "When Vem dies, the surviving members of the trio gain attack speed and deal more Physical damage."
 IJ_DB_RAID_AQ40_BOSS_NAME_15516 = "Battleguard Sartura"
 IJ_DB_RAID_AQ40_BOSS_STORY_15516 = "Battleguard Sartura is the leader of the Qiraji battleguards."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26084 = "Whirlwind"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26084 =
+    "Deals repeated Physical damage to nearby players while Sartura spins. Move out of her path."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_25174 = "Sundering Cleave"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_25174 =
+    "Deals Physical damage to the target and nearby enemies, reducing their armor."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_8269 =
+    "Below 20% health, Sartura enrages, increasing her damage and attack speed."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_royalguards = "Sartura's Royal Guards"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_royalguards =
+    "Sartura starts the fight with three guards. Prioritize the guards to reduce the number of active whirlwinds."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26686 = "Whirlwind"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26686 =
+    "A Royal Guard spins, dealing repeated Physical damage to nearby players."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_19813 = "Knockback"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_19813 =
+    "A Royal Guard knocks its target back."
 IJ_DB_RAID_AQ40_BOSS_NAME_15510 = "Fankriss the Unyielding"
 IJ_DB_RAID_AQ40_BOSS_STORY_15510 =
     "A colossal sand reaver and spawn of the legendary Ouro, Fankriss the Unyielding dwells deep within the tunnels of the Temple of Ahn'Qiraj. He fiercely guards the subterranean pathways of the temple, ambushing interlopers alongside endless waves of silithid hatchlings."
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_25646 = "Mortal Wound"
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_25646 =
+    "Reduces healing received with each stack. Swap tanks before the current tank accumulates too many stacks."
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_720 = "Entangle"
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_720 =
+    "Teleports a player to a side tunnel and immobilizes them. Pick up hatchlings that reach the raid."
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_spawnoffankriss = "Spawn of Fankriss"
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_spawnoffankriss =
+    "Worms join the fight. Kill them quickly before they go berserk."
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_26662 = "Berserk"
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_26662 =
+    "A surviving worm goes berserk, greatly increasing its damage."
 IJ_DB_RAID_AQ40_BOSS_NAME_15299 = "Viscidus"
 IJ_DB_RAID_AQ40_BOSS_STORY_15299 =
     "Viscidus is a massive, noxious slime lurking within the dark depths of the temple. Believed to be an ancient, gelatinous entity kept by the Qiraji, it is nearly impervious to physical harm and must be frozen solid before it can be shattered into vulnerable pieces."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25991 = "Poison Bolt Volley"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25991 =
+    "Deals Nature damage and poisons multiple players. Remove the poison to stop its periodic damage."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25993 = "Poison Shock"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25993 =
+    "Deals Nature damage to nearby players."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25989 = "Toxin"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25989 =
+    "Poison pools form on the ground. Move out of them to avoid damage."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25937 = "Freeze"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25937 =
+    "Land Frost hits to slow and eventually freeze Viscidus. Once frozen, strike him rapidly with melee attacks to shatter him."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25938 = "Shatter"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25938 =
+    "Viscidus breaks into one glob for every full 5% of health remaining. Each glob killed removes 5% of his maximum health. Kill the globs before they reach the center and rejoin him."
 IJ_DB_RAID_AQ40_BOSS_NAME_15509 = "Princess Huhuran"
 IJ_DB_RAID_AQ40_BOSS_STORY_15509 =
     "Princess Huhuran is a massive, highly toxic silithid wasp stationed deep within the Temple of Ahn'Qiraj. She relentlessly defends the hive, unleashing devastating volleys of acidic poison and frenzied attacks to melt through the armor of any who dare threaten the Qiraji brood."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26050 = "Acid Spit"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26050 =
+    "Applies a stacking poison to the target, dealing Nature damage over time."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26051 = "Frenzy"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26051 =
+    "Huhuran gains attack speed. Hunters should remove the frenzy with Tranquilizing Shot."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26053 = "Noxious Poison"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26053 =
+    "Poisons a player and nearby allies, dealing Nature damage and silencing them."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26180 = "Wyvern Sting"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26180 =
+    "Puts up to 10 targets to sleep for up to 12 seconds. Damage can wake them early. Dispelling the poison triggers an immediate burst of Nature damage on the affected target."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26052 = "Poison Bolt"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26052 =
+    "Fires poison bolts at multiple targets, dealing Nature damage and leaving a poison that deals additional damage over time. During Berserk, Huhuran fires a volley roughly every 2 seconds."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26068 = "Berserk"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26068 =
+    "At about 30% health, Huhuran goes berserk. Prepare for sustained Nature damage during the final stretch."
 IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "The Twin Emperors"
 IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "The clever brothers Vek'lor and Vek'nilash are known as the Twin Emperors. They rule over the qiraji from the sanctuary of their temple."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Twin Teleport"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
+    "The emperors swap positions. Tanks should stay on their assigned sides and establish threat on the emperor who arrives."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_7393 = "Heal Brother"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_7393 =
+    "The emperors share health and heal one another when they are too close. Keep them separated."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veknilash = "Emperor Vek'nilash"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veknilash =
+    "Vek'nilash attacks in melee. Use Physical and Holy damage against him and keep him away from Vek'lor."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26613 = "Unbalancing Strike"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26613 =
+    "Deals heavy Physical damage and temporarily reduces the target's Defense."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26007 = "Uppercut"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26007 =
+    "Strikes a nearby player and knocks them away."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veklor = "Emperor Vek'lor"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veklor =
+    "Vek'lor attacks with spells at range. A warlock wearing Shadow Resistance gear can tank him at range to reduce Shadow Bolt damage. Keep him away from Vek'nilash."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26006 = "Shadow Bolt"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26006 =
+    "Hurls a Shadow Bolt at his target, dealing Shadow damage."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26607 = "Blizzard"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26607 =
+    "Rains ice over an area, dealing Frost damage. Move out of the affected area."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_568 = "Arcane Burst"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_568 =
+    "Deals Arcane damage and knocks back players near Vek'lor. Stay out of melee range when possible."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_qirajibugs = "Qiraji Bugs"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_qirajibugs =
+    "Scarab and scorpion adds attack during the encounter. Keep them away from vulnerable players."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26050 = "Acid Spit"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26050 =
+    "The bugs apply a stacking poison to their target, dealing Nature damage over time."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_6016 = "Pierce Armor"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_6016 =
+    "The bugs reduce their target's armor."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26059 = "Explode"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26059 =
+    "An exploding qiraji bug dies and deals Fire damage to nearby players. Move away from it."
 IJ_DB_RAID_AQ40_BOSS_NAME_15517 = "Ouro"
 IJ_DB_RAID_AQ40_BOSS_STORY_15517 =
     "The ancient sand worm, Ouro, is a being of legendary power. He is rumored to have been created by the Old God C'Thun himself as a mockery of life. His skin is unnaturally thick, nearly impregnable. It's flexible and allows him to move with the speed and grace of a much smaller creature."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26103 = "Sweep"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26103 =
+    "Deals Physical damage and knocks nearby players away."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26102 = "Sand Blast"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26102 =
+    "Deals Nature damage and stuns players in front of Ouro. Keep the raid away from his front."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26063 = "Submerge"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26063 =
+    "Ouro burrows underground and later resurfaces. Watch for moving dirt mounds and stay clear of their path."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26060 = "Summon Ouro Scarabs"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26060 =
+    "Ouro Scarabs can appear around the time Ouro resurfaces. Pick them up before they reach the raid."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26617 = "Summon Ouro Mound"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26617 =
+    "Dirt mounds can appear during the fight. Keep clear to avoid Quake."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26093 = "Quake"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26093 =
+    "A mound shakes the ground, dealing damage to nearby players."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26616 = "Boulder"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26616 =
+    "During Berserk, Ouro can throw a boulder at a player."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26615 = "Berserk"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26615 =
+    "At about 20% health, Ouro goes berserk and stops submerging."
 IJ_DB_RAID_AQ40_BOSS_NAME_15727 = "C'Thun"
 IJ_DB_RAID_AQ40_BOSS_STORY_15727 =
     "C'Thun is the Old God of madness and chaos, one of the four ancient and powerful creatures who ruled the world of Azeroth long ago before being defeated and imprisoned by servants of the titans. C'Thun created the qiraji and resided within the city of Ahn'Qiraj in Silithus."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stageone = "Stage One: Eye of C'Thun"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stageone =
+    "Spread out to limit Eye Beam jumps and move around the Eye to stay ahead of Dark Glare. Defeat the Eye to start Stage Two."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26134 = "Eye Beam"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26134 =
+    "Deals Nature damage and jumps to nearby players, increasing in damage with each jump. The Giant Eye Tentacles also cast it in Stage Two."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26029 = "Dark Glare"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26029 =
+    "The Eye sweeps a lethal beam around the room. Move in the direction of the sweep to stay ahead of it."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26143 = "Mind Flay"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26143 =
+    "Eye Tentacles channel Shadow damage and slow their targets. Interrupt the channel."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26141 = "Hamstring"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26141 =
+    "Claw Tentacles slow their targets. Giant Claw Tentacles also use it in Stage Two."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stagetwo = "Stage Two: C'Thun"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stagetwo =
+    "Control the giant tentacles while players inside the stomach kill the Flesh Tentacles to expose C'Thun to heavy damage."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26156 = "Carapace of C'Thun"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26156 =
+    "C'Thun takes 99% less damage while protected by his carapace. Kill the Flesh Tentacles in the stomach to open a window for damage."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_6524 = "Ground Tremor"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_6524 =
+    "Giant Claw Tentacles stun nearby players for 2 seconds."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26332 = "Summon Mouth Tentacle"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26332 =
+    "A Mouth Tentacle swallows a player and sends them into C'Thun's stomach."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26476 = "Digestive Acid"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26476 =
+    "Players in the stomach take increasing Nature damage as Digestive Acid stacks. Use the exit platform before the damage becomes lethal."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26235 = "Weakened"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26235 =
+    "Kill both Flesh Tentacles inside the stomach to make C'Thun vulnerable for about 45 seconds. Focus damage on C'Thun during this window."
 
 -- AQ40 Loot
 IJ_LOOT_NAME_22222 = "Plans: Thick Obsidian Breastplate"
