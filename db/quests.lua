@@ -8396,6 +8396,7 @@ Q[41353] = {
     Objective = IJ_QUEST_OBJECTIVE_41353,
     RequiredLevel = 60,
     Level = 62,
+    StartingPoints = {{IJDB.I[41403]}},
     EndingPoints = {NPC[62007]},
     RequiredFaction = {IF.Alliance, IF.Horde},
     RewardExperience = 1200,

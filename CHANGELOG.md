@@ -8,6 +8,10 @@ All changes to this project will be documented in this file.
 
 - Added boss abilities and encounter guidance for `Emerald Sanctum`, including Hard Mode and debuffs to avoid dispelling
 
+### Fixed
+
+- Fixed the starting item for `Cold is the Night`
+
 ## [1.4.10] - 2026-11-30
 
 ### Added
