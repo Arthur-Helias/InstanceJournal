@@ -7325,31 +7325,132 @@ IJ_DB_RAID_AQ20_STORY =
 -- AQ20 Bosses
 IJ_DB_RAID_AQ20_BOSS_NAME_15348 = "Kurinnaxx"
 IJ_DB_RAID_AQ20_BOSS_STORY_15348 = "Deep in the marrow of the hive, the Horde led by Varok Saurfang faced Kurinnaxx when they raided the ruins."
-IJ_DB_RAID_AQ20_BOSS_15348_NAME_26350 = "Cleave"
-IJ_DB_RAID_AQ20_BOSS_15348_DESCRIPTION_26350 = "Kurinnaxx strike up to three enemies in front of him, dealing weapon damage plus an additional 200 physical damage.\n\nThis attack applies Mortal Wounds on the target."
+IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25814 = "Wide Slash"
+IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25814 =
+    "Deals heavy Physical damage in a frontal cone. Face Kurinnaxx away from the raid."
 IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25646 = "Mortal Wound"
 IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25646 =
-    "A stacking debuff that reduces healing received by 10% for 30 seconds.\n\nThis effect stacks rapidly, requiring tanks to swap at 3 to 4 stacks to avoid being overwhelmed."
+    "Reduces healing received by 10% per stack. Swap tanks before the current tank accumulates too many stacks."
 IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "Sand Trap"
 IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25656 =
-    "Kurinnaxx creates sand traps beneath random players that expand over time and detonate after a few seconds.\n\nAffected players are silenced and have their melee and ranged hit chance reduced by 75% for 20 seconds.\n\nPlayers should move out of traps immediately. Spreading out reduces the risk of multiple players being affected."
-IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_kurinnaxxenrage = "Enrage"
-IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_kurinnaxxenrage = "At 30% health. Kurinnaxx becomes enraged, increasing his damage dealt significantly."
+    "Sand traps erupt beneath players, dealing Nature damage, silencing them, and reducing their hit chance by 75% for 20 seconds. Move out promptly."
+IJ_DB_RAID_AQ20_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_RAID_AQ20_ABILITY_EFFECT_3391 =
+    "Grants two extra attacks."
+IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_8269 =
+    "At about 30% health, Kurinnaxx gains attack speed and deals more Physical damage."
 IJ_DB_RAID_AQ20_BOSS_NAME_15341 = "General Rajaxx"
 IJ_DB_RAID_AQ20_BOSS_STORY_15341 =
     "During the War of the Shifting Sands, the monstrous, towering Rajaxx commanded the qiraji and silithid in battle, swinging clawed limbs and shouting commands to his soldiers. During the war, he clashed with Fandral and Valstann Staghelm, the leaders of the night elf forces, and later personally executed Valstann by ripping him in two with his claws."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_rajaxxwaves = "Qiraji Waves"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_rajaxxwaves =
+    "Speak to Lieutenant General Andorov to start the encounter. Defeat the seven waves before General Rajaxx joins the fight."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_19134 = "Intimidating Shout"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_19134 =
+    "Wave 1. Captain Qeez fears nearby enemies."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25471 = "Attack Order"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25471 =
+    "Wave 2. Captain Tuubid marks a player for his troops to attack."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_26550 = "Lightning Cloud"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_26550 =
+    "Wave 3. Captain Drenn creates a lightning cloud that deals repeated Nature damage. Move out of it."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25425 = "Shockwave"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25425 =
+    "Wave 4. Captain Xurrem deals Nature damage and briefly stuns nearby enemies."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25282 = "Shield of Rajaxx"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25282 =
+    "Wave 5. Major Yeggeth shields himself from damage."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25322 = "Sweeping Slam"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25322 =
+    "Wave 6. Major Pakkon knocks nearby enemies back."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25462 = "Enlarge"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25462 =
+    "Wave 7. Colonel Zerran grows larger and deals more damage. Purge the buff."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25516 = "Aura of Command"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25516 =
+    "Lieutenant General Andorov periodically heals nearby allies and increases their melee attack and casting speed."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25599 = "Thundercrash"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25599 =
+    "Deals Nature damage based on each target's current health and knocks players back. In the logs the damage was typically half of the target's current health."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_6713 = "Disarm"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_6713 =
+    "Disarms the target."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_8269 =
+    "At about 30% health, Rajaxx gains attack speed and deals more Physical damage."
 IJ_DB_RAID_AQ20_BOSS_NAME_15340 = "Moam"
 IJ_DB_RAID_AQ20_BOSS_STORY_15340 =
     "The Twin Emperors intended to use Moam as a colossal weapon, knowing that its strengths would help it survive in the thick of melee as well as magical combat-but they did not expect for the construct's abilities to advance further without their own assistance."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Drain Mana"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
+    "Drains mana from multiple players to replenish Moam's own mana."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Trample"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
+    "Tramples nearby enemies, dealing Physical damage."
 IJ_DB_RAID_AQ20_BOSS_NAME_15370 = "Buru the Gorger"
 IJ_DB_RAID_AQ20_BOSS_STORY_15370 =
     "Lurking beneath the ruins, Buru the Gorger is a massive silithid colossus with an insatiable appetite. It feeds on any intruders who stumble into its hatchery, crushing them with immense physical force before consuming them to sustain its massive bulk."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_burueggs = "Fixation and Eggs"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_burueggs =
+    "Buru fixates on a player. Kite him beside an egg and destroy it while he is close enough for the blast to hit him."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_19593 = "Egg Explosion"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_19593 =
+    "Destroying a Buru Egg triggers an explosion. Blast damage to Buru interrupts his current pursuit."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_1834 = "Gathering Speed"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_1834 =
+    "Buru moves faster the longer he pursues his target."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_96 = "Dismember"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_96 =
+    "Applies a stacking bleed to the target."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_25640 = "Thorns"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_25640 =
+    "Damages attackers who strike Buru in melee."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_24721 = "Buru Transform"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_24721 =
+    "At about 20% health Buru sheds his shell. Switch from the eggs to attacking him directly."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_20512 = "Creeping Plague"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_20512 =
+    "Deals periodic Nature damage to the raid after Buru transforms."
 IJ_DB_RAID_AQ20_BOSS_NAME_15369 = "Ayamiss the Hunter"
 IJ_DB_RAID_AQ20_BOSS_STORY_15369 =
     "Ayamiss is the matriarch of the deadly silithid wasp swarm that infests the Ruins of Ahn'Qiraj. From the air, she commands her brood to sacrifice any who enter her domain, using their life force to feed the writhing larvae waiting to hatch below."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_ayamissflight = "Air Phase"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_ayamissflight =
+    "Ayamiss starts in the air. Ranged players can attack her until she lands around 70% health."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25748 = "Poison Stinger"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25748 =
+    "Deals Nature damage to a target and poisons them for 10 seconds."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25749 = "Stinger Spray"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25749 =
+    "Deals Nature damage to nearby players."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25725 = "Paralyze"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25725 =
+    "Teleports a player to the altar and paralyzes them. Kill the Hive'Zara Larva before it reaches the player."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25852 = "Lash"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25852 =
+    "Stuns the target for 2 seconds and can disarm them."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_8269 =
+    "Increases Ayamiss's attack speed and Physical damage."
 IJ_DB_RAID_AQ20_BOSS_NAME_15339 = "Ossirian the Unscarred"
 IJ_DB_RAID_AQ20_BOSS_STORY_15339 =
     "Ossirian serves the twin Emperors to the best of his ability, despite the frustration of being eternally bound to a single location. The bones of Grakkarond have become a sacred site to the Anubisaths; a testimony to their ability to defeat even the most powerful of enemies."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25176 = "Strength of Ossirian"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25176 =
+    "Ossirian's strength greatly increases his Physical damage. Tank him beside a crystal and activate it while he is close. It removes his strength and exposes a weakness to Arcane, Fire, Frost, Nature, or Shadow. Move him to the next crystal before the weakness expires."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25188 = "War Stomp"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25188 =
+    "Knocks nearby enemies back."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25189 = "Enveloping Winds"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25189 =
+    "Traps a player in a cyclone for up to 10 seconds."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25195 = "Curse of Tongues"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25195 =
+    "Curses nearby players, reducing their casting speed by 75% for 15 seconds."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25161 = "Harsh Winds"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25161 =
+    "Sand Vortices move around the arena. Avoid them to prevent damage, a slow, and silence."
 
 -- AQ20 Loot
 IJ_LOOT_NAME_20727 = "Formula: Enchant Gloves - Shadow Power"

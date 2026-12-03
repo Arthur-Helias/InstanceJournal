@@ -5048,32 +5048,132 @@ if GetLocale() == "frFR" then
     -- AQ20 Bosses
     IJ_DB_RAID_AQ20_BOSS_NAME_15348 = "Kurinnaxx"
     IJ_DB_RAID_AQ20_BOSS_STORY_15348 = "Au plus profond de la moelle de la ruche, la Horde dirigée par Varok Saurcroc affronta Kurinnaxx lorsqu'elle attaqua les ruines."
-    IJ_DB_RAID_AQ20_BOSS_15348_NAME_26350 = "Fendre"
-    IJ_DB_RAID_AQ20_BOSS_15348_DESCRIPTION_26350 =
-        "Kurinnaxx frappe jusqu'à trois ennemis devant lui, infligeant des dégâts d'arme plus 200 dégâts physiques supplémentaires.\n\nCette attaque applique des blessures mortelles à la cible."
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25814 = "Large entaille"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25814 =
+        "Inflige de lourds dégâts physiques dans un cône frontal. Orientez Kurinnaxx dos au raid."
     IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25646 = "Blessure mortelle"
     IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25646 =
-        "Un débuff cumulable qui réduit les soins reçus de 10 % pendant 30 secondes.\n\nCet effet se cumule rapidement, obligeant les chars à échanger 3 à 4 charges pour éviter d'être submergés."
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "Piège à sable"
+        "Réduit de 10% les soins reçus par charge. Changez de tank avant que le tank actuel accumule trop de charges."
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "Piège de sable"
     IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25656 =
-        "Kurinnaxx crée des pièges à sable sous des joueurs aléatoires qui se dilatent avec le temps et explosent après quelques secondes.\n\nLes joueurs concernés sont réduits au silence et voient leurs chances de toucher au corps à corps et à distance réduites de 75 % pendant 20 secondes.\n\nLes joueurs doivent sortir des pièges immédiatement. La répartition réduit le risque que plusieurs joueurs soient affectés."
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_kurinnaxxenrage = "Enrage"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_kurinnaxxenrage = "At 30% health. Kurinnaxx becomes enraged, increasing his damage dealt significantly."
+        "Des pièges jaillissent sous les joueurs, infligent des dégâts de Nature, réduisent au silence et diminuent les chances de toucher de 75% pendant 20 secondes. Sortez rapidement de la zone."
+    IJ_DB_RAID_AQ20_ABILITY_NAME_3391 = "Attaques supplémentaires"
+    IJ_DB_RAID_AQ20_ABILITY_EFFECT_3391 =
+        "Confère deux attaques supplémentaires."
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_8269 = "Enrager"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_8269 =
+        "Vers 30% de vie, Kurinnaxx gagne en vitesse d'attaque et inflige davantage de dégâts physiques."
     IJ_DB_RAID_AQ20_BOSS_NAME_15341 = "Général Rajaxx"
     IJ_DB_RAID_AQ20_BOSS_STORY_15341 =
         "Pendant la Guerre des Sables Changeants, le monstrueux et imposant Rajaxx commandait les qiraji et les silithids au combat, balançant des membres griffus et criant des ordres à ses soldats. Pendant la guerre, il affronta Fandral et Valstann Staghelm, les chefs des forces elfes de la nuit, et exécuta plus tard personnellement Valstann en le déchirant en deux avec ses griffes."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_rajaxxwaves = "Vagues qiraji"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_rajaxxwaves =
+        "Parlez au lieutenant-général Andorov pour lancer le combat. Battez les sept vagues avant d’affronter le général Rajaxx."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_19134 = "Cri d'intimidation"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_19134 =
+        "Vague 1. Le capitaine Qeez effraie les ennemis proches."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25471 = "Ordre d'attaque"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25471 =
+        "Vague 2. Le capitaine Tuubid désigne un joueur à ses troupes."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_26550 = "Nuage d'éclairs"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_26550 =
+        "Vague 3. Le capitaine Drenn crée un nuage qui inflige des dégâts de Nature périodiques. Sortez de la zone."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25425 = "Onde de choc"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25425 =
+        "Vague 4. Le capitaine Xurrem inflige des dégâts de Nature et étourdit brièvement les ennemis proches."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25282 = "Bouclier de Rajaxx"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25282 =
+        "Vague 5. Le major Yeggeth se protège des dégâts."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25322 = "Frappe circulaire"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25322 =
+        "Vague 6. Le major Pakkon repousse les ennemis proches."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25462 = "Agrandissement"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25462 =
+        "Vague 7. Le colonel Zerran grandit et inflige davantage de dégâts. Dissipez cet effet bénéfique."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25516 = "Aura de commandement"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25516 =
+        "Le lieutenant-général Andorov soigne périodiquement les alliés proches et augmente leur vitesse d'attaque en mêlée et d'incantation."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25599 = "Fracas de tonnerre"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25599 =
+        "Inflige des dégâts de Nature proportionnels aux points de vie actuels et repousse les joueurs. Dans les relevés, ces dégâts représentaient généralement la moitié des points de vie actuels de la cible."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_6713 = "Désarmement"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_6713 =
+        "Désarme la cible."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_8269 = "Enrager"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_8269 =
+        "Vers 30% de vie, Rajaxx gagne en vitesse d'attaque et inflige davantage de dégâts physiques."
     IJ_DB_RAID_AQ20_BOSS_NAME_15340 = "Moam"
     IJ_DB_RAID_AQ20_BOSS_STORY_15340 =
         "Les Empereurs Jumeaux avaient l'intention d'utiliser Moam comme une arme colossale, sachant que ses forces l'aideraient à survivre au cœur des combats au corps à corps et magiques, mais ils ne s'attendaient pas à ce que les capacités de la construction progressent davantage sans leur propre aide."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Drain de mana"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
+        "Draine le mana de plusieurs joueurs pour reconstituer celui de Moam."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Piétinement"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
+        "Piétine les ennemis proches et leur inflige des dégâts physiques."
     IJ_DB_RAID_AQ20_BOSS_NAME_15370 = "Buru le Gorgeur"
     IJ_DB_RAID_AQ20_BOSS_STORY_15370 =
         "Tapi sous les ruines, Buru le Gorger est un colosse silithide massif à l'appétit insatiable. Il se nourrit de tous les intrus qui tombent dans son écloserie, les écrasant avec une immense force physique avant de les consommer pour maintenir sa masse massive."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_burueggs = "Fixation et œufs"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_burueggs =
+        "Buru se fixe sur un joueur. Attirez-le près d'un œuf et détruisez-le quand Buru est suffisamment proche pour être touché par l'explosion."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_19593 = "Explosion d'œuf"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_19593 =
+        "Un œuf de Buru explose lorsqu'il est détruit. Si l'explosion atteint Buru, il cesse de poursuivre sa cible actuelle."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_1834 = "Accélération"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_1834 =
+        "Buru se déplace de plus en plus vite tant qu'il poursuit sa cible."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_96 = "Démembrement"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_96 =
+        "Applique un saignement cumulable à la cible."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_25640 = "Épines"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_25640 =
+        "Inflige des dégâts aux attaquants qui frappent Buru en mêlée."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_24721 = "Transformation de Buru"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_24721 =
+        "Vers 20% de vie, Buru perd sa carapace. Passez des œufs à une attaque directe du boss."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_20512 = "Peste rampante"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_20512 =
+        "Inflige des dégâts de Nature périodiques au raid après la transformation de Buru."
     IJ_DB_RAID_AQ20_BOSS_NAME_15369 = "Ayamiss le chasseur"
     IJ_DB_RAID_AQ20_BOSS_STORY_15369 =
         "Ayamiss est la matriarche de l'essaim mortel de guêpes silithides qui infeste les ruines d'Ahn'Qiraj. Depuis les airs, elle ordonne à sa couvée de sacrifier tous ceux qui entrent dans son domaine, utilisant leur force vitale pour nourrir les larves se tordant qui attendent d'éclore en contrebas."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_ayamissflight = "Phase aérienne"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_ayamissflight =
+        "Ayamiss commence en vol. Les joueurs à distance peuvent l'attaquer jusqu'à ce qu'elle se pose vers 70% de vie."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25748 = "Dard venimeux"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25748 =
+        "Inflige des dégâts de Nature et empoisonne la cible pendant 10 secondes."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25749 = "Salve de dards"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25749 =
+        "Inflige des dégâts de Nature aux joueurs proches."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25725 = "Paralysie"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25725 =
+        "Téléporte un joueur à l'autel et le paralyse. Tuez la larve de la Ruche'Zara avant qu'elle atteigne le joueur."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25852 = "Coup de fouet"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25852 =
+        "Étourdit la cible pendant 2 secondes et peut la désarmer."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_8269 = "Enrager"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_8269 =
+        "Augmente la vitesse d'attaque et les dégâts physiques d'Ayamiss."
     IJ_DB_RAID_AQ20_BOSS_NAME_15339 = "Ossirian l'Indemne"
     IJ_DB_RAID_AQ20_BOSS_STORY_15339 =
         "Ossirian sert les deux empereurs du mieux qu'il peut, malgré la frustration d'être éternellement lié à un seul endroit. Les ossements de Grakkarond sont devenus un site sacré pour les Anubisaths ; un témoignage de leur capacité à vaincre même les ennemis les plus puissants."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25176 = "Force d'Ossirian"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25176 =
+        "La force d'Ossirian augmente fortement ses dégâts physiques. Amenez-le près d'un cristal et activez-le lorsqu'il est à portée. Le cristal annule sa force et révèle une faiblesse aux Arcanes, au Feu, au Givre, à la Nature ou à l'Ombre. Amenez-le au cristal suivant avant la fin de la faiblesse."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25188 = "Choc martial"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25188 =
+        "Repousse les ennemis proches."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25189 = "Vents enveloppants"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25189 =
+        "Emprisonne un joueur dans un cyclone pendant un maximum de 10 secondes."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25195 = "Malédiction des langages"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25195 =
+        "Maudit les joueurs proches et réduit leur vitesse d'incantation de 75% pendant 15 secondes."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25161 = "Vents violents"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25161 =
+        "Des tourbillons de sable parcourent l'arène. Évitez-les pour échapper aux dégâts, au ralentissement et au silence."
 
     -- AQ40
     IJ_DB_RAID_AQ40_NAME = "Temple d'Ahn'Qiraj"

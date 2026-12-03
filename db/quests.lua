@@ -120,7 +120,7 @@ Q[8791] = {
     RequiredFaction = {IF.Alliance, IF.Horde},
     RewardExperience = 9950,
     RewardCoin = 59700,
-    RewardReputations = {{Name = IR.CenarionCircle, Amount = 200}, {Name = IR.BroodOfNozdormu, Amount = 200}},
+    RewardReputations = {{Name = IR.CenarionCircle, Amount = 350}, {Name = IR.BroodOfNozdormu, Amount = 500}},
     RewardItems = {{IJDB.I[21504]}, {IJDB.I[21507]}, {IJDB.I[21505]}, {IJDB.I[21506]}}
 }
 

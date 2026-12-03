@@ -7439,30 +7439,132 @@ if GetLocale() == "zhCN" then
     -- AQ20 Bosses
     IJ_DB_RAID_AQ20_BOSS_NAME_15348 = "库林纳克斯"
     IJ_DB_RAID_AQ20_BOSS_STORY_15348 = "在蜂巢的深处，瓦罗克·萨鲁法尔领导的部落在突袭废墟时遭遇了库林纳克斯。"
-    IJ_DB_RAID_AQ20_BOSS_15348_NAME_26350 = "劈开"
-    IJ_DB_RAID_AQ20_BOSS_15348_DESCRIPTION_26350 = "库林纳克斯 攻击他面前最多 3 名敌人，造成武器伤害并额外造成 200 点物理伤害。\n \n该攻击会对目标造成致命伤害。"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25646 = "重伤"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25646 = "一种叠加减益效果，可减少 30 秒内受到的治疗效果 10%。\n \n该效果叠加速度很快，需要坦克交换 3 到 4 层以避免被淹没。"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "沙漠陷阱"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25814 = "横扫斩"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25814 =
+        "对库林纳克斯正面锥形范围内的敌人造成大量物理伤害。让他背对团队。"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25646 = "致死创伤"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25646 =
+        "每层使受到的治疗效果降低10%。在当前坦克层数过高前换坦。"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "沙尘陷阱"
     IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25656 =
-        "库林纳克斯 在随机玩家下方制造沙坑，这些沙坑会随着时间的推移而扩大并在几秒钟后爆炸。\n \n受影响的玩家会被沉默，近战和远程命中率降低 75%，持续 20 秒。\n \n玩家应立即离开陷阱。分散部署可以降低多个玩家受到影响的风险。"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_kurinnaxxenrage = "激怒"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_kurinnaxxenrage = "当生命值降至 30% 时，库林纳克斯会进入激怒状态，大幅提高其造成的伤害。"
+        "从玩家脚下爆发，造成自然伤害，使玩家沉默，并使其命中几率降低75%，持续20秒。立即离开陷阱区域。"
+    IJ_DB_RAID_AQ20_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_RAID_AQ20_ABILITY_EFFECT_3391 =
+        "额外进行两次攻击。"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_8269 = "狂暴"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_8269 =
+        "生命值降至约30%时，库林纳克斯的攻击速度和物理伤害提高。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15341 = "拉贾克斯将军"
     IJ_DB_RAID_AQ20_BOSS_STORY_15341 =
         "在流沙之战期间，巨大的拉贾克斯在战斗中指挥其拉虫和异种蝎，挥舞着利爪四肢，向他的士兵们大喊命令。战争期间，他与暗夜精灵军队的领袖范达尔和瓦尔斯坦鹿盔发生冲突，后来亲自用爪子将瓦尔斯坦撕成两半处决。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_rajaxxwaves = "其拉虫群"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_rajaxxwaves =
+        "与安多洛夫中将交谈开始战斗。击败七波敌人后，拉贾克斯将军会加入战斗。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_19134 = "破胆怒吼"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_19134 =
+        "第一波。奎兹上尉恐惧附近的敌人。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25471 = "攻击命令"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25471 =
+        "第二波。图比德上尉标记一名玩家，让部下集中攻击。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_26550 = "闪电之云"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_26550 =
+        "第三波。德雷恩上尉制造持续造成自然伤害的闪电云。立即离开云团。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25425 = "震荡波"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25425 =
+        "第四波。瑟瑞姆上尉对附近的敌人造成自然伤害，并短暂击晕他们。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25282 = "拉贾克斯之盾"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25282 =
+        "第五波。耶吉斯少校给自己加盾，免受伤害。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25322 = "横扫猛击"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25322 =
+        "第六波。帕库隆少校击退附近的敌人。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25462 = "增大"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25462 =
+        "第七波。泽兰上校体型增大，并造成更多伤害。驱散这个增益。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25516 = "指挥光环"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25516 =
+        "安多洛夫中将会定期治疗附近的盟友，提高他们的近战攻击速度和施法速度。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25599 = "雷霆碰撞"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25599 =
+        "根据目标当前生命值造成自然伤害，并击退玩家。战斗记录中的伤害通常约为目标当前生命值的一半。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_6713 = "缴械"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_6713 =
+        "使目标无法使用武器。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_8269 = "狂暴"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_8269 =
+        "生命值降至约30%时，拉贾克斯的攻击速度和物理伤害提高。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15340 = "莫阿姆"
     IJ_DB_RAID_AQ20_BOSS_STORY_15340 =
         "双子皇帝打算使用莫阿姆作为一个巨大的武器，因为他们知道它的力量将帮助它在激烈的混战和魔法战斗中生存——但他们没想到这个构装体的能力在没有他们自己的帮助的情况下会进一步进步。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "吸取法力"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
+        "吸取多名玩家的法力，为莫阿姆恢复自身的法力。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "践踏"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
+        "践踏附近的敌人并造成物理伤害。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15370 = "吞咽者布鲁"
     IJ_DB_RAID_AQ20_BOSS_STORY_15370 =
         "贪吃者布鲁潜伏在废墟之下，是一头有着贪得无厌的巨大异种虫。它以任何闯入其孵化场的入侵者为食，用巨大的体力将其压碎，然后将其吃掉以维持其庞大的体型。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_burueggs = "凝视与虫卵"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_burueggs =
+        "布鲁锁定并追赶一名玩家。把布鲁引到虫卵旁，在爆炸能够击中他时摧毁虫卵。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_19593 = "虫卵爆炸"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_19593 =
+        "摧毁布鲁的虫卵会引发爆炸。爆炸击中布鲁时会打断他当前的追击。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_1834 = "加速"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_1834 =
+        "布鲁追赶目标的时间越长，移动速度越快。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_96 = "肢解"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_96 =
+        "对目标施加可叠加的流血效果。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_25640 = "荆棘"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_25640 =
+        "对近战攻击布鲁的敌人造成伤害。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_24721 = "布鲁变形"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_24721 =
+        "生命值降至约20%时，布鲁脱去甲壳。此时直接攻击布鲁。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_20512 = "蔓延瘟疫"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_20512 =
+        "布鲁变形后，对团队持续造成自然伤害。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15369 = "狩猎者阿亚米斯"
     IJ_DB_RAID_AQ20_BOSS_STORY_15369 =
         "阿亚米斯是寄生在安其拉废墟的致命异种虫黄蜂群的女族长。她从空中命令她的巢穴牺牲任何进入她领地的人，用它们的生命力喂养下面等待孵化的蠕动幼虫。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_ayamissflight = "空中阶段"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_ayamissflight =
+        "阿亚米斯在空中开始战斗。远程玩家可以持续攻击，直到她在约70%生命值时降落。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25748 = "毒性钉刺"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25748 =
+        "对目标造成自然伤害，并使其中毒10秒。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25749 = "钉刺喷射"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25749 =
+        "对附近的玩家造成自然伤害。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25725 = "麻痹"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25725 =
+        "将一名玩家传送到祭坛并使其麻痹。在札拉幼虫接近该玩家之前击杀它。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25852 = "鞭笞"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25852 =
+        "使目标昏迷2秒，并可能使其被缴械。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_8269 = "狂暴"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_8269 =
+        "提高阿亚米斯的攻击速度和物理伤害。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15339 = "无疤者奥斯里安"
     IJ_DB_RAID_AQ20_BOSS_STORY_15339 =
         "奥西里安尽其所能为双子皇帝服务，尽管他因永远被束缚在一个地方而感到沮丧。格拉卡隆德的骸骨已成为阿努比萨斯的圣地；证明他们有能力击败最强大的敌人。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25176 = "奥斯里安之力"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25176 =
+        "奥斯里安之力大幅提高其物理伤害。将他拉到水晶旁并在他靠近时激活水晶，移除其强化，使其暴露出奥术、火焰、冰霜、自然或暗影弱点。在弱点消失前将他拉向下一块水晶。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25188 = "战争践踏"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25188 =
+        "击退附近的敌人。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25189 = "笼罩之风"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25189 =
+        "用旋风困住一名玩家，最多持续10秒。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25195 = "语言诅咒"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25195 =
+        "诅咒附近玩家，使其施法速度降低75%，持续15秒。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25161 = "狂风"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25161 =
+        "沙尘旋风会在场地内移动。避开它们，以免受到伤害、减速和沉默。"
 
     -- AQ20 Loot
     IJ_LOOT_NAME_20727 = "公式：附魔手套 - 暗影能量"
