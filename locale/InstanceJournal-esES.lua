@@ -6683,7 +6683,9 @@ if GetLocale() == "esES" then
     IJ_QUEST_OBJECTIVE_7632 = "Encuentra al dueño de la antigua hoja petrificada."
     IJ_NPC_NAME_14524 = "Vartrus el Antiguo"
     IJ_QUEST_NAME_7604 = "Un contrato vinculante"
-    IJ_QUEST_OBJECTIVE_7604 = "Entregue el contrato de la Hermandad del Torio a Lokhtos Darkbargainer si desea recibir los planos de Sulfuron."
+    IJ_QUEST_OBJECTIVE_7604 =
+        "Llevad un lingote de sulfuron a Lokhtos Negociador Oscuro en la taberna Tragapenas, en Profundidades de Roca Negra. Usad el Contrato de la Hermandad del Torio que os entrega para iniciar la misión. Entregadle el contrato y el lingote para recibir los planos del Martillo de Sulfuron."
+    IJ_LOOT_NAME_18628 = "Contrato de la Hermandad del Torio"
     IJ_QUEST_NAME_7785 = "Examinar el barco"
     IJ_QUEST_OBJECTIVE_7785 = "Examina el Vaso del Renacimiento y devuélveselo al Alto Señor Demitrian."
     IJ_NPC_NAME_14347 = "Alto señor Demitrian"
@@ -7456,6 +7458,12 @@ if GetLocale() == "esES" then
     IJ_QUEST_OBJECTIVE_4742 =
         "Encuentra las tres piedras preciosas de mando: la piedra preciosa de Smolderthorn, la piedra preciosa de Spirestone y la piedra preciosa de Bloodaxe. Devuélvelos, junto con el Sello de la Ascensión sin adornos, a Vaelan. ||norte||  ||norte|| Los generales, como te dijo Vaelan, son: el Maestro de Guerra Voone de Smolderthorn; Alto Señor Omokk de Spirestone; y el Señor Supremo Wyrmthalak de Bloodaxe."
     IJ_NPC_NAME_10299 = "Infiltrado escudo cicatrizante"
+
+    -- Quest 4743
+    IJ_QUEST_NAME_4743 = "Sello de Ascensión"
+    IJ_QUEST_OBJECTIVE_4743 =
+        "Debilitad a Emberstrife en el Wyrmbog del Marjal Revolcafango y colocad el Sello de Ascensión sin forjar cerca de él. Usad el Orbe de energía dracónica para controlarlo y lanzar su aliento de fuego sobre el sello. Entregad el Sello de Ascensión forjado a Vaelan."
+    IJ_LOOT_NAME_12344 = "Sello de Ascensión"
     IJ_QUEST_NAME_5002 = "Mensaje a maxwell"
     IJ_QUEST_OBJECTIVE_5002 = "Viaja a las Estepas Ardientes y dale la información de Bijou al mariscal Maxwell."
     IJ_NPC_NAME_10257 = "Bibelot"

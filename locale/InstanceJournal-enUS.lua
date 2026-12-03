@@ -10350,7 +10350,9 @@ IJ_NPC_NAME_14524 = "Vartrus the Ancient"
 
 -- Quest 7604
 IJ_QUEST_NAME_7604 = "A Binding Contract"
-IJ_QUEST_OBJECTIVE_7604 = "Turn the Thorium Brotherhood Contract in to Lokhtos Darkbargainer if you would like to receive the plans for Sulfuron."
+IJ_QUEST_OBJECTIVE_7604 =
+    "Bring a Sulfuron Ingot to Lokhtos Darkbargainer in the Grim Guzzler in Blackrock Depths. Use the Thorium Brotherhood Contract he gives you to start the quest. Turn in the contract and ingot to Lokhtos to receive the Plans: Sulfuron Hammer."
+IJ_LOOT_NAME_18628 = "Thorium Brotherhood Contract"
 IJ_LOOT_NAME_18592 = "Plans: Sulfuron Hammer"
 
 -- Quest 7785
@@ -11878,6 +11880,12 @@ IJ_QUEST_NAME_4742 = "Seal of Ascension"
 IJ_QUEST_OBJECTIVE_4742 =
     "Find the three gemstones of command: The Gemstone of Smolderthorn, Gemstone of Spirestone, and Gemstone of Bloodaxe. Return them, along with the Unadorned Seal of Ascension, to Vaelan.\n\nThe Generals, as told to you by Vaelan, are: War Master Voone of the Smolderthorn; Highlord Omokk of the Spirestone; and Overlord Wyrmthalak of the Bloodaxe."
 IJ_NPC_NAME_10299 = "Scarshield Infiltrator"
+
+-- Quest 4743
+IJ_QUEST_NAME_4743 = "Seal of Ascension"
+IJ_QUEST_OBJECTIVE_4743 =
+    "In the Wyrmbog in Dustwallow Marsh, weaken Emberstrife and place the Unforged Seal of Ascension near him. Use the Orb of Draconic Energy to control him, then breathe fire on the seal. Return the Forged Seal of Ascension to Vaelan."
+IJ_LOOT_NAME_12344 = "Seal of Ascension"
 
 -- Quest 5002
 IJ_QUEST_NAME_5002 = "Message to Maxwell"

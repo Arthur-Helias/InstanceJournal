@@ -3556,8 +3556,22 @@ Q[4742] = {
     EndingPoints = {NPC[10299]},
     RequiredFaction = {IF.Alliance, IF.Horde},
     RewardExperience = 8300,
-    RewardCoin = 49800,
-    RequiredQuests = {Q[5001]}
+    RewardCoin = 49800
+}
+
+Q[4743] = {
+    Id = "4743",
+    Name = IJ_QUEST_NAME_4743,
+    Objective = IJ_QUEST_OBJECTIVE_4743,
+    RequiredLevel = 57,
+    Level = 60,
+    StartingPoints = {NPC[10299]},
+    EndingPoints = {NPC[10299]},
+    RequiredFaction = {IF.Alliance, IF.Horde},
+    RewardExperience = 9950,
+    RewardCoin = 59700,
+    RewardItems = {{IJDB.I[12344]}},
+    RequiredQuests = {Q[4742]}
 }
 
 Q[4981] = {
@@ -7389,6 +7403,7 @@ Q[7604] = {
     Objective = IJ_QUEST_OBJECTIVE_7604,
     RequiredLevel = 60,
     Level = 60,
+    StartingPoints = {{IJDB.I[18628]}},
     EndingPoints = {NPC[12944]},
     RequiredFaction = {IF.Alliance, IF.Horde},
     RewardExperience = 6600,
@@ -12448,42 +12463,6 @@ Q[41015] = {
     RewardExperience = 7800,
     RewardCoin = 46800,
     RewardItems = {{IJDB.I[61731]}}
-}
-
-Q[41084] = {
-    Id = "41084",
-    Name = IJ_QUEST_NAME_41084,
-    Objective = IJ_QUEST_OBJECTIVE_41084,
-    RequiredLevel = 55,
-    Level = 60,
-    StartingPoints = {NPC[61322]},
-    EndingPoints = {NPC[61328]},
-    RequiredFaction = {IF.Alliance, IF.Horde},
-    RequiredQuests = {Q[41083]}
-}
-
-Q[41085] = {
-    Id = "41085",
-    Name = IJ_QUEST_NAME_41085,
-    Objective = IJ_QUEST_OBJECTIVE_41085,
-    RequiredLevel = 55,
-    Level = 60,
-    StartingPoints = {NPC[61328]},
-    EndingPoints = {NPC[61328]},
-    RequiredFaction = {IF.Alliance, IF.Horde},
-    RequiredQuests = {Q[41084]}
-}
-
-Q[41086] = {
-    Id = "41086",
-    Name = IJ_QUEST_NAME_41086,
-    Objective = IJ_QUEST_OBJECTIVE_41086,
-    RequiredLevel = 55,
-    Level = 60,
-    StartingPoints = {NPC[61328]},
-    EndingPoints = {NPC[61322]},
-    RequiredFaction = {IF.Alliance, IF.Horde},
-    RequiredQuests = {Q[41085]}
 }
 
 Q[41369] = {

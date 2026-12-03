@@ -6687,7 +6687,9 @@ if GetLocale() == "frFR" then
     IJ_QUEST_OBJECTIVE_7632 = "Trouvez le propriétaire de l’ancienne feuille pétrifiée."
     IJ_NPC_NAME_14524 = "Vartrus l'Ancien"
     IJ_QUEST_NAME_7604 = "Un contrat contraignant"
-    IJ_QUEST_OBJECTIVE_7604 = "Remettez le contrat de la Fraternité du Thorium à Lokhtos Darkbargainer si vous souhaitez recevoir les plans pour Sulfuron."
+    IJ_QUEST_OBJECTIVE_7604 =
+        "Apportez un lingot de sulfuron à Lokhtos dans la taverne du Sinistre écluseur, aux Profondeurs de Rochenoire. Utilisez le Contrat de la Confrérie du thorium qu'il vous remet pour lancer la quête. Remettez-lui le contrat et le lingot pour recevoir les plans du Marteau en sulfuron."
+    IJ_LOOT_NAME_18628 = "Contrat de la Confrérie du thorium"
     IJ_QUEST_NAME_7785 = "Examinez le navire"
     IJ_QUEST_OBJECTIVE_7785 = "Examinez le Récipient de la Renaissance et rapportez-le au Généralissime Demitrien."
     IJ_NPC_NAME_14347 = "Généralissime Démitrien"
@@ -7466,6 +7468,12 @@ if GetLocale() == "frFR" then
     IJ_QUEST_OBJECTIVE_4742 =
         "Trouvez les trois pierres précieuses de commandement : la pierre précieuse de Smolderthorn, la pierre précieuse de Spirestone et la pierre précieuse de Bloodaxe. Rapportez-les, ainsi que le Sceau de l'Ascension sans fioritures, à Vaelan.\n\nLes généraux, comme vous l'a dit Vaelan, sont : le maître de guerre Voone de Smolderthorn ; Généralissime Omokk de Spirestone ; et le suzerain Wyrmthalak de la Bloodaxe."
     IJ_NPC_NAME_10299 = "Infiltrateur Bouclier Cicatrice"
+
+    -- Quest 4743
+    IJ_QUEST_NAME_4743 = "Sceau de l'Ascension"
+    IJ_QUEST_OBJECTIVE_4743 =
+        "Affaiblissez Emberstrife au Wyrmbog, dans le marais d'Âprefange, et placez le Sceau de l'Ascension non forgé près de lui. Contrôlez-le avec l'Orbe d'énergie draconique et soufflez ses flammes sur le sceau. Rapportez le Sceau de l'Ascension forgé à Vaelan."
+    IJ_LOOT_NAME_12344 = "Sceau de l'Ascension"
     IJ_QUEST_NAME_5002 = "Message à Maxwell"
     IJ_QUEST_OBJECTIVE_5002 = "Voyagez dans les Steppes ardentes et donnez les informations de Bijou au maréchal Maxwell."
     IJ_NPC_NAME_10257 = "Bijou"

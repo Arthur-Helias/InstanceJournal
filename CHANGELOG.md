@@ -7,11 +7,14 @@ All changes to this project will be documented in this file.
 ### Added
 
 - Added boss abilities and encounter guidance for `Ruins of Ahn'Qiraj`
+- Added the second step and reward for `Seal of Ascension`
 - Added boss abilities and encounter guidance for `Emerald Sanctum`, including Hard Mode and debuffs to avoid dispelling
 
 ### Fixed
 
 - Corrected the reputation rewards for `The Fall of Ossirian`
+- Removed the incorrect quest prerequisite from `Seal of Ascension`
+- Fixed the starting item for `A Binding Contract` and explained how to obtain it from Lokhtos Darkbargainer
 - Fixed the starting item for `Cold is the Night`
 
 ## [1.4.10] - 2026-11-30

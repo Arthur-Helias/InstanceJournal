@@ -6687,7 +6687,9 @@ if GetLocale() == "deDE" then
     IJ_QUEST_OBJECTIVE_7632 = "Finden Sie den Besitzer des alten versteinerten Blattes."
     IJ_NPC_NAME_14524 = "Vartrus der Alte"
     IJ_QUEST_NAME_7604 = "Ein verbindlicher Vertrag"
-    IJ_QUEST_OBJECTIVE_7604 = "Geben Sie den Vertrag der Thorium-Bruderschaft bei Lokhtos Darkbargainer ab, wenn Sie die Pläne für Sulfuron erhalten möchten."
+    IJ_QUEST_OBJECTIVE_7604 =
+        "Bringt einen Sulfuronbarren zu Lokhtos Darkbargainer in die Taverne Zum Grimmigen Säufer in den Schwarzfelstiefen. Benutzt den Vertrag der Thoriumbruderschaft, den er euch gibt, um die Quest zu beginnen. Gebt Lokhtos den Vertrag und den Barren, um die Pläne für den Sulfuronhammer zu erhalten."
+    IJ_LOOT_NAME_18628 = "Vertrag der Thoriumbruderschaft"
     IJ_QUEST_NAME_7785 = "Untersuche das Schiff"
     IJ_QUEST_OBJECTIVE_7785 = "Untersuchen Sie das Gefäß der Wiedergeburt und geben Sie es Hochlord Demitrian zurück."
     IJ_NPC_NAME_14347 = "Hochlord Demitrian"
@@ -7469,6 +7471,12 @@ if GetLocale() == "deDE" then
     IJ_QUEST_OBJECTIVE_4742 =
         "Finden Sie die drei Edelsteine ​​der Herrschaft: den Edelstein von Smolderthorn, den Edelstein von Spirestone und den Edelstein von Bloodaxe. Bringt sie zusammen mit dem schmucklosen Siegel des Aufstiegs nach Vaelan zurück.\n\nDie Generäle, wie Ihnen Vaelan erzählt hat, sind: Kriegsmeister Voone vom Smolderthorn; Hochlord Omokk von Spirestone; und Overlord Wyrmthalak von der Blutaxt."
     IJ_NPC_NAME_10299 = "Narbenschild-Infiltrator"
+
+    -- Quest 4743
+    IJ_QUEST_NAME_4743 = "Siegel des Aufstiegs"
+    IJ_QUEST_OBJECTIVE_4743 =
+        "Schwächt Glutstreit im Wyrmbog in den Düstermarschen und legt das Ungeschmiedete Siegel des Aufstiegs neben ihn. Kontrolliert ihn mit der Kugel der Drachenenergie und speit Feuer auf das Siegel. Bringt das Geschmiedete Siegel des Aufstiegs zu Vaelan."
+    IJ_LOOT_NAME_12344 = "Siegel des Aufstiegs"
     IJ_QUEST_NAME_5002 = "Nachricht an Maxwell"
     IJ_QUEST_OBJECTIVE_5002 = "Reist in die Brennende Steppe und übergebt Marschall Maxwell Bijous Informationen."
     IJ_NPC_NAME_10257 = "Bijou"

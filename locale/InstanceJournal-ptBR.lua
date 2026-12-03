@@ -6675,7 +6675,9 @@ if GetLocale() == "ptBR" then
     IJ_QUEST_OBJECTIVE_7632 = "Encontre o dono da Antiga Folha Petrificada."
     IJ_NPC_NAME_14524 = "Vartrus, o Antigo"
     IJ_QUEST_NAME_7604 = "Um contrato vinculativo"
-    IJ_QUEST_OBJECTIVE_7604 = "Entregue o Contrato da Irmandade do Tório para Lokhtos Darkbargainer se desejar receber os planos do Sulfuron."
+    IJ_QUEST_OBJECTIVE_7604 =
+        "Leve um Lingote de Sulfuron a Lokhtos Negociador Sombrio no Grim Guzzler, em Blackrock Depths. Use o Contrato da Irmandade do Tório que ele entrega para iniciar a missão. Entregue o contrato e o lingote a Lokhtos para receber os planos do Martelo de Sulfuron."
+    IJ_LOOT_NAME_18628 = "Contrato da Irmandade do Tório"
     IJ_QUEST_NAME_7785 = "Examine o navio"
     IJ_QUEST_OBJECTIVE_7785 = "Examine o Recipiente do Renascimento e devolva-o ao Grão-lorde Demitrian."
     IJ_NPC_NAME_14347 = "Grão-lorde Demitrian"
@@ -7447,6 +7449,12 @@ if GetLocale() == "ptBR" then
     IJ_QUEST_OBJECTIVE_4742 =
         "Encontre as três pedras preciosas de comando: A Pedra Preciosa de Smolderthorn, a Pedra Preciosa de Spirestone e a Pedra Preciosa de Machado Sangrento. Devolva-os, junto com o Selo da Ascensão Sem Adornos, para Vaelan.\n\nOs Generais, conforme dito a você por Vaelan, são: Mestre de Guerra Voone de Smolderthorn; Grão-lorde Omokk da Pedra do Pináculo; e Overlord Wyrmthalak do Bloodaxe."
     IJ_NPC_NAME_10299 = "Infiltrador de Escudo Cicatriz"
+
+    -- Quest 4743
+    IJ_QUEST_NAME_4743 = "Selo da Ascensão"
+    IJ_QUEST_OBJECTIVE_4743 =
+        "Enfraqueça Emberstrife em Wyrmbog, em Dustwallow Marsh, e coloque o Selo da Ascensão Não Forjado perto dele. Use o Orbe de Energia Dracônica para controlá-lo e soprar fogo no selo. Entregue o Selo da Ascensão Forjado a Vaelan."
+    IJ_LOOT_NAME_12344 = "Selo da Ascensão"
     IJ_QUEST_NAME_5002 = "Mensagem para Maxwell"
     IJ_QUEST_OBJECTIVE_5002 = "Viaje para as Estepes Ardentes e entregue as informações de Bijou ao Marechal Maxwell."
     IJ_NPC_NAME_10257 = "Bijuteria"

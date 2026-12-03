@@ -6079,6 +6079,7 @@ I[15827] = {Id = "15827", Icon = "inv_chest_chain_04", Name = IJ_LOOT_NAME_15827
 I[12821] = {Id = "12821", Icon = "inv_scroll_03", Name = IJ_LOOT_NAME_12821, Quality = IQ.Rare, Tag = 1}
 
 I[12780] = {Id = "12780", Icon = "inv_letter_17", Name = IJ_LOOT_NAME_12780, Quality = IQ.Common}
+I[12344] = {Id = "12344", Icon = "INV_Jewelry_Ring_01", Name = IJ_LOOT_NAME_12344, Quality = IQ.Rare, ItemSlot = IS.Finger}
 
 I[15867] = {Id = "15867", Icon = "inv_misc_gem_variety_02", Name = IJ_LOOT_NAME_15867, Quality = IQ.Uncommon, Tag = 1}
 
@@ -6375,6 +6376,7 @@ I[21517] = {Id = "21517", Icon = "inv_helmet_63", Name = IJ_LOOT_NAME_21517, Qua
 I[19016] = {Id = "19016", Icon = "inv_enchant_shardglowinglarge", Name = IJ_LOOT_NAME_19016, Quality = IQ.Legendary}
 
 I[18592] = {Id = "18592", Icon = "inv_scroll_03", Name = IJ_LOOT_NAME_18592, Quality = IQ.Epic, Tag = 1}
+I[18628] = {Id = "18628", Icon = "INV_Scroll_05", Name = IJ_LOOT_NAME_18628, Quality = IQ.Epic, ItemSlot = IS.Quest, LevelRequirement = 60}
 
 I[18253] = {Id = "18253", Icon = "inv_potion_47", Name = IJ_LOOT_NAME_18253, Quality = IQ.Common, Tag = 1}
 
