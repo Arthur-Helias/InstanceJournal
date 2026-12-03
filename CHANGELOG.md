@@ -2,6 +2,12 @@
 
 All changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Added
+
+- Added boss abilities and encounter guidance for `Emerald Sanctum`, including Hard Mode and debuffs to avoid dispelling
+
 ## [1.4.10] - 2026-11-30
 
 ### Added

@@ -4611,10 +4611,67 @@ if GetLocale() == "ptBR" then
     IJ_DB_RAID_ES_BOSS_NAME_60747 = "Erênio"
     IJ_DB_RAID_ES_BOSS_STORY_60747 =
         "Outrora um nobre herói dedicado à causa da Revoada Dragônica Verde, Erennius não conseguiu resistir à atração implacável do Pesadelo. A corrupção penetrou profundamente em seu coração durante o ritual do Despertar, transformando-o em um poderoso agente do mal. Ele agora é um sentinela trágico do Sanctum, seu antigo heroísmo substituído por uma fome inabalável de espalhar a mácula que o tomou."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_24099 = "Rajada de Setas Venenosas"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_24099 =
+        "Dispara setas venenosas que causam dano de Natureza no impacto e dano adicional de Natureza ao longo de 10 segundos."
+    IJ_DB_RAID_ES_ABILITY_NAME_46079 = "Chamado do Pesadelo"
+    IJ_DB_RAID_ES_ABILITY_EFFECT_46079 =
+        "Põe o alvo para dormir por 10 segundos e causa dano de Natureza durante esse tempo. Erennius e Solnius usam esta habilidade."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56506 = "Uivo de Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56506 =
+        "Silencia os inimigos próximos por 8 segundos."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56505 = "Maldição de Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56505 =
+        "Amaldiçoa o alvo por 5 minutos, reduzindo sua Resistência à Natureza e aumentando o dano de Natureza recebido."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46080 = "Lamento de Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46080 =
+        "Adormece os inimigos próximos por 3 segundos. Observado durante o combate contra Solnius no modo difícil."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46082 = "Vínculo do Dragão Verde"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46082 =
+        "Aumenta o tamanho e a velocidade de ataque corpo a corpo de Solnius."
 
     IJ_DB_RAID_ES_BOSS_NAME_60748 = "Solnius"
     IJ_DB_RAID_ES_BOSS_STORY_60748 =
         "Conhecido como Solnius, o Despertador, este dragão foi um dos filhos mais queridos de Ysera e o protetor juramentado do sagrado ritual do Despertar. Tendo sucumbido aos sussurros sedutores do Pesadelo, Solnius traiu sua linhagem. Ele agora exerce os poderes sagrados do Sonho para servir às trevas, supervisionando a corrupção do próprio reino que nasceu para proteger."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_cleartrash = "Limpar o santuário"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_cleartrash =
+        "Limpe todos os grupos de inimigos da raide antes de puxar Solnius, tanto no modo normal quanto no modo difícil."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_hardmode = "Modo difícil"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
+        "Designe um tank para manter Erennius fora da linha de visão do restante da raide. Derrote Solnius enquanto Erennius ainda estiver vivo."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Não faça dispel"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
+        "Não remova Febre Onírica, Degradação Mental do Santuário, Ruína de Eranikus ou Podridão Esmeralda. A remoção faz o alvo adormecer ou aplica outro debuff."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Sopro Ácido"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
+        "Expele ácido em um cone frontal, causando dano de Natureza no impacto e ao longo do tempo. Mantenha Solnius virado para longe da raide."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507 = "Seta Corrosiva"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507 =
+        "Causa dano de Natureza ao alvo e o envenena por 15 segundos. É usada apenas antes da Fase de Sono."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508 = "Podridão Esmeralda"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508 =
+        "Por 30 segundos, a doença aumenta em 80% o intervalo entre ataques e reduz em 80% a velocidade de lançamento de feitiços. Curá-la aplica uma versão mais fraca, com ambos os efeitos em 50%, que dura 2 minutos."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510 = "Ruína de Eranikus"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510 =
+        "Reduz a velocidade de lançamento de feitiços em 50% por 30 segundos. Remover a maldição aplica uma lentidão de lançamento de 30% por 30 segundos."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512 = "Degradação Mental do Santuário"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512 =
+        "Drena mana ao longo de 30 segundos. Curar a doença aplica uma redução de 75% na velocidade de lançamento de feitiços por 30 segundos."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514 = "Febre Onírica"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56514 =
+        "Reduz a velocidade de ataque em 60% por 30 segundos. Remover o veneno ativa Sonho Febril."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56515 = "Sonho Febril"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56515 =
+        "Põe o alvo para dormir por até 10 segundos quando Febre Onírica é removida."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516 = "Instabilidade Esmeralda"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516 =
+        "Aumenta o dano mágico recebido pelo alvo."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148 = "Fase de Sono"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148 =
+        "Nos dois modos, Solnius adormece por cerca de 45 segundos e pausa os ataques principais, como Sopro Ácido e Chamado do Pesadelo. Ruína de Eranikus, Degradação Mental do Santuário, Febre Onírica e Instabilidade Esmeralda ainda podem ser aplicadas. No modo difícil, Erennius continua lutando.\n\nDerrote os reforços antes que Solnius acorde. Os Sanctum Dreamers adormecem jogadores com Dreamstate. Evite lançar feitiços ofensivos nos Sanctum Dragonkin enquanto Reflection estiver ativa.\n\nAo acordar, Solnius volta a usar os ataques principais e debuffs. Seta Corrosiva é usada apenas antes da intermissão."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081 = "Expulsão da Corrupção"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_46081 =
+        "Causa dano de Natureza aos inimigos em um raio de 10 metros de Solnius. Observada no modo difícil."
 
     -- KARA40
     IJ_DB_RAID_KARA40_NAME = "Torre de Karazhan"

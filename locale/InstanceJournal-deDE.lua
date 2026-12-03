@@ -4617,10 +4617,67 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_ES_BOSS_NAME_60747 = "Erennius"
     IJ_DB_RAID_ES_BOSS_STORY_60747 =
         "Einst ein edler Held, der sich der Sache des Grünen Drachenschwarms verschrieben hatte, konnte Erennius der unerbittlichen Anziehungskraft des Albtraums nicht widerstehen. Die Verderbnis drang während des Rituals des Erwachens tief in sein Herz und verwandelte ihn in einen mächtigen Agenten des Bösen. Er steht jetzt als tragischer Wächter des Sanctum da, sein früherer Heldenmut ist durch einen unnachgiebigen Hunger ersetzt worden, den Makel zu verbreiten, der ihn heimgesucht hat."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_24099 = "Giftblitzsalve"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_24099 =
+        "Verschießt Giftblitze, die beim Treffer und im Verlauf von 10 Sekunden zusätzlichen Naturschaden verursachen."
+    IJ_DB_RAID_ES_ABILITY_NAME_46079 = "Ruf des Alptraums"
+    IJ_DB_RAID_ES_ABILITY_EFFECT_46079 =
+        "Versetzt das Ziel für 10 Sekunden in Schlaf und fügt ihm in dieser Zeit Naturschaden zu. Erennius und Solnius setzen diesen Zauber ein."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56506 = "Heulen von Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56506 =
+        "Bringt Gegner in der Nähe für 8 Sekunden zum Schweigen."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56505 = "Fluch von Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56505 =
+        "Verflucht das Ziel für 5 Minuten, verringert seinen Naturwiderstand und erhöht seinen erlittenen Naturschaden."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46080 = "Wehklagen von Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46080 =
+        "Versetzt Gegner in der Nähe für 3 Sekunden in Schlaf. Im Kampf gegen Solnius im schweren Modus beobachtet."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46082 = "Bindung des grünen Drachen"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46082 =
+        "Erhöht Solnius' Körpergröße und Nahkampfangriffstempo."
 
     IJ_DB_RAID_ES_BOSS_NAME_60748 = "Solnius"
     IJ_DB_RAID_ES_BOSS_STORY_60748 =
         "Dieser als Solnius der Erwecker bekannte Drache war eines von Yseras am meisten geschätzten Kindern und der geschworene Beschützer des heiligen Erwachensrituals. Solnius ist den verlockenden Einflüsterungen des Albtraums erlegen und hat seine Abstammung verraten. Er verfügt nun über die heiligen Kräfte des Traums, um der Dunkelheit zu dienen und die Korruption genau des Reiches zu überwachen, zu dessen Schutz er geboren wurde."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_cleartrash = "Das Sanktum säubern"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_cleartrash =
+        "Räumt vor dem Kampf gegen Solnius alle Gegnergruppen im Schlachtzug aus dem Weg. Das gilt für den normalen und den schweren Modus."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_hardmode = "Schwerer Modus"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
+        "Ein eigener Tank hält Erennius außerhalb der Sichtlinie des Hauptschlachtzugs. Besiegt Solnius, während Erennius noch am Leben ist."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Nicht bannen"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
+        "Entfernt Traumfieber, Geistesverfall des Sanktums, Bann von Eranikus und Smaragdfäule nicht. Beim Entfernen wird das Ziel in Schlaf versetzt oder erhält einen anderen Schwächungszauber."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Säureatem"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
+        "Speit Säure in einem kegelförmigen Bereich vor Solnius, die sofort und im Laufe der Zeit Naturschaden verursacht. Dreht Solnius vom Schlachtzug weg."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507 = "Ätzender Blitz"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507 =
+        "Fügt dem Ziel Naturschaden zu und vergiftet es für 15 Sekunden. Wird nur vor der Schlafphase eingesetzt."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508 = "Smaragdfäule"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508 =
+        "Diese Krankheit verlängert 30 Sekunden lang die Zeit zwischen Angriffen um 80% und verringert das Zaubertempo um 80%. Beim Heilen tritt eine schwächere Version mit jeweils 50% an ihre Stelle, die 2 Minuten anhält."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510 = "Bann von Eranikus"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510 =
+        "Verringert das Zaubertempo für 30 Sekunden um 50%. Das Entfernen des Fluchs verlangsamt das Zaubertempo für 30 Sekunden um 30%."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512 = "Geistesverfall des Sanktums"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512 =
+        "Entzieht 30 Sekunden lang Mana. Das Heilen der Krankheit verringert das Zaubertempo für 30 Sekunden um 75%."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514 = "Traumfieber"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56514 =
+        "Verringert das Angriffstempo für 30 Sekunden um 60%. Das Entfernen des Gifts löst Fiebertraum aus."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56515 = "Fiebertraum"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56515 =
+        "Versetzt das Ziel für bis zu 10 Sekunden in Schlaf, wenn Traumfieber entfernt wird."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516 = "Smaragdinstabilität"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516 =
+        "Erhöht den erlittenen Magieschaden des Ziels."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148 = "Schlafphase"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148 =
+        "In beiden Modi schläft Solnius etwa 45 Sekunden. In dieser Zeit pausieren seine Hauptangriffe wie Säureatem und Ruf des Alptraums. Bann von Eranikus, Geistesverfall des Sanktums, Traumfieber und Smaragdinstabilität können weiterhin auftreten. Im schweren Modus kämpft Erennius weiter.\n\nBesiegt die Verstärkung, bevor Solnius erwacht. Sanktumstraumwandler versetzen Spieler mit Traumzustand in Schlaf. Wartet mit offensiven Zaubern auf Sanktumsdrachenkin, bis ihre Reflexion abklingt.\n\nNach dem Erwachen setzt Solnius seine Hauptangriffe und Schwächungen wieder ein. Ätzender Blitz kommt nur vor der Schlafphase zum Einsatz."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081 = "Ausstoß der Verderbnis"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_46081 =
+        "Fügt Gegnern im Umkreis von 10 Metern um Solnius Naturschaden zu. Im schweren Modus beobachtet."
 
     -- KARA40
     IJ_DB_RAID_KARA40_NAME = "Turm von Karazhan"

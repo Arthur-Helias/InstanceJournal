@@ -4616,10 +4616,67 @@ if GetLocale() == "esES" then
     IJ_DB_RAID_ES_BOSS_NAME_60747 = "Erennio"
     IJ_DB_RAID_ES_BOSS_STORY_60747 =
         "Erennius, que alguna vez fue un noble héroe dedicado a la causa del Vuelo Verde, no pudo resistir la implacable atracción de la Pesadilla. La corrupción se hundió profundamente en su corazón durante el ritual del Despertar, convirtiéndolo en un poderoso agente del mal. Ahora se erige como un trágico centinela del Sanctum, y su antiguo heroísmo fue reemplazado por un hambre inquebrantable de difundir la corrupción que lo reclamó."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_24099 = "Salva de descargas de veneno"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_24099 =
+        "Lanza descargas que infligen daño de Naturaleza al impactar y daño adicional de Naturaleza durante 10 segundos."
+    IJ_DB_RAID_ES_ABILITY_NAME_46079 = "Llamada de la Pesadilla"
+    IJ_DB_RAID_ES_ABILITY_EFFECT_46079 =
+        "Duerme al objetivo durante 10 segundos y le inflige daño de Naturaleza durante ese tiempo. Erennius y Solnius usan este hechizo."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56506 = "Aullido de Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56506 =
+        "Silencia a los enemigos cercanos durante 8 segundos."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56505 = "Maldición de Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56505 =
+        "Maldice al objetivo durante 5 minutos, reduce su resistencia a la Naturaleza y aumenta el daño de Naturaleza recibido."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46080 = "Lamento de Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46080 =
+        "Duerme a los enemigos cercanos durante 3 segundos. Se ha observado durante el combate contra Solnius en modo difícil."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46082 = "Vínculo del dragón verde"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46082 =
+        "Aumenta el tamaño y la velocidad de ataque cuerpo a cuerpo de Solnius."
 
     IJ_DB_RAID_ES_BOSS_NAME_60748 = "solnio"
     IJ_DB_RAID_ES_BOSS_STORY_60748 =
         "Conocido como Solnius el Despertador, este dragón era uno de los hijos más queridos de Ysera y el protector jurado del ritual sagrado del Despertar. Tras sucumbir a los seductores susurros de la Pesadilla, Solnius ha traicionado a su linaje. Ahora ejerce los poderes sagrados del Sueño para servir a la oscuridad, supervisando la corrupción del mismo reino para el que nació."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_cleartrash = "Despejar el sagrario"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_cleartrash =
+        "Eliminad a todos los grupos de enemigos de la banda antes de iniciar el combate contra Solnius, tanto en modo normal como en modo difícil."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_hardmode = "Modo difícil"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
+        "Asignad a un tanque para mantener a Erennius fuera de la línea de visión del resto de la banda. Derrotad a Solnius mientras Erennius siga vivo."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "No disipar"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
+        "No disipéis Fiebre onírica, Decadencia mental del sagrario, Perdición de Eranikus ni Podredumbre esmeralda. Al quitarlos, el objetivo se duerme o recibe otro perjuicio."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Aliento ácido"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
+        "Escupe ácido en un cono frontal e inflige daño de Naturaleza inicial y periódico. Orientad a Solnius en dirección contraria a la banda."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507 = "Descarga corrosiva"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507 =
+        "Inflige daño de Naturaleza al objetivo y lo envenena durante 15 segundos. Se usa solo antes de la fase de sueño."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508 = "Podredumbre esmeralda"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508 =
+        "Esta enfermedad aumenta un 80% el tiempo entre ataques y reduce un 80% la velocidad de lanzamiento durante 30 segundos. Curarla aplica una versión más débil con un 50% de cada efecto que dura 2 minutos."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510 = "Perdición de Eranikus"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510 =
+        "Reduce la velocidad de lanzamiento un 50% durante 30 segundos. Quitar la maldición aplica una ralentización de lanzamiento del 30% durante 30 segundos."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512 = "Decadencia mental del sagrario"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512 =
+        "Drena maná durante 30 segundos. Curar la enfermedad reduce la velocidad de lanzamiento un 75% durante 30 segundos."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514 = "Fiebre onírica"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56514 =
+        "Reduce la velocidad de ataque un 60% durante 30 segundos. Eliminar el veneno activa Sueño febril."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56515 = "Sueño febril"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56515 =
+        "Duerme al objetivo durante un máximo de 10 segundos al eliminar Fiebre onírica."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516 = "Inestabilidad esmeralda"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516 =
+        "Aumenta el daño mágico que recibe el objetivo."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148 = "Fase de sueño"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148 =
+        "En ambos modos, Solnius duerme durante unos 45 segundos. Durante el sueño interrumpe sus ataques principales, como Aliento ácido y Llamada de la Pesadilla. Aún puede aplicar Perdición de Eranikus, Decadencia mental del sagrario, Fiebre onírica e Inestabilidad esmeralda. En modo difícil, Erennius sigue luchando.\n\nDerrotad a los refuerzos antes de que despierte. Los Soñadores del Sagrario duermen a los jugadores con Estado de sueño. Evitad lanzar hechizos ofensivos contra los Dragonantes del Sagrario mientras tengan Reflejo activo.\n\nAl despertar, Solnius retoma sus ataques principales y perjuicios. Usa Descarga corrosiva solo antes de la fase de sueño."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081 = "Expulsión de la corrupción"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_46081 =
+        "Inflige daño de Naturaleza a los enemigos en un radio de 10 metros alrededor de Solnius. Se ha observado en modo difícil."
 
     -- KARA40
     IJ_DB_RAID_KARA40_NAME = "Torre de Karazhan"

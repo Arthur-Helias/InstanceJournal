@@ -6527,10 +6527,67 @@ IJ_DB_RAID_ES_STORY =
 IJ_DB_RAID_ES_BOSS_NAME_60747 = "Erennius"
 IJ_DB_RAID_ES_BOSS_STORY_60747 =
     "Once a noble hero dedicated to the cause of the Green Dragonflight, Erennius could not withstand the relentless pull of the Nightmare. The corruption sank deep into his heart during the ritual of the Awakening, twisting him into a powerful agent of evil. He now stands as a tragic sentinel of the Sanctum, his former heroism replaced by an unyielding hunger to spread the taint that claimed him."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_24099 = "Poison Bolt Volley"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_24099 =
+    "Hurls poison bolts that deal Nature damage on impact and additional Nature damage over 10 seconds."
+IJ_DB_RAID_ES_ABILITY_NAME_46079 = "Call of Nightmare"
+IJ_DB_RAID_ES_ABILITY_EFFECT_46079 =
+    "Puts the target to sleep for 10 seconds and deals Nature damage over that time. Both Erennius and Solnius cast this spell."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56506 = "Howl of Erennius"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56506 =
+    "Silences nearby enemies for 8 seconds."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56505 = "Curse of Erennius"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56505 =
+    "Curses a target for 5 minutes, reducing Nature Resistance and increasing Nature damage taken."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46080 = "Wail of Erennius"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46080 =
+    "Puts nearby enemies to sleep for 3 seconds. Observed while fighting Solnius in Hard Mode."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46082 = "Green Dragon Binding"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46082 =
+    "Increases Solnius's size and melee attack speed."
 
 IJ_DB_RAID_ES_BOSS_NAME_60748 = "Solnius"
 IJ_DB_RAID_ES_BOSS_STORY_60748 =
     "Known as Solnius the Awakener, this dragon was one of Ysera's most cherished children and the sworn protector of the sacred Awakening ritual. Having succumbed to the alluring whispers of the Nightmare, Solnius has betrayed his lineage. He now wields the sacred powers of the Dream to serve the darkness, overseeing the corruption of the very realm he was born to safeguard."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_cleartrash = "Clear the Sanctum"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_cleartrash =
+    "Clear all trash packs in the raid before pulling Solnius in both Normal and Hard Mode."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_hardmode = "Hard Mode"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
+    "Have a separate tank hold Erennius out of line of sight of the main raid. Defeat Solnius while Erennius is still alive."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Do Not Dispel"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
+    "Do not dispel Dreamfever, Sanctum Mind Decay, Bane of Eranikus, or Emerald Rot. Removing these debuffs puts the target to sleep or applies a replacement debuff."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Acid Breath"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
+    "Breathes acid in a frontal cone, dealing Nature damage on impact and over time. Face Solnius away from the raid."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507 = "Corrosive Bolt"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507 =
+    "Deals Nature damage to a target and poisons it for 15 seconds. Used only before the sleeping phase."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508 = "Emerald Rot"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508 =
+    "For 30 seconds, this disease increases the time between attacks by 80% and reduces casting speed by 80%. Curing it applies a weaker version that lasts 2 minutes, increasing the attack interval and reducing casting speed by 50%."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510 = "Bane of Eranikus"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510 =
+    "Reduces casting speed by 50% for 30 seconds. Removing the curse applies a 30% casting slow for 30 seconds."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512 = "Sanctum Mind Decay"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512 =
+    "Drains mana over 30 seconds. Curing the disease replaces it with a 75% casting slow for 30 seconds."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514 = "Dreamfever"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56514 =
+    "Reduces attack speed by 60% for 30 seconds. Removing the poison triggers Fever Dream."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56515 = "Fever Dream"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56515 =
+    "Puts the target to sleep for up to 10 seconds when Dreamfever is removed."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516 = "Emerald Instability"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516 =
+    "Increases the magic damage the target takes."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148 = "Sleeping Phase"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148 =
+    "In both modes, Solnius sleeps for about 45 seconds. He pauses his main attacks, including Acid Breath and Call of Nightmare, but can still apply Bane of Eranikus, Sanctum Mind Decay, Dreamfever, and Emerald Instability. In Hard Mode, Erennius keeps fighting.\n\nDefeat the adds before Solnius wakes. Sanctum Dreamers put players to sleep with Dreamstate. Avoid casting harmful spells on Sanctum Dragonkin while Reflection is active.\n\nSolnius resumes his main attacks and debuffs on waking. Corrosive Bolt is used only before the intermission."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081 = "Expulsion of Corruption"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_46081 =
+    "Deals Nature damage to enemies within 10 yards of Solnius. Observed in Hard Mode."
 
 -- ES Loot
 IJ_LOOT_NAME_42165 = "Wail of Ysera"

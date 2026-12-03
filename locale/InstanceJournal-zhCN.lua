@@ -6646,9 +6646,66 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_ES_BOSS_NAME_60747 = "埃伦纽斯"
     IJ_DB_RAID_ES_BOSS_STORY_60747 =
         "埃伦尼乌斯曾经是一位献身于绿龙军团事业的高贵英雄，但他无法承受梦魇的无情牵引。在觉醒仪式期间，腐败深深地渗入他的内心，将他扭曲成一个强大的邪恶代理人。他现在是圣殿的悲惨哨兵，他以前的英雄主义被一种不屈的渴望所取代，他想要散布他的污点。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_24099 = "毒箭之雨"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_24099 =
+        "发射毒箭，在命中时造成自然伤害，并在接下来的10秒内造成额外自然伤害。"
+    IJ_DB_RAID_ES_ABILITY_NAME_46079 = "梦魇召唤"
+    IJ_DB_RAID_ES_ABILITY_EFFECT_46079 =
+        "使目标沉睡10秒，并在此期间造成自然伤害。埃伦纽斯和索尔纽斯都会施放此技能。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56506 = "埃伦纽斯之嚎"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56506 =
+        "使附近的敌人沉默8秒。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56505 = "埃伦纽斯的诅咒"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56505 =
+        "诅咒目标5分钟，降低其自然抗性，并提高其受到的自然伤害。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46080 = "埃伦纽斯的哀嚎"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46080 =
+        "使附近的敌人沉睡3秒。在困难模式的索尔纽斯战斗中出现。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46082 = "绿龙羁绊"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46082 =
+        "增大索尔纽斯的体型，并提高其近战攻击速度。"
     IJ_DB_RAID_ES_BOSS_NAME_60748 = "索尔纽斯"
     IJ_DB_RAID_ES_BOSS_STORY_60748 =
         "这条龙被称为觉醒者索尔纽斯，是伊瑟拉最珍视的孩子之一，也是神圣觉醒仪式的宣誓保护者。在屈服于梦魇的诱人低语之后，索尔纽斯背叛了他的血统。他现在运用梦境的神圣力量为黑暗服务，监督他生来要守护的领域的腐败。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_cleartrash = "清理圣殿"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_cleartrash =
+        "普通和困难模式下，开打索尔纽斯前都要清掉副本内的所有小怪。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_hardmode = "困难模式"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
+        "安排一名坦克将埃伦纽斯拉到团队主力的视线之外。必须在埃伦纽斯仍然存活时击败索尔纽斯。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "请勿驱散"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
+        "不要驱散梦热、圣殿心智衰退、伊兰尼库斯之灾或翡翠腐烂。移除这些减益会使目标沉睡或施加新的减益。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "酸液吐息"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
+        "向正面锥形范围喷吐酸液，造成即时及持续自然伤害。让索尔纽斯背对团队。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507 = "腐蚀箭"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507 =
+        "对目标造成自然伤害，并使其中毒15秒。仅在沉睡阶段前施放。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508 = "翡翠腐烂"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508 =
+        "在30秒内使攻击间隔延长80%，并使施法速度降低80%。驱除疾病后会替换成持续2分钟的较弱版本，两项效果均为50%。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510 = "伊兰尼库斯之灾"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510 =
+        "使施法速度降低50%，持续30秒。解除诅咒会使施法速度降低30%，持续30秒。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512 = "圣殿心智衰退"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512 =
+        "在30秒内持续吸取法力。驱除疾病后，施法速度会降低75%，持续30秒。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514 = "梦热"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56514 =
+        "使攻击速度降低60%，持续30秒。解除毒素会触发热病之梦。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56515 = "热病之梦"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56515 =
+        "梦热被驱除时，使目标沉睡最多10秒。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516 = "翡翠不稳定"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516 =
+        "提高目标受到的魔法伤害。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148 = "沉睡阶段"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148 =
+        "两种模式下，索尔纽斯都会沉睡约45秒，并暂停酸液吐息和梦魇召唤等主要攻击。期间仍可能施加伊兰尼库斯之灾、圣殿心智衰退、梦热和翡翠不稳定。困难模式下，埃伦纽斯会继续战斗。\n\n在索尔纽斯醒来前击败援军。圣所梦游者会用梦境使玩家入睡。圣所龙人的反射生效期间，避免对其施放攻击性法术。\n\n索尔纽斯醒来后恢复主要攻击和减益技能。腐蚀箭仅在沉睡阶段前施放。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081 = "驱逐腐化"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_46081 =
+        "对索尔纽斯周围10码内的敌人造成自然伤害。在困难模式下出现。"
 
     -- ES Loot
     IJ_LOOT_NAME_61652 = "埃伦纽斯之爪"
