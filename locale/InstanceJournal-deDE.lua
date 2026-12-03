@@ -5107,7 +5107,10 @@ if GetLocale() == "deDE" then
         "Die Zwillingskaiser beabsichtigten, Moam als kolossale Waffe einzusetzen, da sie wussten, dass seine Stärken ihm helfen würden, sowohl im Nahkampf als auch in magischen Kämpfen zu überleben – aber sie rechneten nicht damit, dass die Fähigkeiten des Konstrukts ohne ihre eigene Hilfe weiter voranschreiten würden."
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Mana entziehen"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
-        "Entzieht mehreren Spielern Mana und füllt damit Moams Mana auf."
+        "Entzieht mehreren Spielern Mana und füllt damit Moams Mana auf. Entzieht Moam während des gesamten Kampfes Mana, damit er keine 100% erreicht."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "Arkane Eruption"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+        "Bei vollem Mana verursacht Moam hohen Arkanschaden im Umkreis und schleudert nahe Spieler in die Luft. Die Eruption kann den Schlachtzug auslöschen."
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Trampeln"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
         "Trampelt auf nahen Gegnern herum und verursacht körperlichen Schaden."

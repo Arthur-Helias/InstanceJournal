@@ -7384,7 +7384,10 @@ IJ_DB_RAID_AQ20_BOSS_STORY_15340 =
     "The Twin Emperors intended to use Moam as a colossal weapon, knowing that its strengths would help it survive in the thick of melee as well as magical combat-but they did not expect for the construct's abilities to advance further without their own assistance."
 IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Drain Mana"
 IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
-    "Drains mana from multiple players to replenish Moam's own mana."
+    "Drains mana from multiple players to replenish Moam's own mana. Use mana-draining abilities on Moam throughout the fight to keep him below 100% mana."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "Arcane Eruption"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+    "When Moam reaches full mana, he deals heavy Arcane damage in an area and hurls nearby players into the air. The eruption can wipe the raid."
 IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Trample"
 IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
     "Tramples nearby enemies, dealing Physical damage."

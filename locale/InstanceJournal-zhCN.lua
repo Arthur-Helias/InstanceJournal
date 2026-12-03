@@ -7498,7 +7498,10 @@ if GetLocale() == "zhCN" then
         "双子皇帝打算使用莫阿姆作为一个巨大的武器，因为他们知道它的力量将帮助它在激烈的混战和魔法战斗中生存——但他们没想到这个构装体的能力在没有他们自己的帮助的情况下会进一步进步。"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "吸取法力"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
-        "吸取多名玩家的法力，为莫阿姆恢复自身的法力。"
+        "吸取多名玩家的法力，为莫阿姆恢复自身的法力。整场战斗都要抽取莫阿姆的法力，避免其法力达到100%。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "奥术爆发"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+        "法力值达到上限时，莫阿姆造成大量范围奥术伤害，并将附近的玩家抛向空中。这次爆发可能导致团灭。"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "践踏"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
         "践踏附近的敌人并造成物理伤害。"

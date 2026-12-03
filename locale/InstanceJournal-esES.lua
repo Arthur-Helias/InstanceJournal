@@ -5107,7 +5107,10 @@ if GetLocale() == "esES" then
         "Los Emperadores Gemelos tenían la intención de usar Moam como un arma colosal, sabiendo que sus puntos fuertes lo ayudarían a sobrevivir en el fragor del combate cuerpo a cuerpo y mágico, pero no esperaban que las habilidades del constructo avanzaran más sin su propia ayuda."
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Drenar maná"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
-        "Drena maná de varios jugadores para reponer el de Moam."
+        "Drena maná de varios jugadores para reponer el de Moam. Drenad el maná de Moam durante todo el combate para impedir que llegue al 100%."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "Erupción Arcana"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+        "Al llenarse su maná, Moam inflige mucho daño Arcano en área y lanza por los aires a los jugadores cercanos. La erupción puede acabar con toda la banda."
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Pisotear"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
         "Pisotea a los enemigos cercanos e inflige daño físico."

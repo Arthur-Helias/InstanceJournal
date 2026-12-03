@@ -5107,7 +5107,10 @@ if GetLocale() == "frFR" then
         "Les Empereurs Jumeaux avaient l'intention d'utiliser Moam comme une arme colossale, sachant que ses forces l'aideraient à survivre au cœur des combats au corps à corps et magiques, mais ils ne s'attendaient pas à ce que les capacités de la construction progressent davantage sans leur propre aide."
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Drain de mana"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
-        "Draine le mana de plusieurs joueurs pour reconstituer celui de Moam."
+        "Draine le mana de plusieurs joueurs pour reconstituer celui de Moam. Drainez le mana de Moam tout au long du combat pour l'empêcher d'atteindre 100%."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "Éruption des arcanes"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+        "Lorsque sa mana est au maximum, Moam inflige de lourds dégâts des Arcanes en zone et projette les joueurs proches dans les airs. L'éruption peut décimer le raid."
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Piétinement"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
         "Piétine les ennemis proches et leur inflige des dégâts physiques."

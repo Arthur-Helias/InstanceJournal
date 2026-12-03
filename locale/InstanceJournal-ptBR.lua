@@ -5099,7 +5099,10 @@ if GetLocale() == "ptBR" then
         "Os Imperadores Gêmeos pretendiam usar Moam como uma arma colossal, sabendo que seus pontos fortes o ajudariam a sobreviver no meio do combate corpo a corpo e também no combate mágico - mas eles não esperavam que as habilidades do construto avançassem ainda mais sem sua própria ajuda."
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Drenar Mana"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
-        "Drena mana de vários jogadores para repor a mana de Moam."
+        "Drena mana de vários jogadores para repor a mana de Moam. Drene a mana de Moam durante toda a luta para evitar que ela chegue a 100%."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "Erupção Arcana"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+        "Quando a mana enche, Moam causa dano Arcano pesado em área e arremessa os jogadores próximos para o alto. A erupção pode causar wipe."
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Atropelar"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
         "Atropela os inimigos próximos, causando dano Físico."

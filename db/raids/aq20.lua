@@ -275,6 +275,13 @@ AQ20.Bosses = {
                 Flags = {IMAF.Important}
             },
             [2] = {
+                Id = "25672",
+                Icon = "Spell_Arcane_PortalIronForge",
+                Name = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672,
+                Effect = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672,
+                Flags = {IMAF.Deadly, IMAF.Important}
+            },
+            [3] = {
                 Id = "15550",
                 Icon = "Spell_Nature_NaturesWrath",
                 Name = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550,
