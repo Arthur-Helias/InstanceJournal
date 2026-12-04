@@ -8231,45 +8231,384 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_NAXX_BOSS_NAME_16028 = "帕奇维克"
     IJ_DB_RAID_NAXX_BOSS_STORY_16028 =
         "帕奇维克是克尔苏加德最强大的憎恶之一。他的力量和速度让那些在战斗中面对他的人感到震惊。帕奇维克绝不是一个迟钝、无意识的不死生物，他利用自己巨大的力量，通过一连串强有力的攻击粉碎任何对手。当他的存在的消息第一次传到兄弟会的耳朵时，没有人相信这个拥有如此巨大速度和力量的怪物的故事。当他第一次跌倒时，很少有人还相信这一点。"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28308 = "仇恨打击"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28308 =
+        "仇恨打击造成大量物理伤害，通常命中当前生命值最高的合格近战玩家，帕奇维克的主目标除外。保持指定副坦满血。"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28131 = "激怒"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28131 =
+        "帕奇维克的生命值低于5%后，攻击速度和伤害提高。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15931 = "格罗布鲁斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_15931 =
         "格罗布鲁斯是一个血肉巨人，它的庞大身躯携带着流经纳克萨玛斯的同样的瘟疫粘液，是同类中第一个成功的血肉巨人，他被创造来建立一支强大的军队，能够通过将活体软泥注入敌人的身体来快速传播不死瘟疫。受到这种污秽注射的人通常会逃到他的盟友那里，将他们一起打倒。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28169 = "变异注射"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28169 =
+        "疾病到期或被驱散前远离团队。疾病移除时会爆炸，并在受影响玩家的位置留下毒云。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28206 = "变异爆炸"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28206 =
+        "注射效果爆炸，对受影响玩家周围造成伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28240 = "毒云"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28240 =
+        "格罗布鲁斯沿途留下毒云，变异注射也会产生毒云。保持首领移动，并避开毒云。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28157 = "喷射淤泥"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28157 =
+        "向格罗布鲁斯前方喷射淤泥。让首领背对团队，并接住出现的辐射软泥怪。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28361 = "疾病之云"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28361 =
+        "辐射软泥怪会在周围释放造成伤害的云雾。将它们拉离团队。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28137 = "淤泥流"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28137 =
+        "格罗布鲁斯向目标喷出一道淤泥流。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15932 = "格拉斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_15932 =
         "不死瘟疫犬格鲁斯乖乖地坐在纳克萨玛斯体内，等待主人的命令。格鲁斯的胃口如此贪婪，即使是活着的人也不足以满足他的饥饿。有传言说，福根每天都会给他喂食一支僵尸大军，格鲁斯用这些僵尸大军将自己腐烂的肉体重新编织在一起，回收那些因太弱而无法在战斗中使用的不死生物的残骸。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_25646 = "致死创伤"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_25646 =
+        "每层都会降低受到的治疗效果。当前坦克叠层过多前换坦。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28371 = "狂乱"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28371 =
+        "提高格拉斯的攻击速度。猎人应使用宁神射击移除。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29685 = "恐惧咆哮"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29685 =
+        "使附近玩家陷入恐惧。给当前坦克施放防护恐惧结界，或在咆哮前使用狂暴之怒。战栗图腾可以解除附近小队成员的恐惧。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_zombiechow = "食用僵尸"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_zombiechow =
+        "格拉斯会吞食靠近的僵尸并恢复生命值。减速并风筝僵尸，使其远离格拉斯和团队。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29306 = "感染之伤"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29306 =
+        "僵尸的攻击会施加可叠加的负面效果，提高受到的物理伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28374 = "残杀"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28374 =
+        "将玩家和僵尸的生命值降至最大值的约5%。僵尸会跑向格拉斯。治疗团队，并在僵尸抵达首领前将其消灭。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15928 = "塔迪乌斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_15928 =
         "这个巨大的怪物由无辜妇女和儿童的肉体拼凑而成，居住在纳克萨玛斯的一个实验实验室中，两侧是两个巨大的尸鬼——斯塔拉格和费根。强大的闪电穿过实验室，为撒迪乌斯和他的尸鬼爪牙提供了强大的能量。据说，塔迪乌斯体内的灵魂融合在一起——永远被束缚在肮脏的肉体监狱里。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stageone = "第一阶段：斯塔拉格和费尔根"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stageone =
+        "每个平台安排一名坦克，同时击杀两名敌人。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28337 = "磁力牵引"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28337 =
+        "斯塔拉格和费尔根将坦克拉到对面的平台。每次交换后接住新目标。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28125 = "战争践踏"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28125 =
+        "两名敌人都会践踏，对附近玩家造成物理伤害并将其击退，无论玩家使用何种资源。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28134 = "能量激增"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28134 =
+        "斯塔拉格的攻击速度提高。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28135 = "静电力场"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28135 =
+        "费尔根燃烧30码内玩家的法力并造成自然伤害。正在坦住费尔根的法力型坦克也会受到影响。使用怒气或能量的玩家可以避开此效果。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stagetwo = "第二阶段：塔迪乌斯"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stagetwo =
+        "击败斯塔拉格和费尔根后跳到塔迪乌斯的平台。开战前约定正负电荷各自的站位。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28089 = "极性转换"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28089 =
+        "分配或改变每名玩家的电荷。站得太近的异极性玩家会彼此造成伤害。与同极性的玩家集合，电荷改变后立即换边。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28059 = "正电荷"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28059 =
+        "加入正电荷组。附近同电荷的玩家会提高你的伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28084 = "负电荷"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28084 =
+        "加入负电荷组。附近同电荷的玩家会提高你的伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28167 = "闪电链"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28167 =
+        "造成自然伤害，并在玩家之间弹跳。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28299 = "球状闪电"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28299 =
+        "塔迪乌斯投掷一团闪电，造成自然伤害。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15956 = "阿努布雷坎"
     IJ_DB_RAID_NAXX_BOSS_STORY_15956 = "地穴领主阿努雷坎是巫妖王养大的爪牙之一。生前，他是尼鲁布人最强大的蜘蛛领主之一。现在，他守护着蜘蛛之翼的大门。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28783 = "穿刺"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28783 =
+        "尖刺朝一名玩家直线冒出，对沿途玩家造成伤害并将其击飞。分散站位以减少受影响的人数。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_cryptguards = "地穴卫士"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_cryptguards =
+        "接住卫士，并让它们背对团队。在坦克承受不住伤害前击杀它们。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_26350 = "顺劈斩"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_26350 =
+        "对目标和附近的敌人造成物理伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28969 = "酸液喷吐"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28969 =
+        "施加可叠加的毒药，持续造成自然伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28991 = "蛛网"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28991 =
+        "卫士用蛛网定住附近的玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28747 = "激怒"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28747 =
+        "地穴卫士生命值较低时会变得更危险。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28864 = "召唤尸甲虫"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28864 =
+        "尸体中可能钻出甲虫。在它们接近团队前将其拉住。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28785 = "蝗虫风暴"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28785 =
+        "阿努布雷坎移动速度降低，并释放虫群，对附近玩家造成伤害并使其沉默。虫群消散前将首领带离团队。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15953 = "黑女巫法琳娜"
     IJ_DB_RAID_NAXX_BOSS_STORY_15953 =
         "她曾经是克尔苏加德领导下的诅咒教派的高级成员之一，在死后，她繁殖并照顾着从城堡深处涌出的看似无穷无尽的蜘蛛。作为毒药大师，她对凡人受苦的原因有着敏锐的洞察力。她调制的毒药来自于 迈克斯纳 生产的小蜘蛛。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28794 = "火焰之雨"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28794 =
+        "向一片区域降下火雨。离开受影响的区域。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28796 = "毒箭之雨"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28796 =
+        "对多名玩家造成自然伤害并使其中毒。驱散毒药可停止持续伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28798 = "激怒"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28798 =
+        "法琳娜被激怒，提高伤害和攻击速度。准备额外的治疗和坦克减伤技能。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_followers = "纳克萨玛斯追随者"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_followers =
+        "控制好追随者。它们的冲锋和沉默会干扰附近的玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_25821 = "冲锋"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_25821 =
+        "追随者冲向一名玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_29943 = "沉默"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_29943 =
+        "追随者使附近的玩家沉默。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_worshippers = "纳克萨玛斯膜拜者"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_worshippers =
+        "让膜拜者存活，以便牧师利用他们解除法琳娜的激怒。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "黑女巫的拥抱"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
+        "对一名纳克萨玛斯膜拜者使用精神控制。法琳娜进入激怒状态后，立即使用该膜拜者的黑女巫的拥抱解除激怒。该技能会牺牲膜拜者，并短暂封锁法琳娜的自然法术。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "迈克斯纳"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "许多年前从诺森德山脉深处捕获的一只巨大蜘蛛。她在可怕的纳克萨玛斯城堡中被俘虏，并在那里生下了她的孩子。她以那些愚蠢到进入墓地的人为食，用他们的尸体喂养她的后代，并生产出一只又一只蜘蛛，克尔苏加德利用这些蜘蛛来达到自己的肮脏目的。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28622 = "蛛网裹体"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28622 =
+        "迈克斯纳将玩家困在蛛网茧中。摧毁蛛网茧以解救玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29484 = "蛛网喷射"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29484 =
+        "对全团造成自然伤害并使其昏迷。喷射命中前治疗并保护坦克。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28741 = "剧毒震击"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28741 =
+        "对迈克斯纳前方造成自然伤害。让她背对团队。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28776 = "死灵之毒"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28776 =
+        "大幅降低受到的治疗效果。立即驱散坦克身上的毒药。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28747 = "激怒"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28747 =
+        "生命值低于30%时，迈克斯纳造成的伤害提高，攻击速度加快。坦克应留好防御技能。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29434 = "召唤迈克斯纳的小蜘蛛"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29434 =
+        "开战约30秒后，迈克斯纳首次召唤小蜘蛛，之后每40秒召唤一次。用范围伤害迅速消灭它们。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15954 = "瘟疫使者诺斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_15954 =
         "瘟疫使者诺斯曾经是达拉然一位享有盛名的法师，他听到巫妖王召唤的方式与克尔苏加德的方式大致相同。同样在力量的驱使下，他接受了召唤，用自己的死灵术和咒语技能来满足天灾军团的需要。然而，当诺斯看到第三次战争夺走了无数无辜者的生命时，他开始重新审视自己加入克尔苏加德的决定。克尔苏加德迅速冻结了诺斯胸口中活生生的心脏，以应对诺斯日益增长的同情心。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29213 = "瘟疫使者的诅咒"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29213 =
+        "诅咒玩家。在诅咒到期前将其驱散，以避免触发瘟疫使者之怒。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29214 = "瘟疫使者之怒"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29214 =
+        "诅咒到期时造成一阵暗影伤害，并使附近玩家受到持续伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29208 = "闪现术"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29208 =
+        "诺斯在房间内传送。坦克应在他的新位置接住他。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29212 = "残废术"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29212 =
+        "降低移动速度、攻击速度和力量。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29247 = "召唤骷髅"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29247 =
+        "接住诺斯召唤的瘟疫战士。他在阳台上时，消灭一波波骷髅。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_15623 = "顺劈斩"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_15623 =
+        "瘟疫战士打击目标及附近敌人。让它们背对团队。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15936 = "肮脏的希尔盖"
     IJ_DB_RAID_NAXX_BOSS_STORY_15936 =
         "大锅魔法背后的主谋，迅速在洛丹伦传播不死瘟疫，不仅腐蚀了人类，还腐蚀了该地区的动植物群。洛丹伦周围的整个荒野现在被称为“瘟疫之地”——这在很大程度上要归功于海根的杰作。"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29371 = "地面喷发"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29371 =
+        "地面按固定顺序喷发。依次穿过安全区域。希尔盖传送到平台后，喷发加快，全团都必须在地面上躲避。"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29998 = "衰弱热疫"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29998 =
+        "使附近玩家染病，持续造成自然伤害并降低其最大生命值。"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29310 = "法力燃烧"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29310 =
+        "燃烧希尔盖附近玩家的法力并造成伤害。安排使用怒气的坦克，并尽量让使用法力的玩家保持距离。"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_30211 = "传送"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_30211 =
+        "希尔盖将玩家传送到通道。避开沿途的怪物并返回房间。"
     IJ_DB_RAID_NAXX_BOSS_NAME_16011 = "洛欧塞布"
     IJ_DB_RAID_NAXX_BOSS_STORY_16011 =
         "扭曲的沼泽爬行物 洛欧塞布 是瘟疫如何在当地动植物群中表现出来的一个典型例子。在对植物王国自然再生能力的扭曲嘲笑中，洛欧塞布可以召唤致命的孢子，迅速传播令人作呕的瘴气，使魔法治疗艺术对那些使用它们的人产生影响。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29194 = "腐化心灵"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29194 =
+        "施放治疗后，治疗者在一分钟内无法继续施放治疗法术。开战前安排治疗轮换。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29204 = "必然的厄运"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29204 =
+        "短暂延迟后对全团造成暗影伤害。提前安排个人减伤技能和消耗品。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29865 = "毒性光环"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29865 =
+        "周期性地对洛欧塞布附近的玩家造成自然伤害。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_30281 = "解除诅咒"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_30281 =
+        "洛欧塞布移除自身受到的诅咒。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29232 = "真菌蔓延"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29232 =
+        "孢子死亡时，真菌蔓延会提高受影响玩家的暴击几率，并使其在增益持续期间无法产生仇恨。让指定小组轮流获取增益，在远离洛欧塞布和当前坦克的位置击杀孢子，并让指定小组站在孢子10码内。"
     IJ_DB_RAID_NAXX_BOSS_NAME_16061 = "教官拉苏维奥斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_16061 = "拉祖维乌斯是天灾军团最令人畏惧的死亡骑士训练师，身边有四名死亡骑士替补。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_26613 = "重压打击"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_26613 =
+        "造成大量物理伤害并降低目标的防御技能。让受控的学员承受这次打击。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29107 = "瓦解怒吼"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29107 =
+        "消耗法力并伤害使用法力的玩家。在怒吼前躲到拉苏维奥斯的视线之外。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_understudies = "死亡骑士学员"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_understudies =
+        "让牧师精神控制学员来坦住拉苏维奥斯。学员的减伤效果结束时轮换。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29060 = "嘲讽"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29060 =
+        "用受控学员的嘲讽让拉苏维奥斯攻击它。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29061 = "盾墙"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29061 =
+        "大幅降低学员受到的伤害。在嘲讽拉苏维奥斯前开启。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29051 = "精神疲惫"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29051 =
+        "暂时无法再次控制同一名学员。轮换控制目标。"
     IJ_DB_RAID_NAXX_BOSS_NAME_16060 = "收割者戈提克"
     IJ_DB_RAID_NAXX_BOSS_STORY_16060 = "哥提克是死灵术和咒语大师，据说能够在接到通知后立即召唤出不死军团。在他的指导下，即使是最弱的死亡骑士也能起死回生。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stageone = "第一阶段：生者与亡灵的攻势"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stageone =
+        "在大门两侧分配团队。生者一侧的敌人死亡后会在亡者一侧以幽灵形态出现。由于法力燃烧，亡者一侧应安排使用怒气的坦克。两侧都优先击杀在场的骑兵，并用范围伤害清掉学员。协调两侧的击杀节奏，以免压力过大。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_trainees = "顽强的学徒与鬼灵学徒"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_trainees =
+        "生者学徒使用击倒和鹰爪。鬼灵学徒使用魔爆术和恐惧。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_deathknights = "顽强的死亡骑士与鬼灵死亡骑士"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_deathknights =
+        "生者死亡骑士使用拦截和暗影印记。鬼灵死亡骑士使用破甲攻击和法力燃烧。 在亡者一侧，如果法力燃烧给队伍带来压力，击杀骑兵后优先处理死亡骑士。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_riders = "顽强的骑兵与鬼灵骑兵"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_riders =
+        "骑兵会使用邪恶光环。生者骑兵施放暗影箭雨。鬼灵骑兵使用邪恶狂热和吸取生命，它们的战马还会践踏附近玩家。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stagetwo = "第二阶段：戈提克"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stagetwo =
+        "清完波次后，戈提克加入战斗并在两侧之间传送。两侧都要准备接住他。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28025 = "传送"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28025 =
+        "戈提克传送到门的另一侧。由那一侧的坦克接住他。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_29317 = "暗影箭"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_29317 =
+        "戈提克对目标造成暗影伤害。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28679 = "灵魂收割"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28679 =
+        "对全团施加可叠加的属性降低效果。在层数过高前击败戈提克。"
     IJ_DB_RAID_NAXX_BOSS_NAME_16065 = "天启四骑士"
     IJ_DB_RAID_NAXX_BOSS_STORY_16065 =
         "天启四骑士是极其强大的精英死亡骑士，最初由巫妖克尔苏加德创造，作为他的皇家卫队。作为所有天灾军团中最令人恐惧和最强大的士兵，大巫妖认为他们是他最伟大的创造物。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_marks = "四骑士印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_marks =
+        "每名骑士都会给附近玩家施加各自可叠加的印记。从第二层起，每次施加印记都会造成逐渐提高的暗影伤害。尽量在三层时轮换，等待旧印记消失。骑士死亡后，其灵魂仍会施加印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_29061 = "盾墙"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_29061 =
+        "每名骑士的生命值降到约50%和20%时，都可能大幅降低受到的伤害。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_korthazz = "库尔塔兹领主"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_korthazz =
+        "在库尔塔兹的坦克身边集合以分摊陨石伤害。印记叠加后轮换。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28832 = "库尔塔兹印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28832 =
+        "对附近玩家施加可叠加的库尔塔兹印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28884 = "陨石"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28884 =
+        "造成大量火焰伤害，由落点附近的玩家分摊。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_mograine = "大领主莫格莱尼"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_mograine =
+        "让一名坦克接住莫格莱尼，并在印记叠加后轮换。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28834 = "莫格莱尼印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28834 =
+        "对附近玩家施加可叠加的莫格莱尼印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28882 = "正义之火"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28882 =
+        "莫格莱尼的攻击可能对目标持续造成火焰伤害。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_blaumeux = "布劳缪克丝女公爵"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_blaumeux =
+        "安排玩家驻守女公爵所在的角落，并离开虚空区域。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28833 = "布劳缪克丝印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28833 =
+        "对附近玩家施加可叠加的布劳缪克丝印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28865 = "吞噬"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28865 =
+        "布劳缪克丝的虚空区域对站在其中的玩家造成暗影伤害。立即离开。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_zeliek = "瑟里耶克爵士"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_zeliek =
+        "在瑟里耶克附近分散站位，以减少神圣愤怒的弹跳。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28835 = "瑟里耶克印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28835 =
+        "对附近玩家施加可叠加的瑟里耶克印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28883 = "神圣愤怒"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28883 =
+        "造成神圣伤害，并在附近玩家之间弹跳，每次弹跳都会提高伤害。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15989 = "萨菲隆"
     IJ_DB_RAID_NAXX_BOSS_STORY_15989 =
         "萨菲隆是蓝龙军团的远古特工，被阿尔萨斯·米奈希尔杀死并被养育为强大的冰霜巨龙。随后他被送往纳克萨玛斯的大厅，在那里看守城堡的恐惧大师克尔苏加德的内部密室。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stageone = "地面阶段"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stageone =
+        "让萨菲隆背对团队。站在它的两侧以避开正面的顺劈斩和尾部的扫尾。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_19983 = "顺劈斩"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_19983 =
+        "对萨菲隆前方的玩家造成物理伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_15847 =
+        "打击并击退萨菲隆身后的玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28542 = "生命吸取"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28542 =
+        "诅咒玩家，造成暗影伤害并治疗萨菲隆。迅速驱散诅咒。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28547 = "暴风雪"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28547 =
+        "移动的暴风雪会对沿途玩家造成冰霜伤害并使其减速。迅速离开。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28531 = "冰霜光环"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28531 =
+        "整个战斗中周期性地对全团造成冰霜伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stagetwo = "空中阶段"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stagetwo =
+        "萨菲隆起飞时分散站位。冰块形成后，在冰霜吐息前躲到一块冰块后面。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28522 = "寒冰箭"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28522 =
+        "将一名玩家封入冰块并伤害附近玩家。在冰块形成前保持分散。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28524 = "冰霜吐息"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28524 =
+        "萨菲隆释放致命的冰霜伤害。利用冰块挡住它的视线。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15990 = "克尔苏加德"
     IJ_DB_RAID_NAXX_BOSS_STORY_15990 =
         "克尔苏加德曾经是肯瑞托的一位杰出法师，他被巫妖王的黑暗低语所诱惑。现在，他是一位极其强大的大巫妖，作为纳克萨玛斯的统治者和洛丹伦天灾军团的指挥官，热心地执行着主人的意志，消灭艾泽拉斯上的所有生命。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stageone = "第一阶段：亡灵攻势"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stageone =
+        "留在场地中央附近，应对定时从壁龛涌出的亡灵。远程玩家负责士兵和灵魂编织者，坦克拉住憎恶。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28457 = "黑暗冲击"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28457 =
+        "冰冻废土的士兵可能在玩家附近爆炸。在它们靠近团队前击杀。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_25646 = "致死创伤"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_25646 =
+        "不可阻挡的憎恶会叠加降低目标受到的治疗效果。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28459 = "灵魂哀嚎"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28459 =
+        "灵魂编织者会伤害并击退附近的玩家。从远处击杀它们。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagetwo = "第二阶段：克尔苏加德"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagetwo =
+        "克尔苏加德加入战斗后分散站位。安排玩家打断单体寒冰箭。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28478 = "寒冰箭"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28478 =
+        "对单个目标造成大量冰霜伤害。打断施法。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28479 = "寒冰箭雨"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28479 =
+        "对全团造成冰霜伤害并降低移动速度。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27819 = "法力爆炸"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27819 =
+        "标记一名使用法力的玩家。效果到期时燃烧法力，并伤害附近玩家。远离团队。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27810 = "暗影裂隙"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27810 =
+        "在一名玩家脚下打开裂隙，短暂延迟后爆发。立即离开。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27808 = "冰霜冲击"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27808 =
+        "冻结一名玩家，并可能蔓延到附近的玩家，持续造成大量伤害。分散站位，并立即治疗受影响的玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28410 = "克尔苏加德的锁链"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28410 =
+        "精神控制玩家。对被控制的玩家使用控制技能，直到效果结束。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagethree = "第三阶段：寒冰皇冠卫士"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagethree =
+        "生命值降到约40%时，克尔苏加德开始召唤寒冰皇冠卫士，同时继续施法。接住卫士，并集中攻击克尔苏加德。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "鲜血分流"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
+        "每层效果都会增加一名守护者的体型和伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "束缚亡灵"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
+        "牧师可以同时束缚最多三名守护者。由坦克拉住其余守护者。束缚第四名守护者可能会解除其他守护者的束缚。"
 
     -- Naxx Loot
     IJ_LOOT_NAME_22726 = "埃提耶什的碎片"

@@ -5531,46 +5531,367 @@ if GetLocale() == "esES" then
     IJ_DB_RAID_NAXX_BOSS_NAME_16028 = "parches"
     IJ_DB_RAID_NAXX_BOSS_STORY_16028 =
         "Patchwerk es una de las abominaciones más poderosas de Kel'Thuzad. Su fuerza y ​​velocidad sorprendieron a quienes lo enfrentaron en combate. Lejos de ser un no-muerto lento y estúpido, Patchwerk usó su inmenso poder para pulverizar a cualquier adversario con una ráfaga de ataques potentes y poderosos. Cuando la noticia de su existencia llegó por primera vez a oídos de la Hermandad, nadie creyó las historias de una abominación con tan inmensa velocidad y fuerza. Menos aún lo creyeron cuando cayó por primera vez."
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28308 = "Golpe de odio"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28308 =
+        "Golpe de odio inflige mucho daño físico. Suele alcanzar al jugador cuerpo a cuerpo elegible con más salud actual, excluido el objetivo principal de Parches. Mantened a los tanques secundarios con la salud al máximo."
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28131 = "Enfurecer"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28131 =
+        "Por debajo del 5 % de salud, Parches ataca más rápido e inflige más daño."
     IJ_DB_RAID_NAXX_BOSS_NAME_15931 = "Grobbulus"
     IJ_DB_RAID_NAXX_BOSS_STORY_15931 =
         "Grobbulus, que lleva el mismo limo de plaga que fluye a través de Naxxramas en su forma descomunal, es un gigante de carne, el primero exitoso de su tipo, creado para construir un ejército formidable capaz de propagar rápidamente la plaga de los no-muertos inyectando el exudado vivo en los cuerpos de sus enemigos. El receptor de esta sucia inyección normalmente huiría hacia sus aliados, arrasándolos con él."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28169 = "Inyección mutante"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28169 =
+        "Alejaos de la banda antes de que la enfermedad expire o se disipe. Al eliminarla, provoca una explosión y deja una nube de veneno donde estaba el jugador afectado."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28206 = "Explosión mutágena"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28206 =
+        "La inyección explota e inflige daño alrededor del jugador afectado."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28240 = "Nube de veneno"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28240 =
+        "Grobbulus deja nubes de veneno a su paso. Inyección mutante también crea una nube. Seguid desplazando al jefe y evitad las nubes."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28157 = "Rocío de baba"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28157 =
+        "Rocía baba frente a Grobbulus. Orientadlo lejos de la banda y recoged los mocos que aparezcan."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28361 = "Nube de enfermedad"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28361 =
+        "Los mocos emiten una nube dañina a su alrededor. Tanqueadlos lejos de la banda."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28137 = "Chorro de baba"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28137 =
+        "Grobbulus lanza un chorro de baba a su objetivo."
     IJ_DB_RAID_NAXX_BOSS_NAME_15932 = "Gluth"
     IJ_DB_RAID_NAXX_BOSS_STORY_15932 =
         "El perro de la plaga no-muerto Gluth se sienta obedientemente dentro de Naxxramas, esperando órdenes de sus amos. El apetito de Gluth es tan voraz que ni siquiera los vivos eran suficientes para satisfacer su hambre. Se rumorea que se decía que Feugen le alimentaba diariamente con un ejército de zombis, que Gluth utiliza para unir su propia carne en descomposición, reciclando los restos de muertos vivientes demasiado débiles para usarlos en combate."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_25646 = "Herida mortal"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_25646 =
+        "Reduce la sanación recibida con cada acumulación. Cambiad de tanque antes de que acumule demasiadas."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28371 = "Frenesí"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28371 =
+        "Aumenta la velocidad de ataque de Gluth. Los cazadores deben eliminarlo con Disparo tranquilizante."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29685 = "Rugido aterrador"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29685 =
+        "Provoca miedo a los jugadores cercanos. Usad Resguardo de miedo en el tanque activo o activad Ira rabiosa antes del rugido. Tótem de tremor puede quitar el miedo a los miembros cercanos del grupo."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_zombiechow = "Comida zombi"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_zombiechow =
+        "Gluth puede devorar a los zombis que se acerquen y recuperar salud. Ralentizadlos y atraedlos lejos de Gluth y de la banda."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29306 = "Herida infectada"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29306 =
+        "Los ataques de los zombis aplican un perjuicio acumulable que aumenta el daño físico recibido."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28374 = "Diezmar"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28374 =
+        "Reduce a los jugadores y a los zombis al 5 % aproximado de su salud máxima. Los zombis se dirigen hacia Gluth. Sana a la banda y elimínalos antes de que lo alcancen."
     IJ_DB_RAID_NAXX_BOSS_NAME_15928 = "Tadio"
     IJ_DB_RAID_NAXX_BOSS_STORY_15928 =
         "Construida a partir de la carne de mujeres y niños inocentes, esta enorme abominación habita en uno de los laboratorios experimentales de Naxxramas, flanqueada por dos enormes espectros: Stalagg y Feugen. Poderosos rayos de electricidad atraviesan el laboratorio, sobrealimentando a Thaddius y sus secuaces. Se dice que las almas contenidas en Thaddius están fusionadas, eternamente unidas dentro de esa repugnante prisión de carne."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stageone = "Fase uno: Stalagg y Feugen"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stageone =
+        "Asignad un tanque a cada plataforma y derrotad a ambos esbirros a la vez."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28337 = "Atracción magnética"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28337 =
+        "Stalagg y Feugen atraen a los tanques a las plataformas opuestas. Recoged al nuevo objetivo tras cada intercambio."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28125 = "Pisotón de guerra"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28125 =
+        "Ambos esbirros pueden pisotear, infligiendo daño físico y repeliendo a los jugadores cercanos con cualquier tipo de recurso."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28134 = "Oleada de poder"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28134 =
+        "Stalagg aumenta su velocidad de ataque."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28135 = "Campo estático"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28135 =
+        "Feugen quema maná e inflige daño de Naturaleza a quienes usan maná en un radio de 30 m. Esto incluye a los tanques con maná mientras lo tanquean. Quienes usan ira o energía evitan el efecto."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stagetwo = "Fase dos: Thaddius"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stagetwo =
+        "Cruzad a la plataforma de Thaddius tras derrotar a Stalagg y Feugen. Acordad antes del combate un lado para cada carga."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28089 = "Cambio de polaridad"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28089 =
+        "Asigna o cambia la carga de cada jugador. Los jugadores cercanos con cargas opuestas reciben daño. Agrupaos con quienes tengan vuestra carga y cambiaos de lado rápido si cambia."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28059 = "Carga positiva"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28059 =
+        "Uníos al grupo positivo. Los jugadores cercanos con la misma carga aumentan vuestro daño."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28084 = "Carga negativa"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28084 =
+        "Uníos al grupo negativo. Los jugadores cercanos con la misma carga aumentan vuestro daño."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28167 = "Cadena de relámpagos"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28167 =
+        "Inflige daño de Naturaleza y salta entre jugadores."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28299 = "Bola de relámpagos"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28299 =
+        "Thaddius lanza una bola de relámpagos que inflige daño de Naturaleza."
     IJ_DB_RAID_NAXX_BOSS_NAME_15956 = "Anub'Rekhan"
     IJ_DB_RAID_NAXX_BOSS_STORY_15956 =
         "Uno de los esbirros criados por el Rey Exánime fue el Señor de la Cripta Anub'Rekhan. En vida, fue uno de los señores araña más poderosos de los nerubianos. Ahora protege las puertas del Spider Wing."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28783 = "Empalar"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28783 =
+        "Surgen púas en línea hacia un jugador. Dañan y lanzan por los aires a quienes alcanzan. Separaos para reducir el número de afectados."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_cryptguards = "Guardias de la cripta"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_cryptguards =
+        "Recoged a los guardias y orientadlos lejos de la banda. Matadlos antes de que su daño supere a los tanques."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_26350 = "Rajado"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_26350 =
+        "Inflige daño físico al objetivo y a los enemigos cercanos."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28969 = "Escupitajo ácido"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28969 =
+        "Aplica un veneno acumulable que inflige daño de Naturaleza periódico."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28991 = "Red"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28991 =
+        "El guardia inmoviliza a los jugadores cercanos con telarañas."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28747 = "Enfurecer"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28747 =
+        "El guardia se vuelve más peligroso cuando le queda poca salud."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28864 = "Invocar escarabajos de cadáver"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28864 =
+        "Pueden salir escarabajos de los cadáveres. Recogedlos antes de que alcancen a la banda."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28785 = "Enjambre de langostas"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28785 =
+        "Anub'Rekhan se ralentiza y libera un enjambre que daña y silencia a los jugadores cercanos. Aleja al jefe de la banda hasta que se disipe el enjambre."
     IJ_DB_RAID_NAXX_BOSS_NAME_15953 = "Gran viuda Faerlina"
     IJ_DB_RAID_NAXX_BOSS_STORY_15953 =
         "Una vez uno de los miembros de alto rango del Culto de los Condenados bajo Kel'Thuzad, al morir ella cría y cuida de la aparentemente interminable cantidad de arácnidos que pululan desde las profundidades de la ciudadela. Maestra de los venenos, tiene un profundo conocimiento de lo que hace sufrir a los mortales. Los venenos que elabora provienen de las crías de araña producidas por Maexxna."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28794 = "Lluvia de Fuego"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28794 =
+        "Hace llover fuego sobre una zona. Salid del área afectada."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28796 = "Salva de descargas de veneno"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28796 =
+        "Inflige daño de Naturaleza y envenena a varios jugadores. Eliminad el veneno para detener el daño periódico."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28798 = "Enfurecer"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28798 =
+        "Faerlina se enfurece y aumenta su daño y su velocidad de ataque. Preparad sanación adicional y defensivos de tanque."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_followers = "Seguidores de Naxxramas"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_followers =
+        "Mantened a los seguidores bajo control. Su carga y su silencio pueden interrumpir a los jugadores cercanos."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_25821 = "Carga"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_25821 =
+        "Un seguidor carga contra un jugador."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_29943 = "Silencio"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_29943 =
+        "Un seguidor silencia a los jugadores cercanos."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_worshippers = "Adoradores de Naxxramas"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_worshippers =
+        "Mantén con vida a los adoradores para que los sacerdotes puedan usarlos para quitar el efecto de Enfurecer de Faerlina."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "Abrazo de la Viuda"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
+        "Usa Control mental sobre un Adorador de Naxxramas y activa su Abrazo de la Viuda en cuanto Faerlina se enfurezca para eliminar el efecto. La facultad sacrifica al adorador y bloquea brevemente los hechizos de Naturaleza de Faerlina."
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "Maexxna"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "Una enorme araña extraída de las profundidades de las montañas de Rasganorte hace muchos años. Fue capturada dentro de la temible ciudadela Naxxramas, donde da a luz a su prole. Se alimenta de aquellos lo suficientemente tontos como para entrar en la necrópolis, alimentando a sus engendros con sus cadáveres y produciendo araña tras araña que Kel'Thuzad utiliza para sus propios fines asquerosos."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28622 = "Envoltura de telaraña"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28622 =
+        "Maexxna atrapa a jugadores en capullos. Destruidlos para liberarlos."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29484 = "Rociada de telaraña"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29484 =
+        "Inflige daño de Naturaleza y aturde a la banda. Sanad y proteged al tanque antes de que llegue la rociada."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28741 = "Choque de veneno"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28741 =
+        "Inflige daño de Naturaleza delante de Maexxna. Orientadla lejos de la banda."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28776 = "Veneno necrótico"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28776 =
+        "Reduce mucho la sanación recibida. Eliminad el veneno del tanque rápidamente."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28747 = "Enfurecer"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28747 =
+        "Por debajo del 30 % de salud, Maexxna inflige más daño y ataca más rápido. Reserva las facultades defensivas de los tanques para ese momento."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29434 = "Invocar arañas de Maexxna"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29434 =
+        "Maexxna invoca arañitas unos 30 segundos después de iniciar el combate y luego cada 40 segundos. Acabad con ellas rápidamente con daño de área."
     IJ_DB_RAID_NAXX_BOSS_NAME_15954 = "Noth el Plaga"
     IJ_DB_RAID_NAXX_BOSS_STORY_15954 =
         "Noth el Plaguebringer fue una vez un mago reputado de Dalaran, que escuchó la llamada del Rey Exánime de la misma manera que lo hizo Kel'Thuzad. También impulsado por el poder, aceptó la convocatoria para atender las necesidades de la Plaga con sus habilidades en nigromancia y tejido de maldiciones. Sin embargo, cuando Noth vio que la Tercera Guerra se estaba cobrando numerosas vidas inocentes, comenzó a dudar de su decisión de unirse a Kel'Thuzad. Kel'Thuzad rápidamente lidió con la creciente compasión de Noth congelando el corazón vivo en el pecho de Noth."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29213 = "Maldición del Pesteador"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29213 =
+        "Maldice a los jugadores. Disipad la maldición antes de que expire para evitar Cólera del Pesteador."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29214 = "Cólera del Pesteador"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29214 =
+        "Una maldición que expire inflige daño de las Sombras y aplica daño periódico a los jugadores cercanos."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29208 = "Traslación"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29208 =
+        "Noth se teletransporta dentro de la sala. Los tanques deben recogerlo en su nueva posición."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29212 = "Tullir"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29212 =
+        "Ralentiza el movimiento y los ataques y reduce la Fuerza."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29247 = "Invocar esqueleto"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29247 =
+        "Recoged a los guerreros apestados que invoca Noth. Matad las oleadas de esqueletos mientras esté en el balcón."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_15623 = "Rajado"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_15623 =
+        "Los guerreros apestados golpean a sus objetivos y a los enemigos cercanos. Orientadlos lejos de la banda."
     IJ_DB_RAID_NAXX_BOSS_NAME_15936 = "Heigan el Inmundo"
     IJ_DB_RAID_NAXX_BOSS_STORY_15936 =
         "El cerebro detrás de la magia de los calderos que rápidamente propagó la plaga de no-muertos por Lordaeron, corrompiendo no solo a los humanos sino también a la flora y la fauna de la zona. Todo el desierto que rodea Lordaeron ahora se conoce como \"las Tierras de la Peste\", gracias en gran parte al trabajo de Heigan."
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29371 = "Erupción"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29371 =
+        "El suelo entra en erupción siguiendo un patrón repetido. Recorred las secciones seguras en orden. Cuando Heigan se teletransporte a la plataforma, las erupciones se aceleran y toda la banda debe moverse por el suelo."
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29998 = "Fiebre decrépita"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29998 =
+        "Enferma a los jugadores cercanos, les inflige daño de Naturaleza periódico y reduce su salud máxima."
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29310 = "Quemadura de maná"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29310 =
+        "Quema el maná de los jugadores cercanos a Heigan y les inflige daño. Asignad un tanque que use ira y mantened a los usuarios de maná a distancia cuando sea posible."
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_30211 = "Teletransporte"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_30211 =
+        "Heigan teletransporta a jugadores al pasadizo. Evita a las criaturas y vuelve a la sala."
     IJ_DB_RAID_NAXX_BOSS_NAME_16011 = "detestable"
     IJ_DB_RAID_NAXX_BOSS_STORY_16011 =
         "Un excelente ejemplo de cómo se manifestó la plaga en la flora y fauna local es la enredadera retorcida Loatheb. En una retorcida burla de la capacidad natural del reino vegetal para regenerarse, Loatheb puede invocar esporas mortales que rápidamente propagan un miasma repugnante que vuelve las artes curativas mágicas contra quienes las ejercen."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29194 = "Mente corrupta"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29194 =
+        "Lanzar una sanación impide al sanador lanzar más hechizos de sanación durante un minuto. Organizad una rotación antes del combate."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29204 = "Fatalidad inevitable"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29204 =
+        "Inflige daño de las Sombras a la banda tras un retraso. Planificad defensivos personales y consumibles para ese momento."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29865 = "Aura de veneno"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29865 =
+        "Inflige daño de Naturaleza periódico a los jugadores cercanos a Loatheb."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_30281 = "Eliminar maldición"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_30281 =
+        "Loatheb elimina sus propias maldiciones."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29232 = "Floración fúngica"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29232 =
+        "Al morir una espora, Floración fúngica aumenta la probabilidad de golpe crítico de los jugadores afectados e impide que generen amenaza mientras dure. Alternad los grupos asignados y matad cada espora a menos de 10 m de su grupo, lejos de Loatheb y del tanque activo."
     IJ_DB_RAID_NAXX_BOSS_NAME_16061 = "Instructor Razuvious"
     IJ_DB_RAID_NAXX_BOSS_NAME_16060 = "Gothik el Cosechador"
     IJ_DB_RAID_NAXX_BOSS_STORY_16060 =
         "Se dice que Gothik, un maestro de la nigromancia y la conjuración, es capaz de convocar legiones de muertos vivientes en cualquier momento. Es con su guía que incluso el más débil de los Caballeros de la Muerte puede resucitar a los muertos."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stageone = "Fase uno: oleadas de vivos y espectros"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stageone =
+        "Divide la banda a ambos lados de la puerta. Los enemigos del lado de los vivos reaparecen como espectros al morir. Asigna al lado espectral un tanque que use ira por Quemadura de maná. En ambos lados, prioriza a los jinetes cuando estén presentes y elimina a los aprendices con daño de área. Coordina las bajas para que ningún lado se vea desbordado."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_trainees = "Aprendices implacables y espectrales"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_trainees =
+        "Los aprendices vivos usan Derribo y Garra de águila. Los espectrales usan Explosión Arcana y Miedo."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_deathknights = "Caballeros de la Muerte implacables y espectrales"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_deathknights =
+        "Los vivos usan Interceptar y Marca de las Sombras. Los espectrales usan Hender armadura y Quemadura de maná. En el lado espectral, prioriza a los caballeros de la Muerte después de los jinetes si la quemadura de maná causa problemas al grupo."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_riders = "Jinetes implacables y espectrales"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_riders =
+        "Los jinetes usan Aura profana. Los vivos lanzan Salva de descargas de las Sombras. Los espectrales usan Frenesí profano y Drenar vida, y sus caballos pisotean a jugadores cercanos."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stagetwo = "Fase dos: Gothik"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stagetwo =
+        "Gothik se une tras las oleadas y se teletransporta entre ambos lados. Preparaos para recogerlo en cualquiera de ellos."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28025 = "Teletransporte"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28025 =
+        "Gothik se teletransporta al otro lado de la puerta. El tanque de ese lado debe recogerlo."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_29317 = "Descarga de las Sombras"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_29317 =
+        "Gothik inflige daño de las Sombras a su objetivo."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28679 = "Cosechar alma"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28679 =
+        "Aplica una reducción acumulable de atributos a la banda. Derrotad a Gothik antes de acumular demasiadas."
     IJ_DB_RAID_NAXX_BOSS_NAME_16065 = "Los cuatro jinetes"
     IJ_DB_RAID_NAXX_BOSS_STORY_16065 =
         "Los Cuatro Jinetes son caballeros de la muerte de élite extremadamente poderosos creados originalmente por el lich Kel'Thuzad para servir como su guardia real. Los soldados más temidos y poderosos de toda la Plaga, el Archilich los consideraba su mayor creación."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_marks = "Marcas de los Jinetes"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_marks =
+        "Cada jinete aplica una marca acumulable propia a los jugadores cercanos. A partir de la segunda acumulación, cada aplicación inflige más daño de las Sombras. Rota a las tres acumulaciones cuando sea posible y deja que caduquen las marcas anteriores. Los espíritus siguen aplicando marcas tras la muerte de los jinetes."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_29061 = "Muro de escudo"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_29061 =
+        "Cada Jinete puede reducir mucho el daño recibido alrededor del 50 % y el 20 % de salud."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_korthazz = "Señor feudal Korth'azz"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_korthazz =
+        "Agrupaos cerca del tanque de Korth'azz para repartir el daño de Meteoro. Rotad cuando se acumule su marca."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28832 = "Marca de Korth'azz"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28832 =
+        "Aplica la marca acumulable de Korth'azz a los jugadores cercanos."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28884 = "Meteoro"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28884 =
+        "Inflige mucho daño de Fuego que se reparte entre los jugadores cerca del impacto."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_mograine = "Alto señor Mograine"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_mograine =
+        "Mantened un tanque con Mograine y rotad cuando se acumule su marca."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28834 = "Marca de Mograine"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28834 =
+        "Aplica la marca acumulable de Mograine a los jugadores cercanos."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28882 = "Fuego recto"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28882 =
+        "Los ataques de Mograine pueden infligir daño de Fuego periódico a su objetivo."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_blaumeux = "Lady Blaumeux"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_blaumeux =
+        "Mantened jugadores asignados a la esquina de Blaumeux y salid de las zonas de vacío."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28833 = "Marca de Blaumeux"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28833 =
+        "Aplica la marca acumulable de Blaumeux a los jugadores cercanos."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28865 = "Consunción"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28865 =
+        "Las zonas de vacío de Blaumeux infligen daño de las Sombras a quienes permanezcan dentro. Salid rápido."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_zeliek = "Sir Zeliek"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_zeliek =
+        "Separaos cerca de Zeliek para limitar los saltos de Cólera Sagrada."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28835 = "Marca de Zeliek"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28835 =
+        "Aplica la marca acumulable de Zeliek a los jugadores cercanos."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28883 = "Cólera Sagrada"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28883 =
+        "Inflige daño Sagrado que aumenta al saltar entre jugadores cercanos."
     IJ_DB_RAID_NAXX_BOSS_NAME_15989 = "Zafirón"
     IJ_DB_RAID_NAXX_BOSS_STORY_15989 =
         "Sapphiron es un antiguo agente del Vuelo Azul que fue asesinado por Arthas Menethil y criado como un poderoso wyrm de hielo. Posteriormente fue enviado a los pasillos de Naxxramas, donde guarda el santuario interior del temible maestro de la ciudadela, Kel'Thuzad."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stageone = "Fase terrestre"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stageone =
+        "Tanquead a Sapphiron de espaldas a la banda. Colocaos a sus lados para evitar el rajado frontal y el barrido de cola."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_19983 = "Rajado"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_19983 =
+        "Inflige daño físico a los jugadores delante de Sapphiron."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_15847 = "Barrido de cola"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_15847 =
+        "Golpea y repele a los jugadores detrás de Sapphiron."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28542 = "Drenar vida"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28542 =
+        "Maldice a los jugadores, inflige daño de las Sombras y sana a Sapphiron. Disipad la maldición rápidamente."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28547 = "Ventisca"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28547 =
+        "Una ventisca móvil inflige daño de Escarcha y ralentiza a los jugadores a su paso. Apartaos rápidamente."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28531 = "Aura de Escarcha"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28531 =
+        "Inflige daño de Escarcha periódico a la banda durante todo el combate."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stagetwo = "Fase aérea"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stagetwo =
+        "Separaos cuando Sapphiron alce el vuelo. Cuando aparezcan los bloques de hielo, colocaos detrás de uno antes del Aliento de Escarcha."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28522 = "Descarga de hielo"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28522 =
+        "Congela a un jugador en un bloque de hielo y daña a los jugadores cercanos. Manteneos separados hasta que se formen los bloques."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28524 = "Aliento de Escarcha"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28524 =
+        "Sapphiron libera una ráfaga letal de daño de Escarcha. Usad un bloque de hielo para romper su línea de visión."
     IJ_DB_RAID_NAXX_BOSS_NAME_15990 = "Kel'Thuzad"
     IJ_DB_RAID_NAXX_BOSS_STORY_15990 =
         "Kel'Thuzad, que alguna vez fue un mago prominente del Kirin Tor, fue seducido por los oscuros susurros del Rey Exánime. Ahora es un Archilich tremendamente poderoso, sirve como gobernante de Naxxramas y comandante de la Plaga en Lordaeron, llevando a cabo con celo la voluntad de su maestro de extinguir toda la vida en Azeroth."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stageone = "Fase uno: oleadas de no-muertos"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stageone =
+        "Quédate cerca del centro y sobrevive a las oleadas periódicas de no-muertos que avanzan desde los nichos. Los jugadores a distancia se ocupan de los soldados y tejedores de almas, y los tanques recogen a las abominaciones."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28457 = "Explosión oscura"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28457 =
+        "Los soldados de los Baldíos Helados pueden explotar cerca de los jugadores. Matadlos antes de que lleguen al grupo."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_25646 = "Herida mortal"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_25646 =
+        "Las abominaciones imparables reducen la sanación recibida con cada acumulación."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28459 = "Lamento de almas"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28459 =
+        "Los tejedores de almas pueden dañar y repeler a los jugadores cercanos. Matadlos a distancia."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagetwo = "Fase dos: Kel'Thuzad"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagetwo =
+        "Separaos cuando Kel'Thuzad se active. Asignad interrupciones para su Descarga de Escarcha individual."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28478 = "Descarga de Escarcha"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28478 =
+        "Inflige mucho daño de Escarcha a un objetivo. Interrumpid el lanzamiento."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28479 = "Salva de descargas de Escarcha"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28479 =
+        "Inflige daño de Escarcha a la banda y ralentiza el movimiento."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27819 = "Detonar maná"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27819 =
+        "Marca a un usuario de maná. Al expirar, quema maná y daña a los jugadores cercanos. Alejaos del grupo."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27810 = "Fisura de las Sombras"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27810 =
+        "Abre bajo un jugador una fisura que estalla tras un breve retraso. Salid de inmediato."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27808 = "Explosión de Escarcha"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27808 =
+        "Congela a un jugador y puede propagarse a jugadores cercanos, causando mucho daño periódico. Separaos y sanad de inmediato a los afectados."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28410 = "Cadenas de Kel'Thuzad"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28410 =
+        "Controla mentalmente a jugadores. Aplicad control de masas a los afectados hasta que termine el efecto."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagethree = "Fase tres: Guardianes de la Corona de Hielo"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagethree =
+        "Alrededor del 40 % de salud, Kel'Thuzad empieza a llamar a los Guardianes de la Corona de Hielo mientras sigue lanzando hechizos. Recogedlos y centrad el daño en Kel'Thuzad."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "Extracción de sangre"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
+        "Aumenta el tamaño y el daño de un guardián con cada acumulación."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "Encadenar no-muerto"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
+        "Los sacerdotes pueden encadenar a un máximo de tres guardianes a la vez. Los tanques se ocupan de los demás. Encadenar a un cuarto puede liberar a los otros."
 
     -- WORLD
     IJ_DB_RAID_WORLD_NAME = "Azeroth"
@@ -5980,6 +6301,24 @@ if GetLocale() == "esES" then
         "Ezzel Darkbrewer puede ser un duende de pequeña estatura, pero de ninguna manera es un presa fácil. Con un arsenal de brebajes químicos y una mente brillante agudizada por muchos años en el campo, está listo para frustrar a cualquier intruso que entre en el laboratorio de su empleador. Ah, y no te olvides del pesado ogro sobre el que está encima.\n\nContratado por Nefarian para reforzar las defensas de la Guarida Alanegra, Ezzel custodia el Laboratorio de Alquimia junto a su corpulento compañero, Ton'Raka."
     IJ_DB_RAID_NAXX_BOSS_STORY_16061 =
         "El más temido de los entrenadores de caballeros de la Muerte de la Plaga, el Instructor Razuvious, fue una vez el caballero Lordaeroniano Razuv Ivaldi, un veterano del asedio de la Horda durante la Segunda Guerra. En vida fue un soldado disciplinado, pero en la vida no muerta se ha convertido en un instructor despiadado, formando nuevos caballeros de la muerte a través de la brutalidad y la obediencia absoluta. Rodeado de sus leales suplentes, Razuvious hace cumplir la voluntad de la Plaga con implacable severidad, convirtiendo a sus alumnos en armas tan despiadadas como él mismo."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_26613 = "Golpe desequilibrante"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_26613 =
+        "Inflige mucho daño físico y reduce la Defensa. Usad un suplente controlado para recibir el golpe."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29107 = "Grito perturbador"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29107 =
+        "Drena maná y daña a quienes lo usan. Romped la línea de visión con Razuvious antes del grito."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_understudies = "Suplentes de caballero de la Muerte"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_understudies =
+        "Los sacerdotes deben controlar a los suplentes para tanquear a Razuvious. Rotadlos al terminar sus defensivos."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29060 = "Provocar"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29060 =
+        "Usad Provocar de un suplente controlado para atraer a Razuvious."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29061 = "Muro de escudo"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29061 =
+        "Reduce mucho el daño que recibe el suplente. Activadlo antes de provocar a Razuvious."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29051 = "Agotamiento mental"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29051 =
+        "Impide volver a controlar al mismo suplente temporalmente. Alternad entre los esbirros."
     IJ_QUEST_NAME_41386 = "licántropo pricólich"
     IJ_QUEST_OBJECTIVE_41386 = "Mata al padre Lycan en el Círculo de Poder."
     IJ_QUEST_NAME_41394 = "Guadaña de la diosa"

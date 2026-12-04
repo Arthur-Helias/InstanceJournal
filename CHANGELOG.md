@@ -7,6 +7,7 @@ All changes to this project will be documented in this file.
 ### Added
 
 - Added the egg hatching mechanic to `Incindis` in `Molten Core`
+- Added boss abilities and encounter guidance for `Naxxramas`
 - Added boss abilities and encounter guidance for `Temple of Ahn'Qiraj`
 - Added boss abilities and encounter guidance for `Ruins of Ahn'Qiraj`
 - Added the second step and reward for `Seal of Ascension`
