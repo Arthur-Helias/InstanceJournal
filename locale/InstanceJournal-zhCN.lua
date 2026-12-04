@@ -6781,29 +6781,308 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_KARA40_BOSS_NAME_61939 = "守护者纳尔穆恩"
     IJ_DB_RAID_KARA40_BOSS_STORY_61939 =
         "巨月是一位拥有传奇力量的血法师，同时也是一名邪恶的“普里科利希”，他已经在塔的中心扎下了根。他利用逆风小径被诅咒的地脉来为他邪恶的血魔法提供燃料，并守护塔楼的黑暗秘密。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51086 = "月相转换"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51086 =
+        "造成火焰伤害，并可能改变玩家的月相减益。利用柱子阻挡视线，施法结束后查看自己的颜色。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51081 = "红月"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51081 =
+        "在玩家周围发出暗影脉冲。安排带有红月的玩家驱散鲜血虹吸。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51080 = "蓝月"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51080 =
+        "在玩家周围发出奥术脉冲。安排带有蓝月的玩家击杀血乌鸦。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51082 = "鲜血沸腾"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51082 =
+        "对附近玩家造成火焰伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51084 = "鲜血虹吸"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51084 =
+        "吸取目标生命值并治疗首领。尽快驱散诅咒。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51083 = "鸦群"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51083 =
+        "在玩家附近召唤血乌鸦。坦克接住并迅速击杀。血乌鸦的鲜血撕扯会造成周期性伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51096 = "狼人次元"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51096 =
+        "首领生命值约为66%和33%时会变得免疫，并召唤红枭和蓝枭。第一只死亡后，应在约10秒内击杀其余枭，避免它们狂暴。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51087 = "猫头鹰凝视"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51087 =
+        "枭会改变一名玩家的月相减益。"
     IJ_DB_RAID_KARA40_BOSS_NAME_61946 = "魔网观察者因塔苟斯"
     IJ_DB_RAID_KARA40_BOSS_STORY_61946 = "这位凯瑟利尔的前守护者被这座塔不可预测的力量所吸引，现在成为了奥术的哨兵。他无法摆脱将他的思想扭曲成塔的武器的能量。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51178 = "召唤魔鳞魔网搜寻者"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51178 =
+        "因坎塔苟斯开战时已有魔网搜寻者，战斗中还会召唤更多。坦克接住并击杀它们。法力涌动会造成周期性奥术伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51179 = "召唤魔鳞幼龙"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51179 =
+        "召唤一群魔鳞幼龙。坦克接住，再用范围伤害清理。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51185 = "魔网扰动"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51185 =
+        "召唤一种亲和。优先用自然伤害攻击绿色、暗影伤害攻击黑色、火焰伤害攻击红色、冰霜伤害攻击蓝色、奥术伤害攻击魔力、物理伤害攻击水晶。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_52011 = "引导魔网光束"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_52011 =
+        "引导一道反复造成奥术伤害的光束。被选中的玩家应远离人群。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51180 = "暴风雪"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51180 =
+        "对目标区域造成冰霜伤害。离开暴风雪范围。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51181 = "因坎塔苟斯的凝视"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51181 =
+        "短暂恐惧一名目标。必要时驱散。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51186 = "魔鳞诅咒"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51186 =
+        "大幅提高法力消耗。尽快驱散法力使用者身上的诅咒。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51184 = "奥术飞弹"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51184 =
+        "对目标引导一连串奥术飞弹。"
     IJ_DB_RAID_KARA40_BOSS_NAME_61951 = "阿诺玛鲁斯"
     IJ_DB_RAID_KARA40_BOSS_STORY_61951 =
         "由塔楼强烈的魔法汇聚所产生的纯粹奥术压力的不稳定元素表现。它的“宇宙残留物”充满了魔力能量，对于修复守护者的传奇文物至关重要。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51097 = "奥术光环"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51097 =
+        "阿诺玛鲁斯对团队造成周期性奥术伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51105 = "法力束缚打击"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51105 =
+        "每层效果都会提高受到的奥术之爪伤害。留意当前坦克的层数。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51100 = "奥术过载"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51100 =
+        "提高玩家的伤害和移动速度，并降低其产生的仇恨。在效果结束并爆炸前远离他人。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51102 = "不稳定魔法"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51102 =
+        "制造一个区域，短暂延迟后爆炸并造成奥术伤害。远离该区域。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51107 = "奥术牢笼"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51107 =
+        "使目标昏迷，造成伤害并消耗其法力。尽快驱散。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51101 = "奥术抑制"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51101 =
+        "降低受到的奥术伤害，大幅提高受到的物理伤害。"
     IJ_DB_RAID_KARA40_BOSS_NAME_61958 = "麦迪文的回响"
     IJ_DB_RAID_KARA40_BOSS_STORY_61958 =
         "守护者第二次生命的幽灵痕迹，徘徊在塔的地脉结构中。这个回声代表了麦迪文的力量和遗憾，他是那些寻求上庭知识的人的最后守门人。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51111 = "守护者凝视"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51111 =
+        "短时间内大幅降低受到的治疗。准备在效果结束时补血。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_40006 = "麦迪文的末日"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_40006 =
+        "施加可叠加的效果，可能造成暗影伤害。留意层数并准备团队治疗。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_52674 = "麦迪文的腐化"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_52674 =
+        "腐化一名玩家，并可能伤害附近的盟友。被标记后远离人群。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51110 = "麦迪文之怒"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51110 =
+        "提高麦迪文的施法速度。准备打断危险法术。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_spellschools = "麦迪文的法术"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_spellschools =
+        "麦迪文使用炎爆术、烈焰风暴、寒冰箭、冰霜新星和奥术冲击。避开烈焰风暴，并根据当前法术系别应对。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51125 = "暗影形态"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51125 =
+        "生命值约为50%时，麦迪文进入暗影形态，受到的物理伤害降低。他开始施放暗影箭，并继续使用此前的法术。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_8269 =
+        "生命值约为20%时，麦迪文进入激怒状态。坦克准备减伤技能。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_unstoppableinfernal = "势不可挡的地狱火"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_unstoppableinfernal =
+        "用火焰脉冲伤害附近玩家，并用火焰冲锋冲撞和昏迷目标。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51122 = "暗影箭"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51122 =
+        "麦迪文发射暗影箭，造成大量暗影伤害。他进入暗影形态后才会开始使用。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_medivhshades = "暗影仆从"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_medivhshades =
+        "战斗中可能出现暗影仆从。坦克接住并击杀它们，同时控制住麦迪文。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51121 = "幽影箭"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51121 =
+        "暗影仆从发射一道黑暗魔法箭，对目标造成暗影伤害。"
     IJ_DB_RAID_KARA40_BOSS_NAME_59967 = "国际象棋"
     IJ_DB_RAID_KARA40_BOSS_STORY_59967 =
         "麦迪文最喜欢的游戏的扭曲再现，其中的棋子充满了塔楼受害者的灵魂。生存不仅需要精通战术，还需要有能力抵御塔内挥之不去的意识精心策划的致命魔法作弊。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51229 = "国王之怒"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51229 =
+        "国王释放强力的神圣伤害爆炸。利用掩体阻挡视线。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51231 = "国王诅咒"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51231 =
+        "国王诅咒玩家，并可能控制受影响的目标。尽快移除该效果。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_52667 = "失误"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_52667 =
+        "国王制造一个造成暗影伤害的虚空区域。离开该区域。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41647 = "黑暗臣服"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41647 =
+        "皇后标记一名玩家，随后造成暗影爆炸。效果持续期间选中皇后并使用 /bow。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41644 = "魅惑气场"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41644 =
+        "皇后一方控制受影响的玩家。留意刚被魅惑的盟友。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pieces = "棋子"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pieces =
+        "击败主教、战车和骑士后，国王才会失去免疫。优先击杀主教和战车，并控制兵卒。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_bishop = "主教"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_bishop =
+        "优先击杀主教，留意它的治疗和暗影法术。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51212 = "暗影箭"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51212 =
+        "主教对一名目标造成暗影伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51213 = "强化暗影箭"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51213 =
+        "主教向目标发射一枚威力更强的暗影箭。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51214 = "治疗术"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51214 =
+        "主教试图为一名盟友恢复全部生命值。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51215 = "暗影箭雨"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51215 =
+        "主教对附近玩家造成暗影伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51217 = "沉默"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51217 =
+        "主教使一名玩家沉默。必要时驱散该效果。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_rook = "战车"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_rook =
+        "控制战车，留意它的昏迷、冲锋和防御增益。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51219 = "盾击"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51219 =
+        "战车对目标造成物理伤害并使其昏迷。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51220 = "推进"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51220 =
+        "战车冲向一名玩家，造成伤害并将其击退。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51221 = "加固"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51221 =
+        "战车暂时降低受到的伤害，并向攻击者反弹伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_knight = "骑士"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_knight =
+        "让骑士背对人群，并接住其召唤的骑兵。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51218 = "主教之权"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51218 =
+        "提高骑士造成的所有伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51224 = "骑士荣耀"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51224 =
+        "提高骑士光环范围内盟友的攻击和施法速度。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51225 = "荣耀顺劈"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51225 =
+        "对骑士的目标和附近一名盟友造成物理伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51226 = "践踏"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51226 =
+        "骑士降低目标的护甲。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51227 = "召唤苍白骑兵"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51227 =
+        "骑士召唤一名苍白骑兵。坦克接住并击杀它。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pawn = "兵卒"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pawn =
+        "兵卒出现时由坦克接住，再用范围伤害清理。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51211 = "吃过路兵"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51211 =
+        "兵卒对附近玩家造成物理伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41648 = "皇后之怒"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41648 =
+        "皇后反复对团队造成伤害。她在场时准备群体治疗。"
     IJ_DB_RAID_KARA40_BOSS_NAME_59981 = "桑夫·塔斯达尔"
     IJ_DB_RAID_KARA40_BOSS_STORY_59981 =
         "一名破碎的德莱尼人，其精神因塔翼内的空间异常而进一步破碎。桑夫·塔斯达尔被困在荒凉之石中，陷入了狂野的绝望之中，他利用萨满遗产和黑暗巫术的残余力量来保卫他那片贫瘠的领土免受任何入侵者的侵害。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51194 = "裂隙缠绕"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51194 =
+        "提高目标受到的伤害和造成的暗影伤害。保护受影响的玩家。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51195 = "虚空放逐"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51195 =
+        "暂时使目标无法行动并免疫伤害。准备接替被放逐的坦克。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51196 = "裂隙诅咒"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51196 =
+        "降低移动、攻击和施法速度。驱散受影响玩家身上的诅咒。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51197 = "相位转移"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51197 =
+        "造成周期性暗影伤害并改变玩家所处的相位。受影响的玩家应优先攻击虚无行者。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51203 = "仇恨溢出"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51203 =
+        "桑夫开始施放危险法术。利用附近的掩体阻挡视线。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51209 = "开启裂隙"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51209 =
+        "生命值约为40%时，桑夫开启裂隙。控制出现的敌人，并准备应对裂隙反馈。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51205 = "裂隙反馈"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51205 =
+        "对团队造成伤害。准备群体治疗。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51206 = "激怒"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51206 =
+        "生命值约为20%时，桑夫提高攻击速度和物理伤害。尽可能解除激怒。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51199 = "形成裂隙元素"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51199 =
+        "裂隙行者试图制造裂隙元素。施法完成时会牺牲自身和目标。优先击杀裂隙行者。"
     IJ_DB_RAID_KARA40_BOSS_NAME_59961 = "破碎者鲁普图兰"
     IJ_DB_RAID_KARA40_BOSS_STORY_59961 =
         "一个由石头和泥土组成的巨大的、有感知能力的结构，在德拉诺的毁灭中被粉碎。这座真正的“破碎”巨石被塔裂痕的混乱能量重新构成，现在代表着一股无意识的、毁灭性的自然力量，物理上体现了荒凉之岩破碎的景观。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51288 = "碾碎护甲"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51288 =
+        "降低目标的护甲。留意当前坦克身上的层数。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51289 = "投掷巨石"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51289 =
+        "鲁普图兰投掷巨石伤害玩家。留意巨石砸落的位置。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51291 = "地震"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51291 =
+        "鲁普图兰震动地面，伤害玩家。土堆也会施放震颤，远离它们。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_52040 = "点燃大地"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_52040 =
+        "点燃地面并造成火焰伤害。离开燃烧区域。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanshards = "鲁普图兰的碎块"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanshards =
+        "鲁普图兰的主体倒下后，坦克接住碎块。碎块会顺劈、降低护甲并召唤摇摇欲坠的流放者。碎块倒下后会开始重组，务必在重组完成前击败其余碎块。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51298 = "点燃岩石"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51298 =
+        "碎块制造一片燃烧区域。在攻击命中前离开。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51297 = "燃烧之躯"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51297 =
+        "持续灼烧一名玩家。驱散该效果。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanadds = "摇摇欲坠的流放者与活体石块"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanadds =
+        "流放者使用破裂，还会用熔岩奔涌冲锋并昏迷玩家。活体石块会践踏地面。让它们的范围攻击远离团队。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_felheart = "恶魔之心"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_felheart =
+        "战斗中会产生能量。与鲁普图兰及其援军交战时，保护恶魔之心不被摧毁。"
     IJ_DB_RAID_KARA40_BOSS_NAME_59991 = "库鲁尔"
     IJ_DB_RAID_KARA40_BOSS_STORY_59991 =
         "“燃烧之影”克鲁尔大领主利用卡拉赞内部的裂痕领导了一支恶魔先锋队。作为一位充满恶意的末日领主，他寻求夺取守护者的力量，以推动燃烧军团征服扭曲虚空。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51164 = "无情打击"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51164 =
+        "库鲁尔连续打击，并施加可叠加的物理易伤。留意当前坦克身上的层数。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51166 = "大领主印记"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51166 =
+        "诅咒一名玩家，周期性吸取其法力。被标记后远离盟友，并尽快请队友驱散诅咒。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51170 = "扭曲虚空的召唤"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51170 =
+        "召唤陨石，造成伤害并昏迷玩家，随后生成地狱火。坦克接住它，并让其地狱烈焰光环远离人群。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51174 = "虚空箭雨"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51174 =
+        "对附近敌人造成暗影伤害。准备团队治疗。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51173 = "大领主之怒"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51173 =
+        "生命值约为25%时，库鲁尔使用湮灭之翼击退附近玩家，并大幅提高自身的物理伤害。坦克准备减伤技能。"
     IJ_DB_RAID_KARA40_BOSS_NAME_93333 = "孟菲斯托斯"
     IJ_DB_RAID_KARA40_BOSS_STORY_93333 =
         "操纵纳斯雷兹姆的大师，他在荒凉之岩的阴影下精心策划燃烧军团的行动。孟菲斯托斯在高塔中被困灵魂的绝望中茁壮成长，他的目标是将卡拉赞变成燃烧远征的永久门户。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51906 = "腐臭蜂群"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51906 =
+        "施加一种疾病，造成周期性伤害并降低受到的治疗。尽可能驱散疾病。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51907 = "纳斯雷兹姆恐惧"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51907 =
+        "恐惧附近玩家。保护坦克免受恐惧，并准备重新控制战局。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51909 = "清醒梦魇"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51909 =
+        "让玩家陷入睡眠。目标醒来时会出现梦魇爬行者。坦克接住并击杀它们。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51911 = "吸血光环"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51911 =
+        "吸取附近敌人的生命值。留意光环并尽可能移除。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51912 = "外域末日"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51912 =
+        "标记玩家，并可能召唤荒芜末日守卫。留意减益并在守卫出现时接住它。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51913 = "外域恐惧"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51913 =
+        "标记一名玩家，并可能召唤狱火小鬼。控制并迅速击杀小鬼。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51916 = "军团枷锁"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51916 =
+        "被束缚时保持不动。挣断枷锁可能引发爆炸，伤害团队。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51942 = "地狱之怒碎片"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51942 =
+        "孟菲斯托斯召唤碎片引导地狱之怒汇聚。转火碎片，在引导结束前将其摧毁。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51982 = "外域之雨"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51982 =
+        "孟菲斯托斯降下火雨时处于免疫状态。火雨落点会召唤狱火小鬼。避开落点并处理小鬼。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51946 = "燃烧之恨"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51946 =
+        "生命值约为20%时，孟菲斯托斯获得持续伤害附近敌人的火焰光环。准备团队治疗。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51917 = "枷锁碎裂"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51917 =
+        "枷锁断裂时，以受影响的玩家为中心释放暗影伤害爆炸。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51947 = "地狱之怒汇聚"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51947 =
+        "碎片向孟菲斯托斯引导能量。在引导结束前摧毁碎片。"
 
     -- KARA40 Loot
     IJ_LOOT_NAME_55078 = "魔网调谐项圈"

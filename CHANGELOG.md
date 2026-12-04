@@ -6,6 +6,7 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added boss abilities and encounter guidance for `Tower of Karazhan`
 - Added the egg hatching mechanic to `Incindis` in `Molten Core`
 - Added boss abilities and encounter guidance for `Naxxramas`
 - Added boss abilities and encounter guidance for `Temple of Ahn'Qiraj`

@@ -6664,31 +6664,310 @@ IJ_DB_RAID_KARA40_LINK_ROCK = "The Rock of Desolation"
 IJ_DB_RAID_KARA40_BOSS_NAME_61939 = "Keeper Gnarlmoon"
 IJ_DB_RAID_KARA40_BOSS_STORY_61939 =
     "A bloodmage of legendary power and a foul 'pricolich,' Gnarlmoon has entrenched himself within the tower's heart. He draws upon the cursed ley lines of Deadwind Pass to fuel his malevolent blood magic and guard the tower's dark secrets."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51086 = "Lunar Shift"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51086 =
+    "Lunar Shift deals Fire damage and can change a player's Moon debuff. Use the pillars to break line of sight and check your color after the cast."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51081 = "Red Moon"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51081 =
+    "Emits Shadow pulses around the player. Assign players with Red Moon to remove Blood Siphon."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51080 = "Blue Moon"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51080 =
+    "Emits Arcane pulses around the player. Assign players with Blue Moon to kill Blood Ravens."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51082 = "Blood Boil"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51082 =
+    "Deals Fire damage to nearby players."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51084 = "Blood Siphon"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51084 =
+    "Drains health from the target and heals Gnarlmoon. Remove the curse promptly."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51083 = "Flock of Ravens"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51083 =
+    "Summons Blood Ravens near players. Pick them up and kill them quickly. Their Blood Rend causes periodic damage."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51096 = "Worgen Dimension"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51096 =
+    "At about 66% and 33% health, Gnarlmoon becomes immune and red and blue owls appear. After the first owl dies, kill the others within about 10 seconds to avoid their enrage."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51087 = "Owl Gaze"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51087 =
+    "The owls use Owl Gaze to change a player's Moon debuff."
 IJ_DB_RAID_KARA40_BOSS_NAME_61946 = "Ley-Watcher Incantagos"
 IJ_DB_RAID_KARA40_BOSS_STORY_61946 =
     "Enthralled by the unpredictable power of the tower, this former defender of Kel'Theril now stands as a sentinel of the arcane. He is unable to break away from the very energies that have warped his mind into a weapon of the tower."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51178 = "Summon Manascale Ley-Seeker"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51178 =
+    "Incantagos starts with Ley-Seekers and summons more during the fight. Pick them up and defeat them. Their Surge of Mana deals periodic Arcane damage."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51179 = "Summon Manascale Whelps"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51179 =
+    "Calls a group of Manascale Whelps. Pick them up and clear them with area damage."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51185 = "Ley-Line Disturbance"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51185 =
+    "Summons an Affinity. Prioritize Nature damage for Green, Shadow for Black, Fire for Red, Frost for Blue, Arcane for Mana, and Physical for Crystal."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_52011 = "Guided Ley-Beam"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_52011 =
+    "Channels a beam that deals repeated Arcane damage. The targeted player should move away from the group."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51180 = "Blizzard"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51180 =
+    "Deals Frost damage in the targeted area. Move out of the storm."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51181 = "Gaze of Incantagos"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51181 =
+    "Fears one target briefly. Dispel the effect when needed."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51186 = "Curse of Manascale"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51186 =
+    "Greatly increases mana costs. Remove the curse promptly from mana users."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51184 = "Arcane Missiles"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51184 =
+    "Channels a series of Arcane missiles at the target."
 IJ_DB_RAID_KARA40_BOSS_NAME_61951 = "Anomalus"
 IJ_DB_RAID_KARA40_BOSS_STORY_61951 =
     "A volatile elemental manifestation of pure arcane pressure created by the tower's intense magical convergence. Its 'cosmic residue' is so saturated with ley energy that it is essential for the restoration of the Guardian's legendary artifacts."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51097 = "Arcane Aura"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51097 =
+    "Anomalus deals periodic Arcane damage to the raid."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51105 = "Manabound Strikes"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51105 =
+    "Stacking strikes increase the damage taken from Arcane Claws. Monitor the active tank's stacks."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51100 = "Arcane Overload"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51100 =
+    "Increases the player's damage and movement speed and reduces their threat generation. Move away from others before the effect expires and explodes."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51102 = "Unstable Magic"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51102 =
+    "Creates a zone that explodes after a short delay, dealing Arcane damage. Move away from the zone."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51107 = "Arcane Prison"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51107 =
+    "Stuns the target, deals damage, and drains mana. Dispel it promptly."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51101 = "Arcane Dampening"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51101 =
+    "Reduces Arcane damage taken and greatly increases Physical damage taken by the affected player."
 IJ_DB_RAID_KARA40_BOSS_NAME_61958 = "Echo of Medivh"
 IJ_DB_RAID_KARA40_BOSS_STORY_61958 =
     "A spectral trace of the Guardian's second life, lingering in the fabric of the tower's ley lines. This echo represents Medivh's power and regret, serving as the final gatekeeper for those seeking the knowledge of the Upper Chambers."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51111 = "Gaze of the Guardian"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51111 =
+    "Greatly reduces healing received for a short time. Prepare healing for when the effect expires."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_40006 = "Doom of Medivh"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_40006 =
+    "Applies a stacking effect and can deal Shadow damage. Track your stacks and prepare raid healing."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_52674 = "Corruption of Medivh"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_52674 =
+    "Corrupts a player and can harm nearby allies. Move away from the group when marked."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51110 = "Medivh's Fury"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51110 =
+    "Increases Medivh's casting speed. Be ready to stop dangerous casts."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_spellschools = "Medivh's Spells"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_spellschools =
+    "Medivh uses Pyroblast and Flamestrike, Frostbolt and Frost Nova, and Arcane Blast. Avoid Flamestrike and respond to the active school."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51125 = "Shadowform"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51125 =
+    "At about 50% health, Medivh enters Shadowform, reducing Physical damage taken. He starts casting Shadow Bolt and continues using his earlier spells."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_8269 =
+    "Medivh enrages at about 20% health. Prepare tank cooldowns."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_unstoppableinfernal = "Unstoppable Infernal"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_unstoppableinfernal =
+    "The Infernal damages nearby players with Pulse of Fire and charges and stuns with Charge of Flame."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51122 = "Shadow Bolt"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51122 =
+    "Medivh hurls a bolt that deals heavy Shadow damage. He begins using it after entering Shadowform."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_medivhshades = "Shades"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_medivhshades =
+    "Shades can appear during the encounter. Pick them up and kill them while keeping Medivh under control."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51121 = "Shadebolt"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51121 =
+    "A Shade fires a bolt of dark magic that deals Shadow damage to its target."
 IJ_DB_RAID_KARA40_BOSS_NAME_59967 = "Chess Event"
 IJ_DB_RAID_KARA40_BOSS_STORY_59967 =
     "A twisted recreation of Medivh's favorite game, where the pieces are imbued with the spirits of the tower's victims. Survival requires both tactical mastery and the ability to withstand the lethal magical cheats orchestrated by the tower's lingering consciousness."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51229 = "King's Fury"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51229 =
+    "The King casts a heavy burst of Holy damage. Use cover to break line of sight."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51231 = "King's Curse"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51231 =
+    "The King curses players and can take control of an affected target. Remove the effect promptly."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_52667 = "Blunder"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_52667 =
+    "The King creates a void zone that deals Shadow damage. Move out of the zone."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41647 = "Dark Subservience"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41647 =
+    "The Queen marks a player for a damaging Shadow burst. Target the Queen and use /bow while affected."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41644 = "Charming Presence"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41644 =
+    "The Queen's side takes control of affected players. Watch for newly charmed allies."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pieces = "Chess Pieces"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pieces =
+    "Defeat the Bishop, Rook, and Knight to make the King vulnerable. Prioritize the Bishop and Rook and keep the Pawns under control."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_bishop = "Bishop"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_bishop =
+    "Prioritize the Bishop and watch for its healing and Shadow spells."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51212 = "Shadow Bolt"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51212 =
+    "The Bishop deals Shadow damage to a target."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51213 = "Empowered Shadow Bolt"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51213 =
+    "The Bishop hurls a stronger Shadow Bolt at its target."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51214 = "Heal"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51214 =
+    "The Bishop attempts to restore a friendly target to full health."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51215 = "Shadow Bolt Volley"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51215 =
+    "The Bishop deals Shadow damage to nearby players."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51217 = "Silence"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51217 =
+    "The Bishop silences a player. Dispel the effect if needed."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_rook = "Rook"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_rook =
+    "Control the Rook and watch for its stun, charge, and defensive buff."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51219 = "Shield Bash"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51219 =
+    "The Rook deals Physical damage and stuns its target."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51220 = "Advance"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51220 =
+    "The Rook charges a player, dealing damage and knocking the target back."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51221 = "Fortify"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51221 =
+    "The Rook temporarily reduces damage taken and reflects damage back to attackers."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_knight = "Knight"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_knight =
+    "Keep the Knight facing away from the group and pick up its horsemen."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51218 = "Episcopacy"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51218 =
+    "Increases all damage dealt by the Knight."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51224 = "Knight's Glory"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51224 =
+    "Increases the attack and casting speed of allies within the Knight's aura."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51225 = "Glorious Cleave"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51225 =
+    "Deals Physical damage to the Knight's target and a nearby ally."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51226 = "Trample"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51226 =
+    "The Knight reduces the target's armor."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51227 = "Summon Ghastly Horseman"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51227 =
+    "The Knight calls a Ghastly Horseman. Pick it up and kill it."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pawn = "Pawn"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pawn =
+    "Pick up the Pawns as they appear and clear them with area damage."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51211 = "En Passant"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51211 =
+    "The Pawn deals Physical damage to nearby players."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41648 = "Queen's Fury"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41648 =
+    "The Queen deals repeated raid damage. Prepare group healing while she is active."
 IJ_DB_RAID_KARA40_BOSS_NAME_59981 = "Sanv Tas'dal"
 IJ_DB_RAID_KARA40_BOSS_STORY_59981 =
     "A Draenei whose spirit was further fractured by the spatial anomalies within this wing of the tower. Trapped within the Rock of Desolation, Sanv Tas'dal has been driven to a feral desperation, wielding the remnants of his shamanic heritage and dark voodoo to defend his meager territory from any intruders."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51194 = "Rift Entanglement"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51194 =
+    "Increases damage taken and Shadow damage dealt by the target. Protect affected players."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51195 = "Nether Banishment"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51195 =
+    "Temporarily prevents the target from acting and makes them invulnerable. Be ready to cover for a banished tank."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51196 = "Curse of the Rift"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51196 =
+    "Slows movement, attack speed, and casting speed. Remove this curse from affected players."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51197 = "Phase Shifted"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51197 =
+    "Deals periodic Shadow damage and shifts players. Players under this effect should focus the Netherwalkers."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51203 = "Overflowing Hatred"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51203 =
+    "Sanv begins a dangerous cast. Use nearby cover to break line of sight."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51209 = "Opening the Rift"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51209 =
+    "Sanv opens the rift at about 40% health. Control the incoming adds and be ready for Rift Feedback."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51205 = "Rift Feedback"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51205 =
+    "Deals damage across the raid. Prepare group healing."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51206 = "Enrage"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51206 =
+    "At about 20% health, Sanv attacks faster and deals more Physical damage. Remove the Enrage when possible."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51199 = "Form Rift Elemental"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51199 =
+    "Riftwalkers attempt to form a Rift Elemental, sacrificing themselves and their target if the cast completes. Focus the Riftwalkers."
 IJ_DB_RAID_KARA40_BOSS_NAME_59961 = "Rupturan the Broken"
 IJ_DB_RAID_KARA40_BOSS_STORY_59961 =
     "A massive, sentient formation of stone and earth that was shattered during the destruction of Draenor. Reconstituted by the chaotic energies of the tower's rift, this literal 'broken' monolith now stands as a mindless, crushing force of nature, physically embodying the shattered landscape of the Rock of Desolation."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51288 = "Crushed Armor"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51288 =
+    "Reduces the target's armor. Monitor the active tank's stacks."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51289 = "Throw Boulder"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51289 =
+    "Rupturan hurls boulders that damage players. Watch where they land."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51291 = "Earthquake"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51291 =
+    "Rupturan shakes the ground and damages players. Dirt Mounds also use Quake, so move away from them."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_52040 = "Ignite Earth"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_52040 =
+    "Ignites the ground and deals Fire damage. Move out of burning areas."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanshards = "Shards of Rupturan"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanshards =
+    "When Rupturan's main form falls, pick up the Shards. They cleave, reduce armor, and summon Crumbling Exiles. A fallen Shard begins casting Reform. Finish the remaining Shards before they can reassemble."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51298 = "Ignite Rock"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51298 =
+    "The Shard creates a burning area. Move out before it hits."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51297 = "Burning Flesh"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51297 =
+    "Burns a player over time. Dispel the effect."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanadds = "Crumbling Exiles and Living Stones"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanadds =
+    "Exiles use Rupture and can charge and stun players with Molten Surge. Living Stones use Earthstomp. Keep their area attacks away from the raid."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_felheart = "Felheart"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_felheart =
+    "Felheart generates energy during the encounter. Keep it intact while handling Rupturan and his adds."
 IJ_DB_RAID_KARA40_BOSS_NAME_59991 = "Kruul"
 IJ_DB_RAID_KARA40_BOSS_STORY_59991 =
     "High Lord Kruul, the 'Burning Shadow,' has utilized the rift within Karazhan to lead a demonic vanguard. A Doomlord of immense malice, he seeks to claim the Guardian's power to fuel the Legion's conquest across the Twisting Nether."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51164 = "Remorseless Strikes"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51164 =
+    "Kruul repeatedly strikes and applies a stacking increase to Physical damage taken. Monitor the active tank's stacks."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51166 = "Mark of the Highlord"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51166 =
+    "Curses a player and periodically drains their mana. Move away from allies if marked and have the curse removed promptly."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51170 = "Call from the Twisting Nether"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51170 =
+    "Calls down a meteor that damages and stuns, then spawns an Infernal. Pick it up and keep its Hellfire Aura away from the group."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51174 = "Void Bolt Volley"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51174 =
+    "Deals Shadow damage to nearby enemies. Prepare raid healing."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51173 = "Wrath of the Highlord"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51173 =
+    "At about 25% health, Kruul knocks nearby players back with Wings of Oblivion and greatly increases his Physical damage. Prepare tank cooldowns."
 
 IJ_DB_RAID_KARA40_BOSS_NAME_93333 = "Mephistroth"
 IJ_DB_RAID_KARA40_BOSS_STORY_93333 =
     "A master of Nathrezim manipulation who orchestrates the Legion's movements from the shadows of the Rock of Desolation. Mephistroth thrives on the despair of the tower's trapped spirits, aiming to turn Karazhan into a permanent gateway for the Burning Crusade."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51906 = "Carrion Swarm"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51906 =
+    "Applies a disease that deals periodic damage and reduces healing received. Remove the disease where possible."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51907 = "Nathrezim Terror"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51907 =
+    "Fears nearby players. Protect tanks from fear and be ready to restore control."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51909 = "Waking Nightmare"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51909 =
+    "Puts players to sleep. A Nightmare Crawler emerges when its target wakes. Pick up and kill the adds."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51911 = "Vampiric Aura"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51911 =
+    "Drains health from nearby enemies. Watch for the aura and remove it when possible."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51912 = "Doom of Outland"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51912 =
+    "Marks players and can summon a Desolate Doomguard. Track the debuff and pick up the add when it appears."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51913 = "Dread of Outland"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51913 =
+    "Marks a player and can summon a Hellfire Imp. Control the Imps and kill them quickly."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51916 = "Shackles of the Legion"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51916 =
+    "Stand still while shackled. Breaking a shackle can trigger Shackle Shatter and harm the raid."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51942 = "Shards of Hellfury"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51942 =
+    "Mephistroth summons shards that channel Hellfury Convergence. Switch to the shards and kill them before they finish channeling."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51982 = "Rain of Outland"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51982 =
+    "Mephistroth becomes immune while raining Fire on the raid. Impacts summon Hellfire Imps. Avoid the impact areas and deal with the Imps."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51946 = "Burning Hatred"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51946 =
+    "At about 20% health, Mephistroth gains an aura that repeatedly deals Fire damage to nearby enemies. Prepare raid healing."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51917 = "Shackle Shatter"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51917 =
+    "A broken shackle releases a burst of Shadow damage around the affected player."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51947 = "Hellfury Convergence"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51947 =
+    "The shards channel toward Mephistroth. Destroy the shards before the channel ends."
 
 -- KARA40 Loot
 IJ_LOOT_NAME_55078 = "Ley-attuned Choker"

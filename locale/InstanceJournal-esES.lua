@@ -4703,29 +4703,281 @@ if GetLocale() == "esES" then
     IJ_DB_RAID_KARA40_BOSS_NAME_61939 = "Guardián Gnarlmoon"
     IJ_DB_RAID_KARA40_BOSS_STORY_61939 =
         "Gnarlmoon, un mago de sangre de poder legendario y un repugnante 'pricolich', se ha atrincherado en el corazón de la torre. Recurre a las líneas ley malditas de Deadwind Pass para alimentar su malévola magia de sangre y proteger los oscuros secretos de la torre."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51086 = "Cambio lunar"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51086 =
+        "Inflige daño de Fuego y puede cambiar la marca lunar. Usa las columnas para cortar la línea de visión y comprueba tu color tras el lanzamiento."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51081 = "Luna roja"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51081 =
+        "Emite pulsos de las Sombras alrededor del jugador. Asigna a jugadores con Luna roja para disipar Succión de sangre."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51080 = "Luna azul"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51080 =
+        "Emite pulsos Arcanos alrededor del jugador. Asigna a jugadores con Luna azul para matar a los cuervos de sangre."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51082 = "Hervir sangre"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51082 =
+        "Inflige daño de Fuego a los jugadores cercanos."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51084 = "Succión de sangre"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51084 =
+        "Drena la salud del objetivo y sana a Gnarlmoon. Disipa la maldición rápidamente."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51083 = "Bandada de cuervos"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51083 =
+        "Invoca cuervos de sangre cerca de los jugadores. Recógelos y elimínalos deprisa. Su desgarro inflige daño periódico."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51096 = "Dimensión huargen"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51096 =
+        "Alrededor del 66 % y el 33 % de salud, Gnarlmoon se vuelve inmune y aparecen búhos rojos y azules. Elimina a los demás en unos 10 segundos tras la primera muerte para evitar que se enfurezcan."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51087 = "Mirada de búho"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51087 =
+        "Los búhos cambian la marca lunar de un jugador."
     IJ_DB_RAID_KARA40_BOSS_NAME_61946 = "Incantagos del Vigilante Ley"
     IJ_DB_RAID_KARA40_BOSS_STORY_61946 =
         "Cautivado por el poder impredecible de la torre, este antiguo defensor de Kel'Theril ahora se erige como centinela de lo arcano. Es incapaz de liberarse de las mismas energías que han convertido su mente en un arma de la torre."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51178 = "Invocar buscador de líneas de maná"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51178 =
+        "Incantagos empieza con buscadores de líneas ley e invoca más durante el combate. Recógelos y elimínalos. Su oleada de maná inflige daño Arcano periódico."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51179 = "Invocar crías de escama de maná"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51179 =
+        "Invoca un grupo de crías. Recógelas y elimínalas con daño de área."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51185 = "Perturbación de la línea ley"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51185 =
+        "Invoca una afinidad. Prioriza Naturaleza para Verde, Sombras para Negra, Fuego para Roja, Escarcha para Azul, Arcano para Maná y daño Físico para Cristal."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_52011 = "Haz ley dirigido"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_52011 =
+        "Canaliza un haz que inflige daño Arcano repetido. El jugador marcado debe alejarse del grupo."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51180 = "Ventisca"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51180 =
+        "Inflige daño de Escarcha en la zona seleccionada. Sal de la tormenta."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51181 = "Mirada de Incantagos"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51181 =
+        "Atemoriza brevemente a un objetivo. Disipa el efecto cuando haga falta."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51186 = "Maldición de escama de maná"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51186 =
+        "Aumenta mucho el coste de maná. Disipa pronto la maldición de quienes usen maná."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51184 = "Misiles Arcanos"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51184 =
+        "Canaliza una serie de misiles Arcanos contra el objetivo."
     IJ_DB_RAID_KARA40_BOSS_NAME_61951 = "anómalo"
     IJ_DB_RAID_KARA40_BOSS_STORY_61951 =
         "Una manifestación elemental volátil de pura presión arcana creada por la intensa convergencia mágica de la torre. Su 'residuo cósmico' está tan saturado de energía ley que es esencial para la restauración de los artefactos legendarios del Guardián."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51097 = "Aura Arcana"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51097 =
+        "Anomalus inflige daño Arcano periódico a la banda."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51105 = "Golpes ligados al maná"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51105 =
+        "Cada acumulación aumenta el daño recibido de Garras Arcanas. Vigila las acumulaciones del tanque activo."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51100 = "Sobrecarga Arcana"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51100 =
+        "Aumenta el daño y la velocidad de movimiento del jugador y reduce la amenaza que genera. Aléjate antes de que expire y explote."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51102 = "Magia inestable"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51102 =
+        "Crea una zona que explota al cabo de unos segundos e inflige daño Arcano. Aléjate de la zona."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51107 = "Prisión Arcana"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51107 =
+        "Aturde al objetivo, le inflige daño y drena su maná. Disipa el efecto rápidamente."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51101 = "Atenuación Arcana"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51101 =
+        "Reduce el daño Arcano recibido y aumenta mucho el daño Físico recibido."
     IJ_DB_RAID_KARA40_BOSS_NAME_61958 = "Eco de Medivh"
     IJ_DB_RAID_KARA40_BOSS_STORY_61958 =
         "Un rastro espectral de la segunda vida del Guardián, que persiste en el tejido de las líneas ley de la torre. Este eco representa el poder y el arrepentimiento de Medivh, y actúa como el guardián final para aquellos que buscan el conocimiento de las Cámaras Superiores."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51111 = "Mirada del Guardián"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51111 =
+        "Reduce mucho la sanación recibida durante poco tiempo. Prepara la sanación para cuando expire."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_40006 = "Fatalidad de Medivh"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_40006 =
+        "Aplica un efecto acumulable que puede infligir daño de las Sombras. Vigila tus acumulaciones y prepara sanación de banda."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_52674 = "Corrupción de Medivh"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_52674 =
+        "Corrompe a un jugador y puede dañar a los aliados cercanos. Aléjate del grupo si te marca."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51110 = "Furia de Medivh"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51110 =
+        "Aumenta la velocidad de lanzamiento de Medivh. Prepárate para interrumpir hechizos peligrosos."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_spellschools = "Hechizos de Medivh"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_spellschools =
+        "Medivh usa Piroexplosión y Fogonazo, Descarga de Escarcha y Nova de Escarcha, y Explosión Arcana. Evita Fogonazo y reacciona según la escuela activa."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51125 = "Forma de las Sombras"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51125 =
+        "Alrededor del 50 % de salud, Medivh adopta Forma de las Sombras y recibe menos daño Físico. Empieza a lanzar Descarga de las Sombras y sigue usando sus hechizos anteriores."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_8269 = "Enfurecer"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_8269 =
+        "Medivh se enfurece alrededor del 20 % de salud. Prepara los defensivos del tanque."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_unstoppableinfernal = "Infernal imparable"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_unstoppableinfernal =
+        "El infernal daña a los jugadores cercanos con Pulso de Fuego y carga y aturde con Carga de llamas."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51122 = "Descarga de las Sombras"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51122 =
+        "Medivh lanza una descarga que inflige mucho daño de las Sombras. Empieza a usarla tras adoptar Forma de las Sombras."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_medivhshades = "Sombras"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_medivhshades =
+        "Pueden aparecer sombras durante el encuentro. Recógelas y elimínalas mientras mantienes controlado a Medivh."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51121 = "Descarga umbría"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51121 =
+        "Una sombra dispara una descarga de magia oscura que inflige daño de las Sombras a su objetivo."
     IJ_DB_RAID_KARA40_BOSS_NAME_59967 = "Evento de ajedrez"
     IJ_DB_RAID_KARA40_BOSS_STORY_59967 =
         "Una retorcida recreación del juego favorito de Medivh, donde las piezas están imbuidas de los espíritus de las víctimas de la torre. La supervivencia requiere tanto dominio táctico como la capacidad de resistir las trampas mágicas letales orquestadas por la conciencia persistente de la torre."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51229 = "Furia del Rey"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51229 =
+        "El Rey desata una fuerte explosión de daño Sagrado. Usa cobertura para cortar la línea de visión."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51231 = "Maldición del Rey"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51231 =
+        "El Rey maldice a jugadores y puede controlar a un objetivo afectado. Elimina el efecto rápidamente."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_52667 = "Jugada en falso"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_52667 =
+        "El Rey crea una zona del Vacío que inflige daño de las Sombras. Sal de la zona."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41647 = "Sumisión oscura"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41647 =
+        "La Reina marca a un jugador para una explosión de las Sombras. Selecciona a la Reina y usa /bow mientras dure el efecto."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41644 = "Presencia encantadora"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41644 =
+        "El bando de la Reina controla a los jugadores afectados. Vigila a los aliados recién hechizados."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pieces = "Piezas de ajedrez"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pieces =
+        "Derrota al Alfil, la Torre y el Caballo para que el Rey sea vulnerable. Prioriza al Alfil y la Torre y mantén controlados a los Peones."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_bishop = "Alfil"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_bishop =
+        "Prioriza al Alfil y vigila su sanación y sus hechizos de las Sombras."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51212 = "Descarga de las Sombras"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51212 =
+        "El Alfil inflige daño de las Sombras a un objetivo."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51213 = "Descarga de las Sombras potenciada"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51213 =
+        "El Alfil lanza una Descarga de las Sombras más potente contra su objetivo."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51214 = "Sanar"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51214 =
+        "El Alfil intenta restaurar toda la salud de un objetivo aliado."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51215 = "Salva de descargas de las Sombras"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51215 =
+        "El Alfil inflige daño de las Sombras a los jugadores cercanos."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51217 = "Silencio"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51217 =
+        "El Alfil silencia a un jugador. Disipa el efecto si es necesario."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_rook = "Torre"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_rook =
+        "Controla a la Torre y vigila su aturdimiento, su carga y su efecto defensivo."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51219 = "Azote con escudo"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51219 =
+        "La Torre inflige daño Físico y aturde a su objetivo."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51220 = "Avance"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51220 =
+        "La Torre carga contra un jugador, le inflige daño y lo repele."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51221 = "Fortificar"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51221 =
+        "La Torre reduce temporalmente el daño recibido y devuelve daño a sus atacantes."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_knight = "Caballo"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_knight =
+        "Orienta al Caballo en dirección opuesta al grupo y recoge a sus jinetes."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51218 = "Episcopado"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51218 =
+        "Aumenta todo el daño que inflige el Caballo."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51224 = "Gloria del Caballo"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51224 =
+        "Aumenta la velocidad de ataque y lanzamiento de los aliados dentro del aura del Caballo."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51225 = "Tajo glorioso"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51225 =
+        "Inflige daño Físico al objetivo del Caballo y a un aliado cercano."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51226 = "Pisotear"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51226 =
+        "El Caballo reduce la armadura del objetivo."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51227 = "Invocar jinete fantasmal"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51227 =
+        "El Caballo invoca a un jinete fantasmal. Recógelo y elimínalo."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pawn = "Peón"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pawn =
+        "Recoge a los Peones cuando aparezcan y elimínalos con daño de área."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51211 = "En passant"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51211 =
+        "El Peón inflige daño Físico a los jugadores cercanos."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41648 = "Furia de la Reina"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41648 =
+        "La Reina inflige daño repetido a la banda. Prepara sanación de grupo mientras esté activa."
     IJ_DB_RAID_KARA40_BOSS_NAME_59981 = "Sanv Tas'dal"
     IJ_DB_RAID_KARA40_BOSS_NAME_59961 = "Rupturan el Roto"
     IJ_DB_RAID_KARA40_BOSS_STORY_59961 =
         "Una enorme y sensible formación de piedra y tierra que se hizo añicos durante la destrucción de Draenor. Reconstituido por las energías caóticas de la grieta de la torre, este monolito literalmente \"roto\" ahora se erige como una fuerza aplastante y sin sentido de la naturaleza, que encarna físicamente el paisaje destrozado de la Roca de la Desolación."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51288 = "Armadura aplastada"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51288 =
+        "Reduce la armadura del objetivo. Vigila las acumulaciones del tanque activo."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51289 = "Lanzar peñasco"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51289 =
+        "Rupturan arroja peñascos que dañan a los jugadores. Fíjate en dónde impactan."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51291 = "Terremoto"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51291 =
+        "Rupturan sacude el suelo y daña a los jugadores. Los montículos de tierra también provocan temblores. Aléjate de ellos."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_52040 = "Incendiar la tierra"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_52040 =
+        "Prende fuego al suelo e inflige daño de Fuego. Sal de las zonas en llamas."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanshards = "Fragmentos de Rupturan"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanshards =
+        "Recoge a los fragmentos cuando caiga la forma principal de Rupturan. Golpean en arco, reducen la armadura e invocan exiliados desmoronados. Un fragmento abatido comienza a recomponerse. Derrota a los demás antes de que se reúnan."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51298 = "Incendiar roca"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51298 =
+        "El fragmento crea una zona en llamas. Sal antes de que impacte."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51297 = "Carne ardiente"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51297 =
+        "Quema a un jugador durante un tiempo. Disipa el efecto."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanadds = "Exiliados desmoronados y piedras vivientes"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanadds =
+        "Los exiliados usan Ruptura y pueden cargar y aturdir con Oleada fundida. Las piedras usan Pisotón terrestre. Mantén sus ataques de área lejos de la banda."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_felheart = "Corazón vil"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_felheart =
+        "Genera energía durante el combate. Consérvalo intacto mientras luchas contra Rupturan y sus esbirros."
     IJ_DB_RAID_KARA40_BOSS_NAME_59991 = "krüul"
     IJ_DB_RAID_KARA40_BOSS_STORY_59991 =
         "El Gran Señor Kruul, la 'Sombra Ardiente', ha utilizado la grieta dentro de Karazhan para liderar una vanguardia demoníaca. Un Doomlord de inmensa malicia, busca reclamar el poder del Guardián para impulsar la conquista de la Legión a través del Vacío Abisal."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51164 = "Golpes despiadados"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51164 =
+        "Kruul asesta golpes repetidos y aumenta el daño Físico recibido con cada acumulación. Vigila las acumulaciones del tanque activo."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51166 = "Marca del Alto Señor"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51166 =
+        "Maldice a un jugador y drena su maná periódicamente. Aléjate de los aliados si te marca y pide que disipen pronto la maldición."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51170 = "Llamada del Vacío Abisal"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51170 =
+        "Invoca un meteorito que daña y aturde, y luego aparece un infernal. Recógelo y mantén su aura de Fuego infernal lejos del grupo."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51174 = "Salva de descargas del Vacío"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51174 =
+        "Inflige daño de las Sombras a los enemigos cercanos. Prepara sanación de banda."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51173 = "Cólera del Alto Señor"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51173 =
+        "Alrededor del 25 % de salud, Kruul repele a los jugadores cercanos con Alas del Olvido y aumenta mucho su daño Físico. Prepara los defensivos del tanque."
 
     IJ_DB_RAID_KARA40_BOSS_NAME_93333 = "Mefistroth"
     IJ_DB_RAID_KARA40_BOSS_STORY_93333 =
         "Un maestro de la manipulación de Nathrezim que orquesta los movimientos de la Legión desde las sombras de la Roca de la Desolación. Mephistroth se nutre de la desesperación de los espíritus atrapados en la torre, con el objetivo de convertir a Karazhan en una puerta de entrada permanente para la Cruzada Ardiente."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51906 = "Enjambre carroñero"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51906 =
+        "Aplica una enfermedad que inflige daño periódico y reduce la sanación recibida. Elimina la enfermedad cuando sea posible."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51907 = "Terror Nathrezim"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51907 =
+        "Atemoriza a los jugadores cercanos. Protege a los tanques del miedo y prepárate para recuperar el control."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51909 = "Pesadilla en vigilia"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51909 =
+        "Duerme a jugadores. Cuando despiertan, aparece un reptador de pesadilla. Recoge a los enemigos y elimínalos."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51911 = "Aura vampírica"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51911 =
+        "Drena la salud de los enemigos cercanos. Vigila el aura y elimínala cuando sea posible."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51912 = "Fatalidad de Terrallende"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51912 =
+        "Marca a jugadores y puede invocar a un guardia apocalíptico desolado. Vigila el perjuicio y recoge al guardia cuando aparezca."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51913 = "Pavor de Terrallende"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51913 =
+        "Marca a un jugador y puede invocar a un diablillo de Fuego infernal. Controla y mata rápido a los diablillos."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51916 = "Grilletes de la Legión"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51916 =
+        "Permanece inmóvil mientras estés encadenado. Romper un grillete puede desatar un estallido y dañar a la banda."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51942 = "Fragmentos de furia infernal"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51942 =
+        "Mephistroth invoca fragmentos que canalizan Convergencia de furia infernal. Cambia de objetivo y elimínalos antes de que terminen."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51982 = "Lluvia de Terrallende"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51982 =
+        "Mephistroth se vuelve inmune mientras llueve Fuego sobre la banda. Los impactos invocan diablillos de Fuego infernal. Evita los impactos y ocúpate de los diablillos."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51946 = "Odio ardiente"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51946 =
+        "Alrededor del 20 % de salud, Mephistroth obtiene un aura que inflige daño de Fuego repetido a los enemigos cercanos. Prepara sanación de banda."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51917 = "Romper grilletes"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51917 =
+        "Un grillete roto libera un estallido de daño de las Sombras alrededor del jugador afectado."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51947 = "Convergencia de furia infernal"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51947 =
+        "Los fragmentos canalizan hacia Mephistroth. Destrúyelos antes de que termine la canalización."
 
     -- BWL
     IJ_DB_RAID_BWL_NAME = "Guarida de Alanegra"
@@ -6297,6 +6549,33 @@ if GetLocale() == "esES" then
         "Al 50% de salud, Thaurissan invoca una imagen de sí mismo que también lanza Ruptura Arcana y Tromba Arcana."
     IJ_DB_RAID_KARA40_BOSS_STORY_59981 =
         "Un Draenei cuyo espíritu fue fracturado aún más por las anomalías espaciales dentro de esta ala de la torre. Atrapado dentro de la Roca de la Desolación, Sanv Tas'dal se ha visto llevado a una desesperación salvaje, empuñando los restos de su herencia chamánica y su oscuro vudú para defender su exiguo territorio de cualquier intruso."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51194 = "Enredo de la falla"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51194 =
+        "Aumenta el daño recibido y el daño de las Sombras que inflige el objetivo. Protege a los jugadores afectados."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51195 = "Destierro abisal"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51195 =
+        "Impide actuar temporalmente al objetivo y lo vuelve invulnerable. Prepárate para sustituir a un tanque desterrado."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51196 = "Maldición de la falla"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51196 =
+        "Reduce la velocidad de movimiento, ataque y lanzamiento. Disipa la maldición de los jugadores afectados."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51197 = "Desfase"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51197 =
+        "Inflige daño periódico de las Sombras y desplaza a los jugadores de fase. Los afectados deben centrarse en los caminantes abisales."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51203 = "Odio desbordante"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51203 =
+        "Sanv inicia un lanzamiento peligroso. Usa la cobertura cercana para cortar la línea de visión."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51209 = "Apertura de la falla"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51209 =
+        "Sanv abre la falla alrededor del 40 % de salud. Controla a los enemigos que llegan y prepárate para la Reacción de la falla."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51205 = "Reacción de la falla"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51205 =
+        "Inflige daño a la banda. Prepara sanación de grupo."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51206 = "Enfurecer"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51206 =
+        "Alrededor del 20 % de salud, Sanv ataca más rápido e inflige más daño Físico. Elimina el efecto cuando sea posible."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51199 = "Formar elemental de la falla"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51199 =
+        "Los caminantes de la falla intentan crear un elemental. Si completan el hechizo, se sacrifican junto con su objetivo. Priorízalos."
     IJ_DB_RAID_BWL_BOSS_STORY_ezzel =
         "Ezzel Darkbrewer puede ser un duende de pequeña estatura, pero de ninguna manera es un presa fácil. Con un arsenal de brebajes químicos y una mente brillante agudizada por muchos años en el campo, está listo para frustrar a cualquier intruso que entre en el laboratorio de su empleador. Ah, y no te olvides del pesado ogro sobre el que está encima.\n\nContratado por Nefarian para reforzar las defensas de la Guarida Alanegra, Ezzel custodia el Laboratorio de Alquimia junto a su corpulento compañero, Ton'Raka."
     IJ_DB_RAID_NAXX_BOSS_STORY_16061 =
