@@ -4329,6 +4329,18 @@ if GetLocale() == "frFR" then
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "Armure de magma"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
         "Morsure de magma laisse sur sa cible un effet cumulable qui inflige des dégâts de Feu supplémentaires à l'unité affectée."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Œufs incendiques"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
+        "Vers 50 % de ses points de vie, Incindis pond deux petits œufs et un gros. Éloignez-vous avant l'éclosion et récupérez les créatures qui en sortent."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Éclosion ardente : petits œufs"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
+        "Chaque petit œuf éclot après un court délai, inflige des dégâts de Feu dans un rayon de 10 mètres et libère un rejeton d'Incindis."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Éclosion ardente : gros œuf"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
+        "Le gros œuf éclot en même temps que les petits, inflige des dégâts de Feu dans un rayon de 10 mètres et libère une créature plus grande dotée de l'Aura de peau flamboyante."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Aura de peau flamboyante"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
+        "La créature la plus grande inflige périodiquement des dégâts de Feu aux joueurs dans un rayon de 20 mètres. Tankez-la à l'écart du groupe."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifron"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "Dans les rangs des éveilleurs de flammes, les surveillants et leurs gardes se battent constamment pour obtenir un statut plus élevé dans la hiérarchie des élémentaux dans l'espoir de gagner les faveurs de Ragnaros. Lucifron ne fait pas exception. Il a affronté Gehennas à plusieurs reprises, notamment lors de leur incarcération dans le plan élémentaire. Cette rivalité s'est désormais étendue au Molten Core où Lucifron attend tranquillement son opportunité de capitaliser sur toute faiblesse manifestée par les autres éveilleurs de flammes. Lucifron et ses deux gardes Flamewaker Protector veillent sur l'énorme chien de compagnie Magmadar, l'animal préféré de Ragnaros."

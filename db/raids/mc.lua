@@ -74,6 +74,36 @@ MC.Bosses = {
                         Flags = {IMAF.Tank}
                     }
                 }
+            },
+            [4] = {
+                Id = "incendiceggs",
+                Icon = "INV_Egg_03",
+                Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs,
+                Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "42041",
+                        Icon = "Spell_Fire_SelfDestruct",
+                        Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041,
+                        Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041
+                    },
+                    [2] = {
+                        Id = "42043",
+                        Icon = "Spell_Fire_SelfDestruct",
+                        Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043,
+                        Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "42045",
+                                Icon = "Spell_Fire_SelfDestruct",
+                                Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045,
+                                Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045,
+                                Flags = {IMAF.Tank, IMAF.Important}
+                            }
+                        }
+                    }
+                }
             }
         },
         Loot = {

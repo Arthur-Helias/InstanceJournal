@@ -6056,6 +6056,18 @@ IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42040 =
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "Molten Armor"
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
     "Molten Bite leaves a stacking effect on its target that causes additional Fire damage to the affected unit."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Incendic Eggs"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
+    "At about 50% health, Incindis lays two small eggs and one large egg. Move away before they hatch and pick up the adds."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Fiery Hatching: Small Eggs"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
+    "Each small egg hatches after a short delay, dealing Fire damage within 10 yards and releasing one Spawn of Incindis."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Fiery Hatching: Large Egg"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
+    "The large egg hatches alongside the small eggs, dealing Fire damage within 10 yards and releasing a larger add with Flameskin Aura."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Flameskin Aura"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
+    "The larger add periodically deals Fire damage to players within 20 yards. Tank it away from the group."
 IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifron"
 IJ_DB_RAID_MC_BOSS_STORY_12118 =
     "Among the ranks of the flamewakers, overseers and their guards constantly jockey for higher status among the hierarchy of elementals in hopes of gaining favor with Ragnaros. Lucifron is no exception. He has clashed with Gehennas on several occasions, particularly during their incarceration within the Elemental Plane. This rivalry has now extended to the Molten Core where Lucifron quietly waits for his opportunity to capitalize on any weakness shown by the other flamewakers. Lucifron, and his two Flamewaker Protector guards, can be found watching over the enormous core hound Magmadar, favored pet of Ragnaros."

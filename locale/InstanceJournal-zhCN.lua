@@ -6175,6 +6175,18 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "熔火护甲"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
         "熔火撕咬在目标身上留下可叠加的效果，对受影响的单位造成额外火焰伤害。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "火焰蛋"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
+        "因辛迪斯在生命值约为50%时产下两枚小蛋和一枚大蛋。在孵化前远离，并接住出现的小怪。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "烈焰孵化：小蛋"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
+        "每枚小蛋在短暂延迟后孵化，对10码内造成火焰伤害，并放出一只因辛迪斯之嗣。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "烈焰孵化：大蛋"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
+        "大蛋与小蛋一同孵化，对10码内造成火焰伤害，并放出一只带有焰皮光环的较大型小怪。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "焰皮光环"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
+        "较大型的小怪会周期性地对20码内的玩家造成火焰伤害。把它拉离团队。"
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "鲁西弗隆"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "在火焰唤醒者的队伍中，监督者和他们的守卫不断地在元素等级中争夺更高的地位，希望赢得拉格纳罗斯的青睐。路西弗隆也不例外。他曾多次与地狱火族发生冲突，尤其是在元素位面被监禁期间。这场竞争现在已经扩展到了熔火之心，路西弗隆静静地等待机会，利用其他火焰唤醒者表现出的任何弱点。路西弗隆和他的两名烈焰守护者守卫正在监视拉格纳罗斯最喜爱的宠物——巨大的核心猎犬玛格玛达尔。"

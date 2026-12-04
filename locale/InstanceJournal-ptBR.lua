@@ -4324,6 +4324,18 @@ if GetLocale() == "ptBR" then
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "Armadura Derretida"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
         "Mordida Derretida deixa um efeito cumulativo no alvo que causa dano de Fogo adicional à unidade afetada."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Ovos Incendiários"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
+        "Por volta de 50% de vida, Incindis põe dois ovos pequenos e um grande. Afaste-se antes que eclodam e pegue os adds."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Eclosão Flamejante: Ovos Pequenos"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
+        "Cada ovo pequeno eclode após um breve atraso, causa dano de Fogo em até 10 jardas e libera uma Cria de Incindis."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Eclosão Flamejante: Ovo Grande"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
+        "O ovo grande eclode junto com os pequenos, causa dano de Fogo em até 10 jardas e libera um add maior com Aura de Pele Flamejante."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Aura de Pele Flamejante"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
+        "O add maior causa dano de Fogo periódico a jogadores em até 20 jardas. Tanke-o longe do grupo."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifrão"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "Entre as fileiras dos despertadores de chamas, os supervisores e seus guardas disputam constantemente um status mais elevado entre a hierarquia dos elementais na esperança de ganhar o favor de Ragnaros. Lucifron não é exceção. Ele entrou em confronto com Geenas em diversas ocasiões, principalmente durante seu encarceramento no Plano Elemental. Essa rivalidade agora se estende ao Núcleo Derretido, onde Lucifron espera silenciosamente por sua oportunidade de capitalizar qualquer fraqueza demonstrada pelos outros despertadores de chamas. Lucifron e seus dois guardas Protetores Flamewaker podem ser encontrados vigiando o enorme cão de caça Magmadar, animal de estimação favorito de Ragnaros."

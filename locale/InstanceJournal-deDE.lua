@@ -4330,6 +4330,18 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "Glühende Rüstung"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
         "Geschmolzener Biss hinterlässt einen stapelbaren Effekt auf dem Ziel, der der betroffenen Einheit zusätzlichen Feuerschaden zufügt."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Feuereier"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
+        "Bei etwa 50 % Gesundheit legt Incindis zwei kleine und ein großes Ei. Haltet Abstand, bevor sie schlüpfen, und fangt die Gegner ab."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Feuriges Schlüpfen: Kleine Eier"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
+        "Aus jedem kleinen Ei schlüpft nach kurzer Zeit eine Brut von Incindis. Dabei erleiden Spieler im Umkreis von 10 Metern Feuerschaden."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Feuriges Schlüpfen: Großes Ei"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
+        "Das große Ei schlüpft zusammen mit den kleinen. Dabei erleiden Spieler im Umkreis von 10 Metern Feuerschaden und ein größerer Gegner mit Flammenhautaura erscheint."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Flammenhautaura"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
+        "Der größere Gegner fügt Spielern im Umkreis von 20 Metern regelmäßig Feuerschaden zu. Tankt ihn abseits der Gruppe."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifron"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "In den Reihen der Flammenwecker kämpfen Aufseher und ihre Wachen ständig um einen höheren Status in der Hierarchie der Elementargeister, in der Hoffnung, bei Ragnaros Gunst zu erlangen. Lucifron ist keine Ausnahme. Er ist mehrmals mit Gehennas zusammengestoßen, insbesondere während ihrer Inhaftierung auf der Elementarebene. Diese Rivalität hat sich nun auf den geschmolzenen Kern ausgeweitet, wo Lucifron still auf seine Gelegenheit wartet, aus der Schwäche der anderen Flammenmacher Kapital zu schlagen. Lucifron und seine beiden Flamewaker-Beschützer wachen über den riesigen Kernhund Magmadar, das Lieblingshaustier von Ragnaros."

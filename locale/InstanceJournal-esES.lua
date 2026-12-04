@@ -4329,6 +4329,18 @@ if GetLocale() == "esES" then
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "Armadura de magma"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
         "Mordisco de magma deja un efecto acumulable en el objetivo que inflige daño de Fuego adicional a la unidad afectada."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Huevos ígneos"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
+        "Alrededor del 50 % de salud, Incindis pone dos huevos pequeños y uno grande. Alejaos antes de que eclosionen y recoged a las crías."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Eclosión ígnea: huevos pequeños"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
+        "Cada huevo pequeño eclosiona tras un breve retraso, inflige daño de Fuego en un radio de 10 m y libera un Engendro de Incindis."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Eclosión ígnea: huevo grande"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
+        "El huevo grande eclosiona junto a los pequeños, inflige daño de Fuego en un radio de 10 m y libera una cría mayor con Aura de piel llameante."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Aura de piel llameante"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
+        "La cría mayor inflige daño de Fuego periódico a los jugadores en un radio de 20 m. Tanqueadla lejos del grupo."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifrón"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "Entre las filas de los despiertallamas, los supervisores y sus guardias compiten constantemente por un estatus más alto entre la jerarquía de elementales con la esperanza de ganarse el favor de Ragnaros. Lucifron no es una excepción. Ha chocado con Gehennas en varias ocasiones, particularmente durante su encarcelamiento dentro del Plano Elemental. Esta rivalidad ahora se ha extendido al Núcleo Molten, donde Lucifron espera silenciosamente su oportunidad de aprovechar cualquier debilidad mostrada por los otros despiertallamas. Lucifron y sus dos guardias protectores Flamewaker se encuentran vigilando al enorme sabueso central Magmadar, la mascota favorita de Ragnaros."
