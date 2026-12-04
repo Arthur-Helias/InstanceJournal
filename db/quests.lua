@@ -7472,21 +7472,6 @@ Q[9120] = {
     RewardItems = {{IJDB.I[23206]}, {IJDB.I[23207]}}
 }
 
-Q[9232] = {
-    Id = "9232",
-    Name = IJ_QUEST_NAME_9232,
-    Objective = IJ_QUEST_OBJECTIVE_9232,
-    RequiredLevel = 60,
-    Level = 60,
-    IsSharable = true,
-    StartingPoints = {NPC[16376]},
-    EndingPoints = {NPC[16376]},
-    RequiredFaction = {IF.Alliance, IF.Horde},
-    RewardExperience = 6600,
-    RewardReputations = {{Name = IR.ArgentDawn, Amount = 200}},
-    RewardItems = {{IJDB.I[22700]}, {IJDB.I[22699]}, {IJDB.I[22702]}, {IJDB.I[22701]}}
-}
-
 Q[9122] = {
     Id = "9122",
     Name = IJ_QUEST_NAME_9122,
@@ -7542,6 +7527,22 @@ Q[9033] = {
     RequiredQuests = {Q[9123], Q[9122], Q[9121]}
 }
 
+Q[9232] = {
+    Id = "9232",
+    Name = IJ_QUEST_NAME_9232,
+    Objective = IJ_QUEST_OBJECTIVE_9232,
+    RequiredLevel = 60,
+    Level = 60,
+    IsSharable = true,
+    StartingPoints = {NPC[16376]},
+    EndingPoints = {NPC[16376]},
+    RequiredFaction = {IF.Alliance, IF.Horde},
+    RewardExperience = 6600,
+    RewardReputations = {{Name = IR.ArgentDawn, Amount = 200}},
+    RewardItems = {{IJDB.I[22700]}, {IJDB.I[22699]}, {IJDB.I[22702]}, {IJDB.I[22701]}},
+    RequiredQuests = {Q[9033]}
+}
+
 Q[9229] = {
     Id = "9229",
     Name = IJ_QUEST_NAME_9229,
@@ -7553,7 +7554,8 @@ Q[9229] = {
     RequiredFaction = {IF.Alliance, IF.Horde},
     RewardExperience = 6600,
     RewardCoin = 39600,
-    RewardReputations = {{Name = IR.ArgentDawn, Amount = 200}}
+    RewardReputations = {{Name = IR.ArgentDawn, Amount = 200}},
+    RequiredQuests = {Q[9033]}
 }
 
 Q[9230] = {

@@ -15,6 +15,7 @@ All changes to this project will be documented in this file.
 
 ### Fixed
 
+- Added `Echoes of War` as a prerequisite for `The Fate of Ramaladni` and `The Only Song I Know...`
 - Corrected the reputation rewards for `The Fall of Ossirian`
 - Removed the incorrect quest prerequisite from `Seal of Ascension`
 - Fixed the starting item for `A Binding Contract` and explained how to obtain it from Lokhtos Darkbargainer
