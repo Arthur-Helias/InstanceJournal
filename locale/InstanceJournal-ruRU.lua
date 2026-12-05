@@ -6495,10 +6495,10 @@ if GetLocale() == "ruRU" then
 
     IJ_DB_RAID_TH_BOSS_NAME_karrsh = "Каррш Страж"
     IJ_DB_RAID_TH_BOSS_STORY_karrsh =
-        "Страж стоит на страже того, что стоит защитить. То, что Каррш охраняет сейчас во тьме Крепости Древесной Пасти, никто не вернулся и не сообщил об этом."
-    IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "Гнилой рык"
+        "Когда-то Каррш охранял крепость и был одним из самых уважаемых защитников племени. Порча, изгнавшая Наркогга и его народ из родного дома, сделала Каррша кровожадным. Из Пасти Урсока Наркогг призывает искателей приключений остановить бывшего соплеменника и помочь вернуть крепость."
+    IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "Кадьяк и Гнилой Рык"
     IJ_DB_RAID_TH_BOSS_STORY_rotgrowl =
-        "Нет титула. Никакой истории. Только имя, вокруг которого, кажется, выросли туннели, как будто оно всегда было здесь."
+        "Нет титула. Никакой истории. Только имя, вокруг которого, кажется, выросли туннели, как будто оно всегда было здесь.\n\nГнилой Рык охотится вместе с медведем Кадьяком и возвращает его в бой, даже когда тот падает."
     IJ_DB_RAID_TH_BOSS_NAME_loktanag = "Локтанаг Подлый"
     IJ_DB_RAID_TH_BOSS_STORY_loktanag =
         "Эпитет кто-то дал. При каких обстоятельствах и дожили ли они до сожаления о близости, не сообщается."
@@ -6507,7 +6507,7 @@ if GetLocale() == "ruRU" then
         "То, что поглотил Триох и что от него осталось, — это вопросы, которые Крепость Древесной Пасти проглотила вместе со всем остальным."
     IJ_DB_RAID_TH_BOSS_NAME_selenaxx = "Селенакс Грязное Сердце"
     IJ_DB_RAID_TH_BOSS_STORY_selenaxx =
-        "Было ли сердце всегда грязным или стало таковым в этих стенах, пещеры не делают различия между ними."
+        "Было ли сердце всегда грязным или стало таковым в этих стенах, пещеры не делают различия между ними.\n\nДренеи из Моро'гая хотят вернуть осквернённые осколки дренетиста, оказавшиеся у Селенакса, и очистить их."
     IJ_DB_RAID_TH_BOSS_NAME_ormanos = "Орманос Треснутый"
     IJ_DB_RAID_TH_BOSS_STORY_ormanos =
         "Что-то сломалось. Трюм не помнит ни того, что это было, ни того, что его сломало — только то, что Орманос остался после."
@@ -6516,10 +6516,10 @@ if GetLocale() == "ruRU" then
         "Он возглавляет то, чем стал трюм. Привел ли он его туда или просто унаследовал руины, туннели не делают разницы."
     IJ_DB_RAID_TH_BOSS_NAME_kronn = "Верховный друид Кронн"
     IJ_DB_RAID_TH_BOSS_STORY_kronn =
-        "Титул Верховного друида говорит о том, чему когда-то посвятил себя Кронн. Пары, доносящиеся из Крепости Древесной Пасти, говорят о том, чему он сейчас посвящает себя."
+        "Титул Верховного друида говорит о том, чему когда-то посвятил себя Кронн. Пары, доносящиеся из Крепости Древесной Пасти, говорят о том, чему он сейчас посвящает себя.\n\nТело Кронна и его облик из сна можно встретить по отдельности."
     IJ_DB_RAID_TH_BOSS_NAME_ursol = "Урсол"
     IJ_DB_RAID_TH_BOSS_STORY_ursol =
-        "Урсол был богом дикой природы, близнецом Урсока, любимым среди фурболгов еще до Раскола. Он был многим. То, чем он является сейчас, не предвещалось в старых текстах."
+        "Урсол, дикий бог и брат-близнец Урсока, почитался фурболгами ещё до Раскола. Когда он пал от рук Пылающего Легиона в Войне Древних, фурболги тысячелетиями хранили его останки в крепости. После захвата святилища племенем Withermaw порча поразила его останки. Наркогг просит искателей приключений освободить Урсола, чтобы он мог вернуться в Изумрудный Сон."
     IJ_GUI_QUESTIN = "Квест в"
     IJ_GUI_SHOWSTART = "Показать начало"
     IJ_GUI_SHOWEND = "Показать конец"
@@ -9151,7 +9151,349 @@ if GetLocale() == "ruRU" then
     IJ_NPC_NAME_4444 = "Ловчий смерти Винсент"
     IJ_DB_RAID_TH_BOSS_NAME_perotharn = "Перот'арн"
     IJ_DB_RAID_TH_BOSS_STORY_perotharn =
-        "Когда-то он был ночным эльфом. То, чем он стал впоследствии, имеет много имен, а то, чем он является сейчас, никто еще не произнес вслух."
+        "Некогда ночной эльф, Перот'арн стал сатиром и правой рукой Ксавия. Под именем Вестника кошмаров он укрылся в крепости. Одноглазый Горн узнал в обломке его рога ту же порчу, что и в тотемах племени Withermaw, и приготовил факел, чтобы выманить сатира в святилище Урсола."
+
+    -- TH Abilities
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33034 = "Сокрушительный удар"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33034 =
+        "Сильно бьёт текущую цель, отбрасывает её и сбрасывает её угрозу. Каррш невосприимчив к провокации. Запасные танки должны идти следом в списке угрозы."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_40712 = "Размашистый удар"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_40712 =
+        "Каррш поражает врагов в пределах досягаемости."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33037 = "Копьё Древобрюхов"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33037 =
+        "Увеличивает урон Каррша. Вооружившись копьём, он применяет Яростный рёв."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33039 = "Яростный рёв"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33039 =
+        "Наносит физический урон в большой области, отбрасывает текущую цель и сбрасывает её угрозу. Следующий танк по угрозе должен перехватить босса."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33043 = "Топот"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33043 =
+        "Каррш топчет защитников и часовых Древобрюхов."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33045 = "Внутренний демон"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33045 =
+        "Во второй половине боя Каррш высвобождает демоническую силу и применяет Семя порчи и Топот Скверны."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33046 = "Семя порчи"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33046 =
+        "Увеличивает урон цели. Когда эффект заканчивается, ближайшие союзники получают урон. Отойдите от группы до окончания или рассеивания эффекта."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33048 = "Топот Скверны"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33048 =
+        "Наносит ближайшим врагам урон от тёмной магии и отбрасывает их."
+
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49046 = "Огненная стрела"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49046 =
+        "Гнилой Рык стреляет в отмеченного игрока. Урон от огня делится между целью и ближайшими союзниками."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49045 = "Неукротимый огонь"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49045 =
+        "После Огненной стрелы накладывается магический эффект, периодически наносящий урон от огня. Рассеивайте его с поражённых игроков."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49047 = "Град стрел"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49047 =
+        "Гнилой Рык обрушивает град стрел на область. Покиньте её."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49048 = "Метка охотника"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49048 =
+        "Гнилой Рык помечает и обнаруживает цель. Следите за Огненной стрелой по отмеченному игроку."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49044 = "Команда «Взять!»"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49044 =
+        "Гнилой Рык приказывает Кадьяку преследовать игрока. Продолжайте двигаться, пока медведь вас преследует."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_30208 = "Воскрешение питомца"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_30208 =
+        "Гнилой Рык воскрешает Кадьяка с полным запасом здоровья. Пока Кадьяк повержен, атакуйте Гнилого Рыка."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_62937 = "Кадьяк"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_62937 =
+        "Кадьяк сражается рядом с Гнилым Рыком."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49041 = "Растерзать"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49041 =
+        "Кадьяк вызывает у цели кровотечение."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49042 = "Устрашающий рёв"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49042 =
+        "Кадьяк вселяет страх в ближайших врагов."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49043 = "Ярость медведя"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49043 =
+        "Скорость атаки и урон Кадьяка повышаются. Охотники могут снять бешенство Усмиряющим выстрелом."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49039 = "Духовная связь"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49039 =
+        "Пока Кадьяк жив, Гнилой Рык получает на 90% меньше урона. Сначала атакуйте Кадьяка."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49040 = "Разорванная связь"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49040 =
+        "После падения Кадьяка Гнилой Рык получает на 30% больше урона до его возвращения."
+
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52808 = "Аура заражения"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52808 =
+        "Локтанаг постоянно заражает ближайших врагов."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52806 = "Ядовитые лозы"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52806 =
+        "Накладывает на цель болезнь. Быстро снимите её с танка."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52813 = "Заражённые выделения"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52813 =
+        "Заражает отмеченного игрока и оставляет опасную область. Отойдите от группы и держитесь подальше от выделений."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52812 = "Споры порчи"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52812 =
+        "Накладывает проклятие. Маги и друиды могут его снять."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_2141 = "Осквернённые сгустки"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_2141 =
+        "Осквернённые сгустки сражаются вместе с Локтанагом."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52810 = "Тошнотворная жижа"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52810 =
+        "Сгустки разбрасывают тошнотворную жижу."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52811 = "Агрессивная коррозия"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52811 =
+        "Сгустки поражают цели едким эффектом."
+
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34710 = "Согласованный удар"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34710 =
+        "Триох наносит цели физический урон."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34712 = "Извержение пламени"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34712 =
+        "Триох извергает пламя перед собой и по сторонам."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34719 = "Выброс слизи"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34719 =
+        "Триох выпускает ползучих слизней."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34716 = "Ядовитое облако"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34716 =
+        "Слизни создают ядовитое облако. Выйдите из него."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34717 = "Ядовитый шок"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34717 =
+        "Слизни атакуют Ядовитым шоком."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34727 = "Стихийный натиск"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34727 =
+        "Примерно на 75% здоровья Триох меняет огонь на яд, а на 50% — на лёд. Примерно на 25% он начинает чередовать все три набора атак."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34715 = "Огненный плевок"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34715 =
+        "Триох плюётся огнём во врагов."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34720 = "Едкий плевок"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34720 =
+        "Триох плюётся едкой жидкостью во врагов."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34723 = "Ледяной плевок"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34723 =
+        "Триох атакует врагов замёрзшей слюной."
+
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41372 = "Дождь разрушения"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41372 =
+        "Вызывает огненный дождь, который периодически наносит урон от огня в области. Покиньте её."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41373 = "Порча"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41373 =
+        "Накладывает магический эффект, периодически наносящий урон от тёмной магии. Рассеивайте его с игроков."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41375 = "Когти сатира"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41375 =
+        "Селенакс бьёт цель когтями."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41376 = "Демоны-бесы"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41376 =
+        "Перед боем зачистите соседние группы сквернопламенных. Примерно на 80, 60, 40 и 20% здоровья Селенакс призывает огнеметателей и чернокнижников. Подбирайте каждую волну и в первую очередь убивайте чернокнижников."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41377 = "Огонь беса"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41377 =
+        "Огнеметатели выпускают снаряды, наносящие мгновенный и периодический урон от огня."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41378 = "Страх"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41378 =
+        "Чернокнижники применяют Страх. По возможности прерывайте заклинание."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41379 = "Стрела Тьмы"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41379 =
+        "Чернокнижники выпускают снаряды, наносящие урон от тёмной магии."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_59816 = "Осквернённая друза дренетиста"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_59816 =
+        "Осквернённая друза направляет луч в Селенакса и может высвобождать всплески тёмной энергии."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_crystalbeam = "Кристальный луч"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_crystalbeam =
+        "Три танка по очереди перехватывают луч, чтобы он не достиг Селенакса. Перехвативший танк получает наивысшую угрозу и накапливает по 10% уязвимости к тёмной магии за секунду в луче. Меняйтесь через луч без провокации примерно на 85, 65, 45 и 25% здоровья."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41366 = "Избыточная энергия"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41366 =
+        "Друза высвобождает всплеск, наносящий урон от тёмной магии по залу."
+
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49024 = "Эрозия"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49024 =
+        "Оглушает цель и временно увеличивает весь получаемый ею урон."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49026 = "Дробление земли"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49026 =
+        "Создаёт область, которая наносит мгновенный и периодический урон от сил природы. Покиньте её."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49031 = "Буйство земли"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49031 =
+        "Орманос объявляет цель и бросается к ней, отбрасывая игроков при столкновении. Соберитесь у цели, чтобы разделить урон."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49037 = "Настройка на землю"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49037 =
+        "Во второй половине боя Орманос меняет настройку. Проверьте, к какой школе он невосприимчив, и атакуйте другой."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49032 = "Настройка на гранит"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49032 =
+        "Невосприимчив к урону от магии льда и получает двойной урон от сил природы."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49033 = "Настройка на сланец"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49033 =
+        "Невосприимчив к урону от огня и получает двойной урон от тайной магии."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49034 = "Настройка на базальт"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49034 =
+        "Невосприимчив к урону от тёмной магии и получает двойной урон от огня."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49035 = "Настройка на кварц"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49035 =
+        "Невосприимчив к урону от сил природы и получает двойной урон от тёмной магии."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49036 = "Настройка на мрамор"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49036 =
+        "Невосприимчив к урону от тайной магии и получает двойной урон от магии льда."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49028 = "Сотрясения Орманоса"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49028 =
+        "Сотрясения создают области, которые периодически наносят урон от сил природы и замедляют игроков. Покиньте эти области."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49038 = "Бросок камня"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49038 =
+        "Бросает в игрока камень, наносит физический урон и оглушает цели рядом с местом падения. Вскоре там появляется Сын Орманоса."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_51609 = "Сын Орманоса"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_51609 =
+        "Сыновья Орманоса приземляются после Броска камня и атакуют в ближнем бою. Танк должен их подбирать. Убивайте их, пока они не накопились."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_50103 = "Жёсткая посадка"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_50103 =
+        "При приземлении Сын Орманоса оглушает себя на 3 секунды."
+
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34740 = "Мощь вождя"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34740 =
+        "Исцеление, в том числе от Ауры озарения и Увядающего омоложения, даёт Парату заряды. Каждый повышает его физический урон на 5%, максимум 50 зарядов. Между щитами держите его подальше от озарителей и прерывайте их исцеление."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34745 = "Тёмное высасывание"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34745 =
+        "Магический эффект наносит урон от тёмной магии при завершении, даже если его рассеяли. При естественном окончании он может исцелить Парата. Не рассеивайте эффекты без разбора и подготовьте лечение поражённых игроков."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34742 = "Ритуал Увядшей Пасти"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34742 =
+        "Ритуал приводит в бой озарителей и теневых стражей Увядшей Пасти. Сохраните озарителей для Тени Увядшей Пасти и уничтожайте стражей в первую очередь."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62942 = "Озарители Увядшей Пасти"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62942 =
+        "Второй танк держит озарителей вдали от Парата. Прерывайте Увядающее омоложение и подводите Парата к их ауре во время Тени Увядшей Пасти."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34749 = "Аура озарения"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34749 =
+        "Обжигает врагов и исцеляет союзников в радиусе 8 м от озарителя. Используйте импульс исцеления, чтобы снять Тень Увядшей Пасти."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34752 = "Прижигающий огонь"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34752 =
+        "Наносит цели мгновенный и периодический урон от огня."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34753 = "Увядающее омоложение"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34753 =
+        "Немедленно и периодически исцеляет цель. Прерывайте озарителя, чтобы он не исцелял Парата между щитами."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62943 = "Теневые стражи Увядшей Пасти"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62943 =
+        "Подбирайте стражей и атакуйте их в первую очередь. Снимайте проклятие с игроков, поражённых Иссушающей стрелой."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34754 = "Иссушающая стрела"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34754 =
+        "Наносит урон от тёмной магии и накладывает проклятие, которое продолжает наносить такой урон. Быстро снимите проклятие."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34748 = "Тень Увядшей Пасти"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34748 =
+        "Делает Парата невосприимчивым к атакам и заклинаниям. Подведите его на расстояние не более 8 м от озарителя, чтобы Аура озарения исцелила его и сняла неуязвимость. После спадания щита отведите босса, чтобы ограничить набор зарядов Мощи вождя."
+
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_60699 = "Облик Кронна из сна"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_60699 =
+        "Прекратите атаки, когда тело Кронна почти повержено. Полностью исцелите его облик во сне и добейте тело во время Возвращения в тело."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34781 = "Возвращение в тело"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34781 =
+        "При полном здоровье облик начинает 10-секундное заклинание. Добейте тело Кронна до конца произнесения."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34780 = "Восстановление тела"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34780 =
+        "Когда тело Кронна падает, он начинает 10-секундное заклинание, чтобы восстановить его."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34773 = "Взрыв шипов"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34773 =
+        "Кронн атакует взрывом шипов."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34774 = "Осознанный кошмар"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34774 =
+        "Усыпляет игрока и периодически наносит ему урон от тёмной магии. Быстро рассейте магический эффект, чтобы разбудить игрока."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34775 = "Взрыв кошмара"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34775 =
+        "Кронн высвобождает всплеск энергии Кошмара."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34772 = "Лихорадка сна"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34772 =
+        "Снижает урон, наносимый целью, и периодически наносит ей урон."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57647 = "Вторгающиеся миазмы"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57647 =
+        "Держитесь подальше и убивайте или контролируйте миазмы, пока они не добрались до портала."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34776 = "Разлагающиеся миазмы"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34776 =
+        "Вторгающиеся миазмы наносят ближайшим врагам урон от тёмной магии."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57646 = "Ужасные миазмы"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57646 =
+        "Поддерживайте здоровье облика во сне и отводите игроков подальше от миазмов."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34769 = "Миазмы"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34769 =
+        "Периодически наносят урон от тёмной магии игрокам и облику во сне."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57649 = "Облики Ксавиана"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57649 =
+        "Контролируйте или убивайте облики, пока они не завершили Последнюю жертву."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34778 = "Удар сатира"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34778 =
+        "Бьёт цель и снижает получаемое ею исцеление на 10 секунд."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34779 = "Последняя жертва"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34779 =
+        "Облик Ксавиана начинает 5-секундное заклинание, чтобы пожертвовать собой и исцелить верховного друида Кронна. Остановите его до завершения."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34777 = "Восстановленная сила"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34777 =
+        "Завершённая жертва восстанавливает здоровье Кронна и повышает его скорость атаки."
+
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37078 = "Огонь кошмара"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37078 =
+        "Лишает цель брони и повышает создаваемую ею угрозу. Подготовьте защитные способности для поражённого танка."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37079 = "Жестокая трёпка"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37079 =
+        "Урсол обрушивает на цель жестокий удар."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37081 = "Сокрушающий разум грохот"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37081 =
+        "Прерывает произнесение заклинаний и накладывает проклятие, превращающее исцеление в урон. Прекратите лечение до снятия проклятия."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37083 = "Лужа кошмаров"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37083 =
+        "Создаёт лужи, периодически наносящие урон от тёмной магии. Держитесь от них подальше между применениями Рёва ужаса."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Рёв ужаса"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
+        "Урсол обращает врагов в бегство и наносит периодический урон. В начале применения ненадолго коснитесь Лужи кошмаров и сразу выйдите."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Присутствие дикого бога"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
+        "Примерно на 30% здоровья Урсол становится неуязвимым и перестаёт атаковать. Переключитесь на появляющихся медведей ужаса. Разворачивайте их от рейда и добейте оставшихся, когда Урсол снова станет уязвим."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37089 = "Благословение бога-медведя"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37089 =
+        "Примерно через 30 секунд после начала перехода рейд получает благословение. Оно повышает наносимый урон на 30%, уменьшает получаемый урон на 15% и периодически восстанавливает здоровье. Эффект сохраняется после возвращения Урсола."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_29481 = "Медведи ужаса"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_29481 =
+        "Подбирайте медведей по мере появления и направляйте их атаки перед собой в сторону от рейда."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37091 = "Осквернённый взмах"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37091 =
+        "Наносит урон от тёмной магии в конусе спереди. Разворачивайте медведя спиной к рейду."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37090 = "Взгляд в Бездну"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37090 =
+        "Медведь ужаса выжигает ману и наносит урон от тёмной магии в зависимости от её количества."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37085 = "Преследование"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37085 =
+        "Демоны кошмара преследуют цель до и после перехода. Отбегите от демона, если он выбрал вас."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37086 = "Одержимость"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37086 =
+        "Демон кошмара подчиняет игрока, повышает его скорость передвижения и уменьшает получаемый им урон."
+
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36837 = "Кинжал зверя"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36837 =
+        "Избегайте траектории рассекающих клинков в фазе кошмара."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36825 = "Пламя очищения"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36825 =
+        "Обжигает отмеченных игроков. При окончании взрывается и обращает окружающих в бегство. Рассредоточьтесь до окончания эффекта."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36759 = "Спираль адского огня"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36759 =
+        "Поражённый игрок получает урон от огня всякий раз, когда он сам или ближайший союзник получает урон. Отойдите от группы."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36833 = "Проклятие сатира"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36833 =
+        "Игроки, попавшие под действие кошмара, могут оказаться под контролем разума."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36840 = "Всплеск кошмара"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36840 =
+        "Наносит урон ближайшим врагам и отбрасывает их."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36838 = "Осквернённый клинок"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36838 =
+        "Увеличивает получаемый целью физический урон."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36832 = "Поглощение кошмара"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36832 =
+        "Поглощает 300 000 урона и делает Перот'арна невосприимчивым к обезоруживанию. Разбейте щит уроном и обезоружьте босса, когда он станет уязвим."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_60684 = "Манипуляторы Скверносердых"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_60684 =
+        "Подбирайте манипуляторов при появлении и назначайте игроков для прерывания каждого применения Манящей силы."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36827 = "Манящая сила"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36827 =
+        "Поддерживает подчинение цели. Прервите заклинание, чтобы снять контроль разума."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36830 = "Раздирающая тьма"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36830 =
+        "Выпускает в цель снаряд, наносящий урон от тёмной магии."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36831 = "Выброс энергии"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36831 =
+        "При смерти манипулятор высвобождает энергию, повышающую скорость передвижения ближайших игроков."
+
+    -- TH Loot
+    IJ_LOOT_NAME_33335 = "Ритуальный головной убор"
+    IJ_LOOT_NAME_33336 = "Ритуальное оплечье"
+    IJ_LOOT_NAME_33337 = "Ритуальный мундир"
+    IJ_LOOT_NAME_33338 = "Ритуальные перчатки"
+    IJ_LOOT_NAME_33339 = "Ритуальные поножи"
+    IJ_LOOT_NAME_33340 = "Ритуальные сапоги"
+    IJ_LOOT_NAME_42306 = "Осквернённая шкура Урсола"
+
     IJ_QUEST_NAME_4735 = "Коллекция яиц"
     IJ_QUEST_OBJECTIVE_4735 =
         "Принесите 8 собранных драконьих яиц и модуль коллекционера Тинки Паробойлу на Пламенный Крест в Пылающих степях."

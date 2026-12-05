@@ -9096,27 +9096,366 @@ IJ_DB_RAID_TH_STORY =
 
 -- TH Bosses
 IJ_DB_RAID_TH_BOSS_NAME_karrsh = "Karrsh the Sentinel"
-IJ_DB_RAID_TH_BOSS_STORY_karrsh = "A sentinel stands watch over something worth protecting. What Karrsh guards now in the dark of Timbermaw Hold, no one has returned to report."
-IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "Rotgrowl"
-IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "No title. No history. Only a name that the tunnels seem to have grown around, as if it were always there."
+IJ_DB_RAID_TH_BOSS_STORY_karrsh = "Karrsh once stood guard over Timbermaw Hold as one of the tribe's proudest defenders. The corruption that drove Narkogg and his people from their home left Karrsh bloodthirsty. From the Maw of Ursoc, Narkogg calls on adventurers to stop his former kinsman and help reclaim the Hold."
+IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "Kodiak & Rotgrowl"
+IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "No title. No history. Only a name that the tunnels seem to have grown around, as if it were always there.\n\nRotgrowl hunts with Kodiak, a bear he calls back to the fight even after it falls."
 IJ_DB_RAID_TH_BOSS_NAME_loktanag = "Loktanag the Vile"
 IJ_DB_RAID_TH_BOSS_STORY_loktanag = "The epithet was given by someone. Under what circumstances, and whether they lived to regret the proximity, is not recorded."
 IJ_DB_RAID_TH_BOSS_NAME_trioch = "Trioch the Devourer"
 IJ_DB_RAID_TH_BOSS_STORY_trioch = "What Trioch has consumed, and what remains of it, are questions Timbermaw Hold has swallowed along with everything else."
 IJ_DB_RAID_TH_BOSS_NAME_selenaxx = "Selenaxx Foulheart"
-IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "Whether the heart was always foul, or became so within these walls, the caverns do not distinguish between the two."
+IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "Whether the heart was always foul, or became so within these walls, the caverns do not distinguish between the two.\n\nThe draenei of Moro'gai seek to recover the tainted draenethyst shards found in Selenaxx's possession and cleanse them of their corruption."
 IJ_DB_RAID_TH_BOSS_NAME_ormanos = "Ormanos the Cracked"
 IJ_DB_RAID_TH_BOSS_STORY_ormanos = "Something broke. The hold remembers neither what it was, nor what broke it - only that Ormanos remained after."
 IJ_DB_RAID_TH_BOSS_NAME_partath = "Chieftain Partath"
 IJ_DB_RAID_TH_BOSS_STORY_partath = "He leads what the hold has become. Whether he led it there, or merely inherited the ruin, is a distinction the tunnels do not make."
 IJ_DB_RAID_TH_BOSS_NAME_kronn = "Archdruid Kronn"
-IJ_DB_RAID_TH_BOSS_STORY_kronn = "The title of Archdruid speaks to what Kronn once devoted himself to. The vapors drifting from Timbermaw Hold speak to what he devotes himself to now."
+IJ_DB_RAID_TH_BOSS_STORY_kronn = "The title of Archdruid speaks to what Kronn once devoted himself to. The vapors drifting from Timbermaw Hold speak to what he devotes himself to now.\n\nKronn's body and his dreamform can be encountered apart from one another."
 IJ_DB_RAID_TH_BOSS_NAME_ursol = "Ursol"
-IJ_DB_RAID_TH_BOSS_STORY_ursol = "Ursol was a god of the wilds, twin to Ursoc, beloved among the furbolg since before the Sundering. He was many things. What he is now is something the old texts did not anticipate."
+IJ_DB_RAID_TH_BOSS_STORY_ursol = "Ursol was a Wild God, twin to Ursoc, revered by the furbolgs since before the Sundering. After he fell to the Burning Legion in the War of the Ancients, the furbolgs guarded his remains in Timbermaw Hold for millennia. When the Withermaw seized the sanctuary, corruption took hold of his remains. Narkogg asks adventurers to free Ursol so he can return to the Emerald Dream."
 IJ_DB_RAID_TH_BOSS_NAME_perotharn = "Peroth'arn"
-IJ_DB_RAID_TH_BOSS_STORY_perotharn = "He was a night elf, once. What he became afterward has many names, and what he is now has none that anyone has yet spoken aloud."
+IJ_DB_RAID_TH_BOSS_STORY_perotharn = "Once a night elf, Peroth'arn became a satyr and the right hand of Xavius. As the Herald of Nightmares, he hid in Timbermaw Hold. Gorn One Eye recognized the same corruption in a fragment of the satyr's horn and in the Withermaw totems, then prepared a torch to draw him out of Ursol's sanctuary."
+
+-- TH Abilities
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33034 = "Crushing Maul"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33034 =
+    "Deals a heavy blow to the current target, knocks them back, and clears their threat. Karrsh is immune to taunt, so keep backup tanks next on the threat list."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_40712 = "Sweep"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_40712 =
+    "Karrsh sweeps enemies within reach."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33037 = "Spear of Timbermaw"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33037 =
+    "Increases Karrsh's damage. He uses Furious Roar while wielding the spear."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33039 = "Furious Roar"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33039 =
+    "Deals Physical damage across a wide area, knocks back the current target, and clears that target's threat. The next tank on the threat list should take over."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33043 = "Stomp"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33043 =
+    "Karrsh stomps the Timbermaw Defenders and Sentinels."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33045 = "Demon Within"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33045 =
+    "Karrsh unleashes his demonic power in the second half of the fight and uses Seed of Corruption and Fel Stomp."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33046 = "Seed of Corruption"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33046 =
+    "Increases the target's damage dealt. When the effect ends, it damages nearby allies. Move away from the group before it expires or is dispelled."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33048 = "Fel Stomp"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33048 =
+    "Deals Shadow damage to nearby enemies and knocks them back."
+
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49046 = "Fire-Soaked Arrow"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49046 =
+    "Rotgrowl fires at a marked player, splitting Fire damage between the target and nearby allies."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49045 = "Untamed Fire"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49045 =
+    "Applies a Magic effect that deals periodic Fire damage after Fire-Soaked Arrow. Dispel affected players."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49047 = "Volley of Arrows"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49047 =
+    "Rotgrowl rains arrows on an area. Move out of the volley."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49048 = "Hunter's Mark"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49048 =
+    "Rotgrowl marks and reveals a target. Watch for Fire-Soaked Arrow on the marked player."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49044 = "Kill Command"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49044 =
+    "Rotgrowl commands Kodiak to chase a player. Keep moving while the bear pursues you."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_30208 = "Revive Pet"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_30208 =
+    "Rotgrowl revives Kodiak at full health. Use the time while Kodiak is down to damage Rotgrowl."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_62937 = "Kodiak"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_62937 =
+    "Kodiak fights alongside Rotgrowl."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49041 = "Lacerate"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49041 =
+    "Kodiak inflicts a bleed on his target."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49042 = "Fearful Roar"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49042 =
+    "Kodiak fears nearby enemies."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49043 = "Rage of the Ursa"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49043 =
+    "Kodiak gains attack speed and damage. Hunters can remove the frenzy with Tranquilizing Shot."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49039 = "Spirit Bond"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49039 =
+    "While Kodiak is alive, Rotgrowl takes 90% less damage. Focus Kodiak first."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49040 = "Broken Bond"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49040 =
+    "After Kodiak falls, Rotgrowl takes 30% more damage until Kodiak returns."
+
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52808 = "Aura of Infection"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52808 =
+    "Loktanag repeatedly applies infection to nearby enemies."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52806 = "Venomous Vines"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52806 =
+    "Afflicts the target with a Disease. Remove it promptly from the tank."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52813 = "Infected Secretion"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52813 =
+    "Marks a player with an infection and leaves a hazardous area. Move away from the group and keep clear of the secretion."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52812 = "Spores of Corruption"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52812 =
+    "Applies a Curse. Mages and druids can remove it."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_2141 = "Corrupted Globules"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_2141 =
+    "Corrupted blobs fight alongside Loktanag."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52810 = "Sickening Sludge"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52810 =
+    "The blobs spread sickening sludge."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52811 = "Aggressive Corrosion"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52811 =
+    "The blobs attack targets with a corrosive effect."
+
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34710 = "Coordinated Strike"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34710 =
+    "Trioch strikes the target for Physical damage."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34712 = "Flame Spew"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34712 =
+    "Trioch spews fire in front and to the sides."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34719 = "Oozing Expulsion"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34719 =
+    "Trioch releases Creeping Expulsions."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34716 = "Noxious Cloud"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34716 =
+    "The oozes create a noxious cloud. Move out of it."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34717 = "Poison Shock"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34717 =
+    "The oozes attack with Poison Shock."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34727 = "Elemental Onslaught"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34727 =
+    "Trioch shifts from fire to poison at about 75% health and to frost at about 50%. At about 25%, Elemental Onslaught causes Trioch to cycle through all three sets of attacks."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34715 = "Flame Spit"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34715 =
+    "Trioch spits fire at enemies."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34720 = "Corrosive Spit"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34720 =
+    "Trioch spits corrosive liquid at enemies."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34723 = "Frozen Spit"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34723 =
+    "Trioch attacks enemies with frozen spit."
+
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41372 = "Rain of Destruction"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41372 =
+    "Calls down molten rain that deals repeated Fire damage in the target area. Move out of it."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41373 = "Corruption"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41373 =
+    "Applies a Magic effect that deals periodic Shadow damage. Dispel affected players."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41375 = "Satyr Claws"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41375 =
+    "Selenaxx strikes the target with his claws."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41376 = "Impish Fiends"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41376 =
+    "Clear the nearby Foulheart packs before pulling to leave space for the encounter. Selenaxx summons waves of fire casters and warlocks at about 80%, 60%, 40%, and 20% health. Pick up each wave and prioritize the warlocks."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41377 = "Impish Fire"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41377 =
+    "The fire casters hurl bolts that deal initial and periodic Fire damage."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41378 = "Fear"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41378 =
+    "The warlocks cast Fear. Interrupt it when possible."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41379 = "Shadow Bolt"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41379 =
+    "The warlocks hurl bolts that deal Shadow damage."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_59816 = "Corrupted Draenethyst Geode"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_59816 =
+    "The corrupted geode channels a beam toward Selenaxx and can release bursts of Shadow energy."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_crystalbeam = "Crystal Beam"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_crystalbeam =
+    "Rotate three tanks through the beam so it does not reach Selenaxx. The intercepting tank takes over the highest threat and gains 10% increased Shadow damage taken per second in the beam. Use the beam for tank swaps without relying on taunt. Aim to swap at roughly 85%, 65%, 45%, and 25% boss health."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41366 = "Overflowing Energy"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41366 =
+    "The geode releases a burst of Shadow damage across the room."
+
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49024 = "Erosion"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49024 =
+    "Stuns the target and temporarily increases all damage they take."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49026 = "Crush Earth"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49026 =
+    "Creates a zone that deals initial and periodic Nature damage. Move out of it."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49031 = "Rampaging Earth"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49031 =
+    "Ormanos announces a target and charges them, knocking players back at the impact. Group near the target to share the damage."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49037 = "Attune to Earth"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49037 =
+    "In the second half of the fight, Ormanos changes his attunement. Check which school he is immune to and switch to a school that can damage him."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49032 = "Attunement of Granite"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49032 =
+    "Immune to Frost damage and takes double damage from Nature."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49033 = "Attunement of Slate"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49033 =
+    "Immune to Fire damage and takes double damage from Arcane."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49034 = "Attunement of Basalt"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49034 =
+    "Immune to Shadow damage and takes double damage from Fire."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49035 = "Attunement of Quartz"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49035 =
+    "Immune to Nature damage and takes double damage from Shadow."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49036 = "Attunement of Marble"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49036 =
+    "Immune to Arcane damage and takes double damage from Frost."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49028 = "Tremors of Ormanos"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49028 =
+    "Summons Tremors of Ormanos, which create ground effects that deal periodic Nature damage and slow players. Move out of their area."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49038 = "Throw Rock"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49038 =
+    "Throws a rock at a player, dealing Physical damage and stunning targets near the impact. A Son of Ormanos lands shortly afterward."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_51609 = "Son of Ormanos"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_51609 =
+    "Sons of Ormanos land after Throw Rock and attack in melee. Have a tank pick them up and kill them before they build up."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_50103 = "Crash Landing"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_50103 =
+    "The Son of Ormanos stuns itself for 3 seconds on landing."
+
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34740 = "Might of the Chieftain"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34740 =
+    "Partath gains stacks from healing effects, including Illumination Aura and Withering Rejuvenation. Each stack increases his Physical damage by 5%, up to 50 stacks. Keep him away from the Illuminators between shields and interrupt their healing casts."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34745 = "Dark Leech"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34745 =
+    "Applies a Magic debuff that deals Shadow damage when it ends, even if dispelled. It can restore health to Partath when it expires naturally. Avoid blanket dispels and prepare to heal the affected players."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34742 = "Withermaw Ritual"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34742 =
+    "The ritual brings Withermaw Illuminators and Shadowkeepers into the encounter. Keep the Illuminators available for Shade of the Withermaw and focus down the Shadowkeepers."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62942 = "Withermaw Illuminators"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62942 =
+    "Have an off-tank hold the Illuminators away from Partath. Interrupt Withering Rejuvenation and bring Partath into range of their aura during Shade of the Withermaw."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34749 = "Illumination Aura"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34749 =
+    "Burns nearby enemies and heals allies within 8 yards of the Illuminator. Use the healing pulse to remove Shade of the Withermaw."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34752 = "Cauterizing Fire"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34752 =
+    "Deals initial and periodic Fire damage to the target."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34753 = "Withering Rejuvenation"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34753 =
+    "Heals the target immediately and over time. Interrupt the Illuminator to prevent it from healing Partath between shields."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62943 = "Withermaw Shadowkeepers"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62943 =
+    "Pick up and focus the Shadowkeepers when they appear. Remove the curse from players hit by Witherbolt."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34754 = "Witherbolt"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34754 =
+    "Deals Shadow damage and leaves a Curse that deals more Shadow damage over time. Remove the Curse promptly."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34748 = "Shade of the Withermaw"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34748 =
+    "Makes Partath immune to attacks and spells. Move him within 8 yards of a Withermaw Illuminator so Illumination Aura heals him and removes the immunity. Move him away once the shield drops to limit further Might of the Chieftain stacks."
+
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_60699 = "Dreamform of Kronn"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_60699 =
+    "Hold damage when Kronn's body is nearly defeated. Heal the Dreamform to full health, then bring the body down during Return to Body."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34781 = "Return to Body"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34781 =
+    "The Dreamform begins this 10-second cast at full health. Bring Kronn's body down before the cast ends."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34780 = "Reform Body"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34780 =
+    "Kronn begins a 10-second cast to reform when his body falls."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34773 = "Thorn Burst"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34773 =
+    "Kronn attacks with a burst of thorns."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34774 = "Lucid Nightmare"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34774 =
+    "Puts a player to sleep and deals periodic Shadow damage. Dispel the Magic effect promptly to wake the player."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34775 = "Nightmare Burst"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34775 =
+    "Kronn unleashes a burst of nightmare energy."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34772 = "Dream Fever"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34772 =
+    "Reduces the target's damage dealt and inflicts periodic damage."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57647 = "Invading Miasmas"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57647 =
+    "Keep away from the miasmas and kill or control them before they reach the portal."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34776 = "Decaying Miasma"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34776 =
+    "An Invading Miasma lashes nearby enemies with Shadow damage."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57646 = "Dreadful Miasmas"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57646 =
+    "Keep the Dreamform topped up and move players away from the miasmas."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34769 = "Miasma"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34769 =
+    "Deals repeated Shadow damage to players and the Dreamform."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57649 = "Xavian Forms"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57649 =
+    "Control or kill the Xavian Forms before they can complete Ultimate Sacrifice."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34778 = "Satyr Strike"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34778 =
+    "Strikes the target and reduces healing received for 10 seconds."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34779 = "Ultimate Sacrifice"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34779 =
+    "A Xavian Form begins a 5-second cast to sacrifice itself and heal Archdruid Kronn. Stop the add before the cast finishes."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34777 = "Restored Strength"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34777 =
+    "A completed sacrifice restores Kronn's health and increases his attack speed."
+
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37078 = "Nightmare Fire"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37078 =
+    "Strips the target's armor and increases their threat generation. Prepare defensive cooldowns for the affected tank."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37079 = "Brutalizing Thrash"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37079 =
+    "Ursol strikes with a brutal thrash."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37081 = "Mind-Shattering Rumble"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37081 =
+    "Interrupts casting and applies a Curse that causes healing spells to deal damage instead. Stop healing when the curse lands and resume once it has been removed."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37083 = "Pool of Nightmares"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37083 =
+    "Creates pools that deal repeated Shadow damage. Keep out of the pools between Roar of Terror casts."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Roar of Terror"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
+    "Ursol casts a roar that fears enemies and deals damage over time. Briefly touch a Pool of Nightmares when he begins the cast, then step back out."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Presence of the Wild God"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
+    "At about 30% health, Ursol becomes immune and stops attacking. Switch to the Ursan Horrors as they arrive. Tank them facing away from the raid and finish any survivors when Ursol becomes vulnerable again."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37089 = "Blessing of the Bear God"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37089 =
+    "Roughly 30 seconds into the intermission, the raid gains a blessing that increases damage dealt by 30%, reduces damage taken by 15%, and periodically restores health. The blessing continues after Ursol returns."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_29481 = "Ursan Horrors"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_29481 =
+    "Pick up incoming bears as they spawn and keep their frontal attacks away from the group."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37091 = "Corrupted Sweep"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37091 =
+    "Deals Shadow damage in a frontal cone. Keep the Ursan Horror facing away from the raid."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37090 = "Gaze into the Void"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37090 =
+    "An Ursan Horror drains mana and deals Shadow damage based on the mana drained."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37085 = "Fixate"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37085 =
+    "Nightmare Fiends pursue a target before and after the intermission. Move away from a fiend that fixates on you."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37086 = "Possess"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37086 =
+    "The Nightmare Fiend takes control of a player, increasing their movement speed and reducing the damage they take."
+
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36837 = "Dirk of the Beast"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36837 =
+    "Avoid the path of the sweeping blades during the nightmare phase."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36825 = "Flames of Purgation"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36825 =
+    "Burns marked players. When the effect expires, it explodes and fears targets around them. Spread out before it expires."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36759 = "Spiral of Hellfire"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36759 =
+    "The afflicted player takes Fire damage whenever they or a nearby ally take damage. Move away from the group."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36833 = "Satyr Curse"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36833 =
+    "Players caught in the nightmare effect can be mind-controlled."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36840 = "Nightmare Burst"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36840 =
+    "Damages nearby enemies and knocks them back."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36838 = "Tainted Blade"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36838 =
+    "Increases the target's Physical damage taken."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36832 = "Nightmarish Absorption"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36832 =
+    "Absorbs 300,000 damage and makes Peroth'arn immune to disarm. Break the shield with damage, then disarm him when he becomes vulnerable."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_60684 = "Foulheart Manipulators"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_60684 =
+    "Pick up the Foulheart Manipulators when they spawn and assign someone to stop each Alluring Power channel."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36827 = "Alluring Power"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36827 =
+    "Channels a charm on the target. Interrupt the channel to stop the mind control."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36830 = "Tearing Darkness"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36830 =
+    "Fires a bolt of Shadow damage at the target."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36831 = "Energy Expulsion"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36831 =
+    "When a Manipulator dies, it releases energy that increases the movement speed of nearby players."
 
 -- TH Loot
+IJ_LOOT_NAME_33335 = "Ritualistic Headdress"
+IJ_LOOT_NAME_33336 = "Ritualistic Mantle"
+IJ_LOOT_NAME_33337 = "Ritualistic Tunic"
+IJ_LOOT_NAME_33338 = "Ritualistic Gloves"
+IJ_LOOT_NAME_33339 = "Ritualistic Leggings"
+IJ_LOOT_NAME_33340 = "Ritualistic Boots"
+IJ_LOOT_NAME_42306 = "Corrupted Hide of Ursol"
 IJ_LOOT_NAME_42295 = "Mass of Writhing Tentacles"
 IJ_LOOT_NAME_42307 = "Runed Elementium Key"
 IJ_LOOT_NAME_33306 = "Cloak of Unwavering Will"

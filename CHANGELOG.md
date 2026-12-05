@@ -6,6 +6,7 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added boss abilities and missing loot for `Timbermaw Hold`
 - Added boss abilities and encounter guidance for `Tower of Karazhan`
 - Added the egg hatching mechanic to `Incindis` in `Molten Core`
 - Added boss abilities and encounter guidance for `Naxxramas`
@@ -13,6 +14,10 @@ All changes to this project will be documented in this file.
 - Added boss abilities and encounter guidance for `Ruins of Ahn'Qiraj`
 - Added the second step and reward for `Seal of Ascension`
 - Added boss abilities and encounter guidance for `Emerald Sanctum`, including Hard Mode and debuffs to avoid dispelling
+
+### Changed
+
+- Expanded encounter lore and renamed `Kodiak & Rotgrowl` in `Timbermaw Hold`
 
 ### Fixed
 

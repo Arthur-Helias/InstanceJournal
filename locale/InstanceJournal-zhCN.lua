@@ -9208,27 +9208,366 @@ if GetLocale() == "zhCN" then
 
     -- TH Bosses
     IJ_DB_RAID_TH_BOSS_NAME_karrsh = "哨兵卡什"
-    IJ_DB_RAID_TH_BOSS_STORY_karrsh = "守望者总会守护值得守护之物。如今卡什在木喉要塞的黑暗中守着什么，至今无人返回述说。"
-    IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "腐嚎"
-    IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "没有头衔，没有过往，只有一个名字。仿佛这些隧道本就是围绕着它生长出来的一样。"
+    IJ_DB_RAID_TH_BOSS_STORY_karrsh = "卡什曾是部族最受尊敬的守卫之一，负责守护木喉要塞。迫使纳尔科格和族人流离失所的腐化也让卡什变得嗜血。纳尔科格在乌索克之喉请求冒险者阻止昔日的同族，帮助他们夺回要塞。"
+    IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "科迪亚克与腐嚎"
+    IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "没有头衔，没有过往，只有一个名字。仿佛这些隧道本就是围绕着它生长出来的一样。\n\n腐嚎与熊伙伴科迪亚克一起狩猎，即使科迪亚克倒下，他也会将它召回战场。"
     IJ_DB_RAID_TH_BOSS_NAME_loktanag = "落潭"
     IJ_DB_RAID_TH_BOSS_STORY_loktanag = "这个恶名必定出自某人之口。它是在何种情形下得来，那人是否因靠近它而后悔至死，已无从考证。"
     IJ_DB_RAID_TH_BOSS_NAME_trioch = "吞噬者提里奥克"
     IJ_DB_RAID_TH_BOSS_STORY_trioch = "提里奥克究竟吞噬了什么，又还剩下什么，这些问题早已连同其他一切一起，被木喉要塞吞没。"
     IJ_DB_RAID_TH_BOSS_NAME_selenaxx = "塞雷纳克斯·腐心"
-    IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "这颗心究竟天生污秽，还是在这些洞窟中才腐化至此，洞穴并不区分二者。"
+    IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "这颗心究竟天生污秽，还是在这些洞窟中才腐化至此，洞穴并不区分二者。\n\n莫罗盖的德莱尼人想要夺回塞莱纳克斯手中遭到污染的德莱尼水晶碎片，并将其净化。"
     IJ_DB_RAID_TH_BOSS_NAME_ormanos = "裂地者欧曼诺斯"
     IJ_DB_RAID_TH_BOSS_STORY_ormanos = "有什么东西碎裂了。要塞已不记得那是什么，也不记得是谁将其打碎，只记得最后留下的是欧曼诺斯。"
     IJ_DB_RAID_TH_BOSS_NAME_partath = "大酋长帕萨斯"
     IJ_DB_RAID_TH_BOSS_STORY_partath = "他统领着如今的要塞。究竟是他将其带向如此境地，还是只是继承了这片废墟，隧道从不在乎这种区别。"
     IJ_DB_RAID_TH_BOSS_NAME_kronn = "大德鲁伊科罗恩"
-    IJ_DB_RAID_TH_BOSS_STORY_kronn = "“大德鲁伊”的头衔说明科罗恩曾将一切奉献给什么；而自木喉要塞飘出的瘴气，则说明他如今又在为谁效力。"
+    IJ_DB_RAID_TH_BOSS_STORY_kronn = "“大德鲁伊”的头衔说明科罗恩曾将一切奉献给什么；而自木喉要塞飘出的瘴气，则说明他如今又在为谁效力。\n\n科罗恩的肉身与梦境化身可以分别被找到。"
     IJ_DB_RAID_TH_BOSS_NAME_ursol = "乌索尔"
-    IJ_DB_RAID_TH_BOSS_STORY_ursol = "乌索尔曾是荒野之神，与乌索克同为双生神，自大分裂前便深受熊怪敬奉。他曾有过许多身份。而如今的他，早已超出古老典籍的预料。"
+    IJ_DB_RAID_TH_BOSS_STORY_ursol = "乌索尔是荒野之神，也是乌索克的孪生兄弟。早在大分裂之前，熊怪就已敬奉他。乌索尔在上古之战中死于燃烧军团之手后，熊怪在木喉要塞守护了他的遗骸数千年。枯喉夺取圣所后，腐化侵染了他的遗骸。纳尔科格请求冒险者解救乌索尔，让他重返翡翠梦境。"
     IJ_DB_RAID_TH_BOSS_NAME_perotharn = "佩罗萨恩"
-    IJ_DB_RAID_TH_BOSS_STORY_perotharn = "他曾是一名暗夜精灵。此后他成了什么，人们赋予过他许多名字；而如今的他，还没有任何人敢将其名号宣之于口。"
+    IJ_DB_RAID_TH_BOSS_STORY_perotharn = "佩罗萨恩曾是暗夜精灵，后来成为萨特，并做了萨维斯的得力助手。他以梦魇先驱之名藏身木喉要塞。独眼高恩发现，这名萨特的断角与枯喉图腾中蕴含着相同的腐化力量，于是准备了一支火炬，在乌索尔的圣所将他引出来。"
+
+    -- TH Abilities
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33034 = "粉碎重击"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33034 =
+        "重击并击退当前目标，清除其威胁值。卡什免疫嘲讽，副坦应保持在威胁列表的前列。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_40712 = "横扫"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_40712 =
+        "卡什横扫攻击范围内的敌人。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33037 = "木喉之矛"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33037 =
+        "提高卡什造成的伤害。持矛时他会施放狂怒咆哮。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33039 = "狂怒咆哮"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33039 =
+        "对大范围内的敌人造成物理伤害，击退当前目标并清除其威胁值。由威胁列表中的下一名坦克接手。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33043 = "践踏"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33043 =
+        "卡什践踏木喉防御者和哨兵。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33045 = "心魔"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33045 =
+        "卡什在战斗后半段释放恶魔之力，施放腐蚀之种和邪能践踏。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33046 = "腐蚀之种"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33046 =
+        "提高目标造成的伤害。效果结束时伤害附近的盟友。效果到期或被驱散前，请远离团队。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33048 = "邪能践踏"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33048 =
+        "对附近敌人造成暗影伤害并将其击退。"
+
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49046 = "浸火之箭"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49046 =
+        "腐嚎射击被标记的玩家，由目标及附近盟友分摊火焰伤害。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49045 = "桀骜之炎"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49045 =
+        "浸火之箭命中后留下周期性火焰伤害的魔法效果。驱散受影响的玩家。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49047 = "箭雨"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49047 =
+        "腐嚎向一片区域倾泻箭雨。离开受影响的区域。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49048 = "猎人印记"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49048 =
+        "腐嚎标记并显露一个目标。留意射向该玩家的浸火之箭。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49044 = "杀戮命令"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49044 =
+        "腐嚎命令科迪亚克追击一名玩家。被熊追赶时保持移动。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_30208 = "复活宠物"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_30208 =
+        "腐嚎以满生命值复活科迪亚克。趁科迪亚克倒下时攻击腐嚎。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_62937 = "科迪亚克"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_62937 =
+        "科迪亚克与腐嚎并肩作战。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49041 = "割伤"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49041 =
+        "科迪亚克使目标流血。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49042 = "恐惧咆哮"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49042 =
+        "科迪亚克恐惧附近的敌人。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49043 = "巨熊之怒"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49043 =
+        "提高科迪亚克的攻击速度和伤害。猎人可用宁神射击解除狂乱。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49039 = "灵魂联结"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49039 =
+        "科迪亚克存活时，腐嚎受到的伤害降低90%。优先攻击科迪亚克。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49040 = "联结破裂"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49040 =
+        "科迪亚克倒下后，腐嚎受到的伤害提高30%，直到科迪亚克返回。"
+
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52808 = "感染光环"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52808 =
+        "落潭反复感染附近的敌人。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52806 = "毒藤"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52806 =
+        "使目标染病。尽快解除坦克身上的疾病。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52813 = "感染分泌"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52813 =
+        "标记并感染一名玩家，留下危险区域。远离团队并避开分泌物。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52812 = "腐化孢子"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52812 =
+        "施加诅咒。法师和德鲁伊可以解除它。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_2141 = "腐化脂滴"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_2141 =
+        "腐化脂滴与落潭并肩作战。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52810 = "致病淤泥"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52810 =
+        "腐化脂滴散布致病淤泥。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52811 = "强烈腐蚀"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52811 =
+        "腐化脂滴用腐蚀效果攻击目标。"
+
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34710 = "协同打击"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34710 =
+        "提里奥克击打目标，造成物理伤害。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34712 = "喷涌烈焰"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34712 =
+        "提里奥克向前方和两侧喷火。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34719 = "淤泥渗出"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34719 =
+        "提里奥克释放蠕动的异质。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34716 = "毒云"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34716 =
+        "软泥制造毒云。离开毒云。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34717 = "毒性冲击"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34717 =
+        "软泥使用毒性冲击攻击。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34727 = "元素猛攻"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34727 =
+        "提里奥克在约75%生命值时从火焰切换到毒素，约50%时切换到冰霜。约25%时，它会轮流使用三套攻击。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34715 = "烈焰喷吐"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34715 =
+        "提里奥克向敌人喷出火焰。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34720 = "酸腐唾液"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34720 =
+        "提里奥克向敌人喷出腐蚀性液体。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34723 = "冰霜喷吐"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34723 =
+        "提里奥克用冰冻唾液攻击敌人。"
+
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41372 = "毁灭之雨"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41372 =
+        "召唤熔火之雨，对目标区域持续造成火焰伤害。离开该区域。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41373 = "腐蚀术"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41373 =
+        "施加周期性暗影伤害的魔法效果。驱散受影响的玩家。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41375 = "萨特利爪"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41375 =
+        "塞雷纳克斯用利爪攻击目标。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41376 = "小鬼来袭"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41376 =
+        "开怪前清理附近的腐心小怪，为战斗腾出空间。塞雷纳克斯在约80%、60%、40%和20%生命值时召唤投火者和术士。接住每一波并优先击杀术士。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41377 = "小鬼之火"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41377 =
+        "投火者发射火球，造成初始及周期性火焰伤害。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41378 = "恐惧"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41378 =
+        "术士施放恐惧。尽可能打断。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41379 = "暗影箭"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41379 =
+        "术士发射暗影箭，造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_59816 = "腐化的德莱尼晶簇"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_59816 =
+        "腐化晶簇向塞雷纳克斯引导光束，并能释放暗影能量。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_crystalbeam = "水晶连线"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_crystalbeam =
+        "三名坦克轮流截断连线，避免它连到塞雷纳克斯。截线坦克接管最高威胁值，每秒叠加10%暗影易伤。无需依赖嘲讽，通过连线在约85%、65%、45%和25%生命值时换坦。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41366 = "能量溢流"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41366 =
+        "晶簇释放能量，对房间内的目标造成暗影伤害。"
+
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49024 = "侵蚀"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49024 =
+        "使目标昏迷，并暂时提高其受到的所有伤害。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49026 = "破碎大地"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49026 =
+        "制造一片区域，造成初始及周期性自然伤害。离开该区域。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49031 = "冲撞大地"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49031 =
+        "欧曼诺斯点名后向目标冲锋，撞击时击退玩家。在目标附近集合分摊伤害。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49037 = "大地链接"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49037 =
+        "欧曼诺斯在战斗后半段切换岩石共鸣。确认他当前免疫的伤害类型，再切换到能造成伤害的类型。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49032 = "花岗岩共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49032 =
+        "免疫冰霜伤害，受到的自然伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49033 = "板岩共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49033 =
+        "免疫火焰伤害，受到的奥术伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49034 = "玄武岩共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49034 =
+        "免疫暗影伤害，受到的火焰伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49035 = "石英岩共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49035 =
+        "免疫自然伤害，受到的暗影伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49036 = "大理石共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49036 =
+        "免疫奥术伤害，受到的冰霜伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49028 = "欧曼诺斯的颤岩"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49028 =
+        "召唤颤岩，制造持续造成自然伤害并使玩家减速的区域。离开这些区域。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49038 = "投掷岩石"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49038 =
+        "向一名玩家投掷岩石，造成物理伤害并击晕落点附近的目标。随后一名欧曼诺斯之子落地。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_51609 = "欧曼诺斯之子"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_51609 =
+        "欧曼诺斯之子在投掷岩石后落地并进行近战攻击。坦克应接住它们，团队应及时击杀以免堆积。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_50103 = "坠地"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_50103 =
+        "欧曼诺斯之子落地时会使自己昏迷3秒。"
+
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34740 = "酋长之力"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34740 =
+        "启发光环、枯萎复苏等治疗效果会为帕萨斯叠加层数。每层使其物理伤害提高5%，最多50层。两次护盾之间让首领远离照明者，并打断它们的治疗。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34745 = "黑暗虹吸"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34745 =
+        "施加魔法效果，结束时造成暗影伤害，即使被驱散也是如此。自然到期时可能治疗帕萨斯。避免不加区分地驱散，并准备治疗受影响的玩家。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34742 = "枯喉仪式"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34742 =
+        "仪式会引来枯喉照明者和枯喉暗影守卫。留下照明者处理枯喉之影，优先击杀暗影守卫。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62942 = "枯喉照明者"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62942 =
+        "让副坦把照明者拉离帕萨斯。打断枯萎复苏，首领获得枯喉之影时再把他带进光环范围。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34749 = "启发光环"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34749 =
+        "灼烧附近敌人，并治疗照明者8码内的盟友。利用治疗脉冲解除枯喉之影。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34752 = "灼伤之火"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34752 =
+        "对目标造成初始及周期性火焰伤害。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34753 = "枯萎复苏"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34753 =
+        "立即并持续治疗目标。打断照明者，防止它在两次护盾之间治疗帕萨斯。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62943 = "枯喉暗影守卫"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62943 =
+        "接住暗影守卫并优先击杀。解除枯萎之箭施加在玩家身上的诅咒。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34754 = "枯萎之箭"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34754 =
+        "造成暗影伤害，并施加持续造成暗影伤害的诅咒。尽快解除诅咒。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34748 = "枯喉之影"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34748 =
+        "使帕萨斯免疫攻击和法术。将他带到枯喉照明者8码内，用启发光环的治疗解除免疫。盾破后立即把他拉开，减少酋长之力叠层。"
+
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_60699 = "科罗恩的梦境化身"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_60699 =
+        "科罗恩的肉身快被击败时停手。先将梦境化身治疗至满血，再在回归肉身的读条期间击倒肉身。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34781 = "回归肉身"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34781 =
+        "梦境化身满血时开始10秒施法。在施法结束前击倒科罗恩的肉身。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34780 = "重塑躯体"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34780 =
+        "科罗恩的肉身倒下后，他开始施放持续10秒的重塑法术。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34773 = "荆棘爆发"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34773 =
+        "科罗恩用爆发的荆棘攻击。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34774 = "清醒梦魇"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34774 =
+        "使一名玩家沉睡并周期性受到暗影伤害。尽快驱散魔法效果将其唤醒。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34775 = "噩梦降临"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34775 =
+        "科罗恩释放一阵梦魇能量。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34772 = "狂热梦境"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34772 =
+        "降低目标造成的伤害，并周期性对其造成伤害。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57647 = "入侵的瘴魔"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57647 =
+        "远离瘴魔，在它们到达传送门前击杀或控制它们。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34776 = "腐朽瘴气"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34776 =
+        "入侵的瘴魔对附近敌人造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57646 = "恐怖瘴魔"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57646 =
+        "保持梦境化身的生命值，并让玩家远离瘴魔。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34769 = "瘴气"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34769 =
+        "对玩家和梦境化身反复造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57649 = "萨维亚形态"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57649 =
+        "在萨维亚形态完成终极牺牲前控制或击杀它们。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34778 = "萨特打击"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34778 =
+        "击打目标，并在10秒内降低其受到的治疗。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34779 = "终极牺牲"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34779 =
+        "萨维亚形态开始5秒施法，试图牺牲自己来治疗大德鲁伊科罗恩。在施法结束前阻止它。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34777 = "力量复苏"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34777 =
+        "牺牲完成后，科罗恩恢复生命值并提高攻击速度。"
+
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37078 = "梦魇之火"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37078 =
+        "移除目标的护甲，并提高其产生的威胁值。为受影响的坦克准备减伤技能。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37079 = "残暴猛击"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37079 =
+        "乌索尔对目标发动猛烈一击。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37081 = "震天撼地"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37081 =
+        "打断施法并施加诅咒，使治疗法术转而造成伤害。中了诅咒后立即停疗，解除后再继续。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37083 = "梦魇之池"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37083 =
+        "生成持续造成暗影伤害的池子。恐惧怒吼施放间隙请远离池子。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "恐惧怒吼"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
+        "乌索尔的怒吼恐惧敌人并造成持续伤害。开始读条时短暂踏入梦魇之池，随后离开。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "荒野之神降临"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
+        "乌索尔在约30%生命值时免疫并停止攻击。转火陆续出现的乌萨恐熊，让它们背对团队。乌索尔恢复可攻击后清掉剩余的恐熊。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37089 = "熊神祝福"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37089 =
+        "转阶段约30秒后，团队获得祝福，造成的伤害提高30%，受到的伤害降低15%，并定期恢复生命值。乌索尔回来后祝福仍持续。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_29481 = "乌萨恐熊"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_29481 =
+        "恐熊出现时立即接住，使它们的正面攻击避开团队。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37091 = "腐化横扫"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37091 =
+        "对前方锥形范围造成暗影伤害。让乌萨恐熊背对团队。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37090 = "凝视虚空"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37090 =
+        "乌萨恐熊吸取法力，并按吸取的法力量造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37085 = "锁定"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37085 =
+        "梦魇魔在转阶段前后追击目标。被锁定时远离梦魇魔。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37086 = "附身"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37086 =
+        "梦魇魔控制一名玩家，提高其移动速度并降低其受到的伤害。"
+
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36837 = "野蛮短刃"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36837 =
+        "在梦魇阶段避开横扫利刃的路径。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36825 = "净化之焰"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36825 =
+        "灼烧被标记的玩家。效果到期时爆炸并恐惧周围目标。到期前分散站位。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36759 = "地狱烈焰漩涡"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36759 =
+        "当受影响的玩家或其附近盟友受到伤害时，该玩家会受到火焰伤害。远离团队。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36833 = "萨特诅咒"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36833 =
+        "陷入梦魇效果的玩家可能被精神控制。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36840 = "梦魇冲击"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36840 =
+        "对附近敌人造成伤害并将其击退。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36838 = "腐化之刃"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36838 =
+        "提高目标受到的物理伤害。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36832 = "噩梦吸收"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36832 =
+        "吸收30万点伤害，使佩罗萨恩免疫缴械。用伤害打破护盾，等首领进入易受缴械状态后立即缴械。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_60684 = "腐心操纵者"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_60684 =
+        "操纵者出现时立即接住，并安排人员打断每次诱惑之力的引导。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36827 = "诱惑之力"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36827 =
+        "引导魅惑来控制目标。打断引导以终止精神控制。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36830 = "撕裂黑暗"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36830 =
+        "向目标发射一道暗影箭，造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36831 = "能量喷发"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36831 =
+        "操纵者死亡时释放能量，提高附近玩家的移动速度。"
 
     -- TH Loot
+    IJ_LOOT_NAME_33335 = "仪式头饰"
+    IJ_LOOT_NAME_33336 = "仪式披肩"
+    IJ_LOOT_NAME_33337 = "仪式外衣"
+    IJ_LOOT_NAME_33338 = "仪式手套"
+    IJ_LOOT_NAME_33339 = "仪式护腿"
+    IJ_LOOT_NAME_33340 = "仪式长靴"
+    IJ_LOOT_NAME_42306 = "乌索尔的腐化兽皮"
     IJ_LOOT_NAME_42295 = "蠕动的触手"
     IJ_LOOT_NAME_42307 = "符文源质钥匙"
     IJ_LOOT_NAME_33306 = "坚定意志斗篷"

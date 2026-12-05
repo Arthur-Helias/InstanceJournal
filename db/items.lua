@@ -252,6 +252,20 @@ I[42285] = {Id = "42285", Icon = "inv_scroll_03", Name = IJ_LOOT_NAME_42285, Qua
 
 I[42177] = {Id = "42177", Icon = "btnemeraldnecklace", Name = IJ_LOOT_NAME_42177, Quality = IQ.Epic, ItemSlot = IS.Quest, LevelRequirement = 60}
 
+I[33335] = {Id = "33335", Icon = "INV_Helmet_43", Name = IJ_LOOT_NAME_33335, Quality = IQ.Epic, ItemSlot = IS.Quest}
+
+I[33336] = {Id = "33336", Icon = "INV_Shoulder_18", Name = IJ_LOOT_NAME_33336, Quality = IQ.Epic, ItemSlot = IS.Quest}
+
+I[33337] = {Id = "33337", Icon = "INV_Chest_Plate07", Name = IJ_LOOT_NAME_33337, Quality = IQ.Epic, ItemSlot = IS.Quest}
+
+I[33338] = {Id = "33338", Icon = "INV_Gauntlets_07", Name = IJ_LOOT_NAME_33338, Quality = IQ.Epic, ItemSlot = IS.Quest}
+
+I[33339] = {Id = "33339", Icon = "INV_Pants_Leather_01", Name = IJ_LOOT_NAME_33339, Quality = IQ.Epic, ItemSlot = IS.Quest}
+
+I[33340] = {Id = "33340", Icon = "INV_Boots_Cloth_04", Name = IJ_LOOT_NAME_33340, Quality = IQ.Epic, ItemSlot = IS.Quest}
+
+I[42306] = {Id = "42306", Icon = "INV_Misc_Pelt_Bear_Ruin_01", Name = IJ_LOOT_NAME_42306, Quality = IQ.Epic, ItemSlot = IS.Quest, LevelRequirement = 60, ClassRestriction = {IMCL.Warrior, IMCL.Paladin, IMCL.Hunter, IMCL.Rogue, IMCL.Shaman, IMCL.Druid}}
+
 I[33294] = {Id = "33294", Icon = "inv_misc_ambersap", Name = IJ_LOOT_NAME_33294, Quality = IQ.Epic, ItemSlot = IS.Trinket, LevelRequirement = 60}
 
 I[33295] = {Id = "33295", Icon = "inv_chest_plate08", Name = IJ_LOOT_NAME_33295, Quality = IQ.Epic, ItemSlot = IS.Chest, ItemType = IT.Plate, LevelRequirement = 60}
