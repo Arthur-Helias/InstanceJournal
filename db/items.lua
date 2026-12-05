@@ -5408,6 +5408,10 @@ I[16045] = {Id = "16045", Icon = "INV_Scroll_06", Name = IJ_LOOT_NAME_16045, Qua
 
 I[83547] = {Id = "83547", Icon = "INV_Scroll_04", Name = IJ_LOOT_NAME_83547, Quality = IQ.Epic, ItemSlot = IS.Profession, ItemType = IT.Blacksmithing}
 
+I[18665] = {Id = "18665", Icon = "Spell_Shadow_UnholyFrenzy", Name = IJ_LOOT_NAME_18665, Quality = IQ.Epic, ItemSlot = IS.Trinket, LevelRequirement = 60}
+I[83236] = {Id = "83236", Icon = "INV_Misc_Bag_CoreFelclothBag", Name = IJ_LOOT_NAME_83236, Quality = IQ.Rare, ItemSlot = IS.Other}
+I[12717] = {Id = "12717", Icon = "INV_Scroll_05", Name = IJ_LOOT_NAME_12717, Quality = IQ.Epic, ItemSlot = IS.Profession, ItemType = IT.Blacksmithing}
+I[22388] = {Id = "22388", Icon = "INV_Scroll_05", Name = IJ_LOOT_NAME_22388, Quality = IQ.Epic, ItemSlot = IS.Profession, ItemType = IT.Blacksmithing}
 I[83545] = {Id = "83545", Icon = "INV_Scroll_04", Name = IJ_LOOT_NAME_83545, Quality = IQ.Epic, ItemSlot = IS.Profession, ItemType = IT.Tailoring}
 
 I[51261] = {Id = "51261", Icon = "INV_Misc_Bell_01", Name = IJ_LOOT_NAME_51261, Quality = IQ.Uncommon, ItemSlot = IS.Pet}

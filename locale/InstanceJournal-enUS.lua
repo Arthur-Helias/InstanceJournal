@@ -8952,7 +8952,165 @@ IJ_DB_RAID_WORLD_BOSS_NAME_80936 = "Dark Reaver of Karazhan"
 IJ_DB_RAID_WORLD_BOSS_STORY_80936 =
     "Though the horrors of Medivh's tower are infamous, this particular dark rider leaves no trace in the histories of Deadwind Pass. Who this reaver was in life, and what specific curse binds it to the mortal plane now, is a secret lost to the arcane madness of Karazhan."
 
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21147 = "Arcane Vacuum"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21147 =
+    "Teleports nearby players to Azuregos and clears their threat. Let the tank regain control before resuming attacks."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_22067 = "Reflection"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_22067 =
+    "Reflects harmful spells back at their casters. Stop casting offensive spells until Reflection fades."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21099 = "Frost Breath"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21099 =
+    "Deals Frost damage, drains mana, and slows movement in a frontal cone. Face Azuregos away from the raid."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21098 = "Chill"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21098 =
+    "Deals Frost damage to nearby enemies and slows their attacks and movement."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21097 = "Manastorm"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21097 =
+    "Creates a storm at a target location that deals Frost damage and drains mana. Move out of the storm."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_15613 = "Cleave"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_15613 =
+    "Strikes the tank and the nearest player. Stay away from the tank."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_23182 = "Mark of Frost"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_23182 =
+    "Players who die during the fight receive this mark. Returning to Azuregos while marked freezes them. Wait for the mark to wear off before rejoining the fight."
+
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21341 = "Shadow Bolt Volley"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21341 =
+    "Deals Shadow damage to players across the raid. Kazzak casts it much more frequently after enraging at around three minutes."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21056 = "Mark of Kazzak"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21056 =
+    "Drains the affected player’s mana. If they run out of mana, they explode and damage nearby allies. Keep enough mana to avoid the explosion."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21063 = "Twisted Reflection"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21063 =
+    "Kazzak heals when he hits a player affected by this debuff. Dispel it promptly."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21054 = "Capture Soul"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21054 =
+    "Heals Kazzak whenever he kills a player. Keep raid members alive to prevent him from recovering health."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21066 = "Void Bolt"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21066 =
+    "Deals Shadow damage to his current target."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_16044 = "Cleave"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_16044 =
+    "Strikes his current target and nearby allies. Stay away from the tank."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_8078 = "Thunderclap"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_8078 =
+    "Deals Nature damage to nearby players and slows their attacks and movement."
+
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818 = "Noxious Breath"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818 =
+    "Breathes a cone of Nature damage and applies a stacking debuff that increases ability cooldowns. Face the dragon away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847 =
+    "Deals damage and knocks back players behind the dragon. Stand at its sides."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813 = "Seeping Fog"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813 =
+    "Summons roaming clouds of Dream Fog. Move away from the clouds to avoid being put to sleep."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040 = "Mark of Nature"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040 =
+    "Players who die during the fight receive this mark. Returning to a Dragon of Nightmare while marked puts them to sleep. Wait for the mark to wear off before rejoining the fight."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928 = "Volatile Infection"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928 =
+    "Infects a player, causing them to periodically deal Nature damage to nearby allies. Move away from others while infected."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910 = "Corruption of the Earth"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910 =
+    "At around 75%, 50%, and 25% health, Emeriss afflicts the raid with a heavy damage-over-time effect. Keep players topped up before it hits."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904 = "Putrid Mushrooms"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24904 =
+    "Players who die during the fight leave behind a mushroom that damages nearby players. Move away from the mushroom."
+
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818 = "Noxious Breath"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818 =
+    "Breathes a cone of Nature damage and applies a stacking debuff that increases ability cooldowns. Face the dragon away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847 =
+    "Deals damage and knocks back players behind the dragon. Stand at its sides."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813 = "Seeping Fog"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813 =
+    "Summons roaming clouds of Dream Fog. Move away from the clouds to avoid being put to sleep."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040 = "Mark of Nature"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040 =
+    "Players who die during the fight receive this mark. Returning to a Dragon of Nightmare while marked puts them to sleep. Wait for the mark to wear off before rejoining the fight."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834 = "Shadow Bolt Whirl"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834 =
+    "Fires volleys of Shadow Bolts along one side of Lethon and periodically switches sides. Move away from the side being hit."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811 = "Draw Spirit"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24811 =
+    "At around 75%, 50%, and 25% health, Lethon creates Spirit Shades in the likeness of affected players. Kill the shades before they reach him."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24804 = "Dark Offering"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24804 =
+    "A Spirit Shade that reaches Lethon heals him."
+
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818 = "Noxious Breath"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818 =
+    "Breathes a cone of Nature damage and applies a stacking debuff that increases ability cooldowns. Face the dragon away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847 =
+    "Deals damage and knocks back players behind the dragon. Stand at its sides."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813 = "Seeping Fog"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813 =
+    "Summons roaming clouds of Dream Fog. Move away from the clouds to avoid being put to sleep."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040 = "Mark of Nature"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040 =
+    "Players who die during the fight receive this mark. Returning to a Dragon of Nightmare while marked puts them to sleep. Wait for the mark to wear off before rejoining the fight."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857 = "Arcane Blast"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857 =
+    "Deals Arcane damage and knocks back its target."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686 = "Bellowing Roar"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686 =
+    "Fears nearby players. Use Fear Ward or another fear protection on the tank if available."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841 = "Shades of Taerar"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24841 =
+    "At around 75%, 50%, and 25% health, Taerar becomes untargetable and summons three shades. Pick them up and kill all three to bring Taerar back into the fight."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24839 = "Acid Breath"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24839 =
+    "A shade breathes Nature damage in a frontal cone and applies damage over time. Face the shades away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24840 = "Poison Cloud"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24840 =
+    "A shade creates a cloud that deals Nature damage to nearby players. Move out of it."
+
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818 = "Noxious Breath"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818 =
+    "Breathes a cone of Nature damage and applies a stacking debuff that increases ability cooldowns. Face the dragon away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847 =
+    "Deals damage and knocks back players behind the dragon. Stand at its sides."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813 = "Seeping Fog"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813 =
+    "Summons roaming clouds of Dream Fog. Move away from the clouds to avoid being put to sleep."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040 = "Mark of Nature"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040 =
+    "Players who die during the fight receive this mark. Returning to a Dragon of Nightmare while marked puts them to sleep. Wait for the mark to wear off before rejoining the fight."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819 = "Lightning Wave"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819 =
+    "Deals Nature damage and jumps to nearby players, dealing more damage with each jump. Spread out to limit the jumps."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795 = "Demented Druid Spirits"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24795 =
+    "At around 75%, 50%, and 25% health, Ysondre summons druid spirits. Pick them up and kill them before they overwhelm the raid."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_16247 = "Curse of Thorns"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_16247 =
+    "Curses a player, giving their attacks a chance to damage them. Remove the curse."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24957 = "Moonfire"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24957 =
+    "Deals Arcane damage and applies additional damage over time."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_6726 = "Silence"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_6726 =
+    "Silences a player, temporarily preventing them from casting spells."
+
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning = "Summoning"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
+    "Bring the Rite of Resurrection from Majordomo Executus’s Cache of the Firelord and 10 Blue Dragon Essence to the Spirit of Azuregos in Azshara."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "Summoning"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
+    "Bring a Twisting Rift Crystal from Majordomo Executus’s Cache of the Firelord and 10 Netherrich Demon Blood to Daio the Decrepit in the Blasted Lands."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "Summoning"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
+    "Use the Plate of Uldum and the Second Plate of Uldum at the Uldum Pedestal in Tanaris. Accept Gate Keeper (Alliance) or Guardian of the Gate (Horde) to activate Ostarius."
+
 -- World Loot
+IJ_LOOT_NAME_18665 = "The Eye of Shadow"
+IJ_LOOT_NAME_83236 = "Void-Linked Satchel of Goods"
+IJ_LOOT_NAME_12717 = "Plans: Lionheart Helm"
+IJ_LOOT_NAME_22388 = "Plans: Titanic Leggings"
 IJ_LOOT_NAME_18704 = "Mature Blue Dragon Sinew"
 IJ_LOOT_NAME_17070 = "Fang of the Mystics"
 IJ_LOOT_NAME_18202 = "Eskhandar's Left Claw"

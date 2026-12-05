@@ -6,6 +6,9 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added encounter abilities for `Azuregos`, `Lord Kazzak`, and the `Dragons of Nightmare`
+- Added summoning guidance for world bosses
+- Added missing world boss loot and corrected drop chances for `Concavius` and `Dark Reaver of Karazhan`
 - Added boss abilities and missing loot for `Timbermaw Hold`
 - Added boss abilities and encounter guidance for `Tower of Karazhan`
 - Added the egg hatching mechanic to `Incindis` in `Molten Core`
