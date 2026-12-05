@@ -6191,6 +6191,233 @@ if GetLocale() == "frFR" then
     IJ_DB_RAID_WORLD_BOSS_STORY_80936 =
         "Bien que les horreurs de la tour de Medivh soient tristement célèbres, ce sombre cavalier ne laisse aucune trace dans l'histoire du Col de Deadwind. Qui était ce saccageur de son vivant, et quelle malédiction spécifique le lie désormais au plan mortel, est un secret perdu dans la folie arcanique de Karazhan."
 
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21147 = "Vide arcanique"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21147 =
+        "Téléporte les joueurs proches auprès d’Azuregos et réinitialise leur menace. Laissez le tank reprendre le contrôle avant de recommencer à attaquer."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_22067 = "Réflexion"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_22067 =
+        "Renvoie les sorts nuisibles à leurs lanceurs. Cessez de lancer des sorts offensifs jusqu’à la fin du renvoi."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21099 = "Souffle de givre"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21099 =
+        "Inflige des dégâts de Givre, draine le mana et ralentit les déplacements dans un cône frontal. Orientez Azuregos à l’opposé du raid."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21098 = "Froid"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21098 =
+        "Inflige des dégâts de Givre aux ennemis proches et ralentit leurs attaques et leurs déplacements."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21097 = "Tempête de mana"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21097 =
+        "Crée à l’emplacement ciblé une tempête qui inflige des dégâts de Givre et draine le mana. Sortez de la zone."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_15613 = "Fendre"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_15613 =
+        "Frappe le tank et le joueur le plus proche de lui. Écartez-vous du tank."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_23182 = "Marque du givre"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_23182 =
+        "Les joueurs qui meurent pendant le combat reçoivent cette marque. Ils sont gelés s’ils reviennent auprès d’Azuregos alors qu’elle est active. Attendez sa disparition avant de reprendre le combat."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21341 = "Salve de Traits de l'ombre"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21341 =
+        "Inflige des dégâts d’Ombre aux joueurs du raid. Kazzak lance ce sort beaucoup plus souvent après son accès de rage, vers trois minutes de combat."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21056 = "Marque de Kazzak"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21056 =
+        "Draine le mana du joueur affecté. S’il tombe à court de mana, il explose et blesse ses alliés proches. Gardez assez de mana pour éviter l’explosion."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21063 = "Reflet tordu"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21063 =
+        "Kazzak se soigne lorsqu’il touche un joueur affecté par cet effet. Dissipez-le rapidement."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21054 = "Capture d’âme"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21054 =
+        "Soigne Kazzak chaque fois qu’il tue un joueur. Gardez les membres du raid en vie pour éviter qu’il récupère des points de vie."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21066 = "Éclair du Vide"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21066 =
+        "Inflige des dégâts d’Ombre à sa cible actuelle."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_16044 = "Fendre"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_16044 =
+        "Frappe sa cible actuelle et les alliés proches de celle-ci. Écartez-vous du tank."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_8078 = "Coup de tonnerre"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_8078 =
+        "Inflige des dégâts de Nature aux joueurs proches et ralentit leurs attaques et leurs déplacements."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818 = "Souffle nocif"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818 =
+        "Inflige des dégâts de Nature en cône et applique un effet cumulable qui allonge les temps de recharge des techniques. Orientez le dragon à l’opposé du raid."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847 = "Balayage de queue"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847 =
+        "Inflige des dégâts aux joueurs derrière le dragon et les repousse. Placez-vous sur ses flancs."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813 = "Brume rampante"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813 =
+        "Invoque des nuages de brume onirique qui se déplacent. Éloignez-vous des nuages pour éviter de vous endormir."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040 = "Marque de la nature"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040 =
+        "Les joueurs qui meurent au combat reçoivent cette marque. S’ils reviennent près d’un dragon du Cauchemar, ils s’endorment. Attendez la disparition de la marque avant de reprendre le combat."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928 = "Infection volatile"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928 =
+        "Infecte un joueur, qui inflige périodiquement des dégâts de Nature à ses alliés proches. Éloignez-vous des autres joueurs tant que vous êtes infecté."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910 = "Corruption de la terre"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910 =
+        "Vers 75 %, 50 % et 25 % de points de vie, Émeriss inflige au raid de lourds dégâts sur la durée. Remontez les points de vie du groupe avant chaque déclenchement."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904 = "Champignons putrides"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24904 =
+        "Un joueur qui meurt pendant le combat laisse un champignon qui blesse les joueurs proches. Éloignez-vous du champignon."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818 = "Souffle nocif"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818 =
+        "Inflige des dégâts de Nature en cône et applique un effet cumulable qui allonge les temps de recharge des techniques. Orientez le dragon à l’opposé du raid."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847 = "Balayage de queue"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847 =
+        "Inflige des dégâts aux joueurs derrière le dragon et les repousse. Placez-vous sur ses flancs."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813 = "Brume rampante"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813 =
+        "Invoque des nuages de brume onirique qui se déplacent. Éloignez-vous des nuages pour éviter de vous endormir."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040 = "Marque de la nature"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040 =
+        "Les joueurs qui meurent au combat reçoivent cette marque. S’ils reviennent près d’un dragon du Cauchemar, ils s’endorment. Attendez la disparition de la marque avant de reprendre le combat."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834 = "Tourbillon de traits de l’ombre"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834 =
+        "Lance des salves de traits de l’ombre sur un flanc de Léthon et change régulièrement de côté. Quittez le flanc visé."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811 = "Extraction d’esprit"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24811 =
+        "Vers 75 %, 50 % et 25 % de points de vie, Léthon crée des ombres à l’image des joueurs affectés. Tuez-les avant qu’elles l’atteignent."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24804 = "Offrande ténébreuse"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24804 =
+        "Une ombre qui atteint Léthon le soigne."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818 = "Souffle nocif"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818 =
+        "Inflige des dégâts de Nature en cône et applique un effet cumulable qui allonge les temps de recharge des techniques. Orientez le dragon à l’opposé du raid."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847 = "Balayage de queue"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847 =
+        "Inflige des dégâts aux joueurs derrière le dragon et les repousse. Placez-vous sur ses flancs."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813 = "Brume rampante"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813 =
+        "Invoque des nuages de brume onirique qui se déplacent. Éloignez-vous des nuages pour éviter de vous endormir."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040 = "Marque de la nature"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040 =
+        "Les joueurs qui meurent au combat reçoivent cette marque. S’ils reviennent près d’un dragon du Cauchemar, ils s’endorment. Attendez la disparition de la marque avant de reprendre le combat."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857 = "Déflagration des Arcanes"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857 =
+        "Inflige des dégâts des Arcanes à sa cible et la repousse."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686 = "Rugissement puissant"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686 =
+        "Effraie les joueurs proches. Protégez le tank avec Gardien de peur ou une autre protection contre la peur si possible."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841 = "Ombres de Taërar"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24841 =
+        "Vers 75 %, 50 % et 25 % de points de vie, Taërar devient impossible à cibler et invoque trois ombres. Prenez-les en charge et tuez-les toutes pour faire revenir Taërar au combat."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24839 = "Souffle d’acide"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24839 =
+        "Une ombre inflige des dégâts de Nature dans un cône frontal et applique des dégâts sur la durée. Orientez les ombres à l’opposé du raid."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24840 = "Nuage empoisonné"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24840 =
+        "Une ombre crée un nuage qui inflige des dégâts de Nature aux joueurs proches. Sortez du nuage."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818 = "Souffle nocif"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818 =
+        "Inflige des dégâts de Nature en cône et applique un effet cumulable qui allonge les temps de recharge des techniques. Orientez le dragon à l’opposé du raid."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847 = "Balayage de queue"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847 =
+        "Inflige des dégâts aux joueurs derrière le dragon et les repousse. Placez-vous sur ses flancs."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813 = "Brume rampante"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813 =
+        "Invoque des nuages de brume onirique qui se déplacent. Éloignez-vous des nuages pour éviter de vous endormir."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040 = "Marque de la nature"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040 =
+        "Les joueurs qui meurent au combat reçoivent cette marque. S’ils reviennent près d’un dragon du Cauchemar, ils s’endorment. Attendez la disparition de la marque avant de reprendre le combat."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819 = "Vague de foudre"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819 =
+        "Inflige des dégâts de Nature et rebondit sur les joueurs proches, avec des dégâts croissants à chaque rebond. Dispersez-vous pour limiter les rebonds."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795 = "Esprits de druides déments"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24795 =
+        "Vers 75 %, 50 % et 25 % de points de vie, Ysondre invoque des esprits de druides. Prenez-les en charge et tuez-les avant qu’ils ne submergent le raid."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_16247 = "Malédiction d’épines"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_16247 =
+        "Maudit un joueur, qui risque de subir des dégâts lorsqu’il attaque. Dissipez la malédiction."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24957 = "Éclat lunaire"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24957 =
+        "Inflige des dégâts des Arcanes, puis des dégâts supplémentaires sur la durée."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_6726 = "Silence"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_6726 =
+        "Réduit un joueur au silence, l’empêchant temporairement de lancer des sorts."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning = "Invocation"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
+        "Apportez le Rite de résurrection de la Cache du seigneur du Feu de Chambellan Executus et 10 essences de dragon bleu à l’Esprit d’Azuregos en Azshara."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "Invocation"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
+        "Apportez un Cristal de faille tourbillonnante de la Cache du seigneur du Feu de Chambellan Executus et 10 échantillons de sang de démon imprégné du Néant à Daio le Décrépit dans les Terres Foudroyées."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "Invocation"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
+        "Utilisez la plaque d’Uldum et la seconde plaque d’Uldum au piédestal d’Uldum à Tanaris. Acceptez Gardien du portail (Alliance) ou Gardien de la porte (Horde) pour activer Ostaire."
+    IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING =
+        "Dépliez cette entrée pour suivre la suite de quêtes de votre faction et activer Ostaire au piédestal d’Uldum, à Tanaris."
+    IJ_NPC_NAME_15481 = "Esprit d’Azuregos"
+    IJ_NPC_NAME_2020105 = "Autel de Cla’ckora"
+    IJ_NPC_NAME_2020106 = "Coffre couvert de mousse (entrée de la grotte)"
+    IJ_QUEST_NAME_41935 = "Rite de résurrection"
+    IJ_QUEST_OBJECTIVE_41935 =
+        "Apportez le Rite de résurrection de la Cache du seigneur du Feu de Chambellan Executus et 10 essences de dragon bleu à l’Esprit d’Azuregos en Azshara."
+    IJ_QUEST_NAME_41936 = "Cristal de faille tourbillonnante"
+    IJ_QUEST_OBJECTIVE_41936 =
+        "Apportez un Cristal de faille tourbillonnante de la Cache du seigneur du Feu de Chambellan Executus et 10 échantillons de sang de démon imprégné du Néant à Daio le Décrépit dans les Terres Foudroyées."
+    IJ_QUEST_NAME_41345 = "Autel d’un mal ancien"
+    IJ_QUEST_OBJECTIVE_41345 =
+        "Une présence inquiétante émane de l’autel rudimentaire. Un troll gît à côté. Déposez-y en offrande l’Idole antique de Cla’ckora, 10 eaux élémentaires et 5 anguilles électriques."
+    IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING =
+        "Récupérez les trois pièces dans l’ordre de votre choix et utilisez l’une d’elles pour assembler l’Idole antique de Cla’ckora.\n\nPêchez un Ombre arctique luisant aux quais du Rocher de la Pointe de glace et ouvrez-le pour récupérer la partie supérieure. Le bateau rohart au nord de Sombrivage mène à l’île.\n\nGahz’ranka, à Zul’Gurub, a 30 % de chances de laisser tomber la partie centrale.\n\nTerminez Un mystère moussu à Tel’Abim pour obtenir la partie inférieure.\n\nOffrez l’idole, 10 eaux élémentaires et 5 anguilles électriques à l’Autel de Cla’ckora en Azshara."
+    IJ_QUEST_NAME_41346 = "Un mystère moussu"
+    IJ_QUEST_OBJECTIVE_41346 =
+        "Pêchez une Clé couverte de bernacles à Tel’Abim. Entrez dans la grotte des gorilles vers 56, 43 et suivez le mur de droite jusqu’au Coffre couvert de mousse. Remettez-y la clé pour obtenir la partie inférieure de l’idole."
+    IJ_NPC_NAME_5387 = "Grand explorateur Magellas"
+    IJ_NPC_NAME_60400 = "Vess"
+    IJ_NPC_NAME_60403 = "Grungi"
+    IJ_NPC_NAME_60408 = "Logrash"
+    IJ_NPC_NAME_60410 = "Re’than"
+    IJ_NPC_NAME_142343 = "Piédestal d’Uldum"
+    IJ_QUEST_NAME_40100 = "Un partenariat insolite"
+    IJ_QUEST_OBJECTIVE_40100 =
+        "Trouvez Vess, le contact de Magellas, à l’auberge de Baie-du-Butin."
+    IJ_QUEST_NAME_40101 = "Le propriétaire d’origine"
+    IJ_QUEST_OBJECTIVE_40101 =
+        "Récupérez le médaillon de Vess auprès de Bannor sur l’île à l’est de Baie-du-Butin et rendez-le à Vess."
+    IJ_QUEST_NAME_40102 = "Ce qui rôde dans les ténèbres"
+    IJ_QUEST_OBJECTIVE_40102 =
+        "Remettez les informations de Vess au Grand explorateur Magellas dans le Hall des Explorateurs de Forgefer."
+    IJ_QUEST_NAME_40103 = "La course"
+    IJ_QUEST_OBJECTIVE_40103 =
+        "Battez six gardiens de l’autel à l’Autel en ruines des titans, au nord du cratère d’Un’Goro. Rapportez la plaque d’Uldum à Magellas."
+    IJ_QUEST_NAME_40104 = "L’expédition disparue"
+    IJ_QUEST_OBJECTIVE_40104 =
+        "Retrouvez l’expédition de Magellas dans l’est du marais des Chagrins."
+    IJ_QUEST_NAME_40105 = "La fierté des nains"
+    IJ_QUEST_OBJECTIVE_40105 =
+        "Tuez quatre sectateurs du Crépuscule au nord de l’ancien temple et rapportez la seconde plaque d’Uldum à Magellas."
+    IJ_QUEST_NAME_40106 = "Les portes d’Uldum"
+    IJ_QUEST_OBJECTIVE_40106 =
+        "Apportez les deux plaques d’Uldum au piédestal de la vallée des Guetteurs, à Tanaris, et activez-le."
+    IJ_QUEST_NAME_40107 = "Gardien du portail"
+    IJ_QUEST_OBJECTIVE_40107 =
+        "Battez Ostaire devant les portes d’Uldum, puis faites votre rapport au Grand explorateur Magellas à Forgefer."
+    IJ_QUEST_NAME_40108 = "Le loup solitaire"
+    IJ_QUEST_OBJECTIVE_40108 =
+        "Trouvez le long-voyant Logrash dans le nord des Tarides pour le Sage chercheur de vérité."
+    IJ_QUEST_NAME_40109 = "Les cicatrices du passé"
+    IJ_QUEST_OBJECTIVE_40109 =
+        "Tuez Naxiar dans l’est d’Orneval et rapportez le totem du loup à Logrash dans les Tarides."
+    IJ_QUEST_NAME_40110 = "Un ennemi invisible"
+    IJ_QUEST_OBJECTIVE_40110 =
+        "Remettez la peau de sanglier gravée au Sage chercheur de vérité aux Pitons-du-Tonnerre."
+    IJ_QUEST_NAME_40111 = "Dans la précipitation"
+    IJ_QUEST_OBJECTIVE_40111 =
+        "Battez six gardiens de l’autel à l’Autel en ruines des titans, au nord du cratère d’Un’Goro. Rapportez la plaque d’Uldum au Sage chercheur de vérité."
+    IJ_QUEST_NAME_40112 = "Un silence inquiétant"
+    IJ_QUEST_OBJECTIVE_40112 =
+        "Retrouvez le groupe de guerre du Sage chercheur de vérité dans l’est du marais des Chagrins."
+    IJ_QUEST_NAME_40113 = "La puissance de la Horde"
+    IJ_QUEST_OBJECTIVE_40113 =
+        "Tuez quatre sectateurs du Crépuscule au nord de l’ancien temple et rapportez la seconde plaque d’Uldum au Sage chercheur de vérité."
+    IJ_QUEST_NAME_40114 = "Uldum vous attend"
+    IJ_QUEST_OBJECTIVE_40114 =
+        "Apportez les deux plaques d’Uldum au piédestal de la vallée des Guetteurs, à Tanaris, et activez-le."
+    IJ_QUEST_NAME_40115 = "Gardien de la porte"
+    IJ_QUEST_OBJECTIVE_40115 =
+        "Battez Ostaire devant les portes d’Uldum, puis faites votre rapport au Sage chercheur de vérité aux Pitons-du-Tonnerre."
+    IJ_LOOT_NAME_42180 = "Cristal de faille tourbillonnante"
+    IJ_LOOT_NAME_56085 = "Partie inférieure d’une idole antique"
+    IJ_LOOT_NAME_18665 = "L’Œil de l’ombre"
+    IJ_LOOT_NAME_83236 = "Sacoche de provisions liée au Vide"
+    IJ_LOOT_NAME_12717 = "Plans : Heaume Cœur-de-lion"
+    IJ_LOOT_NAME_22388 = "Plans : Jambières titanesques"
+
     -- TH
     IJ_DB_RAID_TH_NAME = "Bastion des Grumegueules"
 

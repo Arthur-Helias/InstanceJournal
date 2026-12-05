@@ -24,6 +24,10 @@ I[42165] = {Id = "42165", Icon = "INV_Misc_Gem_Pearl_03", Name = IJ_LOOT_NAME_42
 
 I[42178] = {Id = "42178", Icon = "INV_Misc_StoneTablet_04", Name = IJ_LOOT_NAME_42178, Quality = IQ.Epic, ItemSlot = IS.Quest, Tag = 1}
 
+I[42180] = {Id = "42180", Icon = "INV_Misc_QirajiCrystal_05", Name = IJ_LOOT_NAME_42180, Quality = IQ.Epic, ItemSlot = IS.Quest, LevelRequirement = 60}
+
+I[56085] = {Id = "56085", Icon = "INV_Staff_05", Name = IJ_LOOT_NAME_56085, Quality = IQ.Rare, ItemSlot = IS.Quest}
+
 I[60759] = {Id = "60759", Icon = "inv_jewelry_necklace_13", Name = IJ_LOOT_NAME_60759, Quality = IQ.Uncommon, Tag = 1}
 
 I[42263] = {Id = "42263", Icon = "INV_Jewelry_Necklace_14", Name = IJ_LOOT_NAME_42263, Quality = IQ.Uncommon, Tag = 1}

@@ -6191,6 +6191,233 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_WORLD_BOSS_STORY_80936 =
         "Obwohl die Schrecken von Medivhs Turm berüchtigt sind, hinterlässt dieser besondere dunkle Reiter keine Spuren in der Geschichte von Deadwind Pass. Wer dieser Plünderer zu Lebzeiten war und welcher spezifische Fluch ihn jetzt an die sterbliche Ebene bindet, ist ein Geheimnis, das dem arkanen Wahnsinn von Karazhan verloren gegangen ist."
 
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21147 = "Arkanes Vakuum"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21147 =
+        "Teleportiert Spieler in der Nähe zu Azuregos und setzt ihre Bedrohung zurück. Wartet mit weiteren Angriffen, bis der Tank die Kontrolle zurückerlangt hat."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_22067 = "Reflexion"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_22067 =
+        "Wirft schädliche Zauber auf ihre Wirker zurück. Wirkt erst wieder offensive Zauber, wenn die Reflexion abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21099 = "Frostatem"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21099 =
+        "Verursacht in einem Kegel vor Azuregos Frostschaden, entzieht Mana und verlangsamt die Bewegung. Dreht Azuregos vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21098 = "Frost"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21098 =
+        "Fügt Gegnern in der Nähe Frostschaden zu und verlangsamt ihre Angriffe und Bewegungen."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21097 = "Manasturm"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21097 =
+        "Erzeugt am Zielort einen Sturm, der Frostschaden verursacht und Mana entzieht. Verlasst den Sturm."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_15613 = "Spalten"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_15613 =
+        "Trifft den Tank und den Spieler, der ihm am nächsten steht. Haltet Abstand zum Tank."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_23182 = "Mal des Frosts"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_23182 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu Azuregos zurückkehrt, wird eingefroren. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21341 = "Schattenblitzsalve"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21341 =
+        "Fügt Spielern im gesamten Schlachtzug Schattenschaden zu. Kazzak setzt den Zauber nach seiner Raserei bei etwa drei Minuten deutlich häufiger ein."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21056 = "Mal von Kazzak"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21056 =
+        "Entzieht dem betroffenen Spieler Mana. Bei null Mana explodiert er und fügt Verbündeten in der Nähe Schaden zu. Behaltet genug Mana, um die Explosion zu vermeiden."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21063 = "Verdrehte Reflexion"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21063 =
+        "Kazzak heilt sich, wenn er einen Spieler mit diesem Schwächungseffekt trifft. Bannt den Effekt umgehend."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21054 = "Seele einfangen"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21054 =
+        "Heilt Kazzak jedes Mal, wenn er einen Spieler tötet. Haltet den Schlachtzug am Leben, damit er keine Gesundheit zurückerhält."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21066 = "Leerenblitz"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21066 =
+        "Fügt seinem aktuellen Ziel Schattenschaden zu."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_16044 = "Spalten"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_16044 =
+        "Trifft sein aktuelles Ziel und Verbündete in dessen Nähe. Haltet Abstand zum Tank."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_8078 = "Donnerknall"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_8078 =
+        "Fügt Spielern in der Nähe Naturschaden zu und verlangsamt ihre Angriffe und Bewegungen."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818 = "Giftiger Atem"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818 =
+        "Verursacht Naturschaden in einem Kegel und belegt Spieler mit einem stapelbaren Effekt, der die Abklingzeit ihrer Fähigkeiten verlängert. Dreht den Drachen vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847 =
+        "Fügt Spielern hinter dem Drachen Schaden zu und stößt sie zurück. Stellt euch an seine Flanken."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813 = "Kriechender Nebel"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813 =
+        "Beschwört umherziehende Traumnebelwolken. Haltet Abstand zu den Wolken, damit ihr nicht einschlaft."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040 = "Mal der Natur"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu einem Alptraumdrachen zurückkehrt, schläft ein. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928 = "Flüchtige Infektion"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928 =
+        "Infiziert einen Spieler, der dadurch Verbündeten in der Nähe regelmäßig Naturschaden zufügt. Haltet Abstand zu anderen Spielern, solange ihr infiziert seid."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910 = "Verderbnis der Erde"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit belegt Emeriss den Schlachtzug mit einem starken periodischen Schadenseffekt. Heilt die Spieler vorher hoch."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904 = "Faulige Pilze"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24904 =
+        "Sterbende Spieler hinterlassen im Kampf einen Pilz, der Spielern in der Nähe Schaden zufügt. Entfernt euch vom Pilz."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818 = "Giftiger Atem"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818 =
+        "Verursacht Naturschaden in einem Kegel und belegt Spieler mit einem stapelbaren Effekt, der die Abklingzeit ihrer Fähigkeiten verlängert. Dreht den Drachen vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847 =
+        "Fügt Spielern hinter dem Drachen Schaden zu und stößt sie zurück. Stellt euch an seine Flanken."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813 = "Kriechender Nebel"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813 =
+        "Beschwört umherziehende Traumnebelwolken. Haltet Abstand zu den Wolken, damit ihr nicht einschlaft."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040 = "Mal der Natur"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu einem Alptraumdrachen zurückkehrt, schläft ein. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834 = "Schattenblitzwirbel"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834 =
+        "Feuert Salven von Schattenblitzen entlang einer Flanke von Lethon und wechselt regelmäßig die Seite. Verlasst die betroffene Seite."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811 = "Geist entziehen"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24811 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit erschafft Lethon Geistschatten nach dem Abbild betroffener Spieler. Tötet sie, bevor sie Lethon erreichen."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24804 = "Dunkles Opfer"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24804 =
+        "Ein Geistschatten, der Lethon erreicht, heilt ihn."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818 = "Giftiger Atem"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818 =
+        "Verursacht Naturschaden in einem Kegel und belegt Spieler mit einem stapelbaren Effekt, der die Abklingzeit ihrer Fähigkeiten verlängert. Dreht den Drachen vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847 =
+        "Fügt Spielern hinter dem Drachen Schaden zu und stößt sie zurück. Stellt euch an seine Flanken."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813 = "Kriechender Nebel"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813 =
+        "Beschwört umherziehende Traumnebelwolken. Haltet Abstand zu den Wolken, damit ihr nicht einschlaft."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040 = "Mal der Natur"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu einem Alptraumdrachen zurückkehrt, schläft ein. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857 = "Arkanschlag"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857 =
+        "Fügt dem Ziel Arkanschaden zu und stößt es zurück."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686 = "Dröhnendes Gebrüll"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686 =
+        "Versetzt Spieler in der Nähe in Furcht. Belegt den Tank, wenn möglich, mit Furchtzauberschutz oder einem anderen Schutz vor Furcht."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841 = "Taerars Schatten"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24841 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit wird Taerar unangreifbar und beschwört drei Schatten. Tankt und tötet alle drei, damit Taerar wieder angreifbar wird."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24839 = "Säureatem"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24839 =
+        "Ein Schatten verursacht in einem Kegel vor sich Naturschaden und belegt Spieler mit periodischem Schaden. Dreht die Schatten vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24840 = "Giftwolke"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24840 =
+        "Ein Schatten erzeugt eine Wolke, die Spielern in der Nähe Naturschaden zufügt. Verlasst die Wolke."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818 = "Giftiger Atem"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818 =
+        "Verursacht Naturschaden in einem Kegel und belegt Spieler mit einem stapelbaren Effekt, der die Abklingzeit ihrer Fähigkeiten verlängert. Dreht den Drachen vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847 =
+        "Fügt Spielern hinter dem Drachen Schaden zu und stößt sie zurück. Stellt euch an seine Flanken."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813 = "Kriechender Nebel"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813 =
+        "Beschwört umherziehende Traumnebelwolken. Haltet Abstand zu den Wolken, damit ihr nicht einschlaft."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040 = "Mal der Natur"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu einem Alptraumdrachen zurückkehrt, schläft ein. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819 = "Blitzwelle"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819 =
+        "Fügt Naturschaden zu und springt auf Spieler in der Nähe über. Der Schaden steigt mit jedem Sprung. Verteilt euch, um die Sprünge zu begrenzen."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795 = "Geister wahnsinniger Druiden"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24795 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit beschwört Ysondre Druidengeister. Tankt und tötet sie, bevor sie den Schlachtzug überwältigen."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_16247 = "Fluch der Dornen"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_16247 =
+        "Verflucht einen Spieler, dessen eigene Angriffe ihm dadurch mit einer gewissen Chance Schaden zufügen. Entfernt den Fluch."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24957 = "Mondfeuer"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24957 =
+        "Verursacht Arkanschaden und weiteren Schaden über Zeit."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_6726 = "Stille"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_6726 =
+        "Bringt einen Spieler zum Schweigen und hindert ihn kurzzeitig daran, Zauber zu wirken."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning = "Beschwörung"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
+        "Bringt den Ritus der Wiedererweckung aus Majordomus Exekutus’ Truhe des Feuerlords und 10 Essenzen blauer Drachen zu Azuregos’ Geist in Azshara."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "Beschwörung"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
+        "Bringt einen Kristall des wirbelnden Risses aus Majordomus Exekutus’ Truhe des Feuerlords und 10 Phiolen Dämonenblut aus dem Nether zu Daio dem Altersschwachen in den Verwüsteten Landen."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "Beschwörung"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
+        "Benutzt die Platte von Uldum und die zweite Platte von Uldum am Podest von Uldum in Tanaris. Nehmt Torwächter (Allianz) oder Hüter des Tors (Horde) an, um Ostarius zu aktivieren."
+    IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING =
+        "Klappt diesen Eintrag auf, um die Questreihe eurer Fraktion zur Aktivierung von Ostarius am Podest von Uldum in Tanaris zu sehen."
+    IJ_NPC_NAME_15481 = "Geist von Azuregos"
+    IJ_NPC_NAME_2020105 = "Altar von Cla’ckora"
+    IJ_NPC_NAME_2020106 = "Moosbewachsene Truhe (Höhleneingang)"
+    IJ_QUEST_NAME_41935 = "Ritus der Wiedererweckung"
+    IJ_QUEST_OBJECTIVE_41935 =
+        "Bringt den Ritus der Wiedererweckung aus Majordomus Exekutus’ Truhe des Feuerlords und 10 Essenzen blauer Drachen zu Azuregos’ Geist in Azshara."
+    IJ_QUEST_NAME_41936 = "Kristall des wirbelnden Risses"
+    IJ_QUEST_OBJECTIVE_41936 =
+        "Bringt einen Kristall des wirbelnden Risses aus Majordomus Exekutus’ Truhe des Feuerlords und 10 Phiolen Dämonenblut aus dem Nether zu Daio dem Altersschwachen in den Verwüsteten Landen."
+    IJ_QUEST_NAME_41345 = "Altar eines uralten Übels"
+    IJ_QUEST_OBJECTIVE_41345 =
+        "Der grobe Altar wirkt unheimlich. Neben ihm liegt ein Troll. Legt das uralte Götzenbild von Cla’ckora, 10 Elementarwasser und 5 Zitteraale als Opfergabe auf den Altar."
+    IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING =
+        "Sammelt die drei Teile in beliebiger Reihenfolge. Benutzt eines davon, um das uralte Götzenbild von Cla’ckora zusammenzusetzen.\n\nAngelt an den Docks von Eisspitzenfels eine Leuchtende Arktische Äsche und öffnet sie für das obere Fragment. Das Tuskarr-Boot von der nördlichen Dunkelküste bringt euch zur Insel.\n\nDas mittlere Fragment fällt bei Gahz’ranka in Zul’Gurub mit 30 % Chance.\n\nSchließt Ein moosiges Rätsel auf Tel’Abim für das untere Fragment ab.\n\nOpfert das Götzenbild, 10 Elementarwasser und 5 Zitteraale am Altar von Cla’ckora in Azshara."
+    IJ_QUEST_NAME_41346 = "Ein moosiges Rätsel"
+    IJ_QUEST_OBJECTIVE_41346 =
+        "Angelt auf Tel’Abim einen mit Seepocken bedeckten Schlüssel. Betretet die Gorillahöhle nahe 56, 43 und folgt der rechten Wand bis zur moosbewachsenen Truhe. Gebt den Schlüssel dort für das untere Götzenbildfragment ab."
+    IJ_NPC_NAME_5387 = "Oberster Forscher Magellas"
+    IJ_NPC_NAME_60400 = "Vess"
+    IJ_NPC_NAME_60403 = "Grungi"
+    IJ_NPC_NAME_60408 = "Logrash"
+    IJ_NPC_NAME_60410 = "Re’than"
+    IJ_NPC_NAME_142343 = "Podest von Uldum"
+    IJ_QUEST_NAME_40100 = "Ungewöhnliche Partnerschaft"
+    IJ_QUEST_OBJECTIVE_40100 =
+        "Findet Magellas’ Kontaktperson Vess im Gasthaus von Beutebucht."
+    IJ_QUEST_NAME_40101 = "Ursprünglicher Besitzer"
+    IJ_QUEST_OBJECTIVE_40101 =
+        "Holt Vess’ Medaillon von Bannor auf der Insel östlich von Beutebucht und bringt es zu Vess zurück."
+    IJ_QUEST_NAME_40102 = "Was im Dunkeln lauert"
+    IJ_QUEST_OBJECTIVE_40102 =
+        "Bringt Vess’ Informationen zu Oberster Forscher Magellas in die Halle der Forscher in Eisenschmiede."
+    IJ_QUEST_NAME_40103 = "Der Wettlauf"
+    IJ_QUEST_OBJECTIVE_40103 =
+        "Besiegt sechs Altarwächter an den Ruinen des Titanenaltars im Norden des Un’Goro-Kraters. Bringt die Platte von Uldum anschließend zu Magellas."
+    IJ_QUEST_NAME_40104 = "Die vermisste Expedition"
+    IJ_QUEST_OBJECTIVE_40104 =
+        "Sucht Magellas’ vermisste Expedition im Osten der Sümpfe des Elends."
+    IJ_QUEST_NAME_40105 = "Stolz der Zwerge"
+    IJ_QUEST_OBJECTIVE_40105 =
+        "Tötet vier Kultisten des Schattenhammers nördlich des uralten Tempels und bringt die zweite Platte von Uldum zu Magellas."
+    IJ_QUEST_NAME_40106 = "Die Tore von Uldum"
+    IJ_QUEST_OBJECTIVE_40106 =
+        "Bringt beide Platten von Uldum zum Podest im Tal der Behüter in Tanaris und aktiviert es."
+    IJ_QUEST_NAME_40107 = "Torwächter"
+    IJ_QUEST_OBJECTIVE_40107 =
+        "Besiegt Ostarius vor den Toren von Uldum und erstattet Oberster Forscher Magellas in Eisenschmiede Bericht."
+    IJ_QUEST_NAME_40108 = "Der einsame Wolf"
+    IJ_QUEST_OBJECTIVE_40108 =
+        "Sucht im Auftrag von Weiser Wahrheitssucher nach Scharfseher Logrash im nördlichen Brachland."
+    IJ_QUEST_NAME_40109 = "Narben der Vergangenheit"
+    IJ_QUEST_OBJECTIVE_40109 =
+        "Tötet Naxiar im Osten von Eschental und bringt das Wolfstotem zu Logrash im Brachland zurück."
+    IJ_QUEST_NAME_40110 = "Unsichtbarer Feind"
+    IJ_QUEST_OBJECTIVE_40110 =
+        "Bringt den beschrifteten Eberpelz zu Weiser Wahrheitssucher in Donnerfels."
+    IJ_QUEST_NAME_40111 = "In Eile"
+    IJ_QUEST_OBJECTIVE_40111 =
+        "Besiegt sechs Altarwächter an den Ruinen des Titanenaltars im Norden des Un’Goro-Kraters. Bringt die Platte von Uldum zu Weiser Wahrheitssucher."
+    IJ_QUEST_NAME_40112 = "Beunruhigende Stille"
+    IJ_QUEST_OBJECTIVE_40112 =
+        "Sucht im Osten der Sümpfe des Elends nach dem vermissten Kriegszug von Weiser Wahrheitssucher."
+    IJ_QUEST_NAME_40113 = "Macht der Horde"
+    IJ_QUEST_OBJECTIVE_40113 =
+        "Tötet vier Kultisten des Schattenhammers nördlich des uralten Tempels und bringt die zweite Platte von Uldum zu Weiser Wahrheitssucher."
+    IJ_QUEST_NAME_40114 = "Uldum wartet"
+    IJ_QUEST_OBJECTIVE_40114 =
+        "Bringt beide Platten von Uldum zum Podest im Tal der Behüter in Tanaris und aktiviert es."
+    IJ_QUEST_NAME_40115 = "Hüter des Tors"
+    IJ_QUEST_OBJECTIVE_40115 =
+        "Besiegt Ostarius vor den Toren von Uldum und erstattet Weiser Wahrheitssucher in Donnerfels Bericht."
+    IJ_LOOT_NAME_42180 = "Kristall des wirbelnden Risses"
+    IJ_LOOT_NAME_56085 = "Unteres Fragment eines uralten Götzenbilds"
+    IJ_LOOT_NAME_18665 = "Das Auge des Schattens"
+    IJ_LOOT_NAME_83236 = "Leerengebundene Vorratstasche"
+    IJ_LOOT_NAME_12717 = "Pläne: Löwenherzhelm"
+    IJ_LOOT_NAME_22388 = "Pläne: Gamaschen der Titanen"
+
     -- TH
     IJ_DB_RAID_TH_NAME = "Holzschlundfestung"
 

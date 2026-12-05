@@ -9064,6 +9064,233 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_WORLD_BOSS_STORY_80936 =
         "尽管麦迪文之塔的恐怖声名狼藉，但这位特殊的黑暗骑士却没有在逆风小径的历史中留下任何痕迹。这个掠夺者生前是谁，现在是什么特定的诅咒将它与凡人位面联系在一起，这些都是卡拉赞的奥术疯狂所遗失的秘密。"
 
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21147 = "奥术真空"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21147 =
+        "将附近玩家传送到艾索雷葛斯身边并清除他们的威胁值。等坦克重新拉稳后再继续攻击。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_22067 = "反射"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_22067 =
+        "将有害法术反射给施法者。反射结束前暂停施放攻击性法术。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21099 = "冰息术"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21099 =
+        "对正面锥形范围内的玩家造成冰霜伤害、抽取法力并降低移动速度。让艾索雷葛斯背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21098 = "寒冷"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21098 =
+        "对附近敌人造成冰霜伤害，并降低其攻击和移动速度。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21097 = "法力风暴"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21097 =
+        "在目标位置生成风暴，造成冰霜伤害并抽取法力。离开风暴范围。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_15613 = "顺劈斩"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_15613 =
+        "攻击坦克及距离坦克最近的玩家。远离坦克。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_23182 = "冰霜印记"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_23182 =
+        "战斗中死亡的玩家会获得此印记。带着印记返回艾索雷葛斯身边会被冻结。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21341 = "暗影箭雨"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21341 =
+        "对全团玩家造成暗影伤害。卡扎克在约三分钟后激怒，施放频率会大幅提高。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21056 = "卡扎克印记"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21056 =
+        "抽取受影响玩家的法力值。法力耗尽时，玩家会爆炸并伤害附近队友。保留足够法力以避免爆炸。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21063 = "扭曲反射"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21063 =
+        "卡扎克击中带有此减益的玩家时会恢复生命值。尽快驱散。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21054 = "捕获灵魂"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21054 =
+        "卡扎克每击杀一名玩家就会恢复生命值。让团队成员存活以阻止他回血。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21066 = "虚空箭"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21066 =
+        "对当前目标造成暗影伤害。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_16044 = "顺劈斩"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_16044 =
+        "攻击当前目标及其附近的队友。远离坦克。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_8078 = "雷霆一击"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_8078 =
+        "对附近玩家造成自然伤害，并降低其攻击和移动速度。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818 = "毒性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818 =
+        "对锥形范围内的玩家造成自然伤害，并施加可叠加的减益，延长技能冷却时间。让龙背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847 =
+        "对龙身后的玩家造成伤害并将其击退。站在龙的侧面。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813 = "渗漏之雾"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813 =
+        "召唤四处移动的梦境迷雾。远离雾团，以免陷入睡眠。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040 = "自然印记"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040 =
+        "战斗中死亡的玩家会获得此印记。带着印记靠近梦魇之龙会陷入睡眠。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928 = "不稳定感染"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928 =
+        "感染一名玩家，使其周期性地对附近队友造成自然伤害。感染期间远离其他玩家。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910 = "大地腐蚀"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910 =
+        "生命值降至约75%、50%和25%时，艾莫莉丝对全团施加强力的持续伤害效果。每次触发前将团员血量抬满。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904 = "腐烂蘑菇"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24904 =
+        "战斗中死亡的玩家会留下蘑菇，对附近玩家造成伤害。远离蘑菇。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818 = "毒性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818 =
+        "对锥形范围内的玩家造成自然伤害，并施加可叠加的减益，延长技能冷却时间。让龙背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847 =
+        "对龙身后的玩家造成伤害并将其击退。站在龙的侧面。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813 = "渗漏之雾"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813 =
+        "召唤四处移动的梦境迷雾。远离雾团，以免陷入睡眠。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040 = "自然印记"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040 =
+        "战斗中死亡的玩家会获得此印记。带着印记靠近梦魇之龙会陷入睡眠。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834 = "暗影箭旋风"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834 =
+        "沿雷索的一侧发射暗影箭，并定期换边。离开受到攻击的一侧。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811 = "抽取灵魂"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24811 =
+        "生命值降至约75%、50%和25%时，雷索会召唤受影响玩家的影子。赶在影子到达雷索身边前击杀它们。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24804 = "黑暗献祭"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24804 =
+        "影子到达雷索身边时会为他恢复生命值。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818 = "毒性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818 =
+        "对锥形范围内的玩家造成自然伤害，并施加可叠加的减益，延长技能冷却时间。让龙背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847 =
+        "对龙身后的玩家造成伤害并将其击退。站在龙的侧面。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813 = "渗漏之雾"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813 =
+        "召唤四处移动的梦境迷雾。远离雾团，以免陷入睡眠。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040 = "自然印记"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040 =
+        "战斗中死亡的玩家会获得此印记。带着印记靠近梦魇之龙会陷入睡眠。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857 = "奥术冲击"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857 =
+        "对目标造成奥术伤害并将其击退。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686 = "低沉咆哮"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686 =
+        "使附近玩家陷入恐惧。条件允许时，为坦克施加防护恐惧结界或其他防恐效果。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841 = "泰拉尔的影子"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24841 =
+        "生命值降至约75%、50%和25%时，泰拉尔无法被选中并召唤三个影子。由坦克拉住影子，击杀三个影子后泰拉尔会重新参战。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24839 = "酸性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24839 =
+        "影子对正面锥形范围内的玩家造成自然伤害，并附加持续伤害。让影子背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24840 = "毒云"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24840 =
+        "影子制造毒云，对附近玩家造成自然伤害。离开毒云。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818 = "毒性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818 =
+        "对锥形范围内的玩家造成自然伤害，并施加可叠加的减益，延长技能冷却时间。让龙背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847 =
+        "对龙身后的玩家造成伤害并将其击退。站在龙的侧面。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813 = "渗漏之雾"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813 =
+        "召唤四处移动的梦境迷雾。远离雾团，以免陷入睡眠。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040 = "自然印记"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040 =
+        "战斗中死亡的玩家会获得此印记。带着印记靠近梦魇之龙会陷入睡眠。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819 = "闪电波"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819 =
+        "造成自然伤害并跳向附近玩家，每次跳跃伤害都会提高。分散站位以减少跳跃次数。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795 = "疯狂的德鲁伊之魂"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24795 =
+        "生命值降至约75%、50%和25%时，伊森德雷会召唤德鲁伊之魂。由坦克拉住并尽快击杀，避免它们淹没团队。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_16247 = "荆棘诅咒"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_16247 =
+        "诅咒一名玩家，使其攻击有几率伤到自己。解除诅咒。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24957 = "月火术"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24957 =
+        "造成奥术伤害并附加持续伤害。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_6726 = "沉默"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_6726 =
+        "使一名玩家沉默，暂时无法施放法术。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning = "召唤"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
+        "将管理者埃克索图斯的炎魔之箱中的复活仪式和10份蓝龙精华交给艾萨拉的艾索雷葛斯之魂。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "召唤"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
+        "将管理者埃克索图斯的炎魔之箱中的扭曲裂隙水晶和10份富含虚空能量的恶魔之血交给诅咒之地的衰老的戴奥。"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "召唤"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
+        "在塔纳利斯的奥丹姆基座使用奥丹姆石板和第二块奥丹姆石板。接受“守门人”（联盟）或“大门守卫者”（部落）来激活奥兹塔里亚斯。"
+    IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING =
+        "展开此条目，查看所属阵营在塔纳利斯的奥丹姆基座激活奥兹塔里亚斯所需的任务链。"
+    IJ_NPC_NAME_15481 = "艾索雷葛斯之魂"
+    IJ_NPC_NAME_2020105 = "克拉科拉祭坛"
+    IJ_NPC_NAME_2020106 = "长满苔藓的箱子（洞穴入口）"
+    IJ_QUEST_NAME_41935 = "复活仪式"
+    IJ_QUEST_OBJECTIVE_41935 =
+        "将管理者埃克索图斯的炎魔之箱中的复活仪式和10份蓝龙精华交给艾萨拉的艾索雷葛斯之魂。"
+    IJ_QUEST_NAME_41936 = "扭曲裂隙水晶"
+    IJ_QUEST_OBJECTIVE_41936 =
+        "将管理者埃克索图斯的炎魔之箱中的扭曲裂隙水晶和10份富含虚空能量的恶魔之血交给诅咒之地的衰老的戴奥。"
+    IJ_QUEST_NAME_41345 = "远古邪恶祭坛"
+    IJ_QUEST_OBJECTIVE_41345 =
+        "粗糙的祭坛散发出令人不安的气息，旁边躺着一名巨魔。将克拉科拉的远古雕像、10份元素之水和5条电鳗作为祭品放在祭坛上。"
+    IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING =
+        "按任意顺序收集三块碎片，使用其中任意一块组装克拉科拉的远古雕像。\n\n在冰点岩岛的码头钓到发光的北极茴鱼，打开即可获得顶部碎片。从黑海岸北部乘坐海象人的船前往该岛。\n\n祖尔格拉布的加兹兰卡有30%的几率掉落中部碎片。\n\n完成泰尔阿比姆的“苔藓之谜”任务，获得底部碎片。\n\n将组装好的雕像、10份元素之水和5条电鳗献给艾萨拉的克拉科拉祭坛。"
+    IJ_QUEST_NAME_41346 = "苔藓之谜"
+    IJ_QUEST_OBJECTIVE_41346 =
+        "在泰尔阿比姆钓到覆满藤壶的钥匙。从约56、43处进入猩猩洞穴，沿右侧墙壁走到长满苔藓的箱子。交付钥匙即可获得雕像的底部碎片。"
+    IJ_NPC_NAME_5387 = "高级探险家麦格拉斯"
+    IJ_NPC_NAME_60400 = "维丝"
+    IJ_NPC_NAME_60403 = "格伦吉"
+    IJ_NPC_NAME_60408 = "洛格拉什"
+    IJ_NPC_NAME_60410 = "雷桑"
+    IJ_NPC_NAME_142343 = "奥丹姆基座"
+    IJ_QUEST_NAME_40100 = "不同寻常的合作"
+    IJ_QUEST_OBJECTIVE_40100 =
+        "在藏宝海湾的旅店找到麦格拉斯的联系人维丝。"
+    IJ_QUEST_NAME_40101 = "原来的主人"
+    IJ_QUEST_OBJECTIVE_40101 =
+        "前往藏宝海湾东面的岛屿，从班诺尔手中夺回维丝的吊坠并归还。"
+    IJ_QUEST_NAME_40102 = "潜伏在黑暗中的东西"
+    IJ_QUEST_OBJECTIVE_40102 =
+        "将维丝的情报带给铁炉堡探险者大厅的高级探险家麦格拉斯。"
+    IJ_QUEST_NAME_40103 = "争分夺秒"
+    IJ_QUEST_OBJECTIVE_40103 =
+        "在安戈洛环形山北部的泰坦祭坛遗迹击败六名祭坛守卫，然后带着奥丹姆石板回去找麦格拉斯。"
+    IJ_QUEST_NAME_40104 = "失踪的探险队"
+    IJ_QUEST_OBJECTIVE_40104 =
+        "在悲伤沼泽东部寻找麦格拉斯失踪的探险队。"
+    IJ_QUEST_NAME_40105 = "矮人的荣耀"
+    IJ_QUEST_OBJECTIVE_40105 =
+        "在古老神殿北面击杀四名暮光教徒，并将第二块奥丹姆石板带给麦格拉斯。"
+    IJ_QUEST_NAME_40106 = "奥丹姆之门"
+    IJ_QUEST_OBJECTIVE_40106 =
+        "带着两块奥丹姆石板前往塔纳利斯的守卫之谷，激活基座。"
+    IJ_QUEST_NAME_40107 = "守门人"
+    IJ_QUEST_OBJECTIVE_40107 =
+        "在奥丹姆之门击败奥兹塔里亚斯，然后向铁炉堡的高级探险家麦格拉斯汇报。"
+    IJ_QUEST_NAME_40108 = "孤狼"
+    IJ_QUEST_OBJECTIVE_40108 =
+        "应圣者图希克的请求，在贫瘠之地北部找到先知洛格拉什。"
+    IJ_QUEST_NAME_40109 = "往日的伤痕"
+    IJ_QUEST_OBJECTIVE_40109 =
+        "在灰谷东部击杀纳克希亚尔，将狼图腾带回贫瘠之地交给洛格拉什。"
+    IJ_QUEST_NAME_40110 = "看不见的敌人"
+    IJ_QUEST_OBJECTIVE_40110 =
+        "将刻有铭文的野猪皮交给雷霆崖的圣者图希克。"
+    IJ_QUEST_NAME_40111 = "刻不容缓"
+    IJ_QUEST_OBJECTIVE_40111 =
+        "在安戈洛环形山北部的泰坦祭坛遗迹击败六名祭坛守卫，然后将奥丹姆石板带给圣者图希克。"
+    IJ_QUEST_NAME_40112 = "令人不安的寂静"
+    IJ_QUEST_OBJECTIVE_40112 =
+        "在悲伤沼泽东部寻找圣者图希克失踪的战团。"
+    IJ_QUEST_NAME_40113 = "部落的力量"
+    IJ_QUEST_OBJECTIVE_40113 =
+        "在古老神殿北面击杀四名暮光教徒，并将第二块奥丹姆石板带给圣者图希克。"
+    IJ_QUEST_NAME_40114 = "奥丹姆在等待"
+    IJ_QUEST_OBJECTIVE_40114 =
+        "带着两块奥丹姆石板前往塔纳利斯的守卫之谷，激活基座。"
+    IJ_QUEST_NAME_40115 = "大门守卫者"
+    IJ_QUEST_OBJECTIVE_40115 =
+        "在奥丹姆之门击败奥兹塔里亚斯，然后向雷霆崖的圣者图希克汇报。"
+    IJ_LOOT_NAME_42180 = "扭曲裂隙水晶"
+    IJ_LOOT_NAME_56085 = "远古雕像的底部碎片"
+    IJ_LOOT_NAME_18665 = "暗影之眼"
+    IJ_LOOT_NAME_83236 = "虚空缚契补给袋"
+    IJ_LOOT_NAME_12717 = "设计图：狮心头盔"
+    IJ_LOOT_NAME_22388 = "设计图：泰坦护腿"
+
     -- World Loot
     IJ_LOOT_NAME_18704 = "成年蓝龙的肌腱"
     IJ_LOOT_NAME_17070 = "秘法之牙"

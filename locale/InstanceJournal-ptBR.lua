@@ -6183,6 +6183,233 @@ if GetLocale() == "ptBR" then
     IJ_DB_RAID_WORLD_BOSS_STORY_80936 =
         "Embora os horrores da torre de Medivh sejam infames, este cavaleiro das trevas em particular não deixa vestígios nas histórias de Deadwind Pass. Quem foi esse saqueador em vida e que maldição específica o liga ao plano mortal agora é um segredo perdido para a loucura misteriosa de Karazhan."
 
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21147 = "Vácuo Arcano"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21147 =
+        "Teleporta os jogadores próximos até Azuregos e zera a ameaça deles. Espere o tanque retomar o controle antes de voltar a atacar."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_22067 = "Reflexão"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_22067 =
+        "Reflete feitiços nocivos de volta aos lançadores. Pare de lançar feitiços ofensivos até o efeito acabar."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21099 = "Respiração Gélida"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21099 =
+        "Causa dano de Gelo, drena mana e reduz a velocidade de movimento em um cone frontal. Vire Azuregos para longe do grupo."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21098 = "Calafrio"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21098 =
+        "Causa dano de Gelo aos inimigos próximos e reduz a velocidade de ataque e de movimento deles."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21097 = "Tempestade de Mana"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21097 =
+        "Cria uma tempestade no local escolhido, causando dano de Gelo e drenando mana. Saia da área."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_15613 = "Dividir"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_15613 =
+        "Atinge o tanque e o jogador mais próximo dele. Mantenha distância do tanque."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_23182 = "Marca de Gelo"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_23182 =
+        "Jogadores que morrem durante a luta recebem esta marca. Voltar até Azuregos enquanto ela estiver ativa congela o jogador. Espere a marca acabar para voltar à luta."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21341 = "Salva de Setas Sombrias"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21341 =
+        "Causa dano de Sombra aos jogadores do grupo. Kazzak usa a habilidade com muito mais frequência depois de enfurecer, por volta dos três minutos."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21056 = "Marca de Kazzak"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21056 =
+        "Drena a mana do jogador afetado. Se a mana acabar, ele explode e causa dano aos aliados próximos. Mantenha mana suficiente para evitar a explosão."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21063 = "Reflexo Distorcido"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21063 =
+        "Kazzak se cura ao atingir um jogador sob este efeito. Dissipe-o rapidamente."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21054 = "Capturar Alma"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21054 =
+        "Cura Kazzak sempre que ele mata um jogador. Mantenha o grupo vivo para impedir que ele recupere vida."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21066 = "Seta do Vazio"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21066 =
+        "Causa dano de Sombra ao alvo atual."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_16044 = "Dividir"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_16044 =
+        "Atinge o alvo atual e os aliados próximos dele. Mantenha distância do tanque."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_8078 = "Trovoada"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_8078 =
+        "Causa dano de Natureza aos jogadores próximos e reduz a velocidade de ataque e de movimento deles."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818 = "Sopro Nocivo"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818 =
+        "Causa dano de Natureza em um cone e aplica um efeito acumulável que aumenta a recarga das habilidades. Vire o dragão para longe do grupo."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847 = "Varredura de Cauda"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847 =
+        "Causa dano e repele os jogadores atrás do dragão. Fique nas laterais."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813 = "Névoa Rastejante"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813 =
+        "Invoca nuvens móveis de Névoa dos Sonhos. Afaste-se das nuvens para evitar cair no sono."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040 = "Marca da Natureza"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040 =
+        "Jogadores que morrem em combate recebem esta marca. Voltar até um Dragão do Pesadelo enquanto ela estiver ativa faz o jogador dormir. Espere a marca acabar antes de voltar à luta."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928 = "Infecção Volátil"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928 =
+        "Infecta um jogador, fazendo-o causar dano de Natureza periodicamente aos aliados próximos. Afaste-se dos demais enquanto estiver infectado."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910 = "Corrupção da Terra"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910 =
+        "Por volta de 75%, 50% e 25% de vida, Emérida aplica ao grupo um efeito que causa muito dano ao longo do tempo. Mantenha a vida dos jogadores alta antes de cada aplicação."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904 = "Cogumelos Pútridos"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24904 =
+        "Jogadores que morrem durante a luta deixam um cogumelo que causa dano a quem estiver por perto. Afaste-se dele."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818 = "Sopro Nocivo"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818 =
+        "Causa dano de Natureza em um cone e aplica um efeito acumulável que aumenta a recarga das habilidades. Vire o dragão para longe do grupo."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847 = "Varredura de Cauda"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847 =
+        "Causa dano e repele os jogadores atrás do dragão. Fique nas laterais."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813 = "Névoa Rastejante"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813 =
+        "Invoca nuvens móveis de Névoa dos Sonhos. Afaste-se das nuvens para evitar cair no sono."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040 = "Marca da Natureza"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040 =
+        "Jogadores que morrem em combate recebem esta marca. Voltar até um Dragão do Pesadelo enquanto ela estiver ativa faz o jogador dormir. Espere a marca acabar antes de voltar à luta."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834 = "Redemoinho de Setas Sombrias"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834 =
+        "Dispara salvas de Setas Sombrias por um dos lados de Lethon e alterna o lado periodicamente. Afaste-se do lado atingido."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811 = "Extrair Espírito"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24811 =
+        "Por volta de 75%, 50% e 25% de vida, Lethon cria sombras com a aparência dos jogadores afetados. Mate-as antes que cheguem até ele."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24804 = "Oferenda Sombria"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24804 =
+        "Quando uma sombra chega até Lethon, ela o cura."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818 = "Sopro Nocivo"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818 =
+        "Causa dano de Natureza em um cone e aplica um efeito acumulável que aumenta a recarga das habilidades. Vire o dragão para longe do grupo."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847 = "Varredura de Cauda"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847 =
+        "Causa dano e repele os jogadores atrás do dragão. Fique nas laterais."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813 = "Névoa Rastejante"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813 =
+        "Invoca nuvens móveis de Névoa dos Sonhos. Afaste-se das nuvens para evitar cair no sono."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040 = "Marca da Natureza"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040 =
+        "Jogadores que morrem em combate recebem esta marca. Voltar até um Dragão do Pesadelo enquanto ela estiver ativa faz o jogador dormir. Espere a marca acabar antes de voltar à luta."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857 = "Impacto Arcano"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857 =
+        "Causa dano Arcano ao alvo e o repele."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686 = "Rugido Estrondoso"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686 =
+        "Causa medo nos jogadores próximos. Use Proteção contra o Medo ou outra proteção no tanque, se estiver disponível."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841 = "Sombras de Taerar"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24841 =
+        "Por volta de 75%, 50% e 25% de vida, Taerar deixa de poder ser selecionado e invoca três sombras. Pegue a ameaça e mate as três para que Taerar volte à luta."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24839 = "Sopro Ácido"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24839 =
+        "Uma sombra causa dano de Natureza em um cone frontal e aplica dano ao longo do tempo. Vire as sombras para longe do grupo."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24840 = "Nuvem Venenosa"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24840 =
+        "Uma sombra cria uma nuvem que causa dano de Natureza aos jogadores próximos. Saia da nuvem."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818 = "Sopro Nocivo"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818 =
+        "Causa dano de Natureza em um cone e aplica um efeito acumulável que aumenta a recarga das habilidades. Vire o dragão para longe do grupo."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847 = "Varredura de Cauda"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847 =
+        "Causa dano e repele os jogadores atrás do dragão. Fique nas laterais."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813 = "Névoa Rastejante"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813 =
+        "Invoca nuvens móveis de Névoa dos Sonhos. Afaste-se das nuvens para evitar cair no sono."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040 = "Marca da Natureza"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040 =
+        "Jogadores que morrem em combate recebem esta marca. Voltar até um Dragão do Pesadelo enquanto ela estiver ativa faz o jogador dormir. Espere a marca acabar antes de voltar à luta."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819 = "Onda de Relâmpagos"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819 =
+        "Causa dano de Natureza e salta para jogadores próximos, causando mais dano a cada salto. Espalhe o grupo para limitar os saltos."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795 = "Espíritos de Druidas Dementes"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24795 =
+        "Por volta de 75%, 50% e 25% de vida, Ysondre invoca espíritos de druidas. Pegue a ameaça e mate-os antes que dominem o grupo."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_16247 = "Maldição dos Espinhos"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_16247 =
+        "Amaldiçoa um jogador, dando aos ataques dele uma chance de causar dano ao próprio jogador. Remova a maldição."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24957 = "Fogo Lunar"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24957 =
+        "Causa dano Arcano e dano adicional ao longo do tempo."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_6726 = "Silêncio"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_6726 =
+        "Silencia um jogador, impedindo-o temporariamente de lançar feitiços."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning = "Invocação"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
+        "Leve o Rito de Ressurreição do Tesouro do Senhor do Fogo de Majordomo Executus e 10 Essências de Dragão Azul ao Espírito de Azuregos em Azshara."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "Invocação"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
+        "Leve um Cristal da Fenda Retorcida do Tesouro do Senhor do Fogo de Majordomo Executus e 10 amostras de sangue demoníaco rico em energia etérea a Daio, o Decrépito, na Barreira do Inferno."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "Invocação"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
+        "Use a Placa de Uldum e a Segunda Placa de Uldum no Pedestal de Uldum, em Tanaris. Aceite Guardião da Entrada (Aliança) ou Guardião do Portão (Horda) para ativar Ostarius."
+    IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING =
+        "Expanda esta entrada para seguir a cadeia de missões da sua facção e ativar Ostarius no Pedestal de Uldum, em Tanaris."
+    IJ_NPC_NAME_15481 = "Espírito de Azuregos"
+    IJ_NPC_NAME_2020105 = "Altar de Cla’ckora"
+    IJ_NPC_NAME_2020106 = "Baú Coberto de Musgo (entrada da caverna)"
+    IJ_QUEST_NAME_41935 = "Rito de Ressurreição"
+    IJ_QUEST_OBJECTIVE_41935 =
+        "Leve o Rito de Ressurreição do Tesouro do Senhor do Fogo de Majordomo Executus e 10 Essências de Dragão Azul ao Espírito de Azuregos em Azshara."
+    IJ_QUEST_NAME_41936 = "Cristal da Fenda Retorcida"
+    IJ_QUEST_OBJECTIVE_41936 =
+        "Leve um Cristal da Fenda Retorcida do Tesouro do Senhor do Fogo de Majordomo Executus e 10 amostras de sangue demoníaco rico em energia etérea a Daio, o Decrépito, na Barreira do Inferno."
+    IJ_QUEST_NAME_41345 = "Altar de um Mal Antigo"
+    IJ_QUEST_OBJECTIVE_41345 =
+        "O altar rústico emana uma presença inquietante. Um troll jaz ao lado dele. Deposite o Ídolo Antigo de Cla’ckora, 10 Águas Elementais e 5 Enguias Elétricas como oferenda."
+    IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING =
+        "Colete as três peças em qualquer ordem e use uma delas para montar o Ídolo Antigo de Cla’ckora.\n\nPesque um Tímalo Ártico Brilhante no cais do Rochedo da Ponta de Gelo e abra-o para obter a parte superior. Pegue o barco dos morsanos no norte de Costa Negra para chegar à ilha.\n\nA parte do meio cai de Gahz’ranka, em Zul’Gurub, com 30% de chance.\n\nComplete Um Mistério Musgoso em Tel’Abim para obter a parte inferior.\n\nOfereça o ídolo montado, 10 Águas Elementais e 5 Enguias Elétricas no Altar de Cla’ckora, em Azshara."
+    IJ_QUEST_NAME_41346 = "Um Mistério Musgoso"
+    IJ_QUEST_OBJECTIVE_41346 =
+        "Pesque uma Chave Coberta de Cracas em Tel’Abim. Entre na caverna dos gorilas perto de 56, 43 e siga pela parede da direita até o Baú Coberto de Musgo. Entregue a chave no baú para obter a parte inferior do ídolo."
+    IJ_NPC_NAME_5387 = "Grão-explorador Magellas"
+    IJ_NPC_NAME_60400 = "Vess"
+    IJ_NPC_NAME_60403 = "Grungi"
+    IJ_NPC_NAME_60408 = "Logrash"
+    IJ_NPC_NAME_60410 = "Re’than"
+    IJ_NPC_NAME_142343 = "Pedestal de Uldum"
+    IJ_QUEST_NAME_40100 = "Uma Parceria Incomum"
+    IJ_QUEST_OBJECTIVE_40100 =
+        "Encontre Vess, o contato de Magellas, na estalagem de Angra do Butim."
+    IJ_QUEST_NAME_40101 = "Dono Original"
+    IJ_QUEST_OBJECTIVE_40101 =
+        "Recupere o medalhão de Vess com Bannor na ilha a leste de Angra do Butim e devolva-o a Vess."
+    IJ_QUEST_NAME_40102 = "O Que Espreita no Escuro"
+    IJ_QUEST_OBJECTIVE_40102 =
+        "Leve as informações de Vess ao Grão-explorador Magellas no Salão dos Exploradores, em Altaforja."
+    IJ_QUEST_NAME_40103 = "A Corrida"
+    IJ_QUEST_OBJECTIVE_40103 =
+        "Derrote seis Guardiões do Altar nas ruínas do altar titânico no norte da Cratera Un’Goro. Volte a Magellas com a Placa de Uldum."
+    IJ_QUEST_NAME_40104 = "A Expedição Desaparecida"
+    IJ_QUEST_OBJECTIVE_40104 =
+        "Encontre a expedição desaparecida de Magellas no leste do Pântano das Mágoas."
+    IJ_QUEST_NAME_40105 = "Orgulho dos Anões"
+    IJ_QUEST_OBJECTIVE_40105 =
+        "Mate quatro cultistas do Crepúsculo ao norte do Templo Antigo e leve a Segunda Placa de Uldum a Magellas."
+    IJ_QUEST_NAME_40106 = "Os Portões de Uldum"
+    IJ_QUEST_OBJECTIVE_40106 =
+        "Leve as duas Placas de Uldum ao pedestal no Vale dos Vigias, em Tanaris, e ative-o."
+    IJ_QUEST_NAME_40107 = "Guardião da Entrada"
+    IJ_QUEST_OBJECTIVE_40107 =
+        "Derrote Ostarius nos portões de Uldum e depois fale com o Grão-explorador Magellas em Altaforja."
+    IJ_QUEST_NAME_40108 = "O Lobo Solitário"
+    IJ_QUEST_OBJECTIVE_40108 =
+        "Encontre o clarividente Logrash no norte dos Sertões Setentrionais a pedido do Sábio Buscador da Verdade."
+    IJ_QUEST_NAME_40109 = "Cicatrizes do Passado"
+    IJ_QUEST_OBJECTIVE_40109 =
+        "Mate Naxiar no leste de Ashenvale e devolva o totem de lobo a Logrash nos Sertões."
+    IJ_QUEST_NAME_40110 = "Inimigo Invisível"
+    IJ_QUEST_OBJECTIVE_40110 =
+        "Entregue o Couro de Javali Inscrito ao Sábio Buscador da Verdade no Penhasco do Trovão."
+    IJ_QUEST_NAME_40111 = "Com Pressa"
+    IJ_QUEST_OBJECTIVE_40111 =
+        "Derrote seis Guardiões do Altar nas ruínas do altar titânico no norte da Cratera Un’Goro. Volte ao Sábio Buscador da Verdade com a Placa de Uldum."
+    IJ_QUEST_NAME_40112 = "Silêncio Perturbador"
+    IJ_QUEST_OBJECTIVE_40112 =
+        "Encontre o grupo de guerra desaparecido do Sábio Buscador da Verdade no leste do Pântano das Mágoas."
+    IJ_QUEST_NAME_40113 = "O Poder da Horda"
+    IJ_QUEST_OBJECTIVE_40113 =
+        "Mate quatro cultistas do Crepúsculo ao norte do Templo Antigo e leve a Segunda Placa de Uldum ao Sábio Buscador da Verdade."
+    IJ_QUEST_NAME_40114 = "Uldum Aguarda"
+    IJ_QUEST_OBJECTIVE_40114 =
+        "Leve as duas Placas de Uldum ao pedestal no Vale dos Vigias, em Tanaris, e ative-o."
+    IJ_QUEST_NAME_40115 = "Guardião do Portão"
+    IJ_QUEST_OBJECTIVE_40115 =
+        "Derrote Ostarius nos portões de Uldum e depois fale com o Sábio Buscador da Verdade no Penhasco do Trovão."
+    IJ_LOOT_NAME_42180 = "Cristal da Fenda Retorcida"
+    IJ_LOOT_NAME_56085 = "Parte Inferior de um Ídolo Antigo"
+    IJ_LOOT_NAME_18665 = "O Olho da Sombra"
+    IJ_LOOT_NAME_83236 = "Sacola de Suprimentos Vinculada ao Caos"
+    IJ_LOOT_NAME_12717 = "Instruções: Elmo Coração de Leão"
+    IJ_LOOT_NAME_22388 = "Instruções: Perneiras Titânicas"
+
     -- TH
     IJ_DB_RAID_TH_NAME = "Fortaleza Presa de Madeira"
 

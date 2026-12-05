@@ -722,4 +722,11 @@ WORLD.Bosses = {
     }
 }
 
+WORLD.Quests = {
+    IJDB.Q["ostarius_summoning"],
+    IJDB.Q["azuregos_summoning"],
+    IJDB.Q["kazzak_summoning"],
+    IJDB.Q["clackora_summoning"]
+}
+
 IJDB.R.WORLD = WORLD

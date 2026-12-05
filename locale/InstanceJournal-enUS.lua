@@ -6368,6 +6368,8 @@ IJ_DB_RAID_MC_BOSS_11502_DESCRIPTION_environment =
 
 -- MC Loot
 IJ_LOOT_NAME_42178 = "Rite of Resurrection"
+IJ_LOOT_NAME_42180 = "Twisting Rift Crystal"
+IJ_LOOT_NAME_56085 = "Bottom Piece of an Ancient Idol"
 IJ_LOOT_NAME_16812 = "Gloves of Prophecy"
 IJ_LOOT_NAME_16826 = "Nightslayer Gloves"
 IJ_LOOT_NAME_16839 = "Earthfury Gloves"
@@ -9102,6 +9104,80 @@ IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
 IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "Summoning"
 IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
     "Bring a Twisting Rift Crystal from Majordomo Executus’s Cache of the Firelord and 10 Netherrich Demon Blood to Daio the Decrepit in the Blasted Lands."
+IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING =
+    "Expand this entry to follow your faction’s quest chain for activating Ostarius at the Uldum Pedestal in Tanaris."
+IJ_NPC_NAME_15481 = "Spirit of Azuregos"
+IJ_NPC_NAME_2020105 = "Altar of Cla’ckora"
+IJ_NPC_NAME_2020106 = "Mosscovered Chest (cave entrance)"
+IJ_QUEST_NAME_41935 = "Rite of Resurrection"
+IJ_QUEST_OBJECTIVE_41935 =
+    "Take the Rite of Resurrection from Majordomo Executus’s Cache of the Firelord and 10 Blue Dragon Essence to the Spirit of Azuregos in Azshara."
+IJ_QUEST_NAME_41936 = "Twisting Rift Crystal"
+IJ_QUEST_OBJECTIVE_41936 =
+    "Take the Twisting Rift Crystal from Majordomo Executus’s Cache of the Firelord and 10 Netherrich Demon Blood to Daio the Decrepit in the Blasted Lands."
+IJ_QUEST_NAME_41345 = "Altar of an Ancient Evil"
+IJ_QUEST_OBJECTIVE_41345 =
+    "The rough altar gives off an unsettling presence, and a troll lies beside it. Place the Ancient Idol of Cla’ckora, 10 Elemental Water, and 5 Lightning Eels on the altar as an offering."
+IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING =
+    "Collect the three idol pieces in any order. Use one of the pieces to assemble the Ancient Idol of Cla’ckora.\n\nFish up a Glowing Arctic Grayling from the docks at Icepoint Rock and open it for the top piece. Take the tuskarr boat from northern Darkshore to reach the island.\n\nLoot the middle piece from Gahz’ranka in Zul’Gurub. It has a 30% drop chance.\n\nComplete A Mossy Mystery on Tel’Abim for the bottom piece.\n\nOffer the assembled idol, 10 Elemental Water, and 5 Lightning Eels at the Altar of Cla’ckora in Azshara."
+IJ_QUEST_NAME_41346 = "A Mossy Mystery"
+IJ_QUEST_OBJECTIVE_41346 =
+    "Fish up a Barnacle Covered Key on Tel’Abim. Enter the gorilla cave near 56, 43 and follow the right wall to the Mosscovered Chest. Turn in the key at the chest for the bottom piece of the idol."
+IJ_NPC_NAME_5387 = "High Explorer Magellas"
+IJ_NPC_NAME_60400 = "Vess"
+IJ_NPC_NAME_60403 = "Grungi"
+IJ_NPC_NAME_60408 = "Logrash"
+IJ_NPC_NAME_60410 = "Re'than"
+IJ_NPC_NAME_142343 = "Uldum Pedestal"
+IJ_QUEST_NAME_40100 = "Unusual Partnership"
+IJ_QUEST_OBJECTIVE_40100 =
+    "Find Magellas’s contact Vess at the inn in Booty Bay."
+IJ_QUEST_NAME_40101 = "Original Owner"
+IJ_QUEST_OBJECTIVE_40101 =
+    "Recover Vess’s locket from Bannor on the island east of Booty Bay and bring it back to Vess."
+IJ_QUEST_NAME_40102 = "What Lurks in the Dark"
+IJ_QUEST_OBJECTIVE_40102 =
+    "Take Vess’s information to High Explorer Magellas in Ironforge’s Hall of Explorers."
+IJ_QUEST_NAME_40103 = "The Race"
+IJ_QUEST_OBJECTIVE_40103 =
+    "Defeat six Altar Guardians at the Titan’s Ruined Altar in northern Un’Goro Crater. Return to Magellas with the Plate of Uldum."
+IJ_QUEST_NAME_40104 = "The Missing Expedition"
+IJ_QUEST_OBJECTIVE_40104 =
+    "Find Magellas’s missing expedition in the eastern Swamp of Sorrows."
+IJ_QUEST_NAME_40105 = "Pride of the Dwarves"
+IJ_QUEST_OBJECTIVE_40105 =
+    "Kill four Twilight Cultists north of the Temple of Old and take the Second Plate of Uldum back to Magellas."
+IJ_QUEST_NAME_40106 = "Gates of Uldum"
+IJ_QUEST_OBJECTIVE_40106 =
+    "Bring both Plates of Uldum to the pedestal in the Valley of the Watchers in Tanaris and activate it."
+IJ_QUEST_NAME_40107 = "Gate Keeper"
+IJ_QUEST_OBJECTIVE_40107 =
+    "Defeat Ostarius at the gates of Uldum, then report to High Explorer Magellas in Ironforge."
+IJ_QUEST_NAME_40108 = "The Lone Wolf"
+IJ_QUEST_OBJECTIVE_40108 =
+    "Find Farseer Logrash in the northern Barrens on behalf of Sage Truthseeker."
+IJ_QUEST_NAME_40109 = "Scars of the Past"
+IJ_QUEST_OBJECTIVE_40109 =
+    "Slay Naxiar in eastern Ashenvale and return the wolf totem to Logrash in the Barrens."
+IJ_QUEST_NAME_40110 = "Unseen Enemy"
+IJ_QUEST_OBJECTIVE_40110 =
+    "Deliver the Inscribed Boar Pelt to Sage Truthseeker in Thunder Bluff."
+IJ_QUEST_NAME_40111 = "In a Rush"
+IJ_QUEST_OBJECTIVE_40111 =
+    "Defeat six Altar Guardians at the Titan’s Ruined Altar in northern Un’Goro Crater. Return to Sage Truthseeker with the Plate of Uldum."
+IJ_QUEST_NAME_40112 = "Disturbing Silence"
+IJ_QUEST_OBJECTIVE_40112 =
+    "Find Sage Truthseeker’s missing war party in the eastern Swamp of Sorrows."
+IJ_QUEST_NAME_40113 = "Might of the Horde"
+IJ_QUEST_OBJECTIVE_40113 =
+    "Kill four Twilight Cultists north of the Temple of Old and take the Second Plate of Uldum back to Sage Truthseeker."
+IJ_QUEST_NAME_40114 = "Uldum Awaits"
+IJ_QUEST_OBJECTIVE_40114 =
+    "Bring both Plates of Uldum to the pedestal in the Valley of the Watchers in Tanaris and activate it."
+IJ_QUEST_NAME_40115 = "Guardian of the Gate"
+IJ_QUEST_OBJECTIVE_40115 =
+    "Defeat Ostarius at the gates of Uldum, then report to Sage Truthseeker in Thunder Bluff."
+
 IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "Summoning"
 IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
     "Use the Plate of Uldum and the Second Plate of Uldum at the Uldum Pedestal in Tanaris. Accept Gate Keeper (Alliance) or Guardian of the Gate (Horde) to activate Ostarius."
