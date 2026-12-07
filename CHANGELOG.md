@@ -2,6 +2,12 @@
 
 All changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- Replaced generated encounter portraits with renders of the original client models
+
 ## [1.4.11] - 2026-12-07
 
 ### Added
