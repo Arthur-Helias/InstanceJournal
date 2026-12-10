@@ -9977,4 +9977,21 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Espiral de la muerte"
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Fogonazo"
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Canalización de Brazanegra"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603 = "Inflige daño de las Sombras a los jugadores cercanos."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111 =
+        "Envenena al objetivo, reduce su armadura y le inflige daño de Naturaleza en el tiempo."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840 =
+        "Si el aturdimiento sigue activo cuando se produce la explosión, el jugador atrapado explota y muere. Esto deja una nube venenosa dañina y genera cuatro crías nerubianas. Aléjate de la nube y recoge a las crías."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053 =
+        "Envenena a los jugadores cercanos e inflige daño de Naturaleza inmediato y periódico."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407 =
+        "Cuando el Supervisor muere, libera un volley que daña a los jugadores cercanos."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484 =
+        "Envuelve en telaraña y aturde al jugador más lejano dentro del alcance. Si la telaraña sigue activa cuando se produce la explosión, mata a ese jugador."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603 = "Choque de las Sombras"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111 = "Veneno corrosivo"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840 = "Nube de veneno"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053 = "Escupitajo de veneno"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407 = "Salva de descarga de las Sombras"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484 = "Rociada de telaraña"
 end

@@ -9959,4 +9959,21 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Espiral da Morte"
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Golpe Flamejante"
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Canalização das Profundezas Negras"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603 = "Causa dano de Sombra aos jogadores próximos."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111 =
+        "Envenena o alvo, reduz sua armadura e causa dano de Natureza ao longo do tempo."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840 =
+        "Se o atordoamento ainda estiver ativo quando a explosão for disparada, o jogador preso na teia explode e morre. A explosão deixa uma nuvem de veneno que causa dano e invoca quatro filhotes nerubianos. Saia da nuvem e pegue os filhotes."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053 =
+        "Envenena jogadores próximos, causando dano de Natureza imediato e ao longo do tempo."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407 =
+        "Ao morrer, o Supervisor lança uma salva de projéteis que causa dano de Sombra aos jogadores próximos."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484 =
+        "Prende em teia e atordoa o jogador mais distante dentro do alcance. Se a teia ainda estiver ativa quando explodir, o jogador morre."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603 = "Choque Sombrio"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111 = "Veneno Corrosivo"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840 = "Nuvem Venenosa"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053 = "Cuspe Venenoso"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407 = "Salva de Setas Sombrias"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484 = "Jato de Teia"
 end

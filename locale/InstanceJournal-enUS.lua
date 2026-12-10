@@ -9373,6 +9373,23 @@ IJ_DB_RAID_WORLD_BOSS_STORY_12397 = "Kazzak is a battle-hardened doomlord and co
 IJ_DB_RAID_WORLD_BOSS_NAME_16184 = "Nerubian Overseer"
 IJ_DB_RAID_WORLD_BOSS_STORY_16184 =
     "While the scourge of the fallen spider-kingdom is well documented by the Explorers' League, this specific overseer operates entirely in the shadows. Its distinct directives and exact place within the nerubian hierarchy are currently undocumented."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603 = "Shadow Shock"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603 = "Blasts nearby players with Shadow damage."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111 = "Corrosive Poison"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111 =
+    "Poisons the target, reducing their armor and dealing Nature damage over time."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053 = "Venom Spit"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053 = "Poisons nearby players, dealing Nature damage immediately and over time."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484 = "Web Spray"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484 =
+    "Webs and stuns the farthest player within range. If the web is still active when the explosion triggers, it kills that player."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840 = "Poison Cloud"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840 =
+    "The webbed player explodes if the stun is still active when the explosion triggers. This kills the player, leaves a damaging poison cloud, and spawns four Nerublings. Move away from the cloud and pick up the adds."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407 = "Shadow Bolt Volley"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407 =
+    "When the Overseer dies, it releases a volley that deals Shadow damage to nearby players."
+
 IJ_DB_RAID_WORLD_BOSS_NAME_80935 = "Ostarius"
 IJ_DB_RAID_WORLD_BOSS_STORY_80935 =
     "There are no surviving records in the great libraries of Dalaran or Ironforge that speak of Ostarius. The creature exists as a phantom in historical texts, with its motives and capabilities completely unknown to the scholars of the world."

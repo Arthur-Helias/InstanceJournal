@@ -305,7 +305,7 @@ WORLD.Bosses = {
             [5] = {IJDB.I[60490], DropChance = 50}
         }
     },
-    [7] = { -- NOTE: Missing abilities
+    [7] = {
         Id = "16184",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "overseer" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "overseer" .. IMPF,
@@ -315,6 +315,50 @@ WORLD.Bosses = {
         MapCoordinateY = 35.2,
         MapId = IMI.EasternKingdoms,
         MapZoneId = IZI.EasternPlaguelands,
+        Abilities = {
+            [1] = {
+                Id = "20603",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603,
+                Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603
+            },
+            [2] = {
+                Id = "24111",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111,
+                Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111,
+                Flags = {IMAF.Tank, IMAF.Poison}
+            },
+            [3] = {
+                Id = "25053",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053,
+                Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053,
+                Flags = {IMAF.Poison}
+            },
+            [4] = {
+                Id = "29484",
+                Icon = "Spell_Nature_Web",
+                Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484,
+                Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484,
+                Flags = {IMAF.Deadly},
+                SubAbilities = {
+                    [1] = {
+                        Id = "24840",
+                        Icon = "Spell_Nature_NatureTouchDecay",
+                        Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840
+                    }
+                }
+            },
+            [5] = {
+                Id = "28407",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407,
+                Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407,
+                Flags = {IMAF.Important}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[83547], DropChance = 5},
             [2] = {IJDB.I[51730], DropChance = 1},

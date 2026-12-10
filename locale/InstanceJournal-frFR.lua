@@ -10008,4 +10008,21 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Voile mortel"
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Choc de flammes"
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Canalisation de Brassenoire"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603 = "Inflige des dégâts d’Ombre aux joueurs proches."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111 =
+        "Empoisonne la cible, réduit son armure et lui inflige des dégâts de Nature sur la durée."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840 =
+        "Si l’étourdissement est encore actif au moment de l’explosion, le joueur pris dans la toile explose et meurt. Cela laisse un nuage de poison qui inflige des dégâts et fait apparaître quatre jeunes nérubiens. Éloignez-vous du nuage et interceptez-les."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053 =
+        "Empoisonne les joueurs proches et inflige des dégâts de Nature immédiats et périodiques."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407 =
+        "Quand le Surveillant meurt, il libère un volley qui cause des dommages à l'ombre aux joueurs proches."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484 =
+        "Recouvre de toile et étourdit le joueur le plus éloigné à portée. Si la toile est encore active au moment de l’explosion, le joueur meurt."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603 = "Horion d’ombre"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111 = "Poison corrosif"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840 = "Nuage empoisonné"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053 = "Crachat venimeux"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407 = "Salve de Traits de l'ombre"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484 = "Jet de toiles"
 end

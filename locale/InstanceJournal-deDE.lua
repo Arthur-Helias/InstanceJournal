@@ -10016,4 +10016,21 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Todesmantel"
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Flammenstoß"
     IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Tiefschwarze Kanalisierung"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603 = "Fügt Spielern in der Nähe Schattenschaden zu."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111 =
+        "Vergiftet das Ziel, verringert seine Rüstung und fügt ihm im Laufe der Zeit Naturschaden zu."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840 =
+        "Wenn die Betäubung bei der Explosion noch aktiv ist, explodiert der eingesponnene Spieler und stirbt. Dabei entstehen eine schädliche Giftwolke und vier junge Neruber. Verlasst die Giftwolke und fangt die jungen Neruber ab."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053 =
+        "Vergiftet Spieler in der Nähe und fügt ihnen sofort und im Verlauf der Zeit Naturschaden zu."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407 =
+        "Wenn der Aufseher stirbt, gibt er einen Volley frei, der Schatten Schäden an die nahe gelegenen Spieler anrichtet."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484 =
+        "Fesselt und betäubt den am weitesten entfernten Spieler in Reichweite. Ist das Netz bei der Explosion noch aktiv, stirbt dieser Spieler."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603 = "Schattenschock"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111 = "Ätzendes Gift"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840 = "Giftwolke"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053 = "Giftspucke"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407 = "Schattenblitzsalve"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484 = "Netzspray"
 end
