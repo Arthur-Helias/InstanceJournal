@@ -315,20 +315,26 @@ KARA40.Bosses = {
                 Flags = {IMAF.Important}
             },
             [4] = {
+                Id = "51109",
+                Icon = "Spell_Shadow_Possession",
+                Name = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109,
+                Effect = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109
+            },
+            [5] = {
                 Id = "51110",
                 Icon = "Spell_Shadow_SummonVoidWalker",
                 Name = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51110,
                 Effect = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51110,
                 Flags = {IMAF.Important}
             },
-            [5] = {
+            [6] = {
                 Id = "spellschools",
                 Icon = "Spell_Nature_StarFall",
                 Name = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_spellschools,
                 Effect = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_spellschools,
                 Flags = {IMAF.Important}
             },
-            [6] = {
+            [7] = {
                 Id = "51125",
                 Icon = "Spell_Shadow_SummonVoidWalker",
                 Name = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51125,
@@ -344,21 +350,21 @@ KARA40.Bosses = {
                     }
                 }
             },
-            [7] = {
+            [8] = {
                 Id = "8269",
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_8269,
                 Effect = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_8269,
                 Flags = {IMAF.Enrage, IMAF.Tank}
             },
-            [8] = {
+            [9] = {
                 Id = "unstoppableinfernal",
                 Icon = "Spell_Fire_Incinerate",
                 Name = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_unstoppableinfernal,
                 Effect = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_unstoppableinfernal,
                 Flags = {IMAF.Tank}
             },
-            [9] = {
+            [10] = {
                 Id = "medivhshades",
                 Icon = "Spell_Shadow_SummonVoidWalker",
                 Name = IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_medivhshades,

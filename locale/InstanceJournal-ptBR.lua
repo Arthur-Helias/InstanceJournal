@@ -4328,16 +4328,13 @@ if GetLocale() == "ptBR" then
         "Mordida Derretida deixa um efeito cumulativo no alvo que causa dano de Fogo adicional à unidade afetada."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Ovos Incendiários"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
-        "Por volta de 50% de vida, Incindis põe dois ovos pequenos e um grande. Afaste-se antes que eclodam e pegue os adds."
+        "Por volta de 50% de vida, Incindis põe dois ovos pequenos e um grande de uma vez. Afaste-se assim que os ovos aparecerem e pegue os adds quando eclodirem."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Eclosão Flamejante: Ovos Pequenos"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
-        "Cada ovo pequeno eclode após um breve atraso, causa dano de Fogo em até 10 jardas e libera uma Cria de Incindis."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 = "Cada ovo pequeno eclode após um breve intervalo, causando dano de Fogo em até 10 jardas."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Eclosão Flamejante: Ovo Grande"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
-        "O ovo grande eclode junto com os pequenos, causa dano de Fogo em até 10 jardas e libera um add maior com Aura de Pele Flamejante."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 = "O ovo grande eclode junto com os pequenos, causando dano de Fogo em até 10 jardas."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Aura de Pele Flamejante"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
-        "O add maior causa dano de Fogo periódico a jogadores em até 20 jardas. Tanke-o longe do grupo."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 = "O Incendossauro Peleflamejante causa dano de Fogo periodicamente a jogadores a até 20 jardas."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifrão"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "Entre as fileiras dos despertadores de chamas, os supervisores e seus guardas disputam constantemente um status mais elevado entre a hierarquia dos elementais na esperança de ganhar o favor de Ragnaros. Lucifron não é exceção. Ele entrou em confronto com Geenas em diversas ocasiões, principalmente durante seu encarceramento no Plano Elemental. Essa rivalidade agora se estende ao Núcleo Derretido, onde Lucifron espera silenciosamente por sua oportunidade de capitalizar qualquer fraqueza demonstrada pelos outros despertadores de chamas. Lucifron e seus dois guardas Protetores Flamewaker podem ser encontrados vigiando o enorme cão de caça Magmadar, animal de estimação favorito de Ragnaros."
@@ -5914,7 +5911,7 @@ if GetLocale() == "ptBR" then
         "Mantenha os adoradores vivos para que os sacerdotes possam usá-los para remover o Enrage de Faerlina."
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "Abraço da Viúva"
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
-        "Use Controle Mental em um Adorador de Naxxramas e ative o Abraço da Viúva dele assim que Faerlina entrar em Enrage para remover o efeito. A habilidade sacrifica o adorador e bloqueia brevemente os feitiços de Natureza de Faerlina."
+        "Use Controle Mental em um Adorador de Naxxramas e mande-o lançar Abraço da Viúva em Faerlina assim que ela enfurecer. A magia sacrifica o Adorador e bloqueia brevemente as magias de Natureza de Faerlina."
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "Maexxna"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "Uma enorme aranha retirada das profundezas das montanhas de Nortúndria há muitos séculos. Ela foi capturada na terrível cidadela de Naxxramas, onde dá à luz sua ninhada. Ela se alimenta daqueles que são tolos o suficiente para entrar na necrópole, alimentando suas crias com seus cadáveres e produzindo aranha após aranha que Kel'Thuzad usa para seus próprios fins imundos."
@@ -6134,7 +6131,7 @@ if GetLocale() == "ptBR" then
         "Por volta de 40% de vida, Kel'Thuzad começa a chamar os Guardiões da Coroa de Gelo enquanto continua lançando seus feitiços. Pegue os Guardiões e mantenha o dano focado em Kel'Thuzad."
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "Drenagem de Sangue"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
-        "Aumenta o tamanho e o dano de um Guardião a cada acúmulo."
+        "Os guardiões ganham cargas de Drenagem de Sangue ao longo da luta. Cada carga aumenta seu tamanho e o dano que causam. Guardiões próximos podem ganhar cargas adicionais quando Kel’Thuzad ou um guardião mata um jogador."
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "Agrilhoar Morto-vivo"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
         "Sacerdotes podem agrilhoar até três Guardiões ao mesmo tempo. Os tanques ficam com os demais. Agrilhoar um quarto Guardião pode libertar os outros."
@@ -9485,6 +9482,28 @@ if GetLocale() == "ptBR" then
     IJ_NPC_NAME_63019 = "Shovu"
     IJ_QUEST_NAME_2041 = "Fale com Shoni"
     IJ_QUEST_OBJECTIVE_2041 = "Fale com Shoni, o Shilent, em Ventobravo."
+
+    -- Encounter mechanics follow-up
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Cria de Incindis"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "Dois adds pequenos eclodem, um de cada ovo pequeno. Pegue-os assim que saírem."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "Incendossauro Peleflamejante"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 =
+        "Um add grande eclode do ovo grande. Tanke-o longe da raid para limitar o dano da Aura Peleflamejante."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "Ira do Guardião"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 =
+        "Medivh acumula cargas de Ira do Guardião. Fique atento à Fúria de Medivh, que aumenta sua velocidade de lançamento."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "Contrafeitiço"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 =
+        "Interrompe a magia de um jogador e impede que ele lance magias daquela escola por 15 segundos."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "Explosão Arcana"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 = "Causa dano Arcano aos jogadores próximos ao Demônio de Mana. Mantenha os adds longe do grupo."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "Demônios de Mana"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 =
+        "Três Demônios de Mana se juntam a Moam durante a Forma de Pedra. Pegue-os ou controle-os enquanto a raid drena a mana de Moam."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Forma de Pedra: Energizar"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
+        "Em uma luta prolongada, Moam vira pedra, para de atacar e regenera mana. Continue drenando sua mana e controle os Demônios de Mana."
+
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 =
         "Ao chegar a 50% de vida, Velthelaxx causa medo nos jogadores próximos e os faz fugir."
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =

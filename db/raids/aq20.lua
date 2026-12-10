@@ -286,6 +286,36 @@ AQ20.Bosses = {
                 Icon = "Spell_Nature_NaturesWrath",
                 Name = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550,
                 Effect = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550
+            },
+            [4] = {
+                Id = "25685",
+                Icon = "Spell_Nature_Cyclone",
+                Name = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685,
+                Effect = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "15527",
+                        Icon = "Spell_Arcane_TeleportIronForge",
+                        Name = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527,
+                        Effect = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527,
+                        Flags = {IMAF.Tank},
+                        SubAbilities = {
+                            [1] = {
+                                Id = "15122",
+                                Icon = "Spell_Frost_IceShock",
+                                Name = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122,
+                                Effect = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122
+                            },
+                            [2] = {
+                                Id = "25679",
+                                Icon = "Spell_Nature_WispSplode",
+                                Name = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679,
+                                Effect = IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679
+                            }
+                        }
+                    }
+                }
             }
         },
         Loot = {

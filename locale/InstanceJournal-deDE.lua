@@ -4334,16 +4334,16 @@ if GetLocale() == "deDE" then
         "Geschmolzener Biss hinterlässt einen stapelbaren Effekt auf dem Ziel, der der betroffenen Einheit zusätzlichen Feuerschaden zufügt."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Feuereier"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
-        "Bei etwa 50 % Gesundheit legt Incindis zwei kleine und ein großes Ei. Haltet Abstand, bevor sie schlüpfen, und fangt die Gegner ab."
+        "Bei etwa 50% Gesundheit legt Incindis gleichzeitig zwei kleine und ein großes Ei. Entfernt euch, sobald die Eier erscheinen, und fangt die Gegner nach dem Schlüpfen ab."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Feuriges Schlüpfen: Kleine Eier"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
-        "Aus jedem kleinen Ei schlüpft nach kurzer Zeit eine Brut von Incindis. Dabei erleiden Spieler im Umkreis von 10 Metern Feuerschaden."
+        "Jedes kleine Ei schlüpft nach kurzer Zeit und fügt Gegnern im Umkreis von 10 Metern Feuerschaden zu."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Feuriges Schlüpfen: Großes Ei"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
-        "Das große Ei schlüpft zusammen mit den kleinen. Dabei erleiden Spieler im Umkreis von 10 Metern Feuerschaden und ein größerer Gegner mit Flammenhautaura erscheint."
+        "Das große Ei schlüpft zusammen mit den kleinen und fügt Gegnern im Umkreis von 10 Metern Feuerschaden zu."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Flammenhautaura"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
-        "Der größere Gegner fügt Spielern im Umkreis von 20 Metern regelmäßig Feuerschaden zu. Tankt ihn abseits der Gruppe."
+        "Der Flammenhautincendosaurier fügt Spielern im Umkreis von 20 Metern regelmäßig Feuerschaden zu."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifron"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "In den Reihen der Flammenwecker kämpfen Aufseher und ihre Wachen ständig um einen höheren Status in der Hierarchie der Elementargeister, in der Hoffnung, bei Ragnaros Gunst zu erlangen. Lucifron ist keine Ausnahme. Er ist mehrmals mit Gehennas zusammengestoßen, insbesondere während ihrer Inhaftierung auf der Elementarebene. Diese Rivalität hat sich nun auf den geschmolzenen Kern ausgeweitet, wo Lucifron still auf seine Gelegenheit wartet, aus der Schwäche der anderen Flammenmacher Kapital zu schlagen. Lucifron und seine beiden Flamewaker-Beschützer wachen über den riesigen Kernhund Magmadar, das Lieblingshaustier von Ragnaros."
@@ -5922,7 +5922,7 @@ if GetLocale() == "deDE" then
         "Lasst die Anbeter am Leben, damit Priester mit ihrer Hilfe Faerlinas Raserei beenden können."
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "Umarmung der Witwe"
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
-        "Übernehmt einen Naxxramasanbeter mit Gedankenkontrolle und setzt seine Umarmung der Witwe ein, sobald Faerlina in Raserei verfällt, um diese zu beenden. Der Zauber opfert den Anbeter und blockiert kurz Faerlinas Naturzauber."
+        "Übernehmt einen Anbeter von Naxxramas mit Gedankenkontrolle und lasst ihn Umarmung der Witwe auf Faerlina wirken, sobald sie in Wut gerät. Der Zauber opfert den Anbeter und blockiert kurz Faerlinas Naturzauber."
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "Maexxna"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "Eine riesige Spinne, die vor vielen Jahrhunderten aus den Tiefen der Berge Nordends gefangen wurde. Sie wurde in der schrecklichen Zitadelle Naxxramas gefangen genommen, wo sie ihre Brut zur Welt bringt. Sie ernährt sich von denen, die dumm genug sind, die Nekropole zu betreten, füttert ihre Brut mit deren Leichen und produziert eine Spinne nach der anderen, die Kel'Thuzad für seine eigenen bösen Zwecke nutzt."
@@ -6142,7 +6142,7 @@ if GetLocale() == "deDE" then
         "Bei etwa 40 % Gesundheit ruft Kel'Thuzad Wächter von Eiskrone und wirkt seine Zauber weiter. Übernehmt die Wächter und konzentriert den Schaden auf Kel'Thuzad."
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "Blutsauger"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
-        "Erhöht mit jedem Stapel die Größe und den Schaden eines Wächters."
+        "Die Wächter erhalten im Laufe des Kampfes Stapel für „Blutsauger“. Jeder Stapel erhöht ihre Größe und ihren Schaden. Wenn Kel’Thuzad oder ein Wächter einen Spieler tötet, können Wächter in der Nähe zusätzliche Stapel erhalten."
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "Untote fesseln"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
         "Priester können bis zu drei Wächter gleichzeitig fesseln. Tanks übernehmen die übrigen Wächter. Eine vierte Fessel kann die anderen lösen."
@@ -9514,6 +9514,29 @@ if GetLocale() == "deDE" then
     IJ_NPC_NAME_63019 = "Shovu"
     IJ_QUEST_NAME_2041 = "Sprich mit Shoni"
     IJ_QUEST_OBJECTIVE_2041 = "Sprecht mit Shoni dem Shilent in Sturmwind."
+
+    -- Encounter mechanics follow-up
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Ausgeburt von Incindis"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 =
+        "Zwei kleine Gegner schlüpfen, einer aus jedem kleinen Ei. Fangt sie direkt nach dem Schlüpfen ab."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "Flammenhautincendosaurier"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 =
+        "Ein großer Gegner schlüpft aus dem großen Ei. Tankt ihn abseits der Gruppe, um den Schaden seiner Aura zu begrenzen."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "Zorn des Wächters"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 =
+        "Medivh erhält Stapel von Zorn des Wächters. Achtet auf Medivhs Furor, der sein Zaubertempo erhöht."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "Gegenzauber"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 = "Unterbricht den Zauber eines Spielers und sperrt dessen Zauberschule für 15 Sekunden."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "Arkane Explosion"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 =
+        "Fügt Spielern in der Nähe des Manageists Arkanschaden zu. Haltet die Gegner von der Gruppe fern."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "Manageister"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 =
+        "Drei Manageister schließen sich Moam in der Steinform an. Fangt sie ab oder kontrolliert sie, während der Schlachtzug Moams Mana entzieht."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Steinform: Aufladen"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
+        "In einem längeren Kampf erstarrt Moam zu Stein, stellt seine Angriffe ein und regeneriert Mana. Entzieht ihm weiterhin Mana und kümmert euch um die Manageister."
+
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 =
         "Bei 50% Gesundheit versetzt Velthelaxx Spieler in der Nähe in Furcht und lässt sie fliehen."
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =

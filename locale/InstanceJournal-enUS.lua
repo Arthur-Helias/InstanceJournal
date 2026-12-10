@@ -6487,16 +6487,13 @@ IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
     "Molten Bite leaves a stacking effect on its target that causes additional Fire damage to the affected unit."
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Incendic Eggs"
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
-    "At about 50% health, Incindis lays two small eggs and one large egg. Move away before they hatch and pick up the adds."
+    "At about 50% health, Incindis lays two small eggs and one large egg in a single wave. Move away as soon as the eggs appear and pick up the adds when they hatch."
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Fiery Hatching: Small Eggs"
-IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
-    "Each small egg hatches after a short delay, dealing Fire damage within 10 yards and releasing one Spawn of Incindis."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 = "Each small egg hatches after a short delay, dealing Fire damage within 10 yards."
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Fiery Hatching: Large Egg"
-IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
-    "The large egg hatches alongside the small eggs, dealing Fire damage within 10 yards and releasing a larger add with Flameskin Aura."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 = "The large egg hatches alongside the small eggs, dealing Fire damage within 10 yards."
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Flameskin Aura"
-IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
-    "The larger add periodically deals Fire damage to players within 20 yards. Tank it away from the group."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 = "The Flameskin Incendosaur periodically deals Fire damage to players within 20 yards."
 IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifron"
 IJ_DB_RAID_MC_BOSS_STORY_12118 =
     "Among the ranks of the flamewakers, overseers and their guards constantly jockey for higher status among the hierarchy of elementals in hopes of gaining favor with Ragnaros. Lucifron is no exception. He has clashed with Gehennas on several occasions, particularly during their incarceration within the Elemental Plane. This rivalry has now extended to the Molten Core where Lucifron quietly waits for his opportunity to capitalize on any weakness shown by the other flamewakers. Lucifron, and his two Flamewaker Protector guards, can be found watching over the enormous core hound Magmadar, favored pet of Ragnaros."
@@ -8964,7 +8961,7 @@ IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_worshippers =
     "Keep the Worshippers alive so priests can use them to remove Faerlina's Enrage."
 IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "Widow's Embrace"
 IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
-    "Use Mind Control on a Naxxramas Worshipper, then use its Widow's Embrace to remove Faerlina's Enrage as soon as she gains it. The spell sacrifices the Worshipper and briefly blocks Faerlina's Nature spells."
+    "Use Mind Control on a Naxxramas Worshipper, then have it cast Widow's Embrace on Faerlina as soon as she enrages. The spell sacrifices the Worshipper and briefly blocks her Nature spells."
 IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "Maexxna"
 IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
     "A massive spider taken from the depths of Northrend's mountains many ages ago. She was captured within the dread citadel Naxxramas, where she gives birth to her brood. She feasts on those foolish enough to enter the necropolis, feeding her spawn with their corpses and producing spider after spider that Kel'Thuzad uses to his own foul ends."
@@ -9204,7 +9201,7 @@ IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagethree =
     "At about 40% health, Kel'Thuzad starts calling Guardians of Icecrown while continuing to use his spells. Pick up the Guardians and keep damage focused on Kel'Thuzad."
 IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "Blood Tap"
 IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
-    "Increases a Guardian's size and damage with each stack."
+    "Guardians gain Blood Tap stacks as the fight continues. Each stack increases their size and damage. Nearby Guardians can gain additional stacks when Kel’Thuzad or a Guardian kills a player."
 IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "Shackle Undead"
 IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
     "Priests can shackle up to three Guardians at once. Keep the remaining Guardians tanked. Applying a fourth Shackle can free the others."
@@ -14896,3 +14893,24 @@ IJ_NPC_NAME_63019 = "Shovu"
 IJ_LOOT_NAME_58127 = "Hammer of Earthfury"
 IJ_LOOT_NAME_58128 = "Axe of Raging Winds"
 IJ_LOOT_NAME_58129 = "Claw of Tempered Fire"
+
+-- Encounter mechanics follow-up
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Spawn of Incindis"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "Two small adds hatch, one from each small egg. Pick them up when they hatch."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "Flameskin Incendosaur"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 =
+    "One large add hatches from the large egg. Tank it away from the raid to limit damage from Flameskin Aura."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "Guardian's Ire"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 =
+    "Medivh gains stacks of Guardian's Ire. Watch for Medivh's Fury, which increases his casting speed."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "Counterspell"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 =
+    "Interrupts a player's cast and prevents them from casting spells of that school for 15 seconds."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "Arcane Explosion"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 = "Deals Arcane damage to players near the Mana Fiend. Keep the adds away from the group."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "Mana Fiends"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 =
+    "Three Mana Fiends join Moam during Stone Form. Pick them up or control them while the raid drains Moam's mana."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Stone Form: Energize"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
+    "In a prolonged fight, Moam turns to stone, stops attacking, and regenerates mana. Keep draining his mana and handle the Mana Fiends."

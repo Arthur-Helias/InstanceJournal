@@ -4333,16 +4333,14 @@ if GetLocale() == "esES" then
         "Mordisco de magma deja un efecto acumulable en el objetivo que inflige daño de Fuego adicional a la unidad afectada."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Huevos ígneos"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
-        "Alrededor del 50 % de salud, Incindis pone dos huevos pequeños y uno grande. Alejaos antes de que eclosionen y recoged a las crías."
+        "Alrededor del 50% de salud, Incindis pone dos huevos pequeños y uno grande a la vez. Aléjate en cuanto aparezcan y recoge a las criaturas cuando eclosionen."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Eclosión ígnea: huevos pequeños"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
-        "Cada huevo pequeño eclosiona tras un breve retraso, inflige daño de Fuego en un radio de 10 m y libera un Engendro de Incindis."
+        "Cada huevo pequeño eclosiona tras un breve intervalo e inflige daño de Fuego en un radio de 10 m."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Eclosión ígnea: huevo grande"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
-        "El huevo grande eclosiona junto a los pequeños, inflige daño de Fuego en un radio de 10 m y libera una cría mayor con Aura de piel llameante."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 = "El huevo grande eclosiona junto a los pequeños e inflige daño de Fuego en un radio de 10 m."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Aura de piel llameante"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
-        "La cría mayor inflige daño de Fuego periódico a los jugadores en un radio de 20 m. Tanqueadla lejos del grupo."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 = "El incendosaurio inflige periódicamente daño de Fuego a jugadores a un máximo de 20 m."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifrón"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "Entre las filas de los despiertallamas, los supervisores y sus guardias compiten constantemente por un estatus más alto entre la jerarquía de elementales con la esperanza de ganarse el favor de Ragnaros. Lucifron no es una excepción. Ha chocado con Gehennas en varias ocasiones, particularmente durante su encarcelamiento dentro del Plano Elemental. Esta rivalidad ahora se ha extendido al Núcleo Molten, donde Lucifron espera silenciosamente su oportunidad de aprovechar cualquier debilidad mostrada por los otros despiertallamas. Lucifron y sus dos guardias protectores Flamewaker se encuentran vigilando al enorme sabueso central Magmadar, la mascota favorita de Ragnaros."
@@ -5922,7 +5920,7 @@ if GetLocale() == "esES" then
         "Mantén con vida a los adoradores para que los sacerdotes puedan usarlos para quitar el efecto de Enfurecer de Faerlina."
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "Abrazo de la Viuda"
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
-        "Usa Control mental sobre un Adorador de Naxxramas y activa su Abrazo de la Viuda en cuanto Faerlina se enfurezca para eliminar el efecto. La facultad sacrifica al adorador y bloquea brevemente los hechizos de Naturaleza de Faerlina."
+        "Usa Control mental en un Adorador de Naxxramas y haz que lance Abrazo de la viuda sobre Faerlina en cuanto se enfurezca. El hechizo sacrifica al adorador y bloquea brevemente los hechizos de Naturaleza de Faerlina."
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "Maexxna"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "Una enorme araña extraída de las profundidades de las montañas de Rasganorte hace muchos años. Fue capturada dentro de la temible ciudadela Naxxramas, donde da a luz a su prole. Se alimenta de aquellos lo suficientemente tontos como para entrar en la necrópolis, alimentando a sus engendros con sus cadáveres y produciendo araña tras araña que Kel'Thuzad utiliza para sus propios fines asquerosos."
@@ -6142,7 +6140,7 @@ if GetLocale() == "esES" then
         "Alrededor del 40 % de salud, Kel'Thuzad empieza a llamar a los Guardianes de la Corona de Hielo mientras sigue lanzando hechizos. Recogedlos y centrad el daño en Kel'Thuzad."
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "Extracción de sangre"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
-        "Aumenta el tamaño y el daño de un guardián con cada acumulación."
+        "Los guardianes ganan acumulaciones de «Extracción de sangre» a medida que avanza el combate. Cada acumulación aumenta su tamaño y daño. Si Kel’Thuzad o un guardián mata a un jugador, los guardianes cercanos pueden ganar acumulaciones adicionales."
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "Encadenar no-muerto"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
         "Los sacerdotes pueden encadenar a un máximo de tres guardianes a la vez. Los tanques se ocupan de los demás. Encadenar a un cuarto puede liberar a los otros."
@@ -9496,6 +9494,29 @@ if GetLocale() == "esES" then
     IJ_NPC_NAME_63019 = "Shovu"
     IJ_QUEST_NAME_2041 = "Habla con Shoni"
     IJ_QUEST_OBJECTIVE_2041 = "Habla con Shoni la Shilent en Ventormenta."
+
+    -- Encounter mechanics follow-up
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Engendro de Incindis"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "Eclosionan dos criaturas pequeñas, una de cada huevo pequeño. Recógelas en cuanto salgan."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "Incendosaurio Piel de Llama"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 =
+        "Una criatura grande sale del huevo grande. Tanquéala lejos de la banda para limitar el daño de Aura Piel de Llama."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "Ira del Guardián"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 =
+        "Medivh acumula cargas de Ira del Guardián. Vigila la Furia de Medivh, que aumenta su velocidad de lanzamiento."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "Contrahechizo"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 =
+        "Interrumpe el lanzamiento de un jugador y le impide lanzar hechizos de esa escuela durante 15 segundos."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "Explosión Arcana"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 =
+        "Inflige daño Arcano a los jugadores cercanos al demonio de maná. Mantén a las criaturas alejadas de la banda."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "Demonios de maná"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 =
+        "Tres demonios de maná se unen a Moam durante la Forma de Piedra. Recógelos o contrólalos mientras la banda drena su maná."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Forma de Piedra: Energizar"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
+        "En un combate prolongado, Moam se convierte en piedra, deja de atacar y regenera maná. Sigue drenando su maná y controla a los demonios."
+
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 =
         "Al llegar al 50% de salud, Velthelaxx aterroriza a los jugadores cercanos y los hace huir."
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =

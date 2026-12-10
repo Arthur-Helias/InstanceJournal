@@ -4333,16 +4333,16 @@ if GetLocale() == "frFR" then
         "Morsure de magma laisse sur sa cible un effet cumulable qui inflige des dégâts de Feu supplémentaires à l'unité affectée."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Œufs incendiques"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
-        "Vers 50 % de ses points de vie, Incindis pond deux petits œufs et un gros. Éloignez-vous avant l'éclosion et récupérez les créatures qui en sortent."
+        "Vers 50% de points de vie, Incindis pond deux petits œufs et un gros en une seule fois. Éloignez-vous dès leur apparition et récupérez les créatures à l’éclosion."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Éclosion ardente : petits œufs"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
-        "Chaque petit œuf éclot après un court délai, inflige des dégâts de Feu dans un rayon de 10 mètres et libère un rejeton d'Incindis."
+        "Chaque petit œuf éclot après un court délai et inflige des dégâts de Feu dans un rayon de 10 mètres."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Éclosion ardente : gros œuf"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
-        "Le gros œuf éclot en même temps que les petits, inflige des dégâts de Feu dans un rayon de 10 mètres et libère une créature plus grande dotée de l'Aura de peau flamboyante."
+        "Le gros œuf éclot en même temps que les petits et inflige des dégâts de Feu dans un rayon de 10 mètres."
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Aura de peau flamboyante"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
-        "La créature la plus grande inflige périodiquement des dégâts de Feu aux joueurs dans un rayon de 20 mètres. Tankez-la à l'écart du groupe."
+        "L’incendosaure Peau-de-flamme inflige périodiquement des dégâts de Feu aux joueurs à moins de 20 mètres."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifron"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "Dans les rangs des éveilleurs de flammes, les surveillants et leurs gardes se battent constamment pour obtenir un statut plus élevé dans la hiérarchie des élémentaux dans l'espoir de gagner les faveurs de Ragnaros. Lucifron ne fait pas exception. Il a affronté Gehennas à plusieurs reprises, notamment lors de leur incarcération dans le plan élémentaire. Cette rivalité s'est désormais étendue au Molten Core où Lucifron attend tranquillement son opportunité de capitaliser sur toute faiblesse manifestée par les autres éveilleurs de flammes. Lucifron et ses deux gardes Flamewaker Protector veillent sur l'énorme chien de compagnie Magmadar, l'animal préféré de Ragnaros."
@@ -5922,7 +5922,7 @@ if GetLocale() == "frFR" then
         "Gardez les adorateurs en vie pour que les prêtres puissent s’en servir pour dissiper la rage de Faerlina."
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "Étreinte de la veuve"
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
-        "Contrôlez mentalement un Adorateur de Naxxramas, puis utilisez son Étreinte de la veuve pour dissiper la rage de Faerlina dès qu’elle apparaît. Le sort sacrifie l’adorateur et bloque brièvement les sorts de Nature de Faerlina."
+        "Utilisez Contrôle mental sur un Adorateur de Naxxramas, puis faites-lui lancer Étreinte de la veuve sur Faerlina dès qu’elle enrage. Le sort sacrifie l’adorateur et bloque brièvement les sorts de Nature de Faerlina."
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "Maexna"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "Une araignée massive trouvée dans les profondeurs des montagnes du Norfendre il y a bien des siècles. Elle a été capturée dans la redoutable citadelle de Naxxramas, où elle donne naissance à sa progéniture. Elle se régale de ceux qui sont assez stupides pour entrer dans la nécropole, nourrissant ses rejetons avec leurs cadavres et produisant araignée après araignée que Kel'Thuzad utilise à ses propres fins."
@@ -6142,7 +6142,7 @@ if GetLocale() == "frFR" then
         "Vers 40 % de ses points de vie, Kel'Thuzad commence à appeler les gardiens de la Couronne de glace tout en continuant à lancer ses sorts. Récupérez-les et concentrez les dégâts sur Kel'Thuzad."
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "Drain de sang"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
-        "Augmente la taille et les dégâts d’un gardien à chaque cumul."
+        "Les gardiens cumulent des charges de « Drain de sang » au fil du combat. Chaque charge augmente leur taille et leurs dégâts. Si Kel’Thuzad ou un gardien tue un joueur, les gardiens proches peuvent gagner des charges supplémentaires."
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "Entraves des morts-vivants"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
         "Les prêtres peuvent entraver jusqu’à trois gardiens en même temps. Les tanks récupèrent les autres. Une quatrième entrave peut libérer les autres gardiens."
@@ -9512,6 +9512,29 @@ if GetLocale() == "frFR" then
     IJ_NPC_NAME_63019 = "Shovu"
     IJ_QUEST_NAME_2041 = "Parler à Shoni"
     IJ_QUEST_OBJECTIVE_2041 = "Parlez à Shoni le Shilent à Hurlevent."
+
+    -- Encounter mechanics follow-up
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Rejeton d’Incindis"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "Deux petites créatures éclosent, une de chaque petit œuf. Récupérez-les dès l’éclosion."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "Incendosaure Peau-de-flamme"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 =
+        "Une grande créature sort du gros œuf. Tankez-la loin du raid pour limiter les dégâts de son aura."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "Courroux du Gardien"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 =
+        "Medivh accumule des charges de Courroux du Gardien. Surveillez la Fureur de Medivh, qui accélère ses incantations."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "Contresort"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 =
+        "Interrompt l’incantation d’un joueur et l’empêche de lancer des sorts de cette école pendant 15 secondes."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "Explosion des Arcanes"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 =
+        "Inflige des dégâts des Arcanes aux joueurs proches du démon de mana. Tenez ces créatures à l’écart du groupe."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "Démons de mana"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 =
+        "Trois démons de mana rejoignent Moam pendant sa Forme de pierre. Récupérez-les ou contrôlez-les pendant que le raid draine son mana."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Forme de pierre : Énergisation"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
+        "Quand le combat se prolonge, Moam se change en pierre, cesse d’attaquer et régénère son mana. Continuez à drainer son mana et gérez les démons."
+
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 =
         "À 50% de ses points de vie, Velthelaxx terrorise les joueurs proches et les fait fuir."
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =

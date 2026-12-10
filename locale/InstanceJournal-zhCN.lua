@@ -6178,17 +6178,13 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
         "熔火撕咬在目标身上留下可叠加的效果，对受影响的单位造成额外火焰伤害。"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "火焰蛋"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
-        "因辛迪斯在生命值约为50%时产下两枚小蛋和一枚大蛋。在孵化前远离，并接住出现的小怪。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs = "因森迪斯在生命值约50%时一次产下两枚小蛋和一枚大蛋。蛋一出现就远离，孵化时接住小怪。"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "烈焰孵化：小蛋"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
-        "每枚小蛋在短暂延迟后孵化，对10码内造成火焰伤害，并放出一只因辛迪斯之嗣。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 = "每枚小蛋在短暂延迟后孵化，对10码内的敌人造成火焰伤害。"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "烈焰孵化：大蛋"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
-        "大蛋与小蛋一同孵化，对10码内造成火焰伤害，并放出一只带有焰皮光环的较大型小怪。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 = "大蛋与小蛋一同孵化，对10码内的敌人造成火焰伤害。"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "焰皮光环"
-    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
-        "较大型的小怪会周期性地对20码内的玩家造成火焰伤害。把它拉离团队。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 = "火肤焚化龙会周期性对20码内的玩家造成火焰伤害。"
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "鲁西弗隆"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "在火焰唤醒者的队伍中，监督者和他们的守卫不断地在元素等级中争夺更高的地位，希望赢得拉格纳罗斯的青睐。路西弗隆也不例外。他曾多次与地狱火族发生冲突，尤其是在元素位面被监禁期间。这场竞争现在已经扩展到了熔火之心，路西弗隆静静地等待机会，利用其他火焰唤醒者表现出的任何弱点。路西弗隆和他的两名烈焰守护者守卫正在监视拉格纳罗斯最喜爱的宠物——巨大的核心猎犬玛格玛达尔。"
@@ -8647,8 +8643,7 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_worshippers =
         "让膜拜者存活，以便牧师利用他们解除法琳娜的激怒。"
     IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "黑女巫的拥抱"
-    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
-        "对一名纳克萨玛斯膜拜者使用精神控制。法琳娜进入激怒状态后，立即使用该膜拜者的黑女巫的拥抱解除激怒。该技能会牺牲膜拜者，并短暂封锁法琳娜的自然法术。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 = "对一名纳克萨玛斯膜拜者使用精神控制，并在法琳娜激怒后立即让其对她施放黑女巫的拥抱。该法术会牺牲膜拜者，并短时间封锁法琳娜的自然系法术。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "迈克斯纳"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "许多年前从诺森德山脉深处捕获的一只巨大蜘蛛。她在可怕的纳克萨玛斯城堡中被俘虏，并在那里生下了她的孩子。她以那些愚蠢到进入墓地的人为食，用他们的尸体喂养她的后代，并生产出一只又一只蜘蛛，克尔苏加德利用这些蜘蛛来达到自己的肮脏目的。"
@@ -8886,7 +8881,7 @@ if GetLocale() == "zhCN" then
         "生命值降到约40%时，克尔苏加德开始召唤寒冰皇冠卫士，同时继续施法。接住卫士，并集中攻击克尔苏加德。"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "鲜血分流"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
-        "每层效果都会增加一名守护者的体型和伤害。"
+        "战斗期间，守护者会叠加鲜血分流。每层都会使其体型变大、伤害提高。克尔苏加德或守护者击杀玩家时，附近的守护者可以获得额外层数。"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "束缚亡灵"
     IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
         "牧师可以同时束缚最多三名守护者。由坦克拉住其余守护者。束缚第四名守护者可能会解除其他守护者的束缚。"
@@ -14541,6 +14536,23 @@ if GetLocale() == "zhCN" then
     IJ_NPC_NAME_63019 = "绍武"
     IJ_QUEST_NAME_2041 = "与肖尼交谈"
     IJ_QUEST_OBJECTIVE_2041 = "与暴风城的沉默者肖尼交谈。"
+
+    -- Encounter mechanics follow-up
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "因森迪斯的子嗣"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "每枚小蛋孵化出一只小怪，共两只。孵化后立即接住它们。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "火肤焚化龙"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 = "大蛋孵化出一只大型小怪。将它拉离团队，以减少烈焰之肤光环造成的伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "守护者之怒"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 = "麦迪文会叠加守护者之怒。留意能加快其施法速度的麦迪文之怒。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "法术反制"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 = "打断一名玩家的施法，并使其在15秒内无法施放该系法术。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "魔爆术"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 = "对法力恶魔附近的玩家造成奥术伤害。将小怪拉离团队。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "法力恶魔"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 = "莫阿姆进入石化形态时，三只法力恶魔加入战斗。团队抽取莫阿姆的法力时，接住或控制它们。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "石化形态：充能"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 = "战斗持续较久时，莫阿姆变成石像，停止攻击并恢复法力。继续抽取他的法力并处理法力恶魔。"
+
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 = "生命值降至50%时，维尔瑟拉克斯会恐惧附近的玩家，使其逃跑。"
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 = "生命值降至20%时，维尔瑟拉克斯的攻击速度和物理伤害提高。"
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "恐惧嚎叫"
