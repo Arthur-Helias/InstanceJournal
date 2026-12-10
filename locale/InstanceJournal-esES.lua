@@ -9874,4 +9874,86 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 =
         "Maldice a los jugadores cercanos, reduciendo sus posibilidades de golpear."
     IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Maldición de alma en pena"
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_EFFECT_3393 = "Drena salud del objetivo y sana a Dagar."
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_NAME_3393 = "Consumir carne"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_10101 = "Ofrece daños físicos y devuelve el objetivo."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11433 =
+        "Crea una zona que inflige daño periódico de las Sombras. Sal de la zona afectada."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11660 =
+        "Lanza un proyectil mágico contra un jugador e inflige daño de las Sombras."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_10101 = "Repeler"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11433 = "Muerte y descomposición"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11660 = "Descarga de las Sombras"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_13704 = "Aterroriza a los jugadores cercanos y los hace huir."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_22574 = "Inflige daño de las Sombras al objetivo."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_47386 =
+        "Canaliza un hechizo que inflige daño de las Sombras a un jugador y ralentiza su movimiento."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_7713 = "Maldice a los jugadores cercanos, reduciendo sus atributos."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_13704 = "Alarido psíquico"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_22574 = "Golpe oscuro"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_47386 = "Tortura mental"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_7713 = "Lamento de los muertos"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_11990 =
+        "Canaliza una lluvia de fuego que daña a los jugadores en el área objetivo. Sal de la zona afectada."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_17631 = "Ofrece daños a los jugadores cercanos, los golpea y quema mana."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_18270 =
+        "Infecta a un jugador y le inflige daño de Naturaleza al instante y en el tiempo."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_11990 = "Lluvia de Fuego"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_17631 = "Lamento de almas"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_18270 = "Peste oscura"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_16497 =
+        "Arroja una bomba que daña y aturdía a los jugadores en el área objetivo."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_20299 = "Inflige daño de Naturaleza a los jugadores en un cono frontal."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_52422 = "Golpea al objetivo con un ataque de mezcla de rayos."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_16497 = "Bomba de aturdimiento"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_20299 = "Relámpago bifurcado"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_52422 = "Golpe de relámpago"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_10159 =
+        "Transa los daños de Frost en un cono frontal y ralentiza a los jugadores afectados."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_30093 =
+        "Canaliza una ventisca que inflige daño de Escarcha periódico en el área objetivo. Sal de la zona afectada."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_44100 =
+        "Al llegar al 50% de salud, Theodorus invoca un elemental que se une al combate."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_8406 = "Trata de daños fríos y ralentiza el movimiento del objetivo."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_10159 = "Cono de frío"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_30093 = "Ventisca"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_44100 = "Invocar elemental"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_8406 = "Descarga de Escarcha"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_11829 =
+        "Trata de daños por incendio en un área y deja llamas que continúan quemando a los jugadores que se quedan dentro."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_15859 =
+        "Temporalmente toma el control de un jugador y ralentiza sus ataques de mezcla."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_27641 = "Aterroriza a los jugadores afectados y los hace huir."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_11829 = "Fogonazo"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_15859 = "Dominar mente"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_27641 = "Miedo"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44041 =
+        "Ofrece daño físico a un jugador dentro del rango de combate y le da vuelta."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44042 =
+        "Eldermaw cura con el tiempo y gana armadura y resistencia mágica durante Call of the Primordial."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44043 =
+        "Al llegar al 50% de salud, Eldermaw llama a varios crocoliscos y comienza a regenerarse. El tanque debe interceptarlos cuando lleguen."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44041 = "Coletazo"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44042 = "Regeneración primigenia"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44043 = "Llamada del primigenio"
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_EFFECT_44050 =
+        "Infecta a los jugadores cercanos con una enfermedad que inflige daño de Naturaleza en el tiempo."
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_NAME_44050 = "Moho putrefacto"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_21070 =
+        "Crea una nube que inflige daño de Naturaleza en el tiempo a los jugadores que permanecen dentro."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_6907 = "Enferma a un jugador, ralentiza su movimiento y ataca en la mezcla."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_21070 = "Nube nociva"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_6907 = "Limo enfermo"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_11712 =
+        "Ighal'for maldice a un jugador, haciendo daño a la Sombra con el tiempo."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_6789 =
+        "Ighal'for hace daño a las sombras, brevemente teme a un jugador, y se cura."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8423 =
+        "Ighal'for hace daño por incendio en un área y deja llamas que continúan quemando a los jugadores que se quedan dentro."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8734 =
+        "Por debajo del 25% de salud, Ighal'for se vuelve inatacable y canaliza un hechizo en el altar. Acaba con las oleadas de diablillos abisales hasta que Mergothid entre en combate e Ighal'for vuelva a ser vulnerable."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_11712 = "Maldición de agonía"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Espiral de la muerte"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Fogonazo"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Canalización de Brazanegra"
 end

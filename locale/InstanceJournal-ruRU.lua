@@ -10153,4 +10153,84 @@ if GetLocale() == "ruRU" then
     IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609 = "Парализующий яд"
     IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 = "Проклинает близлежащих игроков, снижая их шансы на удары."
     IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Проклятие банши"
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_EFFECT_3393 = "Вытягивает здоровье цели, исцеляя Дагара."
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_NAME_3393 = "Пожирание плоти"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_10101 = "Наносит физический ущерб и удерживает цель."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11433 =
+        "Создаёт область, периодически наносящую урон от магии Тьмы. Выйдите из зоны поражения."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11660 = "Выпускает в игрока магический заряд, нанося урон от магии Тьмы."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_10101 = "Отбрасывание"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11433 = "Смерть и разложение"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11660 = "Стрела Тьмы"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_13704 = "Обращает ближайших игроков в бегство."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_22574 = "Наносит цели урон от магии Тьмы."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_47386 =
+        "Поддерживает заклинание, наносящее игроку урон от магии Тьмы и замедляющее его передвижение."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_7713 = "Проклинает близлежащих игроков, уменьшая их качества."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_13704 = "Ментальный крик"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_22574 = "Темный удар"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_47386 = "Пытка разума"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_7713 = "Стон мертвецов"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_11990 =
+        "Поддерживает огненный ливень, наносящий урон игрокам в выбранной области. Выйдите из зоны поражения."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_17631 =
+        "Наносит тень ущерба близлежащим игрокам, отбивает их и сжигает ману."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_18270 =
+        "Заражает игрока, нанося урон от сил природы сразу и с течением времени."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_11990 = "Огненный ливень"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_17631 = "Вопль душ"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_18270 = "Темная чума"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_16497 =
+        "Бросает бомбу, которая повреждает и ошеломляет игроков в целевой зоне."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_20299 = "Наносит игрокам в конусе перед заклинателем урон от сил природы."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_52422 = "Нападает на цель молниеносной атакой."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_16497 = "Оглушающая бомба"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_20299 = "Раздвоенная молния"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_52422 = "Удар молнии"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_10159 =
+        "Устраняет Frost ущерб в фронтальном конусе и замедляет пораженных игроков."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_30093 =
+        "Поддерживает снежную бурю, периодически наносящую урон от магии льда в выбранной области. Выйдите из зоны поражения."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_44100 =
+        "При 50% здоровья Теодорус призывает элементаля, который вступает в бой."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_8406 = "Устраняет Frost ущерб и замедляет движение цели."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_10159 = "Конус холода"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_30093 = "Снежная буря"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_44100 = "Призыв элементаля"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_8406 = "Ледяная стрела"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_11829 =
+        "Огонь ущерба в районе и оставляет пламени, которые продолжают сжигать игроков, которые остаются внутри."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_15859 = "Он временно контролирует игрока и замедляет его атаки."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_27641 = "Обращает поражённых игроков в бегство."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_11829 = "Огненный столб"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_15859 = "Подчинение разума"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_27641 = "Страх"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44041 =
+        "Наносит физический ущерб игроку в пределах досягаемости и отбивает его."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44042 =
+        "Старик исцеляется со временем и набирает брони и магическое сопротивление во время Звонка Первобытного."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44043 =
+        "При 50% здоровья Элдермо призывает кроколисков и начинает восстанавливать здоровье. Танк должен перехватить их при появлении."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44041 = "Удар хвостом"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44042 = "Первозданная регенерация"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44043 = "Зов Первозданного"
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_EFFECT_44050 =
+        "Заражает ближайших игроков болезнью, наносящей урон от сил природы с течением времени."
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_NAME_44050 = "Гниющая плесень"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_21070 =
+        "Создаёт облако, наносящее урон от сил природы с течением времени игрокам внутри него."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_6907 = "Заболевает игрока, замедляет его движение и сопровождает нападения."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_21070 = "Ядовитое облако"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_6907 = "Заражённая слизь"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_11712 = "Игорь проклянет игрока, нанося теневой ущерб со временем."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_6789 =
+        "Игаль зарабатывает тенью, ненадолго боится игрока, и сам себя исцеляет."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8423 =
+        "Игаль заносит ущерб от пожара в районе и оставляет пламя, которое продолжает сжигать игроков, которые остаются внутри."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8734 =
+        "При здоровье ниже 25% Игхал’фор становится недоступен для атаки и поддерживает заклинание у алтаря. Уничтожайте волны бесов Пустоты, пока Мерготид не вступит в бой и Игхал’фор снова не станет доступен для атаки."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_11712 = "Проклятие агонии"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Лик смерти"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Огненный столб"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Поддержание чар Непроглядной Пучины"
 end

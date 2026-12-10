@@ -5644,6 +5644,82 @@ IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Remains of the Innocent"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62670 =
     "This haunting abomination was born from the cruel intent of the Shadow Council, manifesting as a mass of tormented young souls. O'jin and other sensitive spirits can hear the cries of these poor children, who were used as raw materials for the Council's vile experiments. Only by slaying this abomination can the innocent souls finally be set free.\n\nThe creature leaves behind a small wooden sword, badly corroded by the ooze. Part of the name engraved on its hilt can still be read."
 
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_10101 = "Knock Away"
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_10101 = "Deals Physical damage and knocks the target back."
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11433 = "Death & Decay"
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11433 =
+    "Creates a zone that deals Shadow damage over time. Move out of the affected area."
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11660 = "Shadow Bolt"
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11660 = "Hurls a bolt that deals Shadow damage."
+IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_NAME_3393 = "Consume Flesh"
+IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_EFFECT_3393 = "Drains health from the target, healing Dagar."
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_8406 = "Frostbolt"
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_8406 = "Deals Frost damage and slows the target's movement."
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_10159 = "Cone of Cold"
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_10159 = "Deals Frost damage in a frontal cone and slows affected players."
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_30093 = "Blizzard"
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_30093 =
+    "Channels a blizzard that deals Frost damage over time in the targeted area. Move out of the affected area."
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_44100 = "Summon Elemental"
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_44100 = "At 50% health, Theodorus summons an elemental to join the fight."
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_7713 = "Wailing Dead"
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_7713 = "Curses nearby players, reducing their attributes."
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_13704 = "Psychic Scream"
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_13704 = "Fears nearby players, causing them to flee."
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_22574 = "Dark Strike"
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_22574 = "Strikes the target for Shadow damage."
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_47386 = "Mind Flay"
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_47386 = "Channels Shadow damage into a player and slows their movement."
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_16497 = "Stun Bomb"
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_16497 = "Throws a bomb that damages and stuns players in the targeted area."
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_20299 = "Forked Lightning"
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_20299 = "Deals Nature damage in a frontal cone."
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_52422 = "Lightning Strike"
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_52422 = "Strikes the target with a lightning-infused melee attack."
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_11990 = "Rain of Fire"
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_11990 =
+    "Channels a rain of fire that damages players in the targeted area. Move out of the affected area."
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_17631 = "Wail of Souls"
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_17631 =
+    "Deals Shadow damage to nearby players, knocks them back, and burns mana."
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_18270 = "Dark Plague"
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_18270 = "Infects a player, dealing Nature damage immediately and over time."
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_11829 = "Flamestrike"
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_11829 =
+    "Deals Fire damage in an area and leaves flames that continue to burn players who stay inside."
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_15859 = "Dominate Mind"
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_15859 = "Temporarily takes control of a player and slows their melee attacks."
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_27641 = "Fear"
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_27641 = "Fears affected players, causing them to flee."
+IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_NAME_44050 = "Decaying Mold"
+IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_EFFECT_44050 =
+    "Infects nearby players with a disease that deals Nature damage over time."
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44041 = "Tail Slap"
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44041 =
+    "Deals Physical damage to a player within melee range and knocks them back."
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44042 = "Primordial Regeneration"
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44042 =
+    "Eldermaw heals over time and gains armor and magic resistance during Call of the Primordial."
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44043 = "Call of the Primordial"
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44043 =
+    "At 50% health, Eldermaw calls crocolisks into the fight and begins to regenerate. Pick up the adds as they arrive."
+IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_6907 = "Diseased Slime"
+IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_6907 = "Diseases a player, slowing their movement and melee attacks."
+IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_21070 = "Noxious Cloud"
+IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_21070 =
+    "Creates a cloud that deals Nature damage over time to players who stand in it."
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Death Coil"
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_6789 =
+    "Ighal'for deals Shadow damage, briefly fears a player, and heals himself."
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Flamestrike"
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8423 =
+    "Ighal'for deals Fire damage in an area and leaves flames that continue to burn players who stay inside."
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Blackfathom Channeling"
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8734 =
+    "Below 25% health, Ighal'for becomes unattackable and channels at the altar. Deal with the waves of Nether Imps until Mergothid joins the fight and Ighal'for becomes attackable again."
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_11712 = "Curse of Agony"
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_11712 = "Ighal'for curses a player, dealing Shadow damage over time."
+
 -- SWR Loot
 IJ_LOOT_NAME_58135 = "Dagger of Whispered Madness"
 IJ_LOOT_NAME_58136 = "Shadeweave Drape"

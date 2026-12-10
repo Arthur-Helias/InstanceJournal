@@ -9901,4 +9901,88 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609 = "Poison paralysant"
     IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 = "Maudit les joueurs proches, réduisant leur chance de frapper."
     IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Malédiction de la banshee"
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_EFFECT_3393 = "Draine la vie de la cible et soigne Dagar."
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_NAME_3393 = "Dévorer la chair"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_10101 = "Fait des dégâts physiques et renverse la cible."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11433 =
+        "Crée une zone qui inflige des dégâts d’Ombre sur la durée. Sortez de la zone touchée."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11660 =
+        "Lance un projectile magique sur un joueur et lui inflige des dégâts d’Ombre."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_10101 = "Repousser"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11433 = "Mort et décomposition"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11660 = "Trait de l’ombre"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_13704 = "Terrorise les joueurs proches et les fait fuir."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_22574 = "Inflige des dégâts d’Ombre à la cible."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_47386 =
+        "Canalise un sort qui inflige des dégâts d’Ombre à un joueur et ralentit ses déplacements."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_7713 = "Maudit les joueurs proches, réduisant leurs attributs."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_13704 = "Cri psychique"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_22574 = "Frappe sombre"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_47386 = "Fouet mental"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_7713 = "Plainte des morts"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_11990 =
+        "Canalise une pluie de feu qui blesse les joueurs dans la zone ciblée. Sortez de la zone touchée."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_17631 =
+        "Il fait des dégâts à des joueurs proches, les renverse et brûle de la mana."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_18270 =
+        "Infecte un joueur et lui inflige des dégâts de Nature à l’impact et sur la durée."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_11990 = "Pluie de feu"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_17631 = "Lamentation des âmes"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_18270 = "Peste noire"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_16497 =
+        "Jete une bombe qui endommage et stupéfie les joueurs dans la zone cible."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_20299 =
+        "Inflige des dégâts de Nature aux joueurs dans un cône devant le lanceur."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_52422 = "Il frappe la cible avec une attaque de combat."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_16497 = "Bombe étourdissante"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_20299 = "Éclair multiple"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_52422 = "Frappe de foudre"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_10159 =
+        "Détermine les dégâts de Frost dans un cône frontal et ralentit les joueurs affectés."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_30093 =
+        "Canalise un blizzard qui inflige des dégâts de Givre sur la durée dans la zone ciblée. Sortez de la zone touchée."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_44100 =
+        "À 50% de ses points de vie, Theodorus invoque un élémentaire qui rejoint le combat."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_8406 = "Il résout les dégâts de Frost et ralentit le mouvement de la cible."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_10159 = "Cône de froid"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_30093 = "Blizzard"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_44100 = "Invocation d’un élémentaire"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_8406 = "Éclair de givre"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_11829 =
+        "Traite les dégâts causés par un incendie dans une zone et laisse des flammes qui continuent de brûler les joueurs qui restent à l'intérieur."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_15859 =
+        "Temporairement prend le contrôle d'un joueur et ralentit leurs attaques de combat."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_27641 = "Terrorise les joueurs touchés et les fait fuir."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_11829 = "Choc de flammes"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_15859 = "Domination mentale"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_27641 = "Peur"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44041 =
+        "Fait des dommages physiques à un joueur à portée de combat et le renverse."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44042 =
+        "Eldermaw guérit au fil du temps et gagne de l'armure et de la résistance magique pendant l'appel du Primordial."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44043 =
+        "À 50% de ses points de vie, Eldermaw appelle des crocilisques en renfort et commence à se régénérer. Le tank doit les intercepter à leur arrivée."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44041 = "Coup de queue"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44042 = "Régénération primordiale"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44043 = "Appel du Primordial"
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_EFFECT_44050 =
+        "Infecte les joueurs proches avec une maladie qui inflige des dégâts de Nature sur la durée."
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_NAME_44050 = "Moisissure putride"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_21070 =
+        "Crée un nuage qui inflige des dégâts de Nature sur la durée aux joueurs qui y restent."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_6907 = "Maladie un joueur, ralentit son mouvement et attaque."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_21070 = "Nuage nocif"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_6907 = "Limon contaminé"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_11712 =
+        "J'ai même maudit un joueur, causant des dommages à l'ombre au fil du temps."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_6789 =
+        "Il fait des dégâts à l'ombre, craint brièvement un joueur et se guérit."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8423 =
+        "Ighal'for fait des dégâts par incendie dans une zone et laisse des flammes qui continuent à brûler les joueurs qui restent à l'intérieur."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8734 =
+        "Sous 25% de ses points de vie, Ighal'for devient impossible à attaquer et canalise un sort à l’autel. Éliminez les vagues de diablotins du Néant jusqu’à ce que Mergothid rejoigne le combat et qu’Ighal'for redevienne attaquable."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_11712 = "Malédiction d’agonie"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Voile mortel"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Choc de flammes"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Canalisation de Brassenoire"
 end

@@ -9909,4 +9909,88 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 =
         "Verflucht die Spieler in der Nähe und verringert die Chance, zu treffen."
     IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Bansheefluch"
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_EFFECT_3393 = "Entzieht dem Ziel Gesundheit und heilt damit Dagar."
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_NAME_3393 = "Fleisch verzehren"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_10101 = "Körperliche Schäden anrichten und das Ziel zurückschlagen."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11433 =
+        "Erschafft einen Bereich, der regelmäßig Schattenschaden verursacht. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11660 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_10101 = "Wegschlagen"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11433 = "Tod & Verfall"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11660 = "Schattenblitz"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_13704 = "Versetzt Spieler in der Nähe in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_22574 = "Fügt dem Ziel Schattenschaden zu."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_47386 =
+        "Kanalisiert einen Zauber, der einem Spieler Schattenschaden zufügt und seine Bewegung verlangsamt."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_7713 = "Verflucht die Spieler in der Nähe und verringert ihre Attribute."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_13704 = "Psychischer Schrei"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_22574 = "Dunkler Schlag"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_47386 = "Gedankenschinden"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_7713 = "Klagende Tote"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_11990 =
+        "Kanalisiert einen Feuerregen, der Spielern im Zielgebiet Schaden zufügt. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_17631 =
+        "Verursacht Schattenschäden für die Spieler in der Nähe, schlägt sie zurück und verbrennt Mana."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_18270 =
+        "Infiziert einen Spieler und verursacht sofort sowie im Laufe der Zeit Naturschaden."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_11990 = "Feuerregen"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_17631 = "Klage der Seelen"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_18270 = "Dunkle Seuche"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_16497 =
+        "Wirft eine Bombe, die die Spieler im Zielgebiet beschädigt und stört."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_20299 = "Fügt Spielern in einem Kegel vor dem Zauberwirker Naturschaden zu."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_52422 = "Schlägt das Ziel mit einem Blitzschlag."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_16497 = "Betäubungsbombe"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_20299 = "Gegabelter Blitz"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_52422 = "Blitzschlag"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_10159 =
+        "Frost beschädigt einen Vorderkegel und verlangsamt die betroffenen Spieler."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_30093 =
+        "Kanalisiert einen Blizzard, der im Zielgebiet regelmäßig Frostschaden verursacht. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_44100 =
+        "Bei 50% Gesundheit beschwört Theodorus einen Elementar, der in den Kampf eingreift."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_8406 = "Frost beschädigt und verlangsamt die Bewegung des Ziels."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_10159 = "Kältekegel"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_30093 = "Schneesturm"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_44100 = "Elementar beschwören"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_8406 = "Frostblitz"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_11829 =
+        "Brennschäden in einer Gegend verursacht und Flammen hinterlässt, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_15859 =
+        "Er übernimmt vorübergehend die Kontrolle über einen Spieler und verlangsamt die Angriffe."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_27641 = "Versetzt betroffene Spieler in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_11829 = "Flammenstoß"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_15859 = "Gedankenkontrolle"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_27641 = "Furcht"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44041 =
+        "Körperliche Schäden an einem Spieler innerhalb der Strecke und schlägt ihn zurück."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44042 =
+        "Eldermaw heilt im Laufe der Zeit und gewinnt Rüstung und magischen Widerstand während des Call of the Primordial."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44043 =
+        "Bei 50% Gesundheit ruft Eldermaw Krokilisken in den Kampf und beginnt sich zu regenerieren. Fangt die Krokilisken bei ihrer Ankunft ab."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44041 = "Schwanzhieb"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44042 = "Urtümliche Regeneration"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44043 = "Ruf des Urtümlichen"
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_EFFECT_44050 =
+        "Infiziert nahe Spieler mit einer Krankheit, die im Laufe der Zeit Naturschaden verursacht."
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_NAME_44050 = "Fauler Schimmel"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_21070 =
+        "Erschafft eine Wolke, die Spielern im Inneren im Laufe der Zeit Naturschaden zufügt."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_6907 =
+        "Er erkrankt einen Spieler, verlangsamt seine Bewegung und begleitet seine Angriffe."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_21070 = "Giftwolke"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_6907 = "Verseuchter Schleim"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_11712 =
+        "Ich halte einen Spieler für verflucht und verursache Schattenschaden im Laufe der Zeit."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_6789 =
+        "Ighal'for verursacht Schattenschäden, fürchtet kurz einen Spieler und heilt sich."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8423 =
+        "Ighal'for verursacht Brandschäden in einer Gegend und hinterlässt Flammen, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8734 =
+        "Unter 25% Gesundheit wird Ighal'for unangreifbar und kanalisiert einen Zauber am Altar. Bekämpft die Wellen von Netherwichteln, bis Mergothid eingreift und Ighal'for wieder angreifbar wird."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_11712 = "Fluch der Pein"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Todesmantel"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Flammenstoß"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Tiefschwarze Kanalisierung"
 end
