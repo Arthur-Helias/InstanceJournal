@@ -2378,7 +2378,7 @@ IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22691 =
     "Disarms an enemy for 6 sec."
 IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "Alzzin’s Minions"
 IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-    "Alzzin’s Minions join the fight and attack the group. Be ready to pick them up."
+    "At around 45% health, the wall crumbles and Alzzin’s Minions join the fight. Pick them up as they enter."
 
 -- Isalien
 IJ_DB_DUNGEON_DME_BOSS_NAME_16097 = "Isalien"
@@ -2430,6 +2430,15 @@ IJ_DB_DUNGEON_DME_BOSS_STORY_14327 =
 IJ_DB_DUNGEON_DME_BOSS_NAME_11492 = "Alzzin the Wildshaper"
 IJ_DB_DUNGEON_DME_BOSS_STORY_11492 =
     "Alzzin the Wildshaper was not always the creature that now festers within Dire Maul. Once a druid of Hyjal and a bearer of the very title he still claims, he has become a twisted mockery of the ideals he once upheld. Now counted among the satyrs, Alzzin seeks nothing less than the total corruption of Feralas. Within the Shrine of Eldretharr, he has bound ancient spirits to his will, drawing upon the vitality of the forest to shape and control it as he pleases. Where he once nurtured life, he now perverts it, turning the wilds into an extension of his own corruption."
+
+IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Shoot"
+IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Fires a shot that deals Physical damage."
+IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "Thorns"
+IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 =
+    "While in satyr form, Alzzin can shield himself with thorns that deal Nature damage to melee attackers."
+IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Riptide"
+IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 =
+    "Deals Frost damage to nearby players, knocks them back, and disarms them."
 
 -- DME Loot
 IJ_LOOT_NAME_18267 = "Recipe: Runn Tum Tuber Surprise"

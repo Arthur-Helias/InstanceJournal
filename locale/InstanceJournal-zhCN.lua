@@ -2466,7 +2466,7 @@ if GetLocale() == "zhCN" then
         "缴械一名敌人，持续6秒。"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "奥兹恩的爪牙"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-        "奥兹恩的爪牙加入战斗并攻击队伍。做好接住它们的准备。"
+        "当奥兹恩的生命值降至约45%时，墙壁会坍塌，他的爪牙随即加入战斗。它们出现后，坦克应立即接住。"
 
     -- Isalien
     IJ_DB_DUNGEON_DME_BOSS_NAME_16097 = "伊萨利恩"
@@ -14671,4 +14671,10 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 = "向一名玩家发射魔法箭，造成自然伤害。"
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "纠缠根须"
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "愤怒"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 = "萨特形态下，奥兹恩可以用荆棘保护自己，对近战攻击者造成自然伤害。"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "荆棘"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 = "对附近的玩家造成冰霜伤害，将其击退并缴械。"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "激流"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "发射一枪，造成物理伤害。"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "射击"
 end

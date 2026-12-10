@@ -1931,7 +1931,7 @@ if GetLocale() == "frFR" then
         "Désarme un ennemi pendant 6 s."
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "Serviteurs d’Alzzin"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-        "Les serviteurs d’Alzzin rejoignent le combat et attaquent le groupe. Préparez-vous à les récupérer."
+        "Vers 45% des points de vie d’Alzzin, le mur s’effondre et ses serviteurs rejoignent le combat. Interceptez-les dès leur arrivée."
 
     IJ_LOOT_NAME_18354 = "Collier de Pimgib"
 
@@ -9677,4 +9677,12 @@ if GetLocale() == "frFR" then
         "Lance un projectile magique sur un joueur et lui inflige des dégâts de Nature."
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Sarments"
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Colère"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 =
+        "Sous sa forme de satyre, Alzzin peut se protéger avec des épines qui infligent des dégâts de Nature aux attaquants en mêlée."
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "Épines"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 =
+        "Frost fait des dégâts aux joueurs proches, les repousse et les désarme."
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Remous"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Il tire un coup qui cause des dommages physiques."
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Tir"
 end

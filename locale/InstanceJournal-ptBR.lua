@@ -1929,7 +1929,7 @@ if GetLocale() == "ptBR" then
         "Desarma um inimigo por 6 s."
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "Lacaios de Alzzin"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-        "Lacaios de Alzzin entram na luta e atacam o grupo. Prepare-se para segurá-los."
+        "Quando Alzzin chega a cerca de 45% de vida, a parede desaba e seus lacaios entram na luta. Pegue os lacaios assim que entrarem."
 
     IJ_LOOT_NAME_18354 = "Coleira de Pimgib"
 
@@ -9643,4 +9643,12 @@ if GetLocale() == "ptBR" then
         "Lança um projétil mágico contra um jogador, causando dano de Natureza."
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Raízes Entrelaçantes"
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Ira"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 =
+        "Na forma de sátiro, Alzzin pode se proteger com espinhos que causam dano de Natureza a quem o ataca em combate corpo a corpo."
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "Espinhos"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 =
+        "Causa dano de Gelo aos jogadores próximos, repelindo-os e desarmando-os."
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Contracorrente"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Dispara um tiro que causa dano físico."
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Disparar"
 end

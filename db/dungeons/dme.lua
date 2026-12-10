@@ -141,6 +141,12 @@ DME.Bosses = {
                         Effect = IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22715
                     }
                 }
+            },
+            [4] = {
+                Id = "22419",
+                Icon = "Ability_Warrior_Disarm",
+                Name = IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419,
+                Effect = IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419
             }
         },
         Loot = {
@@ -375,6 +381,13 @@ DME.Bosses = {
                 Name = IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS,
                 Effect = IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS,
                 Flags = {IMAF.Tank}
+            },
+            [11] = {
+                Id = "22128",
+                Icon = "Spell_Nature_Thorns",
+                Name = IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128,
+                Effect = IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128,
+                Flags = {IMAF.Magic}
             }
         },
         Loot = {
@@ -465,6 +478,12 @@ DME.Bosses = {
                         Effect = IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_17963
                     }
                 }
+            },
+            [7] = {
+                Id = "22907",
+                Icon = "Ability_Marksmanship",
+                Name = IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907,
+                Effect = IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907
             }
         },
         Loot = {

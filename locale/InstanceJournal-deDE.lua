@@ -1933,7 +1933,7 @@ if GetLocale() == "deDE" then
         "Entwaffnet einen Gegner für 6 Sek."
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "Alzzins Diener"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-        "Alzzins Diener greifen in den Kampf ein und attackieren die Gruppe. Seid bereit, sie abzufangen."
+        "Bei etwa 45% Gesundheit bricht die Wand ein und Alzzins Diener greifen ein. Fangt sie ab, sobald sie hereinkommen."
 
     IJ_LOOT_NAME_18354 = "Pimgibs Halsband"
 
@@ -9678,4 +9678,12 @@ if GetLocale() == "deDE" then
         "Schleudert einen Zauberblitz auf einen Spieler und verursacht Naturschaden."
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Wucherwurzeln"
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Zorn"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 =
+        "In Satyrgestalt kann sich Alzzin mit Dornen umgeben, die Nahkampfangreifern Naturschaden zufügen."
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "Dornen"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 =
+        "Frost beschädigt die Spieler in der Nähe, schlägt sie zurück und entwaffnet sie."
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Springflut"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Schießt einen Schuss, der körperliche Schäden verursacht."
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Schießen"
 end

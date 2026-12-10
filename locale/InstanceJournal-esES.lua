@@ -1931,7 +1931,7 @@ if GetLocale() == "esES" then
         "Desarma a un enemigo durante 6 s."
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "Esbirros de Alzzin"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-        "Los esbirros de Alzzin se unen al combate y atacan al grupo. Preparaos para recogerlos."
+        "Cuando Alzzin baja a cerca del 45% de salud, el muro se derrumba y entran sus esbirros. Recógelos en cuanto aparezcan."
 
     IJ_LOOT_NAME_18354 = "Collar de Pimgib"
 
@@ -9654,4 +9654,11 @@ if GetLocale() == "esES" then
         "Lanza un proyectil mágico contra un jugador e inflige daño de Naturaleza."
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Raíces enredadoras"
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Cólera"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 =
+        "En forma de sátiro, Alzzin puede protegerse con espinas que infligen daño de Naturaleza a quienes lo atacan cuerpo a cuerpo."
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "Espinas"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 = "Frost daña a los jugadores cercanos, los rechaza y los desarma."
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Mareas vivas"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Dispara un disparo que causa daño físico."
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Disparar"
 end

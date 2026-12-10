@@ -1946,7 +1946,7 @@ if GetLocale() == "ruRU" then
         "Обезоруживает противника на 6 сек."
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "Прислужники Алззина"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-        "Прислужники Алззина вступают в бой и атакуют группу. Будьте готовы перехватить их."
+        "Примерно при 45% здоровья Алззина стена рушится, и в бой вступают его прислужники. Перехватите их при появлении."
 
     IJ_LOOT_NAME_18354 = "Ошейник Пимгиба"
 
@@ -9943,4 +9943,11 @@ if GetLocale() == "ruRU" then
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 = "Выпускает в игрока магический заряд, нанося урон от сил природы."
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Гнев деревьев"
     IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Гнев"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 =
+        "В облике сатира Алззин может окружить себя шипами, наносящими урон от сил природы атакующим в ближнем бою."
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "Шипы"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 = "Frost наносит ущерб близлежащим игрокам, отбивает их и разоружает."
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Быстрина"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Стреляет, что причиняет физические повреждения."
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Выстрел"
 end
