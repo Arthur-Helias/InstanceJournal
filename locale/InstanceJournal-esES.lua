@@ -9821,4 +9821,10 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Reduce la armadura del objetivo."
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Golpe de raptor"
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Perforar armadura"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 =
+        "Lanza veneno a un jugador e inflige daño de Naturaleza al instante y en el tiempo."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 =
+        "Lanza veneno a los jugadores cercanos e inflige daño de Naturaleza al instante y en el tiempo."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Descarga de veneno"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Salva de descarga de veneno"
 end

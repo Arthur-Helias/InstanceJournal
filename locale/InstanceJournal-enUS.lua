@@ -5282,6 +5282,13 @@ IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "Har'gesh Doomcaller"
 IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
     "Har'gesh Doomcaller is the shadow behind the Dark Iron's toil, overseeing the Twilight's Hammer's operations from the deepest reaches of the quarry. His presence is a direct threat to the safety of the kingdom, prompting both the Alliance and the Horde to demand his removal to prevent the cult's influence from spreading further."
 
+IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Poison Bolt"
+IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 =
+    "Hurls poison at a player, dealing Nature damage immediately and over time."
+IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Poison Bolt Volley"
+IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 =
+    "Hurls poison at nearby players, dealing Nature damage immediately and over time."
+
 -- HQ Loot
 IJ_LOOT_NAME_60565 = "Hateforged Cleaver"
 IJ_LOOT_NAME_60566 = "Visor of Command"

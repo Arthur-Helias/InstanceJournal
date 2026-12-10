@@ -9854,4 +9854,10 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Verringert die Rüstung des Ziels."
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Raptorstoß"
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Rüstung durchstechen"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 =
+        "Schleudert Gift auf einen Spieler und verursacht sofort sowie im Laufe der Zeit Naturschaden."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 =
+        "Schleudert Gift auf Spieler in der Nähe und verursacht sofort sowie im Laufe der Zeit Naturschaden."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Giftblitz"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Giftblitzsalve"
 end

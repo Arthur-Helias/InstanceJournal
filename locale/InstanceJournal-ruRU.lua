@@ -10103,4 +10103,10 @@ if GetLocale() == "ruRU" then
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Снижает броню цели."
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Удар ящера"
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Прокалывание брони"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 =
+        "Бросает яд в игрока, нанося урон от сил природы сразу и с течением времени."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 =
+        "Бросает яд в ближайших игроков, нанося урон от сил природы сразу и с течением времени."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Ядовитая стрела"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Ядовитый залп"
 end

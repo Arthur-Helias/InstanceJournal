@@ -9808,4 +9808,10 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Reduz a armadura do alvo."
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Golpe do Raptor"
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Perfurar Armadura"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 =
+        "Arremessa veneno em um jogador, causando dano de Natureza imediatamente e ao longo do tempo."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 =
+        "Arremessa veneno nos jogadores próximos, causando dano de Natureza imediatamente e ao longo do tempo."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Seta Venenosa"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Salva de Setas Venenosas"
 end

@@ -9849,4 +9849,10 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Réduit l’armure de la cible."
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Attaque du raptor"
     IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Perce-armure"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 =
+        "Projette du poison sur un joueur et lui inflige des dégâts de Nature à l’impact et sur la durée."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 =
+        "Projette du poison sur les joueurs proches et leur inflige des dégâts de Nature à l’impact et sur la durée."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Éclair empoisonné"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Salve d'éclairs de poison"
 end
