@@ -1572,6 +1572,12 @@ IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "Frenzied Rage"
 IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
     "Increases attack speed by 75% for 5 sec., but reduces Physical damage dealt."
 
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "Howl of Terror"
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 = "At 50% health, Velthelaxx fears nearby players, causing them to flee."
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =
+    "At 20% health, Velthelaxx attacks faster and deals increased Physical damage."
+
 -- BFD Loot
 IJ_LOOT_NAME_6907 = "Tortoise Armor"
 IJ_LOOT_NAME_6908 = "Ghamoo-ra's Bind"

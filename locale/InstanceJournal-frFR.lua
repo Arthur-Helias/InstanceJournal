@@ -9510,4 +9510,10 @@ if GetLocale() == "frFR" then
     IJ_NPC_NAME_63019 = "Shovu"
     IJ_QUEST_NAME_2041 = "Parler à Shoni"
     IJ_QUEST_OBJECTIVE_2041 = "Parlez à Shoni le Shilent à Hurlevent."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 =
+        "À 50% de ses points de vie, Velthelaxx terrorise les joueurs proches et les fait fuir."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =
+        "À 20% de ses points de vie, Velthelaxx attaque plus vite et inflige davantage de dégâts physiques."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "Hurlement de terreur"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "Enrager"
 end

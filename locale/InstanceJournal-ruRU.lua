@@ -9784,4 +9784,9 @@ if GetLocale() == "ruRU" then
     IJ_NPC_NAME_63019 = "Шову"
     IJ_QUEST_NAME_2041 = "Поговорите с Шони"
     IJ_QUEST_OBJECTIVE_2041 = "Поговорите с Шони Молчаливой в Штормграде."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 = "При 50% здоровья Велтелакс обращает ближайших игроков в бегство."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =
+        "При 20% здоровья Велтелакс атакует быстрее и наносит больше физического урона."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "Вой ужаса"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "Исступление"
 end

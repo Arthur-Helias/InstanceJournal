@@ -14539,4 +14539,8 @@ if GetLocale() == "zhCN" then
     IJ_NPC_NAME_63019 = "绍武"
     IJ_QUEST_NAME_2041 = "与肖尼交谈"
     IJ_QUEST_OBJECTIVE_2041 = "与暴风城的沉默者肖尼交谈。"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 = "生命值降至50%时，维尔瑟拉克斯会恐惧附近的玩家，使其逃跑。"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 = "生命值降至20%时，维尔瑟拉克斯的攻击速度和物理伤害提高。"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "恐惧嚎叫"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "激怒"
 end

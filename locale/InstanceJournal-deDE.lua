@@ -9512,4 +9512,10 @@ if GetLocale() == "deDE" then
     IJ_NPC_NAME_63019 = "Shovu"
     IJ_QUEST_NAME_2041 = "Sprich mit Shoni"
     IJ_QUEST_OBJECTIVE_2041 = "Sprecht mit Shoni dem Shilent in Sturmwind."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 =
+        "Bei 50% Gesundheit versetzt Velthelaxx Spieler in der Nähe in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =
+        "Bei 20% Gesundheit greift Velthelaxx schneller an und verursacht mehr körperlichen Schaden."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "Heulen des Schreckens"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "Wutanfall"
 end

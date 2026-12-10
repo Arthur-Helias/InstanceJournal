@@ -155,6 +155,20 @@ BFD.Bosses = {
                 Icon = "Spell_Shadow_SiphonMana",
                 Name = IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_18807,
                 Effect = IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_18807
+            },
+            [2] = {
+                Id = "5484",
+                Icon = "Spell_Shadow_DeathScream",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484,
+                Flags = {IMAF.Magic}
+            },
+            [3] = {
+                Id = "8269",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269,
+                Effect = IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269,
+                Flags = {IMAF.Enrage}
             }
         },
         Loot = {
