@@ -9780,4 +9780,78 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_16396 = "Flammenatem"
     IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_52249 = "Verzaubernde Flammen"
     IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_8401 = "Feuerball"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_11671 =
+        "Celia setzt einen Debug ein, der Schattenschäden im Laufe der Zeit verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_13021 =
+        "Sowohl Celia als auch Mortimer können Feuerschäden an nahegelegene Spieler verursachen und ihre Bewegung verlangsamen."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_20924 =
+        "Mortimer weiht den Boden unter sich und verursacht im Laufe der Zeit Schäden an den Spielern, die in der Nähe bleiben."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2495 = "Mortimer schlägt das Ziel für Schaden."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_25309 =
+        "Celia verbrennt einen Spieler mit Brandschäden sofort und im Laufe der Zeit."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2767 =
+        "Celia setzt einen Debug ein, der Schattenschäden im Laufe der Zeit verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_11671 = "Verderbnis"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_13021 = "Druckwelle"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_20924 = "Weihe"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2495 = "Heiliger Schlag"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_25309 = "Opfern"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2767 = "Schattenwort: Schmerz"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_celia = "Celia"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_mortimer = "Mortimer"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_11711 =
+        "Verflucht einen Spieler, der im Laufe der Zeit Schattenschäden verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_17620 =
+        "Entleert die Gesundheit eines Spielers im Laufe der Zeit und heilt Genn."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_21551 =
+        "Fügt körperlichen Schaden zu und verringert die vom Ziel erhaltene Heilung."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_22678 = "Versetzt einen Spieler in Furcht und lässt ihn fliehen."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_11711 = "Fluch der Pein"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_17620 = "Blutsauger"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_21551 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_22678 = "Furcht"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_13608 =
+        "Werft ein Netz, das körperliche Schäden verursacht und das Ziel an Ort und Stelle verwurzelt."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_2643 = "Feuer auf mehrere Spieler und körperliche Schäden."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_8413 = "Fügt einem Spieler Feuerschaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_13608 = "Hakennetz"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_2643 = "Mehrfachschuss"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_8413 = "Feuerschlag"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_11660 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_5484 = "Versetzt Spieler in der Nähe in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_11660 = "Schattenblitz"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_5484 = "Heulen des Schreckens"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_10945 = "Fügt einem Spieler Schattenschaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_13019 =
+        "Fügt Spielern in der Nähe Feuerschaden zu und verlangsamt ihre Bewegung."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_6060 = "Fügt einem Gegner Heiligschaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_8402 =
+        "Wirft einen Feuerball, der sofort und im Laufe der Zeit Schäden durch Feuer verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_10945 = "Gedankenschlag"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_13019 = "Druckwelle"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_6060 = "Göttliche Pein"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_8402 = "Feuerball"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_11574 =
+        "Verursacht das Ziel zu bluten, was im Laufe der Zeit körperliche Schäden verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_12540 =
+        "Fügt dem Ziel Schaden zu und setzt es kurz außer Gefecht. Weiterer Schaden beendet den Effekt."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_15583 =
+        "Verursacht das Ziel zu bluten, was im Laufe der Zeit körperliche Schäden verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_5277 = "Das erhöht Dustivan's Wahrscheinlichkeit, auszuweichen."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_11574 = "Verwunden"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_12540 = "Solarplexus"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_15583 = "Blutung"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_5277 = "Entrinnen"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_11605 = "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_17142 =
+        "Feuer beschädigt einen Spieler und verbrennt ihn mit der Zeit weiter."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_8380 = "Verringert die Rüstung des Ziels. Der Effekt ist stapelbar."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_11605 = "Zerschmettern"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_17142 = "Heiliges Feuer"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_8380 = "Rüstung zerreißen"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_14266 = "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Verringert die Rüstung des Ziels."
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Raptorstoß"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Rüstung durchstechen"
 end

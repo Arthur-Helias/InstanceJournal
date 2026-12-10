@@ -9778,4 +9778,75 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_16396 = "Souffle de flammes"
     IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_52249 = "Flammes enchanteresses"
     IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_8401 = "Boule de feu"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_11671 =
+        "Celia applique un débogage qui traite les dégâts de l'ombre au fil du temps."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_13021 =
+        "Celia et Mortimer peuvent endommager les joueurs et ralentir leur mouvement."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_20924 =
+        "Mortimer consacre le sol sous lui, infligeant des dommages sacrés au fil du temps aux joueurs qui restent à proximité."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2495 = "Mortimer frappe sa cible pour des dégâts sacrés."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_25309 =
+        "Celia brûle un joueur avec des dégâts de feu immédiatement et au fil du temps."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2767 =
+        "Celia applique un débogage qui traite les dégâts de l'ombre au fil du temps."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_11671 = "Corruption"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_13021 = "Vague explosive"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_20924 = "Consécration"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2495 = "Frappe sacrée"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_25309 = "Immoler"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2767 = "Mot de l’ombre : Douleur"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_celia = "Celia"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_mortimer = "Mortimer"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_11711 = "Maudit un joueur, causant des dégâts à l'ombre au fil du temps."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_17620 = "Il élimine la santé d'un joueur avec le temps, guérissant Genn."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_21551 = "Inflige des dégâts physiques et réduit les soins reçus par la cible."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_22678 = "Terrorise un joueur et le fait fuir."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_11711 = "Malédiction d’agonie"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_17620 = "Drain de vie"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_21551 = "Frappe mortelle"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_22678 = "Peur"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_13608 =
+        "Il jette un filet qui inflige des dommages physiques et arrache la cible à sa place."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_2643 = "Des tirs sur plusieurs joueurs, causant des dommages physiques."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_8413 = "Inflige des dégâts de Feu à un joueur."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_13608 = "Filet à crochets"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_2643 = "Flèches multiples"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_8413 = "Trait de feu"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_11660 =
+        "Lance un projectile magique sur un joueur et lui inflige des dégâts d’Ombre."
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_5484 = "Terrorise les joueurs proches et les fait fuir."
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_11660 = "Trait de l’ombre"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_5484 = "Hurlement de terreur"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_10945 = "Inflige des dégâts d’Ombre à un joueur."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_13019 =
+        "Inflige des dégâts de Feu aux joueurs proches et ralentit leurs déplacements."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_6060 = "Inflige des dégâts du Sacré à un ennemi."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_8402 =
+        "Il lance une boule de feu qui cause des dommages immédiats et au fil du temps."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_10945 = "Attaque mentale"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_13019 = "Vague explosive"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_6060 = "Châtiment"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_8402 = "Boule de feu"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_11574 =
+        "Cause la cible à saigner, causant des dommages physiques au fil du temps."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_12540 =
+        "Blesse la cible et la neutralise brièvement. Tout dégât supplémentaire met fin à l’effet."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_15583 =
+        "Cause la cible à saigner, causant des dommages physiques au fil du temps."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_5277 = "Cela augmente considérablement les chances de fuite de Dustivan."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_11574 = "Pourfendre"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_12540 = "Suriner"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_15583 = "Rupture"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_5277 = "Évasion"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_11605 = "Inflige des dégâts physiques à la cible."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_17142 =
+        "Traite des dégâts causés par le feu à un joueur et continue de les brûler au fil du temps."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_8380 = "Réduit l’armure de la cible. L’effet est cumulable."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_11605 = "Heurtoir"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_17142 = "Flammes sacrées"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_8380 = "Fracasser armure"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_14266 = "Inflige des dégâts physiques à la cible."
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Réduit l’armure de la cible."
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Attaque du raptor"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Perce-armure"
 end
