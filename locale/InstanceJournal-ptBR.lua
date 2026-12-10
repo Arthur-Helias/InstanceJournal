@@ -415,13 +415,16 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SV_BOSS_NAME_80851 = "Lâmina Cruel Volkan"
     IJ_DB_DUNGEON_SV_BOSS_STORY_80851 = "Volkan Cruelblade é um membro do clã Burning Blade. Ele luta com habilidade mortal, buscando liberdade e vingança contra todos que se opõem a ele."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23951 = "Sede de Sangue"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 = "Aumenta a velocidade dos ataques corpo a corpo em 60% por 15 segundos.\n\nDissipe este efeito mágico."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 =
+        "Volkan pode lançar essa habilidade aos 70%, 40% e 10% de vida. O efeito aumenta a velocidade dos ataques corpo a corpo em 60% por 15 segundos. Dissipe o efeito se ele aparecer."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_7141 = "Teleporte Simples"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 = "Teleporta e passa a atacar outro alvo.\n\nO tank deve estar pronto para usar taunt e recuperar o controle do boss."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 =
+        "Volkan se teleporta para trás de outro jogador, zera a ameaça e passa a atacá-lo.\n\nO tank deve estar pronto para usar taunt e recuperar o controle do boss."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23931 = "Trovoada"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23931 = "Causa dano de Natureza aos inimigos em até 10 metros, aumentando o intervalo entre seus ataques corpo a corpo em 100% e reduzindo a velocidade de movimento em 60% por 10 segundos.\n\nDissipe este efeito mágico."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_9632 = "Tempestade de Aço"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 = "Canaliza ataques contra inimigos próximos, causando dano Físico a cada 3 segundos por até 9 segundos.\n\nAfaste-se enquanto Tempestade de Aço estiver ativa."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 =
+        "Com 5% de vida ou menos, Volkan pode canalizar Tempestade de Aço repetidamente até ser derrotado. Cada cast causa dano Físico aos inimigos próximos a cada 3 segundos por até 9 segundos.\n\nAfaste-se enquanto Tempestade de Aço estiver ativa."
     IJ_DB_DUNGEON_SV_BOSS_NAME_93107 = "Arc'Tiras"
     IJ_DB_DUNGEON_SV_BOSS_STORY_93107 =
         "Nascido de um experimento em que Malygos infundiu o gelo de Nortúndria com sua própria mana, Arc'Tiras é um cristal senciente de magia instável. Os magos de Ventobravo o descobriram e o confinaram nas profundezas do Cofre depois que seu poder causou repetidos incidentes. Sem saber que o cristal possuía uma mente própria, trouxeram para a cidade um perigo que enlouqueceria os guardas e transformaria o Cofre em corredores de loucura."
@@ -570,7 +573,8 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_18328 = "Grito Incapacitante"
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_18328 = "Reduz a velocidade de movimento dos inimigos em até 20 metros em 60% por 60 segundos."
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_28131 = "Enfurecer"
-    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 = "Aumenta o dano causado em 25% e a velocidade de ataque em 40%.\n\nHealers devem se preparar para o aumento de dano no tank."
+    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 =
+        "Por volta de 35% de vida, aumenta o dano causado em 25% e a velocidade de ataque em 40%.\n\nHealers devem se preparar para o aumento de dano no tank."
     IJ_DB_DUNGEON_BM_BOSS_NAME_61575 = "Epidamu"
     IJ_DB_DUNGEON_BM_BOSS_STORY_61575 =
         "À medida que as anomalias temporais no pântano se intensificam, criaturas de além das fronteiras do tempo são atraídas para o conflito. Epidamu serve como um arauto da vontade do Infinito, usando seus poderes de distorcer a realidade para sugar a essência do pântano e manifestar a Areia Corrompida que assola as linhas do tempo quebradas."
@@ -616,6 +620,9 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19777 = "Golpeia um alvo, causando dano de Sombra."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_11433 = "Morte e Decomposição"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_11433 = "Canaliza dano de Sombra a cada 2 segundos nos inimigos na área selecionada por até 10 segundos.\n\nInterrompa o cast e saia da área afetada."
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19280 = "Peste Devoradora"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19280 =
+        "Infecta um jogador com uma doença que causa dano de Sombra ao longo de 24 segundos e cura o lançador."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65119 = "Eco de Lady Vashj"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_65119 = "Um eco invocado durante Banir."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_15234 = "Raio"
@@ -624,6 +631,9 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_23106 = "Causa dano de Natureza que salta para inimigos próximos, afetando até 3 alvos."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_20545 = "Escudo de Raios"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_20545 = "Envolve o lançador com 20 cargas de raios que podem causar dano de Natureza a atacantes corpo a corpo ou à distância. Cada retaliação consome uma carga.\n\nDissipe este efeito mágico."
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_26550 = "Nuvem de Raios"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_26550 =
+        "Cria uma nuvem de raios que causa dano de Natureza no impacto e a cada 3 segundos por até 15 segundos. Saia da nuvem."
     IJ_DB_DUNGEON_BM_BOSS_NAME_65124 = "Coração de musgo"
     IJ_DB_DUNGEON_BM_BOSS_STORY_65124 =
         "As antigas feras do pântano do Pântano Negro há muito são sensíveis às energias da terra. Mossheart, que já foi um protetor pacífico da lama, foi levado a um estado de fúria primordial pela radiação temporal que vaza do Portal Negro. Agora ele ataca qualquer coisa – bronze ou infinito – que perturbe as profundezas obscuras de seu lar."

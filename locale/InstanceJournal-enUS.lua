@@ -413,13 +413,16 @@ IJ_DB_DUNGEON_SV_BOSS_80854_ABILITY_EFFECT_17289 = "Deals Shadow damage to a tar
 IJ_DB_DUNGEON_SV_BOSS_NAME_80851 = "Volkan Cruelblade"
 IJ_DB_DUNGEON_SV_BOSS_STORY_80851 = "Volkan Cruelblade is a member of the Burning Blade clan. He fights with deadly skill, seeking freedom and vengeance against all who oppose him."
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23951 = "Bloodlust"
-IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 = "Increases melee attack speed by 60% for 15 seconds.\n\nDispel this magic effect."
+IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 =
+    "Volkan can cast this at 70%, 40%, and 10% health. The buff increases melee attack speed by 60% for 15 seconds. Dispel it if it appears."
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_7141 = "Simple Teleport"
-IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 = "Teleports and switches to another target.\n\nThe tank should be ready to taunt and regain control of the boss."
+IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 =
+    "Volkan teleports behind another player, resets his threat, and attacks that player.\n\nThe tank should be ready to taunt and regain control of the boss."
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23931 = "Thunderclap"
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23931 = "Deals Nature damage to enemies within 10 yards, increasing the time between their melee attacks by 100% and reducing movement speed by 60% for 10 seconds.\n\nDispel this magic effect."
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_9632 = "Bladestorm"
-IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 = "Channels attacks against nearby enemies, dealing Physical damage every 3 seconds for up to 9 seconds.\n\nMove away while Bladestorm is active."
+IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 =
+    "At 5% health or less, Volkan can channel Bladestorm repeatedly until defeated. Each cast deals Physical damage to nearby enemies every 3 seconds for up to 9 seconds.\n\nMove away while Bladestorm is active."
 IJ_DB_DUNGEON_SV_BOSS_NAME_93107 = "Arc'Tiras"
 IJ_DB_DUNGEON_SV_BOSS_STORY_93107 =
     "Born from an experiment in which Malygos infused the ice of Northrend with his own mana, Arc'Tiras is a sentient crystal of unstable magic. The wizards of Stormwind discovered it and confined it deep within the Vault after its power caused repeated mishaps. Unaware that the crystal possessed a mind of its own, they brought a danger into the city that would drive the guards mad and twist the Vault into corridors of madness."
@@ -646,7 +649,8 @@ IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_12887 = "Deals Physical damage to nea
 IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_18328 = "Incapacitating Shout"
 IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_18328 = "Reduces the movement speed of enemies within 20 yards by 60% for 60 seconds."
 IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_28131 = "Enrage"
-IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 = "Increases damage dealt by 25% and attack speed by 40%.\n\nHealers should prepare for increased damage on the tank."
+IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 =
+    "At around 35% health, increases damage dealt by 25% and attack speed by 40%.\n\nHealers should prepare for increased damage on the tank."
 IJ_DB_DUNGEON_BM_BOSS_NAME_61575 = "Epidamu"
 IJ_DB_DUNGEON_BM_BOSS_STORY_61575 =
     "As the temporal anomalies within the morass intensify, creatures from across the boundaries of time are drawn to the conflict. Epidamu serves as a harbinger of the Infinite's will, using its reality-warping powers to siphon the essence of the swamp and manifest the Corrupted Sand that plagues the broken timelines."
@@ -692,6 +696,9 @@ IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19777 = "Dark Strike"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19777 = "Strikes a target, dealing Shadow damage."
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_11433 = "Death & Decay"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_11433 = "Channels Shadow damage every 2 seconds to enemies in the selected area for up to 10 seconds.\n\nInterrupt the cast and move out of the affected area."
+IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19280 = "Devouring Plague"
+IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19280 =
+    "Infects a player with a disease that deals Shadow damage over 24 seconds and heals the caster."
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65119 = "Echo of Lady Vashj"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_65119 = "An echo summoned during Banish."
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_15234 = "Lightning Bolt"
@@ -700,6 +707,9 @@ IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_23106 = "Chain Lightning"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_23106 = "Deals Nature damage that chains to nearby enemies, affecting up to 3 targets."
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_20545 = "Lightning Shield"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_20545 = "Surrounds the caster with 20 lightning charges that can deal Nature damage to melee or ranged attackers. Each retaliation consumes a charge.\n\nDispel this magic effect."
+IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_26550 = "Lightning Cloud"
+IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_26550 =
+    "Creates a lightning cloud that deals Nature damage on impact and every 3 seconds for up to 15 seconds. Move out of the cloud."
 IJ_DB_DUNGEON_BM_BOSS_NAME_65124 = "Mossheart"
 IJ_DB_DUNGEON_BM_BOSS_STORY_65124 =
     "The ancient bog beasts of the Black Morass have long been sensitive to the energies of the land. Mossheart, once a peaceful protector of the mire, has been driven to a state of primal fury by the temporal radiation leaking from the Dark Portal. It now lashes out at anything-bronze or infinite-that disturbs the murky depths of its home."

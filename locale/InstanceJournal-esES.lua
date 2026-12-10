@@ -416,13 +416,16 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_SV_BOSS_NAME_80851 = "Hoja cruel de Volkan"
     IJ_DB_DUNGEON_SV_BOSS_STORY_80851 = "Volkan Cruelblade es miembro del clan Burning Blade. Lucha con habilidad mortal, buscando libertad y venganza contra todos los que se le oponen."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23951 = "Ansia de sangre"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 = "Aumenta la velocidad de ataque cuerpo a cuerpo un 60% durante 15 segundos.\n\nDisipa este efecto mágico."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 =
+        "Volkan puede lanzar este hechizo al 70%, 40% y 10% de salud. El efecto aumenta un 60% la velocidad de ataque cuerpo a cuerpo durante 15 segundos. Dispélalo si aparece."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_7141 = "Teletransporte simple"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 = "Se teletransporta y cambia a otro objetivo.\n\nEl tanque debe estar preparado para provocar al jefe y recuperar su control."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 =
+        "Volkan se teletransporta detrás de otro jugador, reinicia la amenaza y lo ataca.\n\nEl tanque debe estar preparado para provocar al jefe y recuperar su control."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23931 = "Trueno"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23931 = "Inflige daño de Naturaleza a los enemigos en un radio de 10 metros, aumenta el tiempo entre sus ataques cuerpo a cuerpo un 100% y reduce su velocidad de movimiento un 60% durante 10 segundos.\n\nDisipa este efecto mágico."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_9632 = "Filotormenta"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 = "Canaliza ataques contra enemigos cercanos e inflige daño Físico cada 3 segundos durante un máximo de 9 segundos.\n\nAléjate mientras Filotormenta esté activa."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 =
+        "Con un 5% de salud o menos, Volkan puede canalizar Filotormenta repetidamente hasta que lo derroten. Cada lanzamiento inflige daño físico a los enemigos cercanos cada 3 segundos durante un máximo de 9 segundos.\n\nAléjate mientras Filotormenta esté activa."
     IJ_DB_DUNGEON_SV_BOSS_NAME_93107 = "Arc'Tiras"
     IJ_DB_DUNGEON_SV_BOSS_STORY_93107 =
         "Arc'Tiras es un cristal consciente de magia inestable nacido de un experimento en el que Malygos infundió el hielo de Rasganorte con su propio maná. Los magos de Ventormenta lo descubrieron y lo confinaron en las profundidades de la Bóveda después de que su poder causara repetidos incidentes. Sin saber que el cristal poseía una mente propia, llevaron a la ciudad un peligro que enloquecería a los guardias y convertiría la Bóveda en corredores de locura."
@@ -572,7 +575,8 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_18328 = "Grito incapacitador"
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_18328 = "Reduce la velocidad de movimiento de los enemigos en un radio de 20 metros un 60% durante 60 segundos."
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_28131 = "Enfurecer"
-    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 = "Aumenta el daño infligido un 25% y la velocidad de ataque un 40%.\n\nLos sanadores deben prepararse para un mayor daño sobre el tanque."
+    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 =
+        "Alrededor del 35% de salud, aumenta un 25% el daño infligido y un 40% la velocidad de ataque.\n\nLos sanadores deben prepararse para un mayor daño sobre el tanque."
     IJ_DB_DUNGEON_BM_BOSS_NAME_61575 = "Epidamu"
     IJ_DB_DUNGEON_BM_BOSS_STORY_61575 =
         "A medida que las anomalías temporales dentro del pantano se intensifican, criaturas de más allá de los límites del tiempo se ven atraídas al conflicto. Epidamu sirve como presagio de la voluntad del Infinito, utilizando sus poderes de distorsión de la realidad para extraer la esencia del pantano y manifestar la Arena Corrupta que plaga las líneas de tiempo rotas."
@@ -618,6 +622,9 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19777 = "Golpea a un objetivo e inflige daño de las Sombras."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_11433 = "Muerte y descomposición"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_11433 = "Canaliza daño de las Sombras cada 2 segundos a los enemigos en el área seleccionada durante un máximo de 10 segundos.\n\nInterrumpe el lanzamiento y sal del área afectada."
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19280 = "Peste devoradora"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19280 =
+        "Infecta a un jugador con una enfermedad que inflige daño de las Sombras durante 24 segundos y cura al lanzador."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65119 = "Eco de Lady Vashj"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_65119 = "Un eco invocado durante Desterrar."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_15234 = "Descarga de relámpagos"
@@ -626,6 +633,9 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_23106 = "Inflige daño de Naturaleza que salta a enemigos cercanos y afecta a un máximo de 3 objetivos."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_20545 = "Escudo de relámpagos"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_20545 = "Rodea al taumaturgo con 20 cargas de relámpagos que pueden infligir daño de Naturaleza a los atacantes cuerpo a cuerpo o a distancia. Cada represalia consume una carga.\n\nDisipa este efecto mágico."
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_26550 = "Nube de relámpagos"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_26550 =
+        "Crea una nube de relámpagos que inflige daño de Naturaleza al impactar y cada 3 segundos durante un máximo de 15 segundos. Sal de la nube."
     IJ_DB_DUNGEON_BM_BOSS_NAME_65124 = "corazón de musgo"
     IJ_DB_DUNGEON_BM_BOSS_STORY_65124 =
         "Las antiguas bestias de los pantanos de Black Morass han sido durante mucho tiempo sensibles a las energías de la tierra. Mossheart, que alguna vez fue un pacífico protector del fango, ha sido llevado a un estado de furia primordial por la radiación temporal que se escapa del Portal Oscuro. Ahora arremete contra cualquier cosa, bronce o infinita, que perturbe las turbias profundidades de su hogar."

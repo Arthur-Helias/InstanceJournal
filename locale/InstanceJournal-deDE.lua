@@ -417,13 +417,16 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SV_BOSS_NAME_80851 = "Volkan Cruelblade"
     IJ_DB_DUNGEON_SV_BOSS_STORY_80851 = "Volkan Cruelblade ist Mitglied des Burning Blade-Clans. Er kämpft mit tödlichem Geschick und strebt nach Freiheit und Rache an allen, die sich ihm widersetzen."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23951 = "Kampfrausch"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 = "Erhöht das Nahkampfangriffstempo 15 Sekunden lang um 60%.\n\nEntfernt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 =
+        "Volkan kann diesen Zauber bei 70%, 40% und 10% Gesundheit wirken. Der Effekt erhöht das Nahkampfangriffstempo 15 Sekunden lang um 60%. Bannt ihn, sobald er erscheint."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_7141 = "Einfacher Teleport"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 = "Teleportiert sich und wechselt zu einem anderen Ziel.\n\nDer Tank sollte bereit sein, den Boss zu spotten und wieder unter Kontrolle zu bringen."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 =
+        "Volkan teleportiert sich hinter einen anderen Spieler, setzt seine Bedrohung zurück und greift diesen Spieler an.\n\nDer Tank sollte bereit sein, den Boss zu spotten und wieder unter Kontrolle zu bringen."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23931 = "Donnerknall"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23931 = "Fügt Gegnern im Umkreis von 10 Metern Naturschaden zu, verlängert die Zeit zwischen ihren Nahkampfangriffen um 100% und verringert ihre Bewegungsgeschwindigkeit 10 Sekunden lang um 60%.\n\nEntfernt diesen magischen Effekt."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_9632 = "Klingensturm"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 = "Kanalisiert Angriffe auf nahe Gegner und verursacht bis zu 9 Sekunden lang alle 3 Sekunden körperlichen Schaden.\n\nEntfernt euch, während Klingensturm aktiv ist."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 =
+        "Bei 5% Gesundheit oder weniger kann Volkan bis zu seinem Tod wiederholt Klingensturm kanalisieren. Jeder Einsatz fügt Gegnern in der Nähe bis zu 9 Sekunden lang alle 3 Sekunden körperlichen Schaden zu.\n\nEntfernt euch, während Klingensturm aktiv ist."
     IJ_DB_DUNGEON_SV_BOSS_NAME_93107 = "Arc'Tiras"
     IJ_DB_DUNGEON_SV_BOSS_STORY_93107 =
         "Arc'Tiras ist ein empfindungsfähiger Kristall instabiler Magie, der aus einem Experiment entstand, bei dem Malygos das Eis Nordends mit seinem eigenen Mana durchdrang. Die Zauberer von Sturmwind entdeckten ihn und sperrten ihn tief im Sturmwind-Tresor ein, nachdem seine Macht wiederholt Unheil angerichtet hatte. Ohne zu ahnen, dass der Kristall einen eigenen Verstand besaß, brachten sie eine Gefahr in die Stadt, die die Wachen in den Wahnsinn treiben und den Tresor in Korridore des Irrsinns verwandeln sollte."
@@ -573,7 +576,8 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_18328 = "Lähmender Ruf"
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_18328 = "Verringert das Bewegungstempo von Gegnern im Umkreis von 20 Metern 60 Sekunden lang um 60%."
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_28131 = "Wutanfall"
-    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 = "Erhöht den verursachten Schaden um 25% und das Angriffstempo um 40%.\n\nHeiler sollten sich auf erhöhten Schaden beim Tank vorbereiten."
+    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 =
+        "Bei etwa 35% Gesundheit erhöht sich der verursachte Schaden um 25% und das Angriffstempo um 40%.\n\nHeiler sollten sich auf erhöhten Schaden beim Tank vorbereiten."
     IJ_DB_DUNGEON_BM_BOSS_NAME_61575 = "Epidamu"
     IJ_DB_DUNGEON_BM_BOSS_STORY_61575 =
         "Während sich die zeitlichen Anomalien im Morast verschärfen, werden Kreaturen jenseits der Zeitgrenzen von dem Konflikt angezogen. Epidamu dient als Vorbote des Willens des Unendlichen und nutzt seine realitätsverzerrenden Kräfte, um die Essenz des Sumpfes abzusaugen und den verdorbenen Sand zu manifestieren, der die zerbrochenen Zeitlinien heimsucht."
@@ -619,6 +623,9 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19777 = "Schlägt ein Ziel und verursacht Schattenschaden."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_11433 = "Tod & Verfall"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_11433 = "Kanalisiert bis zu 10 Sekunden lang alle 2 Sekunden Schattenschaden auf Gegner im ausgewählten Bereich.\n\nUnterbrecht den Zauber und verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19280 = "Verschlingende Seuche"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19280 =
+        "Befällt einen Spieler mit einer Krankheit, die 24 Sekunden lang Schattenschaden verursacht und den Zaubernden heilt."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65119 = "Echo von Lady Vashj"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_65119 = "Ein während Verbannen beschworenes Echo."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_15234 = "Blitzschlag"
@@ -627,6 +634,9 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_23106 = "Verursacht Naturschaden, der auf nahe Gegner überspringt und bis zu 3 Ziele trifft."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_20545 = "Blitzschlagschild"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_20545 = "Umhüllt den Zaubernden mit 20 Blitzladungen, die Nahkampf- oder Fernkampfangreifern Naturschaden zufügen können. Jeder Gegenschlag verbraucht eine Ladung.\n\nEntfernt diesen magischen Effekt."
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_26550 = "Blitzwolke"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_26550 =
+        "Erzeugt eine Gewitterwolke, die beim Auftreffen und danach bis zu 15 Sekunden lang alle 3 Sekunden Naturschaden verursacht. Verlasst die Wolke."
     IJ_DB_DUNGEON_BM_BOSS_NAME_65124 = "Moosherz"
     IJ_DB_DUNGEON_BM_BOSS_STORY_65124 =
         "Die uralten Sumpfbestien des Schwarzen Morasts haben schon lange ein Gespür für die Energien des Landes. Mossheart, einst ein friedlicher Beschützer des Sumpfes, wurde durch die zeitliche Strahlung, die aus dem Dunklen Portal austritt, in einen Zustand ursprünglicher Wut getrieben. Es schlägt jetzt auf alles ein – Bronze oder Unendlich –, das die düsteren Tiefen seiner Heimat stört."

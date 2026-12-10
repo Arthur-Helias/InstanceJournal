@@ -6,6 +6,7 @@ All changes to this project will be documented in this file.
 
 ### Added
 
+- Added `Devouring Plague` and `Lightning Cloud` to the echoes in `Black Morass`
 - Added `Guardian’s Ire` for `Echo of Medivh` and `Moam`’s Stone Form and Mana Fiends
 - Added boss abilities for `Crescent Grove`, `Dragonmaw Retreat`, `Gilneas City`, `Hateforge Quarry`, `Karazhan Crypts`, and `Stormwrought Ruins`
 - Added encounter abilities in `Blackfathom Deeps`, `Blackrock Depths`, and `Dire Maul`, and for `Nerubian Overseer`
@@ -13,6 +14,7 @@ All changes to this project will be documented in this file.
 
 ### Changed
 
+- Clarified Chronar's Enrage threshold and Volkan's teleport, Bloodlust, and Bladestorm
 - Identified the source of each loot item in `Ring of Law`
 - Corrected drop chances for six items in `The Deadmines`, `Ragefire Chasm`, `Wailing Caverns`, `Molten Core`, `Onyxia's Lair`, and `Emerald Sanctum`
 - Clarified how `Blood Tap` stacks build up during the `Kel'Thuzad` encounter
