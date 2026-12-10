@@ -3793,7 +3793,7 @@ if GetLocale() == "ruRU" then
         "Наносит цели урон от тайной магии."
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Лунный огонь"
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-        "Наносит всем игрокам урон от тайной магии, а затем продолжает наносить периодический урон."
+        "Наносит игроку урон от тайной магии и продолжает наносить урон с течением времени."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Фенектис Обманщик"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 =
         "Помимо своей репутации враждебного и хитрого существа в роще, Фенектис Обманщик остается полной загадкой как для ученых, так и для искателей приключений."
@@ -9912,4 +9912,35 @@ if GetLocale() == "ruRU" then
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "Морозный доспех"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "Удар в спину"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "Незаметность"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "Наносит физический ущерб и удерживает цель."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "Наносит цели физический урон."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "Применяет исцеление с течением времени."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "Отбрасывание"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "Удар"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "Омоложение"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 =
+        "Обездвиживает игрока и наносит урон от сил природы с течением времени."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 = "Выпускает в игрока магический заряд, нанося урон от сил природы."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 =
+        "Он немедленно исцеляет союзника и продолжает исцелять его со временем."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "Гнев деревьев"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "Гнев"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "Восстановление"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 =
+        "Огонь ущерба в районе и оставляет пламени, которые продолжают сжигать игроков, которые остаются внутри."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 = "Выпускает в игрока магический заряд, нанося урон от магии Тьмы."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "Наносит цели и ближайшим игрокам физический урон."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "Огненный столб"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "Стрела Тьмы"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "Рассекающий удар"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "Наносит цели физический урон."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 =
+        "Отравляет игрока, нанося урон от сил природы с течением времени и замедляя его передвижение и атаки ближнего боя."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "Коварный удар"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "Отравленный укол"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 =
+        "Оба стража могут обездвижить ближайших игроков и нанести им урон от сил природы с течением времени."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 = "Выпускает в игрока магический заряд, нанося урон от сил природы."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Гнев деревьев"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Гнев"
 end

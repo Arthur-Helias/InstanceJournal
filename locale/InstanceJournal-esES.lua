@@ -3769,7 +3769,7 @@ if GetLocale() == "esES" then
         "Inflige daño Arcano a un objetivo."
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Fuego lunar"
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-        "Inflige daño Arcano a todos los jugadores y sigue dañándolos durante un tiempo."
+        "Inflige daño Arcano a un jugador y le sigue infligiendo daño en el tiempo."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis el engañador"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 =
         "Más allá de su reputación como presencia hostil y astuta dentro de la arboleda, Fenektis el Engañador sigue siendo un enigma total tanto para los eruditos como para los aventureros."
@@ -9622,4 +9622,36 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "Armadura de Escarcha"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "Puñalada"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "Sigilo"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "Ofrece daños físicos y devuelve el objetivo."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "Inflige daño físico al objetivo."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "Aplica una curación con el tiempo."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "Repeler"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "Golpe"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "Rejuvenecimiento"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 = "Inmoviliza a un jugador e inflige daño de Naturaleza en el tiempo."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 =
+        "Lanza un proyectil mágico contra un jugador e inflige daño de Naturaleza."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 = "Cura a un aliado de inmediato y continúa sanándolos con el tiempo."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "Raíces enredadoras"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "Cólera"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "Recrecimiento"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 =
+        "Trata de daños por incendio en un área y deja llamas que continúan quemando a los jugadores que se quedan dentro."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 =
+        "Lanza un proyectil mágico contra un jugador e inflige daño de las Sombras."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "Inflige daño físico al objetivo y a los jugadores cercanos."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "Fogonazo"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "Descarga de las Sombras"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "Rajar"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "Inflige daño físico al objetivo."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 =
+        "Envenena a un jugador, le inflige daño de Naturaleza en el tiempo y ralentiza su movimiento y sus ataques cuerpo a cuerpo."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "Golpe siniestro"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "Puñalada venenosa"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 =
+        "Ambos guardianes pueden inmovilizar a los jugadores cercanos e infligirles daño de Naturaleza en el tiempo."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 =
+        "Lanza un proyectil mágico contra un jugador e inflige daño de Naturaleza."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Raíces enredadoras"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Cólera"
 end

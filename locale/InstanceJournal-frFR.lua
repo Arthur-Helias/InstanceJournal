@@ -3769,7 +3769,7 @@ if GetLocale() == "frFR" then
         "Inflige des dégâts des Arcanes à une cible."
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Éclat lunaire"
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-        "Inflige des dégâts des Arcanes à tous les joueurs, puis continue de leur infliger des dégâts sur la durée."
+        "Inflige des dégâts des Arcanes à un joueur, puis des dégâts supplémentaires sur la durée."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis le Trompeur"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Au-delà de sa réputation de présence hostile et rusée à l’intérieur du bosquet, Fenektis le Trompeur reste une énigme totale pour les érudits et les aventuriers."
     IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Déluge de lames"
@@ -9643,4 +9643,38 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "Armure de givre"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "Attaque sournoise"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "Furtivité"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "Fait des dégâts physiques et renverse la cible."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "Inflige des dégâts physiques à la cible."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "Applique une guérison avec le temps."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "Repousser"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "Frappe"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "Récupération"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 =
+        "Immobilise un joueur et lui inflige des dégâts de Nature sur la durée."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 =
+        "Lance un projectile magique sur un joueur et lui inflige des dégâts de Nature."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 =
+        "Guérit immédiatement un allié et continue de le guérir au fil du temps."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "Sarments"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "Colère"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "Rétablissement"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 =
+        "Traite les dégâts causés par un incendie dans une zone et laisse des flammes qui continuent de brûler les joueurs qui restent à l'intérieur."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 =
+        "Lance un projectile magique sur un joueur et lui inflige des dégâts d’Ombre."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "Inflige des dégâts physiques à la cible et aux joueurs proches."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "Choc de flammes"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "Trait de l’ombre"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "Enchaînement"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "Inflige des dégâts physiques à la cible."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 =
+        "Empoisonne un joueur, lui inflige des dégâts de Nature sur la durée et ralentit ses déplacements et ses attaques en mêlée."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "Attaque pernicieuse"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "Attaque empoisonnée"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 =
+        "Les deux gardiens peuvent immobiliser les joueurs proches et leur infliger des dégâts de Nature sur la durée."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 =
+        "Lance un projectile magique sur un joueur et lui inflige des dégâts de Nature."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Sarments"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Colère"
 end

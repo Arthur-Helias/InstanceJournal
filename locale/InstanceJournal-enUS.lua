@@ -5105,7 +5105,7 @@ IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
     "Deals Arcane damage to a target."
 IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Moonfire"
 IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-    "Deals Arcane damage to all players and continues to damage them over time."
+    "Deals Arcane damage to a player and continues to damage them over time."
 IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis the Deceiver"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Beyond his reputation as a hostile and cunning presence inside the grove, Fenektis the Deceiver remains a total enigma to scholars and adventurers alike."
 IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Blade Flurry"
@@ -5117,6 +5117,35 @@ IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
 IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "Group Stun"
 IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
     "Raxxieth stuns all players when he reaches 50% health."
+
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "Rejuvenation"
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "Applies a heal over time."
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "Knock Away"
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "Deals Physical damage and knocks the target back."
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "Strike"
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "Strikes the target for Physical damage."
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "Wrath"
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 = "Hurls a bolt of Nature energy at a player."
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "Regrowth"
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 = "Heals an ally immediately and continues to heal them over time."
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "Entangling Roots"
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 = "Roots a player in place and deals Nature damage over time."
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Wrath"
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 = "Hurls a bolt of Nature energy at a player."
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Entangling Roots"
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 = "Both wardens can root nearby players, dealing Nature damage over time."
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "Poisonous Stab"
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 =
+    "Poisons a player, dealing Nature damage over time and slowing their movement and melee attacks."
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "Sinister Strike"
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "Strikes the target for Physical damage."
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "Flamestrike"
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 =
+    "Deals Fire damage in an area and leaves flames that continue to burn players who stay inside."
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "Shadow Bolt"
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 = "Hurls a bolt that deals Shadow damage."
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "Cleave"
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "Cleaves the target and nearby players for Physical damage."
 
 -- CG Loot
 IJ_LOOT_NAME_83220 = "Groveweald Tribal Necklace"

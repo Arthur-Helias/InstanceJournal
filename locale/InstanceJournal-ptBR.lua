@@ -3766,7 +3766,7 @@ if GetLocale() == "ptBR" then
         "Causa dano Arcano a um alvo."
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Fogo Lunar"
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-        "Causa dano Arcano a todos os jogadores e continua a causar dano ao longo do tempo."
+        "Causa dano Arcano a um jogador e continua causando dano ao longo do tempo."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis, a Enganadora"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Além de sua reputação de presença hostil e astuta dentro do bosque, Fenektis, o Enganador, permanece um enigma total tanto para estudiosos quanto para aventureiros."
     IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Rajada de Lâminas"
@@ -9612,4 +9612,35 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "Armadura Gélida"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "Punhalada"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "Furtividade"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "Causa dano físico ao alvo e o repele."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "Causa dano físico ao alvo."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "Aplica uma cura ao longo do tempo."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "Repelir"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "Golpe"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "Rejuvenescer"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 = "Imobiliza um jogador e causa dano de Natureza ao longo do tempo."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 =
+        "Lança um projétil mágico contra um jogador, causando dano de Natureza."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 = "Cura um aliado imediatamente e continua a curá-lo ao longo do tempo."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "Raízes Entrelaçantes"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "Ira"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "Recrescimento"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 =
+        "Causa dano de Fogo em uma área e deixa chamas que queimam quem permanecer nela."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 = "Lança um projétil mágico contra um jogador, causando dano de Sombra."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "Causa dano físico ao alvo e aos jogadores próximos."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "Golpe Flamejante"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "Seta Sombria"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "Cutilada"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "Causa dano físico ao alvo."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 =
+        "Envenena um jogador, causando dano de Natureza ao longo do tempo e reduzindo sua velocidade de movimento e de ataque corpo a corpo."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "Golpe Sinistro"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "Estocada Venenosa"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 =
+        "Os dois guardiões podem imobilizar jogadores próximos e causar dano de Natureza ao longo do tempo."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 =
+        "Lança um projétil mágico contra um jogador, causando dano de Natureza."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Raízes Entrelaçantes"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Ira"
 end

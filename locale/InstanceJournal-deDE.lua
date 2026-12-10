@@ -3771,7 +3771,7 @@ if GetLocale() == "deDE" then
         "Fügt einem Ziel Arkanschaden zu."
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Mondfeuer"
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-        "Fügt allen Spielern Arkanschaden und weiteren Schaden im Laufe der Zeit zu."
+        "Fügt einem Spieler Arkanschaden und weiteren Schaden im Laufe der Zeit zu."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis der Betrüger"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Abgesehen von seinem Ruf als feindselige und listige Präsenz im Hain bleibt Fenektis der Betrüger für Gelehrte und Abenteurer gleichermaßen ein absolutes Rätsel."
     IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Klingenwirbel"
@@ -9644,4 +9644,38 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "Frostrüstung"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "Meucheln"
     IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "Schleichen"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "Körperliche Schäden anrichten und das Ziel zurückschlagen."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "Wird eine Heilung im Laufe der Zeit."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "Wegschlagen"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "Schlag"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "Verjüngung"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 =
+        "Hält einen Spieler fest und fügt ihm im Laufe der Zeit Naturschaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Naturschaden."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 =
+        "Er heilt einen Verbündeten sofort und heilt sie im Laufe der Zeit weiter."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "Wucherwurzeln"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "Zorn"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "Nachwachsen"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 =
+        "Brennschäden in einer Gegend verursacht und Flammen hinterlässt, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "Fügt dem Ziel und Spielern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "Flammenstoß"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "Schattenblitz"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "Spalten"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 =
+        "Vergiftet einen Spieler, verursacht im Laufe der Zeit Naturschaden und verlangsamt seine Bewegung und seine Nahkampfangriffe."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "Finsterer Stoß"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "Giftiger Stich"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 =
+        "Beide Wächter können nahe Spieler festhalten und ihnen im Laufe der Zeit Naturschaden zufügen."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Naturschaden."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Wucherwurzeln"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Zorn"
 end
