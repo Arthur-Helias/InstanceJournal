@@ -2015,6 +2015,19 @@ IJ_DB_DUNGEON_DMN_BOSS_11501_ABILITY_NAME_tribute = "Gordok Tribute"
 IJ_DB_DUNGEON_DMN_BOSS_11501_ABILITY_EFFECT_tribute =
     "To maximize the Gordok Tribute reward, bypass the other bosses and defeat King Gordok while keeping Cho’Rush alive.\n\nAfter the king falls, the Gordok recognize the party as their new rulers. Spared guards can grant buffs."
 
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Call Reavers"
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers =
+    "Below 50% health, Kromcrush calls two Gordok Reavers to assist him. Pick them up when they arrive."
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "Gordok Reavers"
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Cleave"
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "Deals Physical damage to the target and nearby players."
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Mortal Strike"
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 =
+    "Deals Physical damage and reduces the target's healing received by 50% for 5 sec."
+IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "Drunken Rage"
+IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 =
+    "At low health, Kreeg moves faster and can reset threat. Be ready to pick him up again."
+
 -- DMN Loot
 IJ_LOOT_NAME_18450 = "Robe of Combustion"
 IJ_LOOT_NAME_18451 = "Hyena Hide Belt"

@@ -9950,4 +9950,16 @@ if GetLocale() == "ruRU" then
     IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Быстрина"
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Стреляет, что причиняет физические повреждения."
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Выстрел"
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 =
+        "При низком здоровье Криг движется быстрее и может сбросить угрозу. Танк должен быть готов снова перехватить его."
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "Пьяная ярость"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 =
+        "Наносит физический урон и на 5 сек. снижает получаемое целью исцеление на 50%."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "Наносит цели и ближайшим игрокам физический урон."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers =
+        "При здоровье ниже 50% Кромкруш зовёт двух налётчиков Гордока. Танк должен перехватить их при появлении."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "Налётчики Гордока"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Смертельный удар"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Рассекающий удар"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Призыв налётчиков"
 end

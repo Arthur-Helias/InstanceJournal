@@ -9685,4 +9685,16 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Remous"
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Il tire un coup qui cause des dommages physiques."
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Tir"
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 =
+        "À faible vie, Kreeg se déplace plus vite et peut réinitialiser la menace. Le tank doit être prêt à la reprendre."
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "Rage ivre"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 =
+        "Inflige des dégâts physiques et réduit de 50% les soins reçus par la cible pendant 5 s."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "Inflige des dégâts physiques à la cible et aux joueurs proches."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers =
+        "Sous 50% de ses points de vie, Kromcrush appelle deux saccageurs gordok en renfort. Le tank doit les intercepter à leur arrivée."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "Saccageurs gordok"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Frappe mortelle"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Enchaînement"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Appel des saccageurs"
 end

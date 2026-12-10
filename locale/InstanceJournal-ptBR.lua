@@ -9651,4 +9651,15 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Contracorrente"
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Dispara um tiro que causa dano físico."
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Disparar"
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 =
+        "Com pouca vida, Kreeg se move mais rápido e pode zerar a ameaça. O tanque deve estar pronto para retomá-la."
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "Fúria Embriagada"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 = "Causa dano físico e reduz em 50% a cura recebida pelo alvo por 5 s."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "Causa dano físico ao alvo e aos jogadores próximos."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers =
+        "Abaixo de 50% de vida, Kromcrush chama dois Saqueadores Gordok. O tanque deve pegá-los assim que chegarem."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "Saqueadores Gordok"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Golpe Mortal"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Cutilada"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Chamar Saqueadores"
 end

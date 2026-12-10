@@ -9661,4 +9661,16 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Mareas vivas"
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Dispara un disparo que causa daño físico."
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Disparar"
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 =
+        "Con poca salud, Kreeg se mueve más rápido y puede reiniciar la amenaza. El tanque debe estar listo para recuperarla."
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "Ira ebria"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 =
+        "Inflige daño físico y reduce un 50% la sanación recibida por el objetivo durante 5 s."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "Inflige daño físico al objetivo y a los jugadores cercanos."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers =
+        "Por debajo del 50% de salud, Kromcrush llama a dos atracadores Gordok. El tanque debe interceptarlos cuando lleguen."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "Atracadores Gordok"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Golpe mortal"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Rajar"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Llamar a los atracadores"
 end

@@ -120,6 +120,13 @@ DMN.Bosses = {
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_8269,
                 Effect = IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_8269
+            },
+            [5] = {
+                Id = "22835",
+                Icon = "Spell_Shadow_SacrificialShield",
+                Name = IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835,
+                Effect = IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835,
+                Flags = {IMAF.Important}
             }
         },
         Loot = {[1] = {IJDB.I[18425], DropChance = 40}, [2] = {IJDB.I[70226], DropChance = 2}}
@@ -296,6 +303,35 @@ DMN.Bosses = {
                 Icon = "Ability_Warrior_SavageBlow",
                 Name = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_22859,
                 Effect = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_22859
+            },
+            [4] = {
+                Id = "callreavers",
+                Icon = "Ability_BullRush",
+                Name = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers,
+                Effect = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "11450",
+                        Icon = "Ability_Warrior_Cleave",
+                        Name = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "15284",
+                                Icon = "Ability_Warrior_Cleave",
+                                Name = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284,
+                                Effect = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284
+                            },
+                            [2] = {
+                                Id = "13737",
+                                Icon = "Ability_Warrior_SavageBlow",
+                                Name = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737,
+                                Effect = IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737,
+                                Flags = {IMAF.Heal}
+                            }
+                        }
+                    }
+                }
             }
         },
         Loot = {

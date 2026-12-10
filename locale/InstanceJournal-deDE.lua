@@ -9686,4 +9686,16 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Springflut"
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Schießt einen Schuss, der körperliche Schäden verursacht."
     IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Schießen"
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 =
+        "Bei niedriger Gesundheit bewegt sich Kreeg schneller und kann die Bedrohung zurücksetzen. Der Tank sollte ihn wieder an sich binden."
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "Betrunkene Wut"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 =
+        "Fügt körperlichen Schaden zu und verringert die vom Ziel erhaltene Heilung für 5 Sek. um 50%."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "Fügt dem Ziel und Spielern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers =
+        "Unter 50% Gesundheit ruft Krombruch zwei Gordokhäscher zu Hilfe. Der Tank sollte sie bei ihrer Ankunft abfangen."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "Gordokhäscher"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Spalten"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Häscher rufen"
 end
