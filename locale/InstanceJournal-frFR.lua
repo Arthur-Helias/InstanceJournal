@@ -140,6 +140,7 @@ if GetLocale() == "frFR" then
     IJ_NOTES_YAUJ = "Princesse Yauj doit mourir en dernier."
     IJ_NOTES_EMP = "L'empereur Dagran Thaurissan doit mourir en dernier."
     IJ_NOTES_TRIBUTE = "Tombe uniquement lors d'une exécution de tribut."
+    IJ_NOTES_UNSTABLELANTERN = "Butin de Fel Steed ou Shadow Charger dans les écuries du donjon d’Ombrecroc. La probabilité affichée s’applique à chaque cheval."
     IJ_NOTES_BURNINGBLADEGRIMOIRE = "Butin des démonistes de la Lame brûlante dans le Gouffre de Ragefeu."
 
     -- Challenges
@@ -436,6 +437,8 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_SV_BOSS_93107_ABILITY_EFFECT_12548 = "Inflige des dégâts de Givre à une cible et réduit sa vitesse de déplacement de 50% pendant 8 secondes."
 
     -- Deadmines
+    IJ_LOOT_NAME_107 = "Arc long défias"
+    IJ_LOOT_NAME_108 = "Haillons défias en lambeaux"
     IJ_DB_DUNGEON_DEADMINES_NAME = "Les Mortemines"
     IJ_DB_DUNGEON_DEADMINES_STORY =
         "Autrefois le plus grand centre de production d'or des terres humaines, les Mortemines ont été abandonnées lorsque la Horde a rasé la ville de Hurlevent pendant la Première Guerre. Aujourd'hui, la Confrérie Défias a élu domicile et a transformé les sombres tunnels en sanctuaire privé. La rumeur dit que les voleurs ont enrôlé les gobelins intelligents pour les aider à construire quelque chose de terrible au fond des mines - mais ce que cela pourrait être est encore incertain. La rumeur veut que le chemin vers les Mortemines passe par le village tranquille et sans prétention de Moonbrook."
@@ -3488,6 +3491,7 @@ if GetLocale() == "frFR" then
     IJ_LOOT_NAME_910013 = "Écriture des sermons ancestraux"
     IJ_LOOT_NAME_910015 = "Textes sacrés du prélat"
     IJ_LOOT_NAME_910081 = "Drapé robuste"
+    IJ_LOOT_NAME_910082 = "Lanterne instable"
     IJ_LOOT_NAME_910083 = "Anneau du Boucher"
     IJ_LOOT_NAME_910084 = "Joyau de famille d’Argelaine"
     IJ_LOOT_NAME_910101 = "Remords d’Odo"
@@ -3903,6 +3907,11 @@ if GetLocale() == "frFR" then
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Restes des innocents"
 
     -- FH
+    IJ_LOOT_NAME_33970 = "Fureur des Crins-de-givre"
+    IJ_LOOT_NAME_33971 = "Tomahawk du berserker"
+    IJ_LOOT_NAME_33972 = "Couteau à dépecer de Kan'za"
+    IJ_LOOT_NAME_33973 = "Cuirasse liée au givre"
+    IJ_LOOT_NAME_33974 = "Pique à pointe de givre"
     IJ_DB_DUNGEON_FH_NAME = "Creux des Crins-de-givre"
 
     -- FH Bosses
@@ -6414,6 +6423,7 @@ if GetLocale() == "frFR" then
     IJ_QUEST_OBJECTIVE_40115 =
         "Battez Ostaire devant les portes d’Uldum, puis faites votre rapport au Sage chercheur de vérité aux Pitons-du-Tonnerre."
     IJ_LOOT_NAME_42180 = "Cristal de faille tourbillonnante"
+    IJ_LOOT_NAME_56084 = "Fragment central d'une idole ancienne"
     IJ_LOOT_NAME_56085 = "Partie inférieure d’une idole antique"
     IJ_LOOT_NAME_18665 = "L’Œil de l’ombre"
     IJ_LOOT_NAME_83236 = "Sacoche de provisions liée au Vide"

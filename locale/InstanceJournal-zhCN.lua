@@ -165,6 +165,7 @@ if GetLocale() == "zhCN" then
     IJ_NOTES_YAUJ = "亚尔基公主必须最后被击杀。"
     IJ_NOTES_EMP = "达格兰·索瑞森大帝必须最后被击杀。"
     IJ_NOTES_TRIBUTE = "仅在完美贡品中掉落。"
+    IJ_NOTES_UNSTABLELANTERN = "由影牙城堡马厩中的 Fel Steed 或 Shadow Charger 掉落。显示的概率按每匹马计算。"
     IJ_NOTES_BURNINGBLADEGRIMOIRE = "由怒焰裂谷内的火刃术士掉落。"
 
     -- Challenges
@@ -572,6 +573,8 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_83570 = "技巧：剑下亡魂"
 
     -- Deadmines
+    IJ_LOOT_NAME_107 = "迪菲亚长弓"
+    IJ_LOOT_NAME_108 = "破烂的迪菲亚外衣"
     IJ_DB_DUNGEON_DEADMINES_NAME = "死亡矿井"
     IJ_DB_DUNGEON_DEADMINES_STORY =
         "死亡矿井曾经是人类土地上最大的黄金生产中心，但在第一次战争期间部落夷平暴风城后，死亡矿井就被废弃了。现在迪菲亚兄弟会已经占据了住所，并将黑暗的隧道变成了他们的私人圣所。有传言说，盗贼们征召了聪明的妖精来帮助他们在矿井底部建造一些可怕的东西——但这可能是什么仍然不确定。有传言说，进入死亡矿井的道路位于安静、低调的月溪村。"
@@ -4624,6 +4627,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_910013 = "先祖布道经文"
     IJ_LOOT_NAME_910015 = "主教的神圣典籍"
     IJ_LOOT_NAME_910081 = "结实的披风"
+    IJ_LOOT_NAME_910082 = "不稳定的灯笼"
     IJ_LOOT_NAME_910083 = "屠夫指环"
     IJ_LOOT_NAME_910084 = "席瓦莱恩的传家宝"
     IJ_LOOT_NAME_910101 = "奥杜的悔恨"
@@ -5471,6 +5475,11 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_58198 = "拆解钩刃"
 
     -- FH
+    IJ_LOOT_NAME_33970 = "霜鬃之怒"
+    IJ_LOOT_NAME_33971 = "狂战士的战斧"
+    IJ_LOOT_NAME_33972 = "坎扎的剥皮刀"
+    IJ_LOOT_NAME_33973 = "冰缚胸甲"
+    IJ_LOOT_NAME_33974 = "霜尖长矛"
     IJ_DB_DUNGEON_FH_NAME = "霜鬃峡谷"
     IJ_DB_DUNGEON_FH_STORY =
         "霜鬃峡谷坐落在丹莫罗的冰冻山峰深处，早在矮人在山上凿出宏伟的大厅之前，霜鬃峡谷就一直是霜鬃部落的据点。霜鬃人曾经是一个骄傲而扩张的民族，但由于铁炉堡的无情扩张，他们已被推入越来越寒冷的境地。他们的狩猎场被占领，他们的神殿被玷污。部落的残余力量变得狂暴起来，他们对矮人的定居点进行袭击，其凶猛不是出于野蛮，而是出于绝望。对于霜鬃来说，这不是战争。这是生存。"
@@ -9282,6 +9291,7 @@ if GetLocale() == "zhCN" then
     IJ_QUEST_OBJECTIVE_40115 =
         "在奥丹姆之门击败奥兹塔里亚斯，然后向雷霆崖的圣者图希克汇报。"
     IJ_LOOT_NAME_42180 = "扭曲裂隙水晶"
+    IJ_LOOT_NAME_56084 = "远古雕像的中部碎片"
     IJ_LOOT_NAME_56085 = "远古雕像的底部碎片"
     IJ_LOOT_NAME_18665 = "暗影之眼"
     IJ_LOOT_NAME_83236 = "虚空缚契补给袋"

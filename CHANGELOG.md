@@ -4,8 +4,19 @@ All changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- Added `Guardian’s Ire` for `Echo of Medivh` and `Moam`’s Stone Form and Mana Fiends
+- Added boss abilities for `Crescent Grove`, `Dragonmaw Retreat`, `Gilneas City`, `Hateforge Quarry`, `Karazhan Crypts`, and `Stormwrought Ruins`
+- Added encounter abilities in `Blackfathom Deeps`, `Blackrock Depths`, and `Dire Maul`, and for `Nerubian Overseer`
+- Added Level One Lunatic loot in `The Deadmines`, `Frostmane Hollow`, and `Shadowfang Keep`, and the `Middle Piece of an Ancient Idol` to `Gahz'ranka`'s loot
+
 ### Changed
 
+- Identified the source of each loot item in `Ring of Law`
+- Corrected drop chances for six items in `The Deadmines`, `Ragefire Chasm`, `Wailing Caverns`, `Molten Core`, `Onyxia's Lair`, and `Emerald Sanctum`
+- Clarified how `Blood Tap` stacks build up during the `Kel'Thuzad` encounter
+- Clarified the adds summoned by `Incindis` and `Widow’s Embrace` for `Faerlina`
 - Replaced generated encounter portraits with renders of the original client models
 
 ## [1.4.11] - 2026-12-07

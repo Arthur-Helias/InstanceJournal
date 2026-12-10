@@ -140,6 +140,7 @@ if GetLocale() == "ptBR" then
     IJ_NOTES_YAUJ = "Princesa Yauj tem que morrer por última."
     IJ_NOTES_EMP = "Imperador Dagran Thaurissan tem que morrer por último."
     IJ_NOTES_TRIBUTE = "Apenas cai em uma corrida de tributo."
+    IJ_NOTES_UNSTABLELANTERN = "Cai de Fel Steed ou Shadow Charger nas baias da Bastilha da Presa Negra. A chance exibida é por cavalo."
     IJ_NOTES_BURNINGBLADEGRIMOIRE = "Cai dos Bruxos da Lâmina Ardente dentro do Fosso Ígneo."
 
     -- Challenges
@@ -436,6 +437,8 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SV_BOSS_93107_ABILITY_EFFECT_12548 = "Causa dano de Gelo a um alvo e reduz a velocidade de movimento em 50% por 8 segundos."
 
     -- Deadmines
+    IJ_LOOT_NAME_107 = "Arco Longo Défias"
+    IJ_LOOT_NAME_108 = "Trapos Défias Esfarrapados"
     IJ_DB_DUNGEON_DEADMINES_NAME = "As minas mortas"
     IJ_DB_DUNGEON_DEADMINES_STORY =
         "Outrora o maior centro de produção de ouro nas terras humanas, as Minas Mortas foram abandonadas quando a Horda arrasou a cidade de Ventobravo durante a Primeira Guerra. Agora a Irmandade Défias fixou residência e transformou os túneis escuros em seu santuário privado. Há rumores de que os ladrões recrutaram os duendes espertos para ajudá-los a construir algo terrível no fundo das minas - mas o que pode ser ainda é incerto. Há rumores de que o caminho para as Minas Mortas passa pela tranquila e despretensiosa vila de Moonbrook."
@@ -3485,6 +3488,7 @@ if GetLocale() == "ptBR" then
     IJ_LOOT_NAME_910013 = "Escritura dos Sermões Ancestrais"
     IJ_LOOT_NAME_910015 = "Textos Sagrados do Prelado"
     IJ_LOOT_NAME_910081 = "Manto Robusto"
+    IJ_LOOT_NAME_910082 = "Lanterna Instável"
     IJ_LOOT_NAME_910083 = "Anel do Açougueiro"
     IJ_LOOT_NAME_910084 = "Joia da Família Silverlaine"
     IJ_LOOT_NAME_910101 = "Remorso de Odo"
@@ -3899,6 +3903,11 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Restos mortais do inocente"
 
     -- FH
+    IJ_LOOT_NAME_33970 = "Fúria dos Jubagélida"
+    IJ_LOOT_NAME_33971 = "Machadinha do Berserker"
+    IJ_LOOT_NAME_33972 = "Esfolador de Kan'za"
+    IJ_LOOT_NAME_33973 = "Peitoral Preso ao Gelo"
+    IJ_LOOT_NAME_33974 = "Pique de Ponta Gélida"
     IJ_DB_DUNGEON_FH_NAME = "Juba Gélida Oca"
 
     -- FH Bosses
@@ -6403,6 +6412,7 @@ if GetLocale() == "ptBR" then
     IJ_QUEST_OBJECTIVE_40115 =
         "Derrote Ostarius nos portões de Uldum e depois fale com o Sábio Buscador da Verdade no Penhasco do Trovão."
     IJ_LOOT_NAME_42180 = "Cristal da Fenda Retorcida"
+    IJ_LOOT_NAME_56084 = "Parte Central de um Ídolo Antigo"
     IJ_LOOT_NAME_56085 = "Parte Inferior de um Ídolo Antigo"
     IJ_LOOT_NAME_18665 = "O Olho da Sombra"
     IJ_LOOT_NAME_83236 = "Sacola de Suprimentos Vinculada ao Caos"

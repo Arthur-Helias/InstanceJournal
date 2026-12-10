@@ -373,7 +373,7 @@ ONY.Bosses = {
             [11] = {IJDB.I[16947], DropChance = 11},
             [12] = {IJDB.I[16955], DropChance = 11},
             [13] = {IJDB.I[16963], DropChance = 11},
-            [14] = {IJDB.I[30017], DropChance = 2},
+            [14] = {IJDB.I[30017], DropChance = 1.5},
             [15] = {IJDB.I[17064], DropChance = 8},
             [16] = {IJDB.I[17068], DropChance = 8},
             [17] = {IJDB.I[17075], DropChance = 8},

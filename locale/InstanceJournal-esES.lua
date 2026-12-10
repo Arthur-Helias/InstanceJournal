@@ -140,6 +140,7 @@ if GetLocale() == "esES" then
     IJ_NOTES_YAUJ = "La princesa Yauj debe morir la última."
     IJ_NOTES_EMP = "El emperador Dagran Thaurissan debe morir el último."
     IJ_NOTES_TRIBUTE = "Solo cae en una carrera de tributo."
+    IJ_NOTES_UNSTABLELANTERN = "Lo sueltan Fel Steed o Shadow Charger en los establos del Castillo de Colmillo Oscuro. La probabilidad indicada es por caballo."
     IJ_NOTES_BURNINGBLADEGRIMOIRE = "Lo sueltan los brujos del Filo Abrasador dentro de Sima Ígnea."
 
     -- Challenges
@@ -437,6 +438,8 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_SV_BOSS_93107_ABILITY_EFFECT_12548 = "Inflige daño de Escarcha a un objetivo y reduce su velocidad de movimiento un 50% durante 8 segundos."
 
     -- Deadmines
+    IJ_LOOT_NAME_107 = "Arco largo de los Defias"
+    IJ_LOOT_NAME_108 = "Harapos Defias andrajosos"
     IJ_DB_DUNGEON_DEADMINES_NAME = "Las minas de la muerte"
     IJ_DB_DUNGEON_DEADMINES_STORY =
         "Las Minas de la Muerte, que alguna vez fueron el mayor centro de producción de oro en las tierras humanas, fueron abandonadas cuando la Horda arrasó la ciudad de Ventormenta durante la Primera Guerra. Ahora la Hermandad Defias se ha instalado y ha convertido los oscuros túneles en su santuario privado. Se rumorea que los ladrones han reclutado a los inteligentes duendes para que los ayuden a construir algo terrible en el fondo de las minas, pero aún no se sabe qué puede ser. Se rumorea que el camino hacia las Minas de la Muerte pasa por el tranquilo y modesto pueblo de Moonbrook."
@@ -3488,6 +3491,7 @@ if GetLocale() == "esES" then
     IJ_LOOT_NAME_910013 = "Escritura de sermones ancestrales"
     IJ_LOOT_NAME_910015 = "Textos sagrados del prelado"
     IJ_LOOT_NAME_910081 = "Mantón resistente"
+    IJ_LOOT_NAME_910082 = "Farol inestable"
     IJ_LOOT_NAME_910083 = "Sortija del Carnicero"
     IJ_LOOT_NAME_910084 = "Joya familiar de Filargenta"
     IJ_LOOT_NAME_910101 = "Remordimiento de Odo"
@@ -3903,6 +3907,11 @@ if GetLocale() == "esES" then
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Restos de los inocentes"
 
     -- FH
+    IJ_LOOT_NAME_33970 = "Furia de Peloescarcha"
+    IJ_LOOT_NAME_33971 = "Tomahawk del rabioso"
+    IJ_LOOT_NAME_33972 = "Desollador de Kan'za"
+    IJ_LOOT_NAME_33973 = "Coraza ligada a la escarcha"
+    IJ_LOOT_NAME_33974 = "Pica de punta gélida"
     IJ_DB_DUNGEON_FH_NAME = "Hueco Melenaescarcha"
 
     -- FH Bosses
@@ -6412,6 +6421,7 @@ if GetLocale() == "esES" then
     IJ_QUEST_OBJECTIVE_40115 =
         "Derrotad a Ostario a las puertas de Uldum y después informad al Sabio buscador de la verdad en Cima del Trueno."
     IJ_LOOT_NAME_42180 = "Cristal de la falla arremolinada"
+    IJ_LOOT_NAME_56084 = "Fragmento central de un ídolo antiguo"
     IJ_LOOT_NAME_56085 = "Pieza inferior de un ídolo antiguo"
     IJ_LOOT_NAME_18665 = "El Ojo de la Sombra"
     IJ_LOOT_NAME_83236 = "Cartera de suministros vinculada al Vacío"

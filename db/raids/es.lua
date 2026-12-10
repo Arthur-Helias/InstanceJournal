@@ -194,7 +194,7 @@ ES.Bosses = {
             }
         },
         Loot = {
-            [1] = {IJDB.I[30018], DropChance = 2},
+            [1] = {IJDB.I[30018], DropChance = 1},
             [2] = {IJDB.I[61205], DropChance = 17},
             [3] = {IJDB.I[61206], DropChance = 17},
             [4] = {IJDB.I[61208], DropChance = 17},

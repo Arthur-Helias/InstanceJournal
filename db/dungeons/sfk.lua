@@ -75,7 +75,9 @@ SFK.Bosses = {
             [1] = {IJDB.I[1292], DropChance = 33}, 
             [2] = {IJDB.I[6226], DropChance = 33}, 
             [3] = {IJDB.I[6633], DropChance = 33},
-            [4] = {IJDB.I[910083], DropChance = 100}
+            [4] = {IJDB.I[910083], DropChance = 100},
+            -- Stable loot is listed here for the Level One Lunatic challenge.
+            [5] = {IJDB.I[910082], DropChance = 20, Note = IJ_NOTES_UNSTABLELANTERN}
         }
     },
     [3] = {

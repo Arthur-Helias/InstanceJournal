@@ -140,6 +140,7 @@ if GetLocale() == "deDE" then
     IJ_NOTES_YAUJ = "Prinzessin Yauj muss als Letzte sterben."
     IJ_NOTES_EMP = "Imperator Dagran Thaurissan muss als Letzter sterben."
     IJ_NOTES_TRIBUTE = "Droppt nur bei einem Tribut-Run."
+    IJ_NOTES_UNSTABLELANTERN = "Wird von Fel Steed oder Shadow Charger in den Stallungen von Burg Schattenfang fallen gelassen. Die angezeigte Chance gilt pro Pferd."
     IJ_NOTES_BURNINGBLADEGRIMOIRE = "Wird von Hexenmeistern der Sengenden Klinge im Flammenschlund fallen gelassen."
 
     -- Challenges
@@ -438,6 +439,8 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SV_BOSS_93107_ABILITY_EFFECT_12548 = "Fügt einem Ziel Frostschaden zu und verringert seine Bewegungsgeschwindigkeit 8 Sekunden lang um 50%."
 
     -- Deadmines
+    IJ_LOOT_NAME_107 = "Langbogen der Defias"
+    IJ_LOOT_NAME_108 = "Zerfetzte Defiaslumpen"
     IJ_DB_DUNGEON_DEADMINES_NAME = "Die Todesminen"
     IJ_DB_DUNGEON_DEADMINES_STORY =
         "Einst das größte Goldproduktionszentrum im Land der Menschen, wurden die Totenminen aufgegeben, als die Horde im Ersten Krieg die Stadt Stormwind zerstörte. Jetzt hat sich die Defias-Bruderschaft niedergelassen und die dunklen Tunnel in ihr privates Heiligtum verwandelt. Es wird gemunkelt, dass die Diebe die schlauen Kobolde rekrutiert haben, um ihnen beim Bau von etwas Schrecklichem auf dem Grund der Minen zu helfen – aber was das sein könnte, ist noch ungewiss. Gerüchten zufolge führt der Weg in die Deadmines über das ruhige, unscheinbare Dorf Moonbrook."
@@ -3490,6 +3493,7 @@ if GetLocale() == "deDE" then
     IJ_LOOT_NAME_910013 = "Schrift der Ahnenpredigten"
     IJ_LOOT_NAME_910015 = "Heilige Texte des Prälaten"
     IJ_LOOT_NAME_910081 = "Robuster Umhang"
+    IJ_LOOT_NAME_910082 = "Instabile Laterne"
     IJ_LOOT_NAME_910083 = "Band des Schlächters"
     IJ_LOOT_NAME_910084 = "Silberleins Familienjuwel"
     IJ_LOOT_NAME_910101 = "Odos Reue"
@@ -3904,6 +3908,11 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Überreste der Unschuldigen"
 
     -- FH
+    IJ_LOOT_NAME_33970 = "Zorn der Frostmähnen"
+    IJ_LOOT_NAME_33971 = "Tomahawk des Berserkers"
+    IJ_LOOT_NAME_33972 = "Kan'zas Häutermesser"
+    IJ_LOOT_NAME_33973 = "Frostgebundener Brustpanzer"
+    IJ_LOOT_NAME_33974 = "Pike mit Frostspitze"
     IJ_DB_DUNGEON_FH_NAME = "Frostmähnenhöhle"
 
     -- FH Bosses
@@ -6414,6 +6423,7 @@ if GetLocale() == "deDE" then
     IJ_QUEST_OBJECTIVE_40115 =
         "Besiegt Ostarius vor den Toren von Uldum und erstattet Weiser Wahrheitssucher in Donnerfels Bericht."
     IJ_LOOT_NAME_42180 = "Kristall des wirbelnden Risses"
+    IJ_LOOT_NAME_56084 = "Mittleres Stück eines uralten Götzen"
     IJ_LOOT_NAME_56085 = "Unteres Fragment eines uralten Götzenbilds"
     IJ_LOOT_NAME_18665 = "Das Auge des Schattens"
     IJ_LOOT_NAME_83236 = "Leerengebundene Vorratstasche"

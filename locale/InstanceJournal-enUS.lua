@@ -68,6 +68,7 @@ IJ_NOTES_KRI = "Lord Kri has to die last."
 IJ_NOTES_YAUJ = "Princess Yauj has to die last."
 IJ_NOTES_EMP = "Emperor Dagran Thaurissan has to die last."
 IJ_NOTES_TRIBUTE = "Only drops from a tribute run."
+IJ_NOTES_UNSTABLELANTERN = "Drops from Fel Steed or Shadow Charger in the Shadowfang Keep stables. The chance shown is per horse."
 IJ_NOTES_BURNINGBLADEGRIMOIRE = "Drops from Searing Blade Warlocks within Ragefire Chasm."
 
 -- Challenges
@@ -475,6 +476,8 @@ IJ_LOOT_NAME_60430 = "Runewarder's Boots"
 IJ_LOOT_NAME_83570 = "Technique: Die by the Sword"
 
 -- Deadmines
+IJ_LOOT_NAME_107 = "Defias Longbow"
+IJ_LOOT_NAME_108 = "Tattered Defias Rags"
 IJ_DB_DUNGEON_DEADMINES_NAME = "The Deadmines"
 IJ_DB_DUNGEON_DEADMINES_STORY =
     "Once the greatest gold production center in the human lands, the Deadmines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook."
@@ -4635,6 +4638,7 @@ IJ_LOOT_NAME_5254 = "Rugged Spaulders"
 IJ_LOOT_NAME_910013 = "Scripture of Ancestral Sermons"
 IJ_LOOT_NAME_910015 = "Prelate's Sacred Texts"
 IJ_LOOT_NAME_910081 = "Rugged Drape"
+IJ_LOOT_NAME_910082 = "Unstable Lantern"
 IJ_LOOT_NAME_910083 = "Butcher's Band"
 IJ_LOOT_NAME_910084 = "Silverlaine's Family Jewel"
 IJ_LOOT_NAME_910101 = "Odo's Remorse"
@@ -5773,6 +5777,11 @@ IJ_LOOT_NAME_58197 = "Northwind Guard Breaches"
 IJ_LOOT_NAME_58198 = "Dissolved Hookblade"
 
 -- FH
+IJ_LOOT_NAME_33970 = "Frostmane's Fury"
+IJ_LOOT_NAME_33971 = "Berserker's Tomahawk"
+IJ_LOOT_NAME_33972 = "Kan'za's Skinner"
+IJ_LOOT_NAME_33973 = "Frostbound Breastplate"
+IJ_LOOT_NAME_33974 = "Frost-Tipped Pike"
 IJ_DB_DUNGEON_FH_NAME = "Frostmane Hollow"
 IJ_DB_DUNGEON_FH_STORY =
     "Nestled deep within the frozen peaks of Dun Morogh, Frostmane Hollow has been the stronghold of the Frostmane tribe since long before the dwarves carved their great halls into the mountain. Once a proud and expansive people, the Frostmane have been pushed further and further into the cold by Ironforge's relentless expansion; their hunting grounds seized, their shrines defiled. What remains of the tribe has grown feral with fury, conducting raids on dwarven settlements with a ferocity born not of savagery, but of desperation. To the Frostmane, this is not war. It is survival."
@@ -6795,6 +6804,7 @@ IJ_DB_RAID_MC_BOSS_11502_DESCRIPTION_environment =
 -- MC Loot
 IJ_LOOT_NAME_42178 = "Rite of Resurrection"
 IJ_LOOT_NAME_42180 = "Twisting Rift Crystal"
+IJ_LOOT_NAME_56084 = "Middle Piece of an Ancient Idol"
 IJ_LOOT_NAME_56085 = "Bottom Piece of an Ancient Idol"
 IJ_LOOT_NAME_16812 = "Gloves of Prophecy"
 IJ_LOOT_NAME_16826 = "Nightslayer Gloves"
