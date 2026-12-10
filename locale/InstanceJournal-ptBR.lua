@@ -9662,4 +9662,83 @@ if GetLocale() == "ptBR" then
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Golpe Mortal"
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Cutilada"
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Chamar Saqueadores"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52042 =
+        "Controla temporariamente um jogador e reduz sua velocidade de ataque corpo a corpo."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52044 =
+        "Ao chegar a 50% de vida, Zuluhed atordoa a si mesmo brevemente. Em seguida, aplica Alma Debilitada e se fortalece."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52045 =
+        "Após Alma Definhante, reduz a Força e o tamanho dos jogadores próximos."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52046 =
+        "Zuluhed aumenta de tamanho e ataca mais rápido, mas se move mais devagar."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52042 = "Dominação da Alma"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52044 = "Alma Definhante"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52045 = "Alma Debilitada"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52046 = "Alma Fortalecida"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15038 =
+        "Invoca um totem que ataca repetidamente um jogador próximo e causa dano de Fogo."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15786 =
+        "Invoca um totem que reduz periodicamente a velocidade dos jogadores próximos."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_6041 =
+        "Lança um projétil mágico contra um jogador, causando dano de Natureza."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_8264 =
+        "Invoca um Totem de Jato de Lava que causa dano de Fogo aos jogadores próximos."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_930 = "Causa dano de Natureza e salta para jogadores próximos."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15038 = "Totem Calcinante"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15786 = "Totem de Prisão Terrena"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_6041 = "Raio"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_8264 = "Totem de Jato de Lava"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_930 = "Cadeia de Raios"
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_EFFECT_8715 =
+        "Ao chegar a 50% de vida, Gowlfang causa medo aos jogadores próximos e zera a ameaça. O tanque deve estar pronto para retomá-la."
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_NAME_8715 = "Uivo Aterrorizante"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_13884 =
+        "Envenena um jogador, causa dano de Natureza ao longo do tempo e reduz sua Força e Agilidade."
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_22595 = "Causa dano de Natureza aos jogadores próximos do impacto."
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_13884 = "Veneno Definhante"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_22595 = "Choque Venenoso"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_3815 =
+        "Envenena os jogadores na área, causando dano de Natureza ao longo do tempo."
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_5416 =
+        "Ferroa um jogador, causando dano de Natureza imediatamente e ao longo do tempo."
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_3815 = "Nuvem Venenosa"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_5416 = "Picada Venenosa"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_12734 = "Causa dano físico aos jogadores próximos e os atordoa."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_3574 =
+        "Aumenta a armadura de Slagfist Destroyer e reduz sua velocidade de movimento."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_6864 =
+        "Aumenta o dano físico causado por Slagfist Destroyer e reduz sua velocidade de movimento."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_12734 = "Esmagar o Solo"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_3574 = "Pele de Rocha"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_6864 = "Força da Pedra"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_11711 = "Amaldiçoa um jogador, causando dano de Sombra ao longo do tempo."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_17311 =
+        "Canaliza um feitiço que causa dano de Sombra a um jogador e reduz sua velocidade de movimento."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_22884 = "Causa medo nos jogadores próximos e os faz fugir."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_11711 = "Maldição da Agonia"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_17311 = "Açoite Mental"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_22884 = "Grito Psíquico"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_13444 = "Reduz a armadura do alvo. O efeito acumula."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_15588 =
+        "Causa dano de Natureza aos jogadores próximos e reduz sua velocidade de movimento e de ataque corpo a corpo."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_16095 = "Faz o alvo sangrar, causando dano físico ao longo do tempo."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_13444 = "Fender Armadura"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_15588 = "Trovoada"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_16095 = "Dilacerar Cruel"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_10452 = "Causa dano de Fogo e aumenta o dano de Fogo recebido pelo alvo."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_18958 = "Causa dano de Fogo e reduz a resistência ao Fogo do alvo."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_6725 =
+        "Causa dano de Fogo em uma área e deixa chamas que queimam quem permanecer nela."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_10452 = "Golpe Flamejante"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_18958 = "Açoite Flamejante"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_6725 = "Espeto de Chamas"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_12882 = "Bate as asas e repele os jogadores em um cone frontal."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_16396 = "Cospe fogo em um cone frontal."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_52249 =
+        "Searistrasz recebe muito menos dano enquanto os Encantadores Presa do Dragão o protegem. Derrote os encantadores antes de atacá-lo."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_8401 =
+        "Lança uma bola de fogo que causa dano de Fogo imediato e ao longo do tempo."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_12882 = "Bater de Asas"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_16396 = "Sopro Flamejante"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_52249 = "Chamas Encantadas"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_8401 = "Bola de Fogo"
 end

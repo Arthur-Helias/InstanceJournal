@@ -9962,4 +9962,78 @@ if GetLocale() == "ruRU" then
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Смертельный удар"
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Рассекающий удар"
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Призыв налётчиков"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52042 = "Он временно контролирует игрока и замедляет его атаки."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52044 =
+        "При 50% здоровья Зулухед ненадолго оглушает себя. Затем он применяет «Ослабленную душу» и усиливает себя."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52045 = "Уменьшает силу и размер близлежащих игроков после Withering Soul."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52046 = "Зулуед становится больше и атакует быстрее, но движется медленнее."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52042 = "Подчинение души"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52044 = "Иссыхающая душа"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52045 = "Ослабленная душа"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52046 = "Усиленная душа"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15038 =
+        "Призывает тотем, который неоднократно атакует близлежащего игрока с огневыми повреждениями."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15786 =
+        "Призывает тотем, который периодически замедляет действия близлежащих игроков."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_6041 = "Выпускает в игрока магический заряд, нанося урон от сил природы."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_8264 =
+        "Призывает тотем лава-спут, который повреждает близлежащих игроков огнём."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_930 = "Наносит урон от сил природы и перескакивает на ближайших игроков."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15038 = "Опаляющий тотем"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15786 = "Тотем оков земли"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_6041 = "Молния"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_8264 = "Тотем выброса лавы"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_930 = "Цепная молния"
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_EFFECT_8715 =
+        "При 50% здоровья Гаулфанг обращает ближайших игроков в бегство и сбрасывает угрозу. Танк должен быть готов снова перехватить его."
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_NAME_8715 = "Устрашающий вой"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_13884 =
+        "Отравляет игрока, нанося урон от сил природы с течением времени и снижая силу и ловкость."
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_22595 = "Наносит игрокам рядом с точкой попадания урон от сил природы."
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_13884 = "Иссушающий яд"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_22595 = "Ядовитый шок"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_3815 =
+        "Отравляет игроков в области, нанося урон от сил природы с течением времени."
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_5416 = "Жалит игрока, нанося урон от сил природы сразу и с течением времени."
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_3815 = "Ядовитое облако"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_5416 = "Ядовитое жало"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_12734 = "Наносит физический ущерб близлежащим игрокам и ошеломляет их."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_3574 = "Увеличивает бронирование и замедляет его движение."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_6864 = "Увеличивает физические повреждения и замедляет его движение."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_12734 = "Удар по земле"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_3574 = "Каменная кожа"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_6864 = "Сила камня"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_11711 = "Проклинает игрока, причиняющего теневым повреждениям со временем."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_17311 =
+        "Поддерживает заклинание, наносящее игроку урон от магии Тьмы и замедляющее его передвижение."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_22884 = "Обращает ближайших игроков в бегство."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_11711 = "Проклятие агонии"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_17311 = "Пытка разума"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_22884 = "Ментальный крик"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_13444 = "Снижает броню цели. Эффект суммируется."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_15588 =
+        "Наносит ближайшим игрокам урон от сил природы и замедляет их передвижение и атаки ближнего боя."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_16095 =
+        "Приводит к кровотечению цели, причиняя физические повреждения со временем."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_13444 = "Раскол брони"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_15588 = "Раскат грома"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_16095 = "Жестокое кровотечение"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_10452 =
+        "Устраивает огневые повреждения и увеличивает огневые повреждения цели."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_18958 = "Устраивает огневые повреждения и уменьшает огнестойкость цели."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_6725 =
+        "Огонь ущерба в районе и оставляет пламени, которые продолжают сжигать игроков, которые остаются внутри."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_10452 = "Удар пламенем"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_18958 = "Огненная плеть"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_6725 = "Огненный столб"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_12882 = "Убивает крылья, отбивая игроков в фронтальном конусе."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_16396 = "Вдыхает огонь в фронтальном конусе."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_52249 =
+        "Пока заклинатели Драконьей Пасти защищают Сеаристраза, он получает значительно меньше урона. Сначала победите заклинателей."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_8401 =
+        "Бросает огневой мяч, который причиняет огневые повреждения сразу и с течением времени."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_12882 = "Взмах крыльев"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_16396 = "Пламенное дыхание"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_52249 = "Чарующее пламя"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_8401 = "Огненный шар"
 end

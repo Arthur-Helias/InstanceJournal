@@ -9698,4 +9698,86 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Tödlicher Stoß"
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Spalten"
     IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Häscher rufen"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52042 =
+        "Er übernimmt vorübergehend die Kontrolle über einen Spieler und verlangsamt die Angriffe."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52044 =
+        "Bei 50% Gesundheit betäubt sich Zuluhed kurz selbst. Anschließend wirkt er Geschwächte Seele und stärkt sich."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52045 =
+        "Verringert die Stärke und Größe der nahe gelegenen Spieler nach Withering Soul."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52046 =
+        "Zuluhed wächst größer und greift schneller an, bewegt sich aber langsamer."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52042 = "Seelenbeherrschung"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52044 = "Verdorrende Seele"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52045 = "Geschwächte Seele"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52046 = "Ermächtigte Seele"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15038 =
+        "Er ruft ein Totem ein, das wiederholt einen nahe gelegenen Spieler mit Brandschäden angreift."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15786 =
+        "Er ruft ein Totem ein, das die Spieler in der Nähe regelmäßig verlangsamt."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_6041 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Naturschaden."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_8264 = "Ein Lava-Spout-Totem, das mit Feuer die nächsten Spieler beschädigt."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_930 = "Verursacht Naturschaden und springt auf Spieler in der Nähe über."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15038 = "Versengendes Totem"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15786 = "Totem der Erdbindung"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_6041 = "Blitzschlag"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_8264 = "Totem der Lavafontäne"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_930 = "Kettenblitzschlag"
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_EFFECT_8715 =
+        "Bei 50% Gesundheit versetzt Gowlfang nahe Spieler in Furcht und setzt die Bedrohung zurück. Der Tank muss ihn wieder an sich binden."
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_NAME_8715 = "Furchterregendes Heulen"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_13884 =
+        "Vergiftet einen Spieler, fügt ihm im Laufe der Zeit Naturschaden zu und senkt seine Stärke und Beweglichkeit."
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_22595 = "Fügt Spielern in der Nähe des Einschlags Naturschaden zu."
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_13884 = "Siechendes Gift"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_22595 = "Giftschock"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_3815 =
+        "Vergiftet Spieler im betroffenen Bereich und fügt ihnen im Laufe der Zeit Naturschaden zu."
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_5416 =
+        "Sticht einen Spieler und verursacht sofort sowie im Laufe der Zeit Naturschaden."
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_3815 = "Giftwolke"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_5416 = "Giftstachel"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_12734 =
+        "Das verursacht körperliche Schäden an den Spielern in der Nähe und stört sie."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_3574 =
+        "Erhöht die Rüstung des Slagfist Destroyer und verlangsamt seine Bewegung."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_6864 =
+        "Vergrößert den physischen Schaden des Slagfist Destroyer und verlangsamt seine Bewegung."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_12734 = "Bodenzerkracher"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_3574 = "Felsenhaut"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_6864 = "Steinkraft"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_11711 =
+        "Verflucht einen Spieler, der im Laufe der Zeit Schattenschäden verursacht."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_17311 =
+        "Kanalisiert einen Zauber, der einem Spieler Schattenschaden zufügt und seine Bewegung verlangsamt."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_22884 = "Versetzt Spieler in der Nähe in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_11711 = "Fluch der Pein"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_17311 = "Gedankenschinden"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_22884 = "Psychischer Schrei"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_13444 = "Verringert die Rüstung des Ziels. Der Effekt ist stapelbar."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_15588 =
+        "Fügt nahen Spielern Naturschaden zu und verlangsamt ihre Bewegung und ihre Nahkampfangriffe."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_16095 =
+        "Verursacht das Ziel zu bluten, was im Laufe der Zeit körperliche Schäden verursacht."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_13444 = "Rüstung zerreißen"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_15588 = "Donnerknall"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_16095 = "Heimtückisches Verwunden"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_10452 = "Bewältigt die Brandschäden und erhöht die Brandschäden des Ziels."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_18958 = "Schäden durch Feuer und reduziert den Feuerwiderstand des Ziels."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_6725 =
+        "Brennschäden in einer Gegend verursacht und Flammen hinterlässt, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_10452 = "Flammenpuffer"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_18958 = "Flammenpeitsche"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_6725 = "Flammensäule"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_12882 =
+        "Schlägt seine Flügel und schlägt die Spieler in einem frontalen Kegel zurück."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_16396 = "Atmet Feuer in einem frontalen Kegel."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_52249 =
+        "Solange die Verzauberer des Drachenmals Searistrasz schützen, erleidet er erheblich weniger Schaden. Besiegt zuerst die Verzauberer."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_8401 =
+        "Wirft einen Feuerball, der sofort und im Laufe der Zeit Schäden durch Feuer verursacht."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_12882 = "Flügelschlag"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_16396 = "Flammenatem"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_52249 = "Verzaubernde Flammen"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_8401 = "Feuerball"
 end
