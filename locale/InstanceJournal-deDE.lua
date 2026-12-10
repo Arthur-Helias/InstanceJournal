@@ -2303,6 +2303,8 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BRD_BOSS_NAME_9031 = "Ring des Gesetzes"
     IJ_DB_DUNGEON_BRD_BOSS_STORY_9031 =
         "Für Verbrechen gegen die Dunkeleisenzwerge gibt es nur eine Strafe: den Tod. Eine alte Tradition fordert, dass die Schuldigen den Blutpreis im Ring des Gesetzes bezahlen, indem sie gegen wilde Kreaturen aus ganz Azeroth kämpfen. Bis heute ist nicht bekannt, ob jemals jemand diesen brutalen Schmelztiegel überlebt hat."
+    IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION = "Wird von %s fallen gelassen."
+    IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPIONS = "Wird von jedem der sechs Champions im Ring des Gesetzes fallen gelassen."
     IJ_DB_DUNGEON_BRD_BOSS_NAME_9024 = "Pyromant Loregrain"
     IJ_DB_DUNGEON_BRD_BOSS_STORY_9024 =
         "Einst ein angesehenes Mitglied des Irdenen Rings, schloss sich Loregrain dem Twilight's Hammer-Kult aus Gründen an, die seinen ehemaligen Verbündeten noch immer ein Rätsel sind. Schließlich reiste er in die Schwarzfelstiefen, wo er plötzlich Interesse an dem berühmten Dunkeleisenarchitekten Franclorn Forgewright entwickelte. Der Zweck seiner aktuellen Besessenheit ist unklar, aber Loregrain bleibt seinem Kult treu und ein Feind aller, die sich ihm widersetzen."
@@ -9518,4 +9520,128 @@ if GetLocale() == "deDE" then
         "Bei 20% Gesundheit greift Velthelaxx schneller an und verursacht mehr körperlichen Schaden."
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "Heulen des Schreckens"
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_11314 =
+        "Rufen Sie ein Totem ein, das explodiert und Feuerschäden an die nahe gelegenen Spieler verursacht."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_12557 =
+        "Frost beschädigt einen Vorderkegel und verlangsamt die betroffenen Spieler."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13323 =
+        "Verwandelt einen Spieler in ein Schaf. Das Schaf kann weder angreifen noch Zauber wirken. Schaden beendet den Effekt."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13809 =
+        "Es stellt eine Falle, die Spieler verlangsamt, die in das betroffene Gebiet gelangen."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13878 = "Fügt einem Spieler Feuerschaden zu."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_15786 = "Er ruft ein Totem ein, das die Spieler in der Nähe verlangsamt."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17138 = "Heilt einen verletzten Verbündeten."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17273 =
+        "Wirft einen großen Feuerball, der sofort und im Laufe der Zeit Brandschäden verursacht."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17547 =
+        "Fügt Theldrens Ziel körperlichen Schaden zu und verringert dessen erhaltene Heilung."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_18399 =
+        "Brennschäden in einer Gegend verursacht und Flammen hinterlässt, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_19134 =
+        "Theldren erschreckt sein aktuelles Ziel und schickt nahegelegene Spieler zur Flucht."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20697 = "Sie schützt einen Verbündeten und absorbiert die Schäden."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20735 =
+        "Schießt einen Volley auf einen Spieler und seine nahe gelegenen Verbündeten."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20902 = "Er schießt einen starken Schuss auf einen Spieler in Reichweite."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_21401 = "Frost beschädigt und verlangsamt die Bewegung des Ziels."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_22911 =
+        "Theldren belastet einen Spieler in Reichweite, verursacht körperliche Schäden und stört ihn kurz."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_23895 =
+        "Wird eine Heilung im Laufe der Zeit auf einen Verbündeten angewendet."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27618 =
+        "Kanalisiert einen Blizzard, der Spielern im Zielgebiet Frostschaden zufügt. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27673 = "Lefty verursacht seinem Ziel eine potenziell tödliche Wunde."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_5384 =
+        "Malgen stellt kurz den Tod vor, stellt dann eine Frost-Fall und nimmt den Kampf wieder an."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_malgen = "Malgen bringt sein Haustier Gnashjaw in den Kampf."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_11314 = "Totem der Feuernova"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_12557 = "Kältekegel"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13323 = "Verwandlung"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13809 = "Frostfalle"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13878 = "Versengen"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_15786 = "Totem der Erdbindung"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17138 = "Blitzheilung"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17273 = "Pyroschlag"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17547 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_18399 = "Flammenstoß"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_19134 = "Drohruf"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20697 = "Machtwort: Schild"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20735 = "Mehrfachschuss"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20902 = "Gezielter Schuss"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_21401 = "Frostschock"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_22911 = "Sturmangriff"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_23895 = "Erneuerung"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27618 = "Schneesturm"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27673 = "Herzsprengtechnik der fünf dicken Finger"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_5384 = "Totstellen"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_korv = "Korv"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_lefty = "Lefty"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_malgen = "Malgen Langspeer"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_snokh = "Snokh Schwarzrücken"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_theldren = "Theldren"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_vajashni = "Va'jashni"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_volida = "Volida"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_12493 = "Verflucht das Ziel und verringert den körperlichen Schaden."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13323 =
+        "Verwandelt einen Spieler in ein Schaf. Das Schaf kann weder angreifen noch Zauber wirken. Schaden beendet den Effekt."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13747 = "Verlangsamt die Bewegung und begleitet Angriffe."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13787 = "Erhöht Anub'shiahs Rüstung, Schattenwiderstand und Gesundheit."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_14331 =
+        "Verursacht das Ziel zu bluten für körperliche Schäden im Laufe der Zeit."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15245 =
+        "Wirft mehrere Bolzen, die Schatten Schäden an die nahe gelegenen Spieler verursachen."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15254 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Arkanschaden."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15453 = "Fügt Spielern in der Nähe Arkanschaden zu."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15470 = "Verflucht Spieler, verlangsamt ihre Zaubersprüche."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15471 =
+        "Er verwurzelt einen Spieler, verlangsamt seine Mitstreit-Angriffe und verhindert, dass er Zaubersprüche auswirft."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15472 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15474 = "Deckt die nahe gelegenen Spieler in Netzwerken und verwurzelt sie."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15475 =
+        "Vergiftet Spieler in der Nähe und fügt ihnen sofort und im Verlauf der Zeit Naturschaden zu."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15589 = "Fügt Spielern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15708 =
+        "Fügt dem Ziel körperlichen Schaden zu und verringert dessen erhaltene Heilung."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_21049 =
+        "Nach fast 50% Gesundheit erhöht sich Gorosh seine Angriffsgeschwindigkeit."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_3609 = "Vergiftet und stört einen Spieler."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_6524 = "Stört die Spieler mit einem Zittern."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_7121 = "Shields Eviscerator, was ihn für kurze Zeit gegen Magie immun macht."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_8269 =
+        "Fast 50% gesund, Grizzle greift schneller an und verursacht mehr körperliche Schäden."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_12493 = "Fluch der Schwäche"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13323 = "Verwandlung"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13747 = "Verlangsamen"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13787 = "Dämonenrüstung"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_14331 = "Heimtückisches Verwunden"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15245 = "Schattenblitzsalve"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15254 = "Arkanblitz"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15453 = "Arkane Explosion"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15470 = "Fluch der Sprachen"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15471 = "Umhüllendes Netz"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15472 = "Schattenblitz"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15474 = "Netzexplosion"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15475 = "Unheilvolles Gift"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15589 = "Wirbelwind"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15708 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_21049 = "Blutdurst"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_3609 = "Lähmendes Gift"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_6524 = "Bodenbeben"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_7121 = "Antimagischer Schild"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_anubshiah = "Anub'shiah"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_eviscerator = "Ausweider"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_gorosh = "Gorosh der Derwisch"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_grizzle = "Grizzle"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_hedrum = "Hedrum der Krabbler"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_okthor = "Ok'thor der Zerstörer"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_12544 =
+        "Erhöht Seeth'rels Rüstung und kühlt Feinde ab, die ihn im Kampf treffen."
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_15582 = "Körperliche Schäden, wenn Dope'rel von hinten angreift."
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_22766 = "Dope'rel schleicht vor dem Kampf. Dabei bewegt er sich langsamer."
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "Frostrüstung"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "Meucheln"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "Schleichen"
 end

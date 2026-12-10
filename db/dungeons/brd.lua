@@ -29,6 +29,16 @@ BRD.Entrances = {
         MapCoordinateY = 12.6
     }
 }
+local ringOfLawLootNotes = {
+    anubshiah = string.format(IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION, IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_anubshiah),
+    eviscerator = string.format(IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION, IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_eviscerator),
+    gorosh = string.format(IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION, IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_gorosh),
+    grizzle = string.format(IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION, IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_grizzle),
+    hedrum = string.format(IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION, IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_hedrum),
+    okthor = string.format(IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION, IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_okthor),
+    shared = IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPIONS
+}
+
 BRD.Bosses = {
     [1] = {
         Id = "9018",
@@ -159,7 +169,7 @@ BRD.Bosses = {
             [6] = {IJDB.I[70226], DropChance = 2}
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [4] = {
         Id = "9031",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "ring" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "ring" .. IMPF,
@@ -167,34 +177,210 @@ BRD.Bosses = {
         Story = IJ_DB_DUNGEON_BRD_BOSS_STORY_9031,
         MapCoordinateX = 53.7,
         MapCoordinateY = 71.7,
+        Abilities = {
+            [1] = {
+                Id = "anubshiah",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_anubshiah,
+                SubAbilities = {
+                    [1] = {
+                        Id = "15472",
+                        Icon = "Spell_Shadow_ShadowBolt",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15472,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15472
+                    },
+                    [2] = {
+                        Id = "12493",
+                        Icon = "Spell_Shadow_CurseOfMannoroth",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_12493,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_12493,
+                        Flags = {IMAF.Curse}
+                    },
+                    [3] = {
+                        Id = "15470",
+                        Icon = "Spell_Shadow_CurseOfTounges",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15470,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15470,
+                        Flags = {IMAF.Curse}
+                    },
+                    [4] = {
+                        Id = "13787",
+                        Icon = "Spell_Shadow_RagingScream",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13787,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13787,
+                        Flags = {IMAF.Magic}
+                    },
+                    [5] = {
+                        Id = "15471",
+                        Icon = "Spell_Nature_EarthBind",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15471,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15471,
+                        Flags = {IMAF.Important}
+                    }
+                }
+            },
+            [2] = {
+                Id = "gorosh",
+                Icon = "Ability_Whirlwind",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_gorosh,
+                SubAbilities = {
+                    [1] = {
+                        Id = "15589",
+                        Icon = "Ability_Whirlwind",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15589,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15589
+                    },
+                    [2] = {
+                        Id = "15708",
+                        Icon = "Ability_Warrior_SavageBlow",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15708,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15708,
+                        Flags = {IMAF.Heal}
+                    },
+                    [3] = {
+                        Id = "21049",
+                        Icon = "Spell_Nature_BloodLust",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_21049,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_21049,
+                        Flags = {IMAF.Magic}
+                    }
+                }
+            },
+            [3] = {
+                Id = "grizzle",
+                Icon = "Spell_Nature_Earthquake",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_grizzle,
+                SubAbilities = {
+                    [1] = {
+                        Id = "6524",
+                        Icon = "Spell_Nature_Earthquake",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_6524,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_6524
+                    },
+                    [2] = {
+                        Id = "8269",
+                        Icon = "Spell_Shadow_UnholyFrenzy",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_8269,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_8269,
+                        Flags = {IMAF.Enrage}
+                    }
+                }
+            },
+            [4] = {
+                Id = "eviscerator",
+                Icon = "Ability_Gouge",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_eviscerator,
+                SubAbilities = {
+                    [1] = {
+                        Id = "14331",
+                        Icon = "Ability_Gouge",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_14331,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_14331
+                    },
+                    [2] = {
+                        Id = "15245",
+                        Icon = "Spell_Shadow_ShadowBolt",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15245,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15245
+                    },
+                    [3] = {
+                        Id = "7121",
+                        Icon = "Spell_Shadow_AntiMagicShell",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_7121,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_7121
+                    }
+                }
+            },
+            [5] = {
+                Id = "okthor",
+                Icon = "Spell_Nature_WispSplode",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_okthor,
+                SubAbilities = {
+                    [1] = {
+                        Id = "15453",
+                        Icon = "Spell_Nature_WispSplode",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15453,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15453
+                    },
+                    [2] = {
+                        Id = "13323",
+                        Icon = "Spell_Nature_Polymorph",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13323,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13323,
+                        Flags = {IMAF.Magic}
+                    },
+                    [3] = {
+                        Id = "13747",
+                        Icon = "Spell_Nature_Slow",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13747,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13747,
+                        Flags = {IMAF.Magic}
+                    },
+                    [4] = {
+                        Id = "15254",
+                        Icon = "Spell_Arcane_StarFire",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15254,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15254
+                    }
+                }
+            },
+            [6] = {
+                Id = "hedrum",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_hedrum,
+                SubAbilities = {
+                    [1] = {
+                        Id = "15475",
+                        Icon = "Spell_Nature_CorrosiveBreath",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15475,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15475,
+                        Flags = {IMAF.Poison}
+                    },
+                    [2] = {
+                        Id = "3609",
+                        Icon = "Ability_PoisonSting",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_3609,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_3609,
+                        Flags = {IMAF.Poison}
+                    },
+                    [3] = {
+                        Id = "15474",
+                        Icon = "Ability_Ensnare",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15474,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15474,
+                        Flags = {IMAF.Important}
+                    }
+                }
+            }
+        },
         Loot = {
-            [1] = {IJDB.I[11675], DropChance = 33},
-            [2] = {IJDB.I[11677], DropChance = 33},
-            [3] = {IJDB.I[11731], DropChance = 33},
-            [4] = {IJDB.I[51217], DropChance = 5},
-            [5] = {IJDB.I[70226], DropChance = 2},
-            [6] = {IJDB.I[11678], DropChance = 15},
-            [7] = {IJDB.I[11679], DropChance = 25},
-            [8] = {IJDB.I[11685], DropChance = 25},
-            [9] = {IJDB.I[11686], DropChance = 25},
-            [10] = {IJDB.I[11730], DropChance = 25},
-            [11] = {IJDB.I[22257], DropChance = 30},
-            [12] = {IJDB.I[22271], DropChance = 30},
-            [13] = {IJDB.I[22266], DropChance = 25},
-            [14] = {IJDB.I[11726], DropChance = 15},
-            [15] = {IJDB.I[11610], DropChance = 100},
-            [16] = {IJDB.I[11702], DropChance = 25},
-            [17] = {IJDB.I[11703], DropChance = 25},
-            [18] = {IJDB.I[11722], DropChance = 25},
-            [19] = {IJDB.I[22270], DropChance = 25},
-            [20] = {IJDB.I[11633], DropChance = 25},
-            [21] = {IJDB.I[11634], DropChance = 25},
-            [22] = {IJDB.I[11635], DropChance = 25},
-            [23] = {IJDB.I[11729], DropChance = 25},
-            [24] = {IJDB.I[11662], DropChance = 25},
-            [25] = {IJDB.I[11665], DropChance = 25},
-            [26] = {IJDB.I[11728], DropChance = 25},
-            [27] = {IJDB.I[11824], DropChance = 25}
+            [1] = {IJDB.I[11675], DropChance = 33, Note = ringOfLawLootNotes.anubshiah},
+            [2] = {IJDB.I[11677], DropChance = 33, Note = ringOfLawLootNotes.anubshiah},
+            [3] = {IJDB.I[11731], DropChance = 33, Note = ringOfLawLootNotes.anubshiah},
+            [4] = {IJDB.I[51217], DropChance = 5, Note = ringOfLawLootNotes.shared},
+            [5] = {IJDB.I[70226], DropChance = 2, Note = ringOfLawLootNotes.shared},
+            [6] = {IJDB.I[11678], DropChance = 15, Note = ringOfLawLootNotes.anubshiah},
+            [7] = {IJDB.I[11679], DropChance = 25, Note = ringOfLawLootNotes.eviscerator},
+            [8] = {IJDB.I[11685], DropChance = 25, Note = ringOfLawLootNotes.eviscerator},
+            [9] = {IJDB.I[11686], DropChance = 25, Note = ringOfLawLootNotes.eviscerator},
+            [10] = {IJDB.I[11730], DropChance = 25, Note = ringOfLawLootNotes.eviscerator},
+            [11] = {IJDB.I[22257], DropChance = 30, Note = ringOfLawLootNotes.gorosh},
+            [12] = {IJDB.I[22271], DropChance = 30, Note = ringOfLawLootNotes.gorosh},
+            [13] = {IJDB.I[22266], DropChance = 25, Note = ringOfLawLootNotes.gorosh},
+            [14] = {IJDB.I[11726], DropChance = 15, Note = ringOfLawLootNotes.gorosh},
+            [15] = {IJDB.I[11610], DropChance = 100, Note = ringOfLawLootNotes.grizzle},
+            [16] = {IJDB.I[11702], DropChance = 25, Note = ringOfLawLootNotes.grizzle},
+            [17] = {IJDB.I[11703], DropChance = 25, Note = ringOfLawLootNotes.grizzle},
+            [18] = {IJDB.I[11722], DropChance = 25, Note = ringOfLawLootNotes.grizzle},
+            [19] = {IJDB.I[22270], DropChance = 25, Note = ringOfLawLootNotes.grizzle},
+            [20] = {IJDB.I[11633], DropChance = 25, Note = ringOfLawLootNotes.hedrum},
+            [21] = {IJDB.I[11634], DropChance = 25, Note = ringOfLawLootNotes.hedrum},
+            [22] = {IJDB.I[11635], DropChance = 25, Note = ringOfLawLootNotes.hedrum},
+            [23] = {IJDB.I[11729], DropChance = 25, Note = ringOfLawLootNotes.hedrum},
+            [24] = {IJDB.I[11662], DropChance = 25, Note = ringOfLawLootNotes.okthor},
+            [25] = {IJDB.I[11665], DropChance = 25, Note = ringOfLawLootNotes.okthor},
+            [26] = {IJDB.I[11728], DropChance = 25, Note = ringOfLawLootNotes.okthor},
+            [27] = {IJDB.I[11824], DropChance = 25, Note = ringOfLawLootNotes.okthor}
         }
     },
     [5] = {
@@ -218,6 +404,184 @@ BRD.Bosses = {
                 Icon = "INV_Misc_TreasureChest03a",
                 Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_arenaspoils,
                 Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_arenaspoils
+            },
+            [3] = {
+                Id = "theldren",
+                Icon = "Ability_Warrior_SavageBlow",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_theldren,
+                SubAbilities = {
+                    [1] = {
+                        Id = "17547",
+                        Icon = "Ability_Warrior_SavageBlow",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17547,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17547,
+                        Flags = {IMAF.Heal}
+                    },
+                    [2] = {
+                        Id = "19134",
+                        Icon = "Ability_GolemThunderClap",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_19134,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_19134
+                    },
+                    [3] = {
+                        Id = "22911",
+                        Icon = "Ability_Warrior_Charge",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_22911,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_22911
+                    }
+                }
+            },
+            [4] = {
+                Id = "vajashni",
+                Icon = "Spell_Holy_FlashHeal",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_vajashni,
+                SubAbilities = {
+                    [1] = {
+                        Id = "17138",
+                        Icon = "Spell_Holy_FlashHeal",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17138,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17138
+                    },
+                    [2] = {
+                        Id = "20697",
+                        Icon = "Spell_Holy_PowerWordShield",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20697,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20697,
+                        Flags = {IMAF.Magic}
+                    },
+                    [3] = {
+                        Id = "23895",
+                        Icon = "Spell_Holy_Renew",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_23895,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_23895,
+                        Flags = {IMAF.Magic}
+                    }
+                }
+            },
+            [5] = {
+                Id = "korv",
+                Icon = "Spell_Frost_FrostShock",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_korv,
+                SubAbilities = {
+                    [1] = {
+                        Id = "21401",
+                        Icon = "Spell_Frost_FrostShock",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_21401,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_21401,
+                        Flags = {IMAF.Magic}
+                    },
+                    [2] = {
+                        Id = "15786",
+                        Icon = "Spell_Nature_StrengthOfEarthTotem02",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_15786,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_15786
+                    },
+                    [3] = {
+                        Id = "11314",
+                        Icon = "Spell_Fire_SealOfFire",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_11314,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_11314
+                    }
+                }
+            },
+            [6] = {
+                Id = "lefty",
+                Icon = "Spell_Shadow_CorpseExplode",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_lefty,
+                SubAbilities = {
+                    [1] = {
+                        Id = "27673",
+                        Icon = "Spell_Shadow_CorpseExplode",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27673,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27673
+                    }
+                }
+            },
+            [7] = {
+                Id = "snokh",
+                Icon = "Spell_Fire_Fireball02",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_snokh,
+                SubAbilities = {
+                    [1] = {
+                        Id = "17273",
+                        Icon = "Spell_Fire_Fireball02",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17273,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17273
+                    },
+                    [2] = {
+                        Id = "13878",
+                        Icon = "Spell_Fire_SoulBurn",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13878,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13878
+                    },
+                    [3] = {
+                        Id = "18399",
+                        Icon = "Spell_Fire_SelfDestruct",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_18399,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_18399
+                    },
+                    [4] = {
+                        Id = "13323",
+                        Icon = "Spell_Nature_Polymorph",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13323,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13323,
+                        Flags = {IMAF.Magic}
+                    }
+                }
+            },
+            [8] = {
+                Id = "volida",
+                Icon = "Spell_Frost_IceStorm",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_volida,
+                SubAbilities = {
+                    [1] = {
+                        Id = "27618",
+                        Icon = "Spell_Frost_IceStorm",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27618,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27618
+                    },
+                    [2] = {
+                        Id = "12557",
+                        Icon = "Spell_Frost_Glacier",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_12557,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_12557,
+                        Flags = {IMAF.Magic}
+                    }
+                }
+            },
+            [9] = {
+                Id = "malgen",
+                Icon = "INV_Spear_07",
+                Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_malgen,
+                Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_malgen,
+                SubAbilities = {
+                    [1] = {
+                        Id = "20902",
+                        Icon = "INV_Spear_07",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20902,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20902
+                    },
+                    [2] = {
+                        Id = "20735",
+                        Icon = "Ability_UpgradeMoonGlaive",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20735,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20735
+                    },
+                    [3] = {
+                        Id = "5384",
+                        Icon = "Ability_Rogue_FeignDeath",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_5384,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_5384,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "13809",
+                                Icon = "Spell_Frost_FreezingBreath",
+                                Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13809,
+                                Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13809
+                            }
+                        }
+                    }
+                }
             }
         },
         Loot = {
@@ -784,7 +1148,7 @@ BRD.Bosses = {
                         Effect = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_14033
                     },
                     [3] = {
-                        Id = "haterelstrike",
+                        Id = "15580",
                         Icon = "Ability_Rogue_Ambush",
                         Name = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_haterelstrike,
                         Effect = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_haterelstrike
@@ -926,6 +1290,13 @@ BRD.Bosses = {
                         Name = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15044,
                         Effect = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_15044,
                         Flags = {IMAF.Magic}
+                    },
+                    [5] = {
+                        Id = "12544",
+                        Icon = "Spell_Frost_FrostArmor02",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_12544,
+                        Flags = {IMAF.Magic}
                     }
                 }
             },
@@ -997,6 +1368,18 @@ BRD.Bosses = {
                         Icon = "Spell_Shadow_ShadowWard",
                         Name = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15087,
                         Effect = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_15087
+                    },
+                    [5] = {
+                        Id = "22766",
+                        Icon = "Ability_Stealth",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_22766
+                    },
+                    [6] = {
+                        Id = "15582",
+                        Icon = "Ability_BackStab",
+                        Name = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582,
+                        Effect = IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_15582
                     }
                 }
             }
