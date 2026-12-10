@@ -9855,4 +9855,50 @@ if GetLocale() == "frFR" then
         "Projette du poison sur les joueurs proches et leur inflige des dégâts de Nature à l’impact et sur la durée."
     IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Éclair empoisonné"
     IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Salve d'éclairs de poison"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_12096 = "Terrorise un joueur et le fait fuir."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_17715 =
+        "Canalise un effet d’Ombre qui inflige périodiquement des dégâts aux joueurs dans la zone et les ralentit."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18099 =
+        "Frost fait des dégâts aux joueurs proches, les repousse et les ralentit."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18763 =
+        "Il congèle un joueur en place, les étonne et fait des dégâts à Frost au fil du temps."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_12096 = "Peur"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_17715 = "Ombres dévorantes"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18099 = "Nova glaciale"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18763 = "Gel"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_25052 = "Crache de l’acide sur un joueur et lui inflige des dégâts de Nature."
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_26103 =
+        "Il fouille les joueurs proches, causant des dommages physiques et les repoussant."
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_25052 = "Crachat acide"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_26103 = "Balayage"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_15708 = "Inflige des dégâts physiques et réduit les soins reçus par la cible."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_16867 = "Maudit les joueurs proches, réduisant leur chance de frapper."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_26048 = "Inflige des dégâts d’Ombre à la cible."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_15708 = "Frappe mortelle"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_16867 = "Malédiction de la banshee"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_26048 = "Attaque mentale"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_10101 = "Fait des dégâts physiques et renverse la cible."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_15579 = "Inflige des dégâts physiques à la cible et aux joueurs proches."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_16727 =
+        "Il frappe le sol, causant des dommages physiques et des joueurs étonnants à proximité."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_10101 = "Repousser"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_15579 = "Enchaînement"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_16727 = "Choc martial"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_15232 =
+        "Lance un projectile magique sur un joueur et lui inflige des dégâts d’Ombre."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_16431 = "Couvre Alarus dans une armure osseuse qui absorbe les dommages."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_17738 =
+        "Maudit un joueur et le transforme en rat errant qui blesse périodiquement ses alliés proches. Le joueur transformé ne peut ni attaquer ni lancer de sorts."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_15232 = "Trait de l’ombre"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_16431 = "Armure d’os"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_17738 = "Malédiction du rat pestiféré"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_12252 = "Joueur de racine dans un cône frontal avec des filets."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_19469 =
+        "Empoisonne un joueur, en prend temporairement le contrôle et lui inflige des dégâts de Nature sur la durée."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_3609 = "Il empoisonne et stupéfie un joueur."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_12252 = "Jet de toiles"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_19469 = "Empoisonnement de l’esprit"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609 = "Poison paralysant"
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 = "Maudit les joueurs proches, réduisant leur chance de frapper."
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Malédiction de la banshee"
 end

@@ -9860,4 +9860,53 @@ if GetLocale() == "deDE" then
         "Schleudert Gift auf Spieler in der Nähe und verursacht sofort sowie im Laufe der Zeit Naturschaden."
     IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Giftblitz"
     IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Giftblitzsalve"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_12096 = "Versetzt einen Spieler in Furcht und lässt ihn fliehen."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_17715 =
+        "Kanalisiert einen Schatten-Effekt, der die Spieler im betroffenen Bereich regelmäßig schädigt und verlangsamt."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18099 =
+        "Frost beschädigt die Spieler in der Nähe, schlägt sie zurück und verlangsamt sie."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18763 =
+        "Befriert einen Spieler, beeindruckt ihn und verursacht Frost Schäden im Laufe der Zeit."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_12096 = "Furcht"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_17715 = "Verzehrende Schatten"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18099 = "Frostschocknova"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18763 = "Einfrieren"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_25052 = "Spuckt Säure auf einen Spieler und fügt ihm Naturschaden zu."
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_26103 =
+        "Schlägt die Spieler in der Nähe aus, verursacht körperliche Schäden und schlägt sie zurück."
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_25052 = "Säurespucke"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_26103 = "Feger"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_15708 =
+        "Fügt körperlichen Schaden zu und verringert die vom Ziel erhaltene Heilung."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_16867 =
+        "Verflucht die Spieler in der Nähe und verringert die Chance, zu treffen."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_26048 = "Fügt dem Ziel Schattenschaden zu."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_15708 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_16867 = "Bansheefluch"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_26048 = "Gedankenschlag"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_10101 = "Körperliche Schäden anrichten und das Ziel zurückschlagen."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_15579 = "Fügt dem Ziel und Spielern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_16727 =
+        "Stürzt den Boden, verursacht körperliche Schäden und beeindruckende Spieler in der Nähe."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_10101 = "Wegschlagen"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_15579 = "Spalten"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_16727 = "Kriegsdonner"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_15232 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_16431 = "Deckt Alarus in Knochenrüstung, die Schäden absorbiert."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_17738 =
+        "Verflucht einen Spieler und verwandelt ihn in eine umherirrende Ratte, die nahen Verbündeten regelmäßig Schaden zufügt. Der Verwandelte kann weder angreifen noch Zauber wirken."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_15232 = "Schattenblitz"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_16431 = "Knochenrüstung"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_17738 = "Fluch der Seuchenratte"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_12252 = "Wurzel-Spieler in einem frontalen Kegel mit Netzwerken."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_19469 =
+        "Vergiftet einen Spieler, übernimmt vorübergehend die Kontrolle über ihn und fügt ihm im Laufe der Zeit Naturschaden zu."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_3609 = "Vergiftet und stört einen Spieler."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_12252 = "Netzspray"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_19469 = "Geist vergiften"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609 = "Lähmendes Gift"
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 =
+        "Verflucht die Spieler in der Nähe und verringert die Chance, zu treffen."
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Bansheefluch"
 end

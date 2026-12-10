@@ -9827,4 +9827,51 @@ if GetLocale() == "esES" then
         "Lanza veneno a los jugadores cercanos e inflige daño de Naturaleza al instante y en el tiempo."
     IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Descarga de veneno"
     IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Salva de descarga de veneno"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_12096 = "Aterroriza a un jugador y lo hace huir."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_17715 =
+        "Canaliza un efecto sombra que daña y retarda periodicamente a los jugadores en el área afectada."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18099 = "Frost daña a los jugadores cercanos, los retrocede y los ralentiza."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18763 =
+        "Congela a un jugador en su lugar, aturdida y haciendo daño a Frost con el tiempo."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_12096 = "Miedo"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_17715 = "Sombras devoradoras"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18099 = "Nova de frío"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18763 = "Congelar"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_25052 = "Escupe ácido a un jugador y le inflige daño de Naturaleza."
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_26103 =
+        "Arrasta a los jugadores cercanos, dañándolos físicamente y devolviéndolos."
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_25052 = "Escupitajo ácido"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_26103 = "Barrido"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_15708 = "Inflige daño físico y reduce la sanación recibida por el objetivo."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_16867 =
+        "Maldice a los jugadores cercanos, reduciendo sus posibilidades de golpear."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_26048 = "Inflige daño de las Sombras al objetivo."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_15708 = "Golpe mortal"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_16867 = "Maldición de alma en pena"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_26048 = "Explosión mental"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_10101 = "Ofrece daños físicos y devuelve el objetivo."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_15579 = "Inflige daño físico al objetivo y a los jugadores cercanos."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_16727 =
+        "Tropeza el suelo, causando daños físicos y impresionantes jugadores cercanos."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_10101 = "Repeler"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_15579 = "Rajar"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_16727 = "Pisotón de guerra"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_15232 =
+        "Lanza un proyectil mágico contra un jugador e inflige daño de las Sombras."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_16431 = "Cubre Alarus en armadura ósea que absorbe daños."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_17738 =
+        "Maldice a un jugador y lo convierte en una rata errante que daña periódicamente a los aliados cercanos. Mientras está transformado, no puede atacar ni lanzar hechizos."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_15232 = "Descarga de las Sombras"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_16431 = "Armadura de hueso"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_17738 = "Maldición de la rata de la peste"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_12252 = "Los jugadores de raíces en un cono frontal con redes."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_19469 =
+        "Envenena a un jugador, toma su control temporalmente y le inflige daño de Naturaleza en el tiempo."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_3609 = "Envenena y aturdía a un jugador."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_12252 = "Rociada de telaraña"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_19469 = "Envenenar mente"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609 = "Veneno paralizante"
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 =
+        "Maldice a los jugadores cercanos, reduciendo sus posibilidades de golpear."
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Maldición de alma en pena"
 end
