@@ -92,7 +92,6 @@ BM.Bosses = {
                 Effect = IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_18328
             },
             [5] = {
-                -- TODO: Confirm the exact health threshold for Enrage.
                 Id = "28131",
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_28131,
@@ -260,7 +259,6 @@ BM.Bosses = {
                         }
                     },
                     [2] = {
-                        -- TODO: Confirm Devouring Plague usage and spell ID on OctoWoW.
                         Id = "65117",
                         Icon = "Spell_Shadow_DeathCoil",
                         Name = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65117,
@@ -284,11 +282,18 @@ BM.Bosses = {
                                 Name = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_11433,
                                 Effect = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_11433,
                                 Flags = {IMAF.Interruptible, IMAF.Important}
+                            },
+                            [4] = {
+                                -- Cast in the Tortoise script. Its use is still unconfirmed in OctoWoW logs.
+                                Id = "19280",
+                                Icon = "Spell_Shadow_BlackPlague",
+                                Name = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19280,
+                                Effect = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19280,
+                                Flags = {IMAF.Disease}
                             }
                         }
                     },
                     [3] = {
-                        -- TODO: Confirm Thunderstorm Cloud usage and spell ID on OctoWoW.
                         Id = "65119",
                         Icon = "Spell_Nature_Lightning",
                         Name = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65119,
@@ -313,6 +318,13 @@ BM.Bosses = {
                                 Name = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_20545,
                                 Effect = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_20545,
                                 Flags = {IMAF.Magic}
+                            },
+                            [4] = {
+                                -- Cast in the Tortoise script. Its use is still unconfirmed in OctoWoW logs.
+                                Id = "26550",
+                                Icon = "Spell_Nature_CallStorm",
+                                Name = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_26550,
+                                Effect = IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_26550
                             }
                         }
                     }

@@ -981,4 +981,23 @@ NPC[5675] = {Id = "5675", MapContinentId = IMI.EasternKingdoms, MapZoneId = IZI.
 
 NPC[6122] = {Id = "6122", MapContinentId = IMI.EasternKingdoms, MapZoneId = IZI.StormwindCity, MapCoordinateX = 25.3, MapCoordinateY = 78.6, Name = IJ_NPC_NAME_6122}
 
+NPC[5387] = {Id = "5387", MapContinentId = IMI.EasternKingdoms, MapZoneId = IZI.Ironforge, MapCoordinateX = 69.9, MapCoordinateY = 18.5, Name = IJ_NPC_NAME_5387}
+
+NPC[60400] = {Id = "60400", MapContinentId = IMI.EasternKingdoms, MapZoneId = IZI.StranglethornVale, MapCoordinateX = 26.9, MapCoordinateY = 77.1, Name = IJ_NPC_NAME_60400}
+
+NPC[60403] = {Id = "60403", MapContinentId = IMI.EasternKingdoms, MapZoneId = IZI.SwampOfSorrows, MapCoordinateX = 71.8, MapCoordinateY = 82.8, Name = IJ_NPC_NAME_60403}
+
+NPC[60408] = {Id = "60408", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.TheBarrens, MapCoordinateX = 58.8, MapCoordinateY = 5.8, Name = IJ_NPC_NAME_60408}
+
+NPC[60410] = {Id = "60410", MapContinentId = IMI.EasternKingdoms, MapZoneId = IZI.SwampOfSorrows, MapCoordinateX = 72.0, MapCoordinateY = 84.3, Name = IJ_NPC_NAME_60410}
+
+NPC[142343] = {Id = "142343", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Tanaris, MapCoordinateX = 37.6, MapCoordinateY = 81.4, Name = IJ_NPC_NAME_142343}
+
+NPC[15481] = {Id = "15481", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Azshara, MapCoordinateX = 58.8, MapCoordinateY = 83.2, Name = IJ_NPC_NAME_15481}
+
+NPC[2020105] = {Id = "2020105", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Azshara, MapCoordinateX = 66.5, MapCoordinateY = 9.0, Name = IJ_NPC_NAME_2020105}
+
+-- The marker points to the cave entrance on Tel'Abim.
+NPC[2020106] = {Id = "2020106", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.TelAbim, MapCoordinateX = 56.0, MapCoordinateY = 43.0, Name = IJ_NPC_NAME_2020106}
+
 IJDB.NPC = NPC

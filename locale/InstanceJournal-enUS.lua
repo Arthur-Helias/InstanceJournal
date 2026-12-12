@@ -68,6 +68,7 @@ IJ_NOTES_KRI = "Lord Kri has to die last."
 IJ_NOTES_YAUJ = "Princess Yauj has to die last."
 IJ_NOTES_EMP = "Emperor Dagran Thaurissan has to die last."
 IJ_NOTES_TRIBUTE = "Only drops from a tribute run."
+IJ_NOTES_UNSTABLELANTERN = "Drops from Fel Steed or Shadow Charger in the Shadowfang Keep stables. The chance shown is per horse."
 IJ_NOTES_BURNINGBLADEGRIMOIRE = "Drops from Searing Blade Warlocks within Ragefire Chasm."
 
 -- Challenges
@@ -412,13 +413,16 @@ IJ_DB_DUNGEON_SV_BOSS_80854_ABILITY_EFFECT_17289 = "Deals Shadow damage to a tar
 IJ_DB_DUNGEON_SV_BOSS_NAME_80851 = "Volkan Cruelblade"
 IJ_DB_DUNGEON_SV_BOSS_STORY_80851 = "Volkan Cruelblade is a member of the Burning Blade clan. He fights with deadly skill, seeking freedom and vengeance against all who oppose him."
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23951 = "Bloodlust"
-IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 = "Increases melee attack speed by 60% for 15 seconds.\n\nDispel this magic effect."
+IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 =
+    "Volkan can cast this at 70%, 40%, and 10% health. The buff increases melee attack speed by 60% for 15 seconds. Dispel it if it appears."
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_7141 = "Simple Teleport"
-IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 = "Teleports and switches to another target.\n\nThe tank should be ready to taunt and regain control of the boss."
+IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 =
+    "Volkan teleports behind another player, resets his threat, and attacks that player.\n\nThe tank should be ready to taunt and regain control of the boss."
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23931 = "Thunderclap"
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23931 = "Deals Nature damage to enemies within 10 yards, increasing the time between their melee attacks by 100% and reducing movement speed by 60% for 10 seconds.\n\nDispel this magic effect."
 IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_9632 = "Bladestorm"
-IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 = "Channels attacks against nearby enemies, dealing Physical damage every 3 seconds for up to 9 seconds.\n\nMove away while Bladestorm is active."
+IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 =
+    "At 5% health or less, Volkan can channel Bladestorm repeatedly until defeated. Each cast deals Physical damage to nearby enemies every 3 seconds for up to 9 seconds.\n\nMove away while Bladestorm is active."
 IJ_DB_DUNGEON_SV_BOSS_NAME_93107 = "Arc'Tiras"
 IJ_DB_DUNGEON_SV_BOSS_STORY_93107 =
     "Born from an experiment in which Malygos infused the ice of Northrend with his own mana, Arc'Tiras is a sentient crystal of unstable magic. The wizards of Stormwind discovered it and confined it deep within the Vault after its power caused repeated mishaps. Unaware that the crystal possessed a mind of its own, they brought a danger into the city that would drive the guards mad and twist the Vault into corridors of madness."
@@ -475,6 +479,8 @@ IJ_LOOT_NAME_60430 = "Runewarder's Boots"
 IJ_LOOT_NAME_83570 = "Technique: Die by the Sword"
 
 -- Deadmines
+IJ_LOOT_NAME_107 = "Defias Longbow"
+IJ_LOOT_NAME_108 = "Tattered Defias Rags"
 IJ_DB_DUNGEON_DEADMINES_NAME = "The Deadmines"
 IJ_DB_DUNGEON_DEADMINES_STORY =
     "Once the greatest gold production center in the human lands, the Deadmines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook."
@@ -643,7 +649,8 @@ IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_12887 = "Deals Physical damage to nea
 IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_18328 = "Incapacitating Shout"
 IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_18328 = "Reduces the movement speed of enemies within 20 yards by 60% for 60 seconds."
 IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_28131 = "Enrage"
-IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 = "Increases damage dealt by 25% and attack speed by 40%.\n\nHealers should prepare for increased damage on the tank."
+IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 =
+    "At around 35% health, increases damage dealt by 25% and attack speed by 40%.\n\nHealers should prepare for increased damage on the tank."
 IJ_DB_DUNGEON_BM_BOSS_NAME_61575 = "Epidamu"
 IJ_DB_DUNGEON_BM_BOSS_STORY_61575 =
     "As the temporal anomalies within the morass intensify, creatures from across the boundaries of time are drawn to the conflict. Epidamu serves as a harbinger of the Infinite's will, using its reality-warping powers to siphon the essence of the swamp and manifest the Corrupted Sand that plagues the broken timelines."
@@ -689,6 +696,9 @@ IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19777 = "Dark Strike"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19777 = "Strikes a target, dealing Shadow damage."
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_11433 = "Death & Decay"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_11433 = "Channels Shadow damage every 2 seconds to enemies in the selected area for up to 10 seconds.\n\nInterrupt the cast and move out of the affected area."
+IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19280 = "Devouring Plague"
+IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19280 =
+    "Infects a player with a disease that deals Shadow damage over 24 seconds and heals the caster."
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65119 = "Echo of Lady Vashj"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_65119 = "An echo summoned during Banish."
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_15234 = "Lightning Bolt"
@@ -697,6 +707,9 @@ IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_23106 = "Chain Lightning"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_23106 = "Deals Nature damage that chains to nearby enemies, affecting up to 3 targets."
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_20545 = "Lightning Shield"
 IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_20545 = "Surrounds the caster with 20 lightning charges that can deal Nature damage to melee or ranged attackers. Each retaliation consumes a charge.\n\nDispel this magic effect."
+IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_26550 = "Lightning Cloud"
+IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_26550 =
+    "Creates a lightning cloud that deals Nature damage on impact and every 3 seconds for up to 15 seconds. Move out of the cloud."
 IJ_DB_DUNGEON_BM_BOSS_NAME_65124 = "Mossheart"
 IJ_DB_DUNGEON_BM_BOSS_STORY_65124 =
     "The ancient bog beasts of the Black Morass have long been sensitive to the energies of the land. Mossheart, once a peaceful protector of the mire, has been driven to a state of primal fury by the temporal radiation leaking from the Dark Portal. It now lashes out at anything-bronze or infinite-that disturbs the murky depths of its home."
@@ -1246,7 +1259,7 @@ IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_13730 =
 
 IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Dustwraith"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
-    "Dustwraith is a rarely encountered sand troll within Zul'Farrak. He carries the Desertwalker Cane.\n\nReported sightings place him near Zum'rah's graveyard, the huts below the pyramid, and Gahz'rilla's pool. The map marker uses the graveyard as a reference."
+    "Dustwraith is a rarely encountered sand troll within Zul'Farrak. He carries the Desertwalker Cane.\n\nReported sightings place him near Zum'rah's graveyard, the huts below the pyramid, and Gahz'rilla's pool."
 
 -- ZF Loot
 IJ_LOOT_NAME_12470 = "Sandstalker Ankleguards"
@@ -1571,6 +1584,12 @@ IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815 =
 IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490 = "Frenzied Rage"
 IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3490 =
     "Increases attack speed by 75% for 5 sec., but reduces Physical damage dealt."
+
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "Howl of Terror"
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 = "At 50% health, Velthelaxx fears nearby players, causing them to flee."
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =
+    "At 20% health, Velthelaxx attacks faster and deals increased Physical damage."
 
 -- BFD Loot
 IJ_LOOT_NAME_6907 = "Tortoise Armor"
@@ -2009,6 +2028,19 @@ IJ_DB_DUNGEON_DMN_BOSS_11501_ABILITY_NAME_tribute = "Gordok Tribute"
 IJ_DB_DUNGEON_DMN_BOSS_11501_ABILITY_EFFECT_tribute =
     "To maximize the Gordok Tribute reward, bypass the other bosses and defeat King Gordok while keeping Cho’Rush alive.\n\nAfter the king falls, the Gordok recognize the party as their new rulers. Spared guards can grant buffs."
 
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Call Reavers"
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers =
+    "Below 50% health, Kromcrush calls two Gordok Reavers to assist him. Pick them up when they arrive."
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "Gordok Reavers"
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Cleave"
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "Deals Physical damage to the target and nearby players."
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Mortal Strike"
+IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 =
+    "Deals Physical damage and reduces the target's healing received by 50% for 5 sec."
+IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "Drunken Rage"
+IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 =
+    "At low health, Kreeg moves faster and can reset threat. Be ready to pick him up again."
+
 -- DMN Loot
 IJ_LOOT_NAME_18450 = "Robe of Combustion"
 IJ_LOOT_NAME_18451 = "Hyena Hide Belt"
@@ -2372,7 +2404,7 @@ IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22691 =
     "Disarms an enemy for 6 sec."
 IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "Alzzin’s Minions"
 IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-    "Alzzin’s Minions join the fight and attack the group. Be ready to pick them up."
+    "At around 45% health, the wall crumbles and Alzzin’s Minions join the fight. Pick them up as they enter."
 
 -- Isalien
 IJ_DB_DUNGEON_DME_BOSS_NAME_16097 = "Isalien"
@@ -2424,6 +2456,15 @@ IJ_DB_DUNGEON_DME_BOSS_STORY_14327 =
 IJ_DB_DUNGEON_DME_BOSS_NAME_11492 = "Alzzin the Wildshaper"
 IJ_DB_DUNGEON_DME_BOSS_STORY_11492 =
     "Alzzin the Wildshaper was not always the creature that now festers within Dire Maul. Once a druid of Hyjal and a bearer of the very title he still claims, he has become a twisted mockery of the ideals he once upheld. Now counted among the satyrs, Alzzin seeks nothing less than the total corruption of Feralas. Within the Shrine of Eldretharr, he has bound ancient spirits to his will, drawing upon the vitality of the forest to shape and control it as he pleases. Where he once nurtured life, he now perverts it, turning the wilds into an extension of his own corruption."
+
+IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Shoot"
+IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Fires a shot that deals Physical damage."
+IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "Thorns"
+IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 =
+    "While in satyr form, Alzzin can shield himself with thorns that deal Nature damage to melee attackers."
+IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Riptide"
+IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 =
+    "Deals Frost damage to nearby players, knocks them back, and disarms them."
 
 -- DME Loot
 IJ_LOOT_NAME_18267 = "Recipe: Runn Tum Tuber Surprise"
@@ -2771,6 +2812,8 @@ IJ_DB_DUNGEON_BRD_BOSS_STORY_9319 =
 IJ_DB_DUNGEON_BRD_BOSS_NAME_9031 = "Ring of Law"
 IJ_DB_DUNGEON_BRD_BOSS_STORY_9031 =
     "There is only one punishment for crimes committed against the Dark Iron dwarves: death. Ancient tradition calls for the guilty to pay the blood price in the Ring of the Law by battling savage creatures gathered from across Azeroth. To date, it is unknown if anyone has ever survived this brutal crucible."
+IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION = "Drops from %s."
+IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPIONS = "Drops from any of the six Ring of Law champions."
 IJ_DB_DUNGEON_BRD_BOSS_NAME_9024 = "Pyromancer Loregrain"
 IJ_DB_DUNGEON_BRD_BOSS_STORY_9024 =
     "Once a respected member of the Earthen Ring, Loregrain joined the Twilight's Hammer cult for reasons that remain a mystery to his former allies. He eventually journeyed to Blackrock Depths, where he took a sudden interest in the famed Dark Iron architect Franclorn Forgewright. The purpose of his current obsession is unclear, but Loregrain remains loyal to his cult and an enemy of all who oppose it."
@@ -2822,6 +2865,119 @@ IJ_DB_DUNGEON_BRD_BOSS_STORY_9938 =
 IJ_DB_DUNGEON_BRD_BOSS_NAME_9019 = "Emperor Dagran Thaurissan"
 IJ_DB_DUNGEON_BRD_BOSS_STORY_9019 =
     "Emperor Dagran Thaurissan rules alongside Princess Moira of the rival Bronzebeard clan. Debate rages over whether the emperor ensorcelled his bride or she willingly joined him. Whatever the truth, Thaurissan's continued presence bodes ill for the future of his clan. So long as he lives, the Dark Irons will remain pawns of Ragnaros, and a dire threat to kingdoms throughout Azeroth."
+
+IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "Frost Armor"
+IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_12544 = "Increases Seeth'rel's armor and chills enemies that strike him in melee."
+IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "Sneak"
+IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_22766 = "Dope'rel uses stealth before combat. Stealth reduces his movement speed."
+IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "Backstab"
+IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_15582 = "Deals Physical damage when Dope'rel attacks from behind."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_theldren = "Theldren"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17547 = "Mortal Strike"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17547 =
+    "Deals Physical damage to Theldren's target and reduces healing they receive."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_19134 = "Intimidating Shout"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_19134 = "Theldren terrifies his current target and sends nearby players fleeing."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_22911 = "Charge"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_22911 =
+    "Theldren charges a player at range, dealing Physical damage and briefly stunning them."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_vajashni = "Va'jashni"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17138 = "Flash Heal"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17138 = "Heals a wounded ally."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20697 = "Power Word: Shield"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20697 = "Shields an ally, absorbing incoming damage."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_23895 = "Renew"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_23895 = "Applies a heal over time to an ally."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_korv = "Korv"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_21401 = "Frost Shock"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_21401 = "Deals Frost damage and slows the target's movement."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_15786 = "Earthbind Totem"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_15786 = "Summons a totem that slows nearby players."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_11314 = "Fire Nova Totem"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_11314 = "Summons a totem that explodes, dealing Fire damage to nearby players."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_lefty = "Lefty"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27673 = "Five Fat Finger Exploding Heart Technique"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27673 =
+    "Lefty inflicts a potentially fatal wound on his target."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_snokh = "Snokh Blackspine"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17273 = "Pyroblast"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17273 =
+    "Hurls a large fireball that deals Fire damage immediately and over time."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13878 = "Scorch"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13878 = "Scorches a player for Fire damage."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_18399 = "Flamestrike"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_18399 =
+    "Deals Fire damage in an area and leaves flames that continue to burn players who stay inside."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13323 = "Polymorph"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13323 =
+    "Turns a player into a sheep, preventing attacks and spells. Damage breaks the effect."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_volida = "Volida"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27618 = "Blizzard"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27618 =
+    "Channels a blizzard that deals Frost damage to players in the targeted area. Move out of the affected area."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_12557 = "Cone of Cold"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_12557 = "Deals Frost damage in a frontal cone and slows affected players."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_malgen = "Malgen Longspear"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_malgen = "Malgen brings his pet Gnashjaw into the fight."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20902 = "Aimed Shot"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20902 = "Fires a powerful shot at a player at range."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20735 = "Multi-Shot"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20735 = "Fires a volley at a player and their nearby allies."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_5384 = "Feign Death"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_5384 =
+    "Malgen briefly feigns death, then places a Frost Trap and resumes fighting."
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13809 = "Frost Trap"
+IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13809 = "Places a trap that slows players who enter the affected area."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_anubshiah = "Anub'shiah"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15472 = "Shadow Bolt"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15472 = "Hurls a bolt that deals Shadow damage."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_12493 = "Curse of Weakness"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_12493 = "Curses the target, reducing its Physical damage dealt."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15470 = "Curse of Tongues"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15470 = "Curses players, slowing their spellcasting."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13787 = "Demon Armor"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13787 =
+    "Increases Anub'shiah's armor, Shadow resistance, and health regeneration."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15471 = "Enveloping Web"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15471 =
+    "Roots a player, slows their melee attacks, and prevents them from casting spells."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_gorosh = "Gorosh the Dervish"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15589 = "Whirlwind"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15589 = "Deals Physical damage to nearby players."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15708 = "Mortal Strike"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15708 = "Deals Physical damage to the target and reduces healing they receive."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_21049 = "Bloodlust"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_21049 = "Near 50% health, Gorosh increases his attack speed."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_grizzle = "Grizzle"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_6524 = "Ground Tremor"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_6524 = "Stuns nearby players with a tremor."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_8269 =
+    "Near 50% health, Grizzle attacks faster and deals increased Physical damage."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_eviscerator = "Eviscerator"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_14331 = "Vicious Rend"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_14331 = "Causes the target to bleed for Physical damage over time."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15245 = "Shadow Bolt Volley"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15245 = "Hurls several bolts that deal Shadow damage to nearby players."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_7121 = "Anti-Magic Shield"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_7121 = "Shields Eviscerator, making it immune to magic for a short time."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_okthor = "Ok'thor the Breaker"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15453 = "Arcane Explosion"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15453 = "Deals Arcane damage to nearby players."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13323 = "Polymorph"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13323 =
+    "Turns a player into a sheep, preventing attacks and spells. Damage breaks the effect."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13747 = "Slow"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13747 = "Slows movement and melee attacks."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15254 = "Arcane Bolt"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15254 = "Fires a bolt of Arcane energy at a player."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_hedrum = "Hedrum the Creeper"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15475 = "Baneful Poison"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15475 = "Poisons nearby players, dealing Nature damage immediately and over time."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_3609 = "Paralyzing Poison"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_3609 = "Poisons and stuns a player."
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15474 = "Web Explosion"
+IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15474 = "Covers nearby players in webs, rooting them in place."
 
 -- BRD Loot
 IJ_LOOT_NAME_11624 = "Kentic Amice"
@@ -4492,6 +4648,7 @@ IJ_LOOT_NAME_5254 = "Rugged Spaulders"
 IJ_LOOT_NAME_910013 = "Scripture of Ancestral Sermons"
 IJ_LOOT_NAME_910015 = "Prelate's Sacred Texts"
 IJ_LOOT_NAME_910081 = "Rugged Drape"
+IJ_LOOT_NAME_910082 = "Unstable Lantern"
 IJ_LOOT_NAME_910083 = "Butcher's Band"
 IJ_LOOT_NAME_910084 = "Silverlaine's Family Jewel"
 IJ_LOOT_NAME_910101 = "Odo's Remorse"
@@ -4910,6 +5067,68 @@ IJ_DB_DUNGEON_GC_BOSS_NAME_61418 = "Genn Greymane"
 IJ_DB_DUNGEON_GC_BOSS_STORY_61418 =
     "The stubborn and proud King of Gilneas was once a legendary force within the Alliance, but he now presides over a crumbling kingdom. Within the Greymane Tower, he guards the Shard of Midnight-a corrupting artifact bestowed upon him by Lord Prestor. Though his grip on the nation has slipped, his power and pride make him a dangerous quarry for any who seek to end his reign.\n\nThe struggle for his crown has drawn opposing powers into the city. Gilnean rebels seek to name Liam Greymane king, while agents of the Forsaken are sent to take Genn's head and prevent him from regaining control."
 
+IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_2643 = "Multi-Shot"
+IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_2643 = "Fires at several players, dealing Physical damage."
+IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_8413 = "Fire Blast"
+IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_8413 = "Blasts a player with Fire damage."
+IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_13608 = "Hooked Net"
+IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_13608 = "Throws a net that deals Physical damage and roots the target in place."
+IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_5484 = "Howl of Terror"
+IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_5484 = "Fears nearby players, causing them to flee."
+IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_11660 = "Shadow Bolt"
+IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_11660 = "Hurls a bolt that deals Shadow damage."
+IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_6060 = "Smite"
+IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_6060 = "Deals Holy damage to a player."
+IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_8402 = "Fireball"
+IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_8402 = "Hurls a fireball that deals Fire damage immediately and over time."
+IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_10945 = "Mind Blast"
+IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_10945 = "Blasts a player with Shadow damage."
+IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_13019 = "Blast Wave"
+IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_13019 = "Deals Fire damage to nearby players and slows their movement."
+IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_5277 = "Evasion"
+IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_5277 = "Greatly increases Dustivan's chance to dodge."
+IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_11574 = "Rend"
+IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_11574 = "Causes the target to bleed, dealing Physical damage over time."
+IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_12540 = "Gouge"
+IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_12540 =
+    "Damages and briefly incapacitates the target. Further damage breaks the effect."
+IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_15583 = "Rupture"
+IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_15583 = "Causes the target to bleed, dealing Physical damage over time."
+IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_8380 = "Sunder Armor"
+IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_8380 = "Reduces the target's armor. The effect stacks."
+IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_11605 = "Slam"
+IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_11605 = "Slams the target for Physical damage."
+IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_17142 = "Holy Fire"
+IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_17142 = "Deals Fire damage to a player and continues to burn them over time."
+IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Pierce Armor"
+IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Reduces the target's armor."
+IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Raptor Strike"
+IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_14266 = "Strikes the target for Physical damage."
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_mortimer = "Mortimer"
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_celia = "Celia"
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2495 = "Holy Strike"
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2495 = "Mortimer strikes his target for Holy damage."
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2767 = "Shadow Word: Pain"
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2767 = "Celia applies a debuff that deals Shadow damage over time."
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_11671 = "Corruption"
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_11671 = "Celia applies a debuff that deals Shadow damage over time."
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_13021 = "Blast Wave"
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_13021 =
+    "Both Celia and Mortimer can deal Fire damage to nearby players and slow their movement."
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_20924 = "Consecration"
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_20924 =
+    "Mortimer consecrates the ground beneath him, dealing Holy damage over time to players who remain nearby."
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_25309 = "Immolate"
+IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_25309 = "Celia burns a player with Fire damage immediately and over time."
+IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_11711 = "Curse of Agony"
+IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_11711 = "Curses a player, dealing Shadow damage over time."
+IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_17620 = "Drain Life"
+IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_17620 = "Drains health from a player over time, healing Genn."
+IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_21551 = "Mortal Strike"
+IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_21551 = "Deals Physical damage and reduces healing received by the target."
+IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_22678 = "Fear"
+IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_22678 = "Fears a player, causing them to flee."
+
 -- GC Loot
 IJ_LOOT_NAME_61305 = "Darkwatch Pants"
 IJ_LOOT_NAME_61304 = "Gilneas Shackles"
@@ -4984,7 +5203,7 @@ IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_starfire =
     "Deals Arcane damage to a target."
 IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Moonfire"
 IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-    "Deals Arcane damage to all players and continues to damage them over time."
+    "Deals Arcane damage to a player and continues to damage them over time."
 IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis the Deceiver"
 IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Beyond his reputation as a hostile and cunning presence inside the grove, Fenektis the Deceiver remains a total enigma to scholars and adventurers alike."
 IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Blade Flurry"
@@ -4996,6 +5215,35 @@ IJ_DB_DUNGEON_CG_BOSS_STORY_92110 =
 IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_halfhealthstun = "Group Stun"
 IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_halfhealthstun =
     "Raxxieth stuns all players when he reaches 50% health."
+
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "Rejuvenation"
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "Applies a heal over time."
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "Knock Away"
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "Deals Physical damage and knocks the target back."
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "Strike"
+IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "Strikes the target for Physical damage."
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "Wrath"
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 = "Hurls a bolt of Nature energy at a player."
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "Regrowth"
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 = "Heals an ally immediately and continues to heal them over time."
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "Entangling Roots"
+IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 = "Roots a player in place and deals Nature damage over time."
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Wrath"
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 = "Hurls a bolt of Nature energy at a player."
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Entangling Roots"
+IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 = "Both wardens can root nearby players, dealing Nature damage over time."
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "Poisonous Stab"
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 =
+    "Poisons a player, dealing Nature damage over time and slowing their movement and melee attacks."
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "Sinister Strike"
+IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "Strikes the target for Physical damage."
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "Flamestrike"
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 =
+    "Deals Fire damage in an area and leaves flames that continue to burn players who stay inside."
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "Shadow Bolt"
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 = "Hurls a bolt that deals Shadow damage."
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "Cleave"
+IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "Cleaves the target and nearby players for Physical damage."
 
 -- CG Loot
 IJ_LOOT_NAME_83220 = "Groveweald Tribal Necklace"
@@ -5047,6 +5295,13 @@ IJ_DB_DUNGEON_HQ_BOSS_STORY_60734 =
 IJ_DB_DUNGEON_HQ_BOSS_NAME_60737 = "Har'gesh Doomcaller"
 IJ_DB_DUNGEON_HQ_BOSS_STORY_60737 =
     "Har'gesh Doomcaller is the shadow behind the Dark Iron's toil, overseeing the Twilight's Hammer's operations from the deepest reaches of the quarry. His presence is a direct threat to the safety of the kingdom, prompting both the Alliance and the Horde to demand his removal to prevent the cult's influence from spreading further."
+
+IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Poison Bolt"
+IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 =
+    "Hurls poison at a player, dealing Nature damage immediately and over time."
+IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Poison Bolt Volley"
+IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 =
+    "Hurls poison at nearby players, dealing Nature damage immediately and over time."
 
 -- HQ Loot
 IJ_LOOT_NAME_60565 = "Hateforged Cleaver"
@@ -5106,6 +5361,49 @@ IJ_DB_DUNGEON_KC_BOSS_STORY_91919 =
 IJ_DB_DUNGEON_KC_BOSS_NAME_91928 = "Alarus"
 IJ_DB_DUNGEON_KC_BOSS_STORY_91928 =
     "Alarus, the Watcher of the Crypts, briefly studied under Medivh before spending his later days tending the catacombs beneath Karazhan. When necromantic power began stirring the dead around the tower, Gunther Arcanus attributed the disturbance to Alarus, while Ansirem Runeweaver suspected the former student after examining traces of necromancy mixed with arcane energy. Both the Kirin Tor and the Horde called for his defeat; afterward, the oppressive darkness began to recede."
+
+IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_10101 = "Knock Away"
+IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_10101 = "Deals Physical damage and knocks the target back."
+IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_15579 = "Cleave"
+IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_15579 = "Cleaves the target and nearby players for Physical damage."
+IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_16727 = "War Stomp"
+IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_16727 = "Stomps the ground, dealing Physical damage and stunning nearby players."
+IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609 = "Paralyzing Poison"
+IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_3609 = "Poisons and stuns a player."
+IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_12252 = "Web Spray"
+IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_12252 = "Roots players in a frontal cone with webs."
+IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_19469 = "Poison Mind"
+IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_19469 =
+    "Poisons a player, temporarily taking control of them and dealing Nature damage over time."
+IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_25052 = "Acid Spit"
+IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_25052 = "Spits acid at a player, dealing Nature damage."
+IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_26103 = "Sweep"
+IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_26103 = "Sweeps nearby players, dealing Physical damage and knocking them back."
+IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Banshee Curse"
+IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 = "Curses nearby players, reducing their chance to hit."
+IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_12096 = "Fear"
+IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_12096 = "Fears a player, causing them to flee."
+IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_17715 = "Consuming Shadows"
+IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_17715 =
+    "Channels a Shadow effect that periodically damages and slows players in the affected area."
+IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18099 = "Chill Nova"
+IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18099 = "Deals Frost damage to nearby players, knocks them back, and slows them."
+IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18763 = "Freeze"
+IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18763 =
+    "Freezes a player in place, stunning them and dealing Frost damage over time."
+IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_15708 = "Mortal Strike"
+IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_15708 = "Deals Physical damage and reduces healing received by the target."
+IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_16867 = "Banshee Curse"
+IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_16867 = "Curses nearby players, reducing their chance to hit."
+IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_26048 = "Mind Blast"
+IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_26048 = "Blasts the target with Shadow damage."
+IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_15232 = "Shadow Bolt"
+IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_15232 = "Hurls a bolt that deals Shadow damage."
+IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_16431 = "Bone Armor"
+IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_16431 = "Covers Alarus in bone armor that absorbs damage."
+IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_17738 = "Curse of the Plague Rat"
+IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_17738 =
+    "Curses a player, turning them into a wandering rat that periodically harms nearby allies. The affected player cannot attack or cast while transformed."
 
 -- KC Loot
 IJ_LOOT_NAME_83441 = "Splintercage Breastplate"
@@ -5193,6 +5491,75 @@ IJ_DB_DUNGEON_DMR_BOSS_STORY_62072 =
 IJ_DB_DUNGEON_DMR_BOSS_NAME_62037 = "Zuluhed the Whacked"
 IJ_DB_DUNGEON_DMR_BOSS_STORY_62037 =
     "The mad Chieftain of the Dragonmaw Clan, Zuluhed has returned to Azeroth bearing a glimmering shard of the original Demon Soul. While some within his clan, like Korlag Doomsong, view him as a coward who abandoned them for his own glory, Zuluhed continues to plot in the underbelly of Grim Batol. He remains determined to unite the chieftains under his banner, using the shard's tainted power to once again enslave the flight of the Dragon Queen."
+
+IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_NAME_8715 = "Terrifying Howl"
+IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_EFFECT_8715 =
+    "At 50% health, Gowlfang fears nearby players and resets threat. Be ready to pick him up again."
+IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_13884 = "Withering Poison"
+IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_13884 =
+    "Poisons a player, dealing Nature damage over time and reducing their Strength and Agility."
+IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_22595 = "Poison Shock"
+IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_22595 = "Deals Nature damage to players near the impact."
+IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_3815 = "Poison Cloud"
+IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_3815 = "Poisons players in an area, dealing Nature damage over time."
+IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_5416 = "Venom Sting"
+IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_5416 = "Stings a player for Nature damage immediately and over time."
+IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_6725 = "Flame Spike"
+IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_6725 =
+    "Deals Fire damage in an area and leaves flames that continue to burn players who stay inside."
+IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_10452 = "Flame Buffet"
+IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_10452 = "Deals Fire damage and increases the target's Fire damage taken."
+IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_18958 = "Flame Lash"
+IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_18958 = "Deals Fire damage and reduces the target's Fire resistance."
+IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_11711 = "Curse of Agony"
+IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_11711 = "Curses a player, dealing Shadow damage over time."
+IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_17311 = "Mind Flay"
+IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_17311 = "Channels Shadow damage into a player and slows their movement."
+IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_22884 = "Psychic Scream"
+IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_22884 = "Fears nearby players, causing them to flee."
+IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_3574 = "Skin of Rock"
+IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_3574 = "Increases the Slagfist Destroyer's armor and slows its movement."
+IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_6864 = "Strength of Stone"
+IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_6864 =
+    "Increases the Slagfist Destroyer's Physical damage and slows its movement."
+IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_12734 = "Ground Smash"
+IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_12734 = "Deals Physical damage to nearby players and stuns them."
+IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_13444 = "Sunder Armor"
+IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_13444 = "Reduces the target's armor. The effect stacks."
+IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_15588 = "Thunderclap"
+IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_15588 =
+    "Deals Nature damage to nearby players and slows their movement and melee attacks."
+IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_16095 = "Vicious Rend"
+IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_16095 = "Causes the target to bleed, dealing Physical damage over time."
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_930 = "Chain Lightning"
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_930 = "Deals Nature damage and jumps to nearby players."
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_6041 = "Lightning Bolt"
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_6041 = "Fires a bolt that deals Nature damage."
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_8264 = "Lava Spout Totem"
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_8264 = "Summons a Lava Spout Totem that damages nearby players with Fire."
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15038 = "Scorching Totem"
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15038 =
+    "Summons a totem that repeatedly attacks a nearby player with Fire damage."
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15786 = "Earthbind Totem"
+IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15786 = "Summons a totem that periodically slows nearby players."
+IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_8401 = "Fireball"
+IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_8401 = "Hurls a fireball that deals Fire damage immediately and over time."
+IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_12882 = "Wing Flap"
+IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_12882 = "Beats its wings, knocking back players in a frontal cone."
+IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_16396 = "Flame Breath"
+IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_16396 = "Breathes fire in a frontal cone."
+IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_52249 = "Enchanting Flames"
+IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_52249 =
+    "Greatly reduces damage taken while the Dragonmaw Enchanters maintain Searistrasz's protection. Defeat the enchanters before attacking Searistrasz."
+IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52042 = "Soul Domination"
+IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52042 = "Temporarily takes control of a player and slows their melee attacks."
+IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52044 = "Withering Soul"
+IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52044 =
+    "At 50% health, Zuluhed briefly stuns himself. He then applies Debilitated Soul and empowers himself."
+IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52045 = "Debilitated Soul"
+IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52045 = "Reduces the Strength and size of nearby players after Withering Soul."
+IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52046 = "Empowered Soul"
+IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52046 = "Zuluhed grows larger and attacks faster, but moves more slowly."
 
 -- DMR Loot
 IJ_LOOT_NAME_41571 = "Snickerclaw"
@@ -5291,6 +5658,82 @@ IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Remains of the Innocent"
 IJ_DB_DUNGEON_SWR_BOSS_STORY_62670 =
     "This haunting abomination was born from the cruel intent of the Shadow Council, manifesting as a mass of tormented young souls. O'jin and other sensitive spirits can hear the cries of these poor children, who were used as raw materials for the Council's vile experiments. Only by slaying this abomination can the innocent souls finally be set free.\n\nThe creature leaves behind a small wooden sword, badly corroded by the ooze. Part of the name engraved on its hilt can still be read."
 
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_10101 = "Knock Away"
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_10101 = "Deals Physical damage and knocks the target back."
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11433 = "Death & Decay"
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11433 =
+    "Creates a zone that deals Shadow damage over time. Move out of the affected area."
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11660 = "Shadow Bolt"
+IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11660 = "Hurls a bolt that deals Shadow damage."
+IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_NAME_3393 = "Consume Flesh"
+IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_EFFECT_3393 = "Drains health from the target, healing Dagar."
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_8406 = "Frostbolt"
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_8406 = "Deals Frost damage and slows the target's movement."
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_10159 = "Cone of Cold"
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_10159 = "Deals Frost damage in a frontal cone and slows affected players."
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_30093 = "Blizzard"
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_30093 =
+    "Channels a blizzard that deals Frost damage over time in the targeted area. Move out of the affected area."
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_44100 = "Summon Elemental"
+IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_44100 = "At 50% health, Theodorus summons an elemental to join the fight."
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_7713 = "Wailing Dead"
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_7713 = "Curses nearby players, reducing their attributes."
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_13704 = "Psychic Scream"
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_13704 = "Fears nearby players, causing them to flee."
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_22574 = "Dark Strike"
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_22574 = "Strikes the target for Shadow damage."
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_47386 = "Mind Flay"
+IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_47386 = "Channels Shadow damage into a player and slows their movement."
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_16497 = "Stun Bomb"
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_16497 = "Throws a bomb that damages and stuns players in the targeted area."
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_20299 = "Forked Lightning"
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_20299 = "Deals Nature damage in a frontal cone."
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_52422 = "Lightning Strike"
+IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_52422 = "Strikes the target with a lightning-infused melee attack."
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_11990 = "Rain of Fire"
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_11990 =
+    "Channels a rain of fire that damages players in the targeted area. Move out of the affected area."
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_17631 = "Wail of Souls"
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_17631 =
+    "Deals Shadow damage to nearby players, knocks them back, and burns mana."
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_18270 = "Dark Plague"
+IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_18270 = "Infects a player, dealing Nature damage immediately and over time."
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_11829 = "Flamestrike"
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_11829 =
+    "Deals Fire damage in an area and leaves flames that continue to burn players who stay inside."
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_15859 = "Dominate Mind"
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_15859 = "Temporarily takes control of a player and slows their melee attacks."
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_27641 = "Fear"
+IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_27641 = "Fears affected players, causing them to flee."
+IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_NAME_44050 = "Decaying Mold"
+IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_EFFECT_44050 =
+    "Infects nearby players with a disease that deals Nature damage over time."
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44041 = "Tail Slap"
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44041 =
+    "Deals Physical damage to a player within melee range and knocks them back."
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44042 = "Primordial Regeneration"
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44042 =
+    "Eldermaw heals over time and gains armor and magic resistance during Call of the Primordial."
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44043 = "Call of the Primordial"
+IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44043 =
+    "At 50% health, Eldermaw calls crocolisks into the fight and begins to regenerate. Pick up the adds as they arrive."
+IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_6907 = "Diseased Slime"
+IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_6907 = "Diseases a player, slowing their movement and melee attacks."
+IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_21070 = "Noxious Cloud"
+IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_21070 =
+    "Creates a cloud that deals Nature damage over time to players who stand in it."
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Death Coil"
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_6789 =
+    "Ighal'for deals Shadow damage, briefly fears a player, and heals himself."
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Flamestrike"
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8423 =
+    "Ighal'for deals Fire damage in an area and leaves flames that continue to burn players who stay inside."
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Blackfathom Channeling"
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8734 =
+    "Below 25% health, Ighal'for becomes unattackable and channels at the altar. Deal with the waves of Nether Imps until Mergothid joins the fight and Ighal'for becomes attackable again."
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_11712 = "Curse of Agony"
+IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_11712 = "Ighal'for curses a player, dealing Shadow damage over time."
+
 -- SWR Loot
 IJ_LOOT_NAME_58135 = "Dagger of Whispered Madness"
 IJ_LOOT_NAME_58136 = "Shadeweave Drape"
@@ -5344,6 +5787,11 @@ IJ_LOOT_NAME_58197 = "Northwind Guard Breaches"
 IJ_LOOT_NAME_58198 = "Dissolved Hookblade"
 
 -- FH
+IJ_LOOT_NAME_33970 = "Frostmane's Fury"
+IJ_LOOT_NAME_33971 = "Berserker's Tomahawk"
+IJ_LOOT_NAME_33972 = "Kan'za's Skinner"
+IJ_LOOT_NAME_33973 = "Frostbound Breastplate"
+IJ_LOOT_NAME_33974 = "Frost-Tipped Pike"
 IJ_DB_DUNGEON_FH_NAME = "Frostmane Hollow"
 IJ_DB_DUNGEON_FH_STORY =
     "Nestled deep within the frozen peaks of Dun Morogh, Frostmane Hollow has been the stronghold of the Frostmane tribe since long before the dwarves carved their great halls into the mountain. Once a proud and expansive people, the Frostmane have been pushed further and further into the cold by Ironforge's relentless expansion; their hunting grounds seized, their shrines defiled. What remains of the tribe has grown feral with fury, conducting raids on dwarven settlements with a ferocity born not of savagery, but of desperation. To the Frostmane, this is not war. It is survival."
@@ -6056,6 +6504,15 @@ IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42040 =
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "Molten Armor"
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
     "Molten Bite leaves a stacking effect on its target that causes additional Fire damage to the affected unit."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Incendic Eggs"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
+    "At about 50% health, Incindis lays two small eggs and one large egg in a single wave. Move away as soon as the eggs appear and pick up the adds when they hatch."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Fiery Hatching: Small Eggs"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 = "Each small egg hatches after a short delay, dealing Fire damage within 10 yards."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Fiery Hatching: Large Egg"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 = "The large egg hatches alongside the small eggs, dealing Fire damage within 10 yards."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Flameskin Aura"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 = "The Flameskin Incendosaur periodically deals Fire damage to players within 20 yards."
 IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifron"
 IJ_DB_RAID_MC_BOSS_STORY_12118 =
     "Among the ranks of the flamewakers, overseers and their guards constantly jockey for higher status among the hierarchy of elementals in hopes of gaining favor with Ragnaros. Lucifron is no exception. He has clashed with Gehennas on several occasions, particularly during their incarceration within the Elemental Plane. This rivalry has now extended to the Molten Core where Lucifron quietly waits for his opportunity to capitalize on any weakness shown by the other flamewakers. Lucifron, and his two Flamewaker Protector guards, can be found watching over the enormous core hound Magmadar, favored pet of Ragnaros."
@@ -6356,6 +6813,9 @@ IJ_DB_RAID_MC_BOSS_11502_DESCRIPTION_environment =
 
 -- MC Loot
 IJ_LOOT_NAME_42178 = "Rite of Resurrection"
+IJ_LOOT_NAME_42180 = "Twisting Rift Crystal"
+IJ_LOOT_NAME_56084 = "Middle Piece of an Ancient Idol"
+IJ_LOOT_NAME_56085 = "Bottom Piece of an Ancient Idol"
 IJ_LOOT_NAME_16812 = "Gloves of Prophecy"
 IJ_LOOT_NAME_16826 = "Nightslayer Gloves"
 IJ_LOOT_NAME_16839 = "Earthfury Gloves"
@@ -6527,10 +6987,67 @@ IJ_DB_RAID_ES_STORY =
 IJ_DB_RAID_ES_BOSS_NAME_60747 = "Erennius"
 IJ_DB_RAID_ES_BOSS_STORY_60747 =
     "Once a noble hero dedicated to the cause of the Green Dragonflight, Erennius could not withstand the relentless pull of the Nightmare. The corruption sank deep into his heart during the ritual of the Awakening, twisting him into a powerful agent of evil. He now stands as a tragic sentinel of the Sanctum, his former heroism replaced by an unyielding hunger to spread the taint that claimed him."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_24099 = "Poison Bolt Volley"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_24099 =
+    "Hurls poison bolts that deal Nature damage on impact and additional Nature damage over 10 seconds."
+IJ_DB_RAID_ES_ABILITY_NAME_46079 = "Call of Nightmare"
+IJ_DB_RAID_ES_ABILITY_EFFECT_46079 =
+    "Puts the target to sleep for 10 seconds and deals Nature damage over that time. Both Erennius and Solnius cast this spell."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56506 = "Howl of Erennius"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56506 =
+    "Silences nearby enemies for 8 seconds."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56505 = "Curse of Erennius"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56505 =
+    "Curses a target for 5 minutes, reducing Nature Resistance and increasing Nature damage taken."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46080 = "Wail of Erennius"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46080 =
+    "Puts nearby enemies to sleep for 3 seconds. Observed while fighting Solnius in Hard Mode."
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46082 = "Green Dragon Binding"
+IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46082 =
+    "Increases Solnius's size and melee attack speed."
 
 IJ_DB_RAID_ES_BOSS_NAME_60748 = "Solnius"
 IJ_DB_RAID_ES_BOSS_STORY_60748 =
     "Known as Solnius the Awakener, this dragon was one of Ysera's most cherished children and the sworn protector of the sacred Awakening ritual. Having succumbed to the alluring whispers of the Nightmare, Solnius has betrayed his lineage. He now wields the sacred powers of the Dream to serve the darkness, overseeing the corruption of the very realm he was born to safeguard."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_cleartrash = "Clear the Sanctum"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_cleartrash =
+    "Clear all trash packs in the raid before pulling Solnius in both Normal and Hard Mode."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_hardmode = "Hard Mode"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
+    "Have a separate tank hold Erennius out of line of sight of the main raid. Defeat Solnius while Erennius is still alive."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Do Not Dispel"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
+    "Do not dispel Dreamfever, Sanctum Mind Decay, Bane of Eranikus, or Emerald Rot. Removing these debuffs puts the target to sleep or applies a replacement debuff."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Acid Breath"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
+    "Breathes acid in a frontal cone, dealing Nature damage on impact and over time. Face Solnius away from the raid."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507 = "Corrosive Bolt"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507 =
+    "Deals Nature damage to a target and poisons it for 15 seconds. Used only before the sleeping phase."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508 = "Emerald Rot"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508 =
+    "For 30 seconds, this disease increases the time between attacks by 80% and reduces casting speed by 80%. Curing it applies a weaker version that lasts 2 minutes, increasing the attack interval and reducing casting speed by 50%."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510 = "Bane of Eranikus"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510 =
+    "Reduces casting speed by 50% for 30 seconds. Removing the curse applies a 30% casting slow for 30 seconds."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512 = "Sanctum Mind Decay"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512 =
+    "Drains mana over 30 seconds. Curing the disease replaces it with a 75% casting slow for 30 seconds."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514 = "Dreamfever"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56514 =
+    "Reduces attack speed by 60% for 30 seconds. Removing the poison triggers Fever Dream."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56515 = "Fever Dream"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56515 =
+    "Puts the target to sleep for up to 10 seconds when Dreamfever is removed."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516 = "Emerald Instability"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516 =
+    "Increases the magic damage the target takes."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148 = "Sleeping Phase"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148 =
+    "In both modes, Solnius sleeps for about 45 seconds. He pauses his main attacks, including Acid Breath and Call of Nightmare, but can still apply Bane of Eranikus, Sanctum Mind Decay, Dreamfever, and Emerald Instability. In Hard Mode, Erennius keeps fighting.\n\nDefeat the adds before Solnius wakes. Sanctum Dreamers put players to sleep with Dreamstate. Avoid casting harmful spells on Sanctum Dragonkin while Reflection is active.\n\nSolnius resumes his main attacks and debuffs on waking. Corrosive Bolt is used only before the intermission."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081 = "Expulsion of Corruption"
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_46081 =
+    "Deals Nature damage to enemies within 10 yards of Solnius. Observed in Hard Mode."
 
 -- ES Loot
 IJ_LOOT_NAME_42165 = "Wail of Ysera"
@@ -6595,31 +7112,310 @@ IJ_DB_RAID_KARA40_LINK_ROCK = "The Rock of Desolation"
 IJ_DB_RAID_KARA40_BOSS_NAME_61939 = "Keeper Gnarlmoon"
 IJ_DB_RAID_KARA40_BOSS_STORY_61939 =
     "A bloodmage of legendary power and a foul 'pricolich,' Gnarlmoon has entrenched himself within the tower's heart. He draws upon the cursed ley lines of Deadwind Pass to fuel his malevolent blood magic and guard the tower's dark secrets."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51086 = "Lunar Shift"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51086 =
+    "Lunar Shift deals Fire damage and can change a player's Moon debuff. Use the pillars to break line of sight and check your color after the cast."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51081 = "Red Moon"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51081 =
+    "Emits Shadow pulses around the player. Assign players with Red Moon to remove Blood Siphon."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51080 = "Blue Moon"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51080 =
+    "Emits Arcane pulses around the player. Assign players with Blue Moon to kill Blood Ravens."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51082 = "Blood Boil"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51082 =
+    "Deals Fire damage to nearby players."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51084 = "Blood Siphon"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51084 =
+    "Drains health from the target and heals Gnarlmoon. Remove the curse promptly."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51083 = "Flock of Ravens"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51083 =
+    "Summons Blood Ravens near players. Pick them up and kill them quickly. Their Blood Rend causes periodic damage."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51096 = "Worgen Dimension"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51096 =
+    "At about 66% and 33% health, Gnarlmoon becomes immune and red and blue owls appear. After the first owl dies, kill the others within about 10 seconds to avoid their enrage."
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51087 = "Owl Gaze"
+IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51087 =
+    "The owls use Owl Gaze to change a player's Moon debuff."
 IJ_DB_RAID_KARA40_BOSS_NAME_61946 = "Ley-Watcher Incantagos"
 IJ_DB_RAID_KARA40_BOSS_STORY_61946 =
     "Enthralled by the unpredictable power of the tower, this former defender of Kel'Theril now stands as a sentinel of the arcane. He is unable to break away from the very energies that have warped his mind into a weapon of the tower."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51178 = "Summon Manascale Ley-Seeker"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51178 =
+    "Incantagos starts with Ley-Seekers and summons more during the fight. Pick them up and defeat them. Their Surge of Mana deals periodic Arcane damage."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51179 = "Summon Manascale Whelps"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51179 =
+    "Calls a group of Manascale Whelps. Pick them up and clear them with area damage."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51185 = "Ley-Line Disturbance"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51185 =
+    "Summons an Affinity. Prioritize Nature damage for Green, Shadow for Black, Fire for Red, Frost for Blue, Arcane for Mana, and Physical for Crystal."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_52011 = "Guided Ley-Beam"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_52011 =
+    "Channels a beam that deals repeated Arcane damage. The targeted player should move away from the group."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51180 = "Blizzard"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51180 =
+    "Deals Frost damage in the targeted area. Move out of the storm."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51181 = "Gaze of Incantagos"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51181 =
+    "Fears one target briefly. Dispel the effect when needed."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51186 = "Curse of Manascale"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51186 =
+    "Greatly increases mana costs. Remove the curse promptly from mana users."
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51184 = "Arcane Missiles"
+IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51184 =
+    "Channels a series of Arcane missiles at the target."
 IJ_DB_RAID_KARA40_BOSS_NAME_61951 = "Anomalus"
 IJ_DB_RAID_KARA40_BOSS_STORY_61951 =
     "A volatile elemental manifestation of pure arcane pressure created by the tower's intense magical convergence. Its 'cosmic residue' is so saturated with ley energy that it is essential for the restoration of the Guardian's legendary artifacts."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51097 = "Arcane Aura"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51097 =
+    "Anomalus deals periodic Arcane damage to the raid."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51105 = "Manabound Strikes"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51105 =
+    "Stacking strikes increase the damage taken from Arcane Claws. Monitor the active tank's stacks."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51100 = "Arcane Overload"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51100 =
+    "Increases the player's damage and movement speed and reduces their threat generation. Move away from others before the effect expires and explodes."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51102 = "Unstable Magic"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51102 =
+    "Creates a zone that explodes after a short delay, dealing Arcane damage. Move away from the zone."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51107 = "Arcane Prison"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51107 =
+    "Stuns the target, deals damage, and drains mana. Dispel it promptly."
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51101 = "Arcane Dampening"
+IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51101 =
+    "Reduces Arcane damage taken and greatly increases Physical damage taken by the affected player."
 IJ_DB_RAID_KARA40_BOSS_NAME_61958 = "Echo of Medivh"
 IJ_DB_RAID_KARA40_BOSS_STORY_61958 =
     "A spectral trace of the Guardian's second life, lingering in the fabric of the tower's ley lines. This echo represents Medivh's power and regret, serving as the final gatekeeper for those seeking the knowledge of the Upper Chambers."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51111 = "Gaze of the Guardian"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51111 =
+    "Greatly reduces healing received for a short time. Prepare healing for when the effect expires."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_40006 = "Doom of Medivh"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_40006 =
+    "Applies a stacking effect and can deal Shadow damage. Track your stacks and prepare raid healing."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_52674 = "Corruption of Medivh"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_52674 =
+    "Corrupts a player and can harm nearby allies. Move away from the group when marked."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51110 = "Medivh's Fury"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51110 =
+    "Increases Medivh's casting speed. Be ready to stop dangerous casts."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_spellschools = "Medivh's Spells"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_spellschools =
+    "Medivh uses Pyroblast and Flamestrike, Frostbolt and Frost Nova, and Arcane Blast. Avoid Flamestrike and respond to the active school."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51125 = "Shadowform"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51125 =
+    "At about 50% health, Medivh enters Shadowform, reducing Physical damage taken. He starts casting Shadow Bolt and continues using his earlier spells."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_8269 =
+    "Medivh enrages at about 20% health. Prepare tank cooldowns."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_unstoppableinfernal = "Unstoppable Infernal"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_unstoppableinfernal =
+    "The Infernal damages nearby players with Pulse of Fire and charges and stuns with Charge of Flame."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51122 = "Shadow Bolt"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51122 =
+    "Medivh hurls a bolt that deals heavy Shadow damage. He begins using it after entering Shadowform."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_medivhshades = "Shades"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_medivhshades =
+    "Shades can appear during the encounter. Pick them up and kill them while keeping Medivh under control."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51121 = "Shadebolt"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51121 =
+    "A Shade fires a bolt of dark magic that deals Shadow damage to its target."
 IJ_DB_RAID_KARA40_BOSS_NAME_59967 = "Chess Event"
 IJ_DB_RAID_KARA40_BOSS_STORY_59967 =
     "A twisted recreation of Medivh's favorite game, where the pieces are imbued with the spirits of the tower's victims. Survival requires both tactical mastery and the ability to withstand the lethal magical cheats orchestrated by the tower's lingering consciousness."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51229 = "King's Fury"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51229 =
+    "The King casts a heavy burst of Holy damage. Use cover to break line of sight."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51231 = "King's Curse"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51231 =
+    "The King curses players and can take control of an affected target. Remove the effect promptly."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_52667 = "Blunder"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_52667 =
+    "The King creates a void zone that deals Shadow damage. Move out of the zone."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41647 = "Dark Subservience"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41647 =
+    "The Queen marks a player for a damaging Shadow burst. Target the Queen and use /bow while affected."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41644 = "Charming Presence"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41644 =
+    "The Queen's side takes control of affected players. Watch for newly charmed allies."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pieces = "Chess Pieces"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pieces =
+    "Defeat the Bishop, Rook, and Knight to make the King vulnerable. Prioritize the Bishop and Rook and keep the Pawns under control."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_bishop = "Bishop"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_bishop =
+    "Prioritize the Bishop and watch for its healing and Shadow spells."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51212 = "Shadow Bolt"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51212 =
+    "The Bishop deals Shadow damage to a target."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51213 = "Empowered Shadow Bolt"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51213 =
+    "The Bishop hurls a stronger Shadow Bolt at its target."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51214 = "Heal"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51214 =
+    "The Bishop attempts to restore a friendly target to full health."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51215 = "Shadow Bolt Volley"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51215 =
+    "The Bishop deals Shadow damage to nearby players."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51217 = "Silence"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51217 =
+    "The Bishop silences a player. Dispel the effect if needed."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_rook = "Rook"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_rook =
+    "Control the Rook and watch for its stun, charge, and defensive buff."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51219 = "Shield Bash"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51219 =
+    "The Rook deals Physical damage and stuns its target."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51220 = "Advance"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51220 =
+    "The Rook charges a player, dealing damage and knocking the target back."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51221 = "Fortify"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51221 =
+    "The Rook temporarily reduces damage taken and reflects damage back to attackers."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_knight = "Knight"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_knight =
+    "Keep the Knight facing away from the group and pick up its horsemen."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51218 = "Episcopacy"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51218 =
+    "Increases all damage dealt by the Knight."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51224 = "Knight's Glory"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51224 =
+    "Increases the attack and casting speed of allies within the Knight's aura."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51225 = "Glorious Cleave"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51225 =
+    "Deals Physical damage to the Knight's target and a nearby ally."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51226 = "Trample"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51226 =
+    "The Knight reduces the target's armor."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51227 = "Summon Ghastly Horseman"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51227 =
+    "The Knight calls a Ghastly Horseman. Pick it up and kill it."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pawn = "Pawn"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pawn =
+    "Pick up the Pawns as they appear and clear them with area damage."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51211 = "En Passant"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51211 =
+    "The Pawn deals Physical damage to nearby players."
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41648 = "Queen's Fury"
+IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41648 =
+    "The Queen deals repeated raid damage. Prepare group healing while she is active."
 IJ_DB_RAID_KARA40_BOSS_NAME_59981 = "Sanv Tas'dal"
 IJ_DB_RAID_KARA40_BOSS_STORY_59981 =
     "A Draenei whose spirit was further fractured by the spatial anomalies within this wing of the tower. Trapped within the Rock of Desolation, Sanv Tas'dal has been driven to a feral desperation, wielding the remnants of his shamanic heritage and dark voodoo to defend his meager territory from any intruders."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51194 = "Rift Entanglement"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51194 =
+    "Increases damage taken and Shadow damage dealt by the target. Protect affected players."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51195 = "Nether Banishment"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51195 =
+    "Temporarily prevents the target from acting and makes them invulnerable. Be ready to cover for a banished tank."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51196 = "Curse of the Rift"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51196 =
+    "Slows movement, attack speed, and casting speed. Remove this curse from affected players."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51197 = "Phase Shifted"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51197 =
+    "Deals periodic Shadow damage and shifts players. Players under this effect should focus the Netherwalkers."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51203 = "Overflowing Hatred"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51203 =
+    "Sanv begins a dangerous cast. Use nearby cover to break line of sight."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51209 = "Opening the Rift"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51209 =
+    "Sanv opens the rift at about 40% health. Control the incoming adds and be ready for Rift Feedback."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51205 = "Rift Feedback"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51205 =
+    "Deals damage across the raid. Prepare group healing."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51206 = "Enrage"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51206 =
+    "At about 20% health, Sanv attacks faster and deals more Physical damage. Remove the Enrage when possible."
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51199 = "Form Rift Elemental"
+IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51199 =
+    "Riftwalkers attempt to form a Rift Elemental, sacrificing themselves and their target if the cast completes. Focus the Riftwalkers."
 IJ_DB_RAID_KARA40_BOSS_NAME_59961 = "Rupturan the Broken"
 IJ_DB_RAID_KARA40_BOSS_STORY_59961 =
     "A massive, sentient formation of stone and earth that was shattered during the destruction of Draenor. Reconstituted by the chaotic energies of the tower's rift, this literal 'broken' monolith now stands as a mindless, crushing force of nature, physically embodying the shattered landscape of the Rock of Desolation."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51288 = "Crushed Armor"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51288 =
+    "Reduces the target's armor. Monitor the active tank's stacks."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51289 = "Throw Boulder"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51289 =
+    "Rupturan hurls boulders that damage players. Watch where they land."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51291 = "Earthquake"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51291 =
+    "Rupturan shakes the ground and damages players. Dirt Mounds also use Quake, so move away from them."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_52040 = "Ignite Earth"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_52040 =
+    "Ignites the ground and deals Fire damage. Move out of burning areas."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanshards = "Shards of Rupturan"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanshards =
+    "When Rupturan's main form falls, pick up the Shards. They cleave, reduce armor, and summon Crumbling Exiles. A fallen Shard begins casting Reform. Finish the remaining Shards before they can reassemble."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51298 = "Ignite Rock"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51298 =
+    "The Shard creates a burning area. Move out before it hits."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51297 = "Burning Flesh"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51297 =
+    "Burns a player over time. Dispel the effect."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanadds = "Crumbling Exiles and Living Stones"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanadds =
+    "Exiles use Rupture and can charge and stun players with Molten Surge. Living Stones use Earthstomp. Keep their area attacks away from the raid."
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_felheart = "Felheart"
+IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_felheart =
+    "Felheart generates energy during the encounter. Keep it intact while handling Rupturan and his adds."
 IJ_DB_RAID_KARA40_BOSS_NAME_59991 = "Kruul"
 IJ_DB_RAID_KARA40_BOSS_STORY_59991 =
     "High Lord Kruul, the 'Burning Shadow,' has utilized the rift within Karazhan to lead a demonic vanguard. A Doomlord of immense malice, he seeks to claim the Guardian's power to fuel the Legion's conquest across the Twisting Nether."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51164 = "Remorseless Strikes"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51164 =
+    "Kruul repeatedly strikes and applies a stacking increase to Physical damage taken. Monitor the active tank's stacks."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51166 = "Mark of the Highlord"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51166 =
+    "Curses a player and periodically drains their mana. Move away from allies if marked and have the curse removed promptly."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51170 = "Call from the Twisting Nether"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51170 =
+    "Calls down a meteor that damages and stuns, then spawns an Infernal. Pick it up and keep its Hellfire Aura away from the group."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51174 = "Void Bolt Volley"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51174 =
+    "Deals Shadow damage to nearby enemies. Prepare raid healing."
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51173 = "Wrath of the Highlord"
+IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51173 =
+    "At about 25% health, Kruul knocks nearby players back with Wings of Oblivion and greatly increases his Physical damage. Prepare tank cooldowns."
 
 IJ_DB_RAID_KARA40_BOSS_NAME_93333 = "Mephistroth"
 IJ_DB_RAID_KARA40_BOSS_STORY_93333 =
     "A master of Nathrezim manipulation who orchestrates the Legion's movements from the shadows of the Rock of Desolation. Mephistroth thrives on the despair of the tower's trapped spirits, aiming to turn Karazhan into a permanent gateway for the Burning Crusade."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51906 = "Carrion Swarm"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51906 =
+    "Applies a disease that deals periodic damage and reduces healing received. Remove the disease where possible."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51907 = "Nathrezim Terror"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51907 =
+    "Fears nearby players. Protect tanks from fear and be ready to restore control."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51909 = "Waking Nightmare"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51909 =
+    "Puts players to sleep. A Nightmare Crawler emerges when its target wakes. Pick up and kill the adds."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51911 = "Vampiric Aura"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51911 =
+    "Drains health from nearby enemies. Watch for the aura and remove it when possible."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51912 = "Doom of Outland"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51912 =
+    "Marks players and can summon a Desolate Doomguard. Track the debuff and pick up the add when it appears."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51913 = "Dread of Outland"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51913 =
+    "Marks a player and can summon a Hellfire Imp. Control the Imps and kill them quickly."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51916 = "Shackles of the Legion"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51916 =
+    "Stand still while shackled. Breaking a shackle can trigger Shackle Shatter and harm the raid."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51942 = "Shards of Hellfury"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51942 =
+    "Mephistroth summons shards that channel Hellfury Convergence. Switch to the shards and kill them before they finish channeling."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51982 = "Rain of Outland"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51982 =
+    "Mephistroth becomes immune while raining Fire on the raid. Impacts summon Hellfire Imps. Avoid the impact areas and deal with the Imps."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51946 = "Burning Hatred"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51946 =
+    "At about 20% health, Mephistroth gains an aura that repeatedly deals Fire damage to nearby enemies. Prepare raid healing."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51917 = "Shackle Shatter"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51917 =
+    "A broken shackle releases a burst of Shadow damage around the affected player."
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51947 = "Hellfury Convergence"
+IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51947 =
+    "The shards channel toward Mephistroth. Destroy the shards before the channel ends."
 
 -- KARA40 Loot
 IJ_LOOT_NAME_55078 = "Ley-attuned Choker"
@@ -7268,31 +8064,135 @@ IJ_DB_RAID_AQ20_STORY =
 -- AQ20 Bosses
 IJ_DB_RAID_AQ20_BOSS_NAME_15348 = "Kurinnaxx"
 IJ_DB_RAID_AQ20_BOSS_STORY_15348 = "Deep in the marrow of the hive, the Horde led by Varok Saurfang faced Kurinnaxx when they raided the ruins."
-IJ_DB_RAID_AQ20_BOSS_15348_NAME_26350 = "Cleave"
-IJ_DB_RAID_AQ20_BOSS_15348_DESCRIPTION_26350 = "Kurinnaxx strike up to three enemies in front of him, dealing weapon damage plus an additional 200 physical damage.\n\nThis attack applies Mortal Wounds on the target."
+IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25814 = "Wide Slash"
+IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25814 =
+    "Deals heavy Physical damage in a frontal cone. Face Kurinnaxx away from the raid."
 IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25646 = "Mortal Wound"
 IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25646 =
-    "A stacking debuff that reduces healing received by 10% for 30 seconds.\n\nThis effect stacks rapidly, requiring tanks to swap at 3 to 4 stacks to avoid being overwhelmed."
+    "Reduces healing received by 10% per stack. Swap tanks before the current tank accumulates too many stacks."
 IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "Sand Trap"
 IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25656 =
-    "Kurinnaxx creates sand traps beneath random players that expand over time and detonate after a few seconds.\n\nAffected players are silenced and have their melee and ranged hit chance reduced by 75% for 20 seconds.\n\nPlayers should move out of traps immediately. Spreading out reduces the risk of multiple players being affected."
-IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_kurinnaxxenrage = "Enrage"
-IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_kurinnaxxenrage = "At 30% health. Kurinnaxx becomes enraged, increasing his damage dealt significantly."
+    "Sand traps erupt beneath players, dealing Nature damage, silencing them, and reducing their hit chance by 75% for 20 seconds. Move out promptly."
+IJ_DB_RAID_AQ20_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_RAID_AQ20_ABILITY_EFFECT_3391 =
+    "Grants two extra attacks."
+IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_8269 =
+    "At about 30% health, Kurinnaxx gains attack speed and deals more Physical damage."
 IJ_DB_RAID_AQ20_BOSS_NAME_15341 = "General Rajaxx"
 IJ_DB_RAID_AQ20_BOSS_STORY_15341 =
     "During the War of the Shifting Sands, the monstrous, towering Rajaxx commanded the qiraji and silithid in battle, swinging clawed limbs and shouting commands to his soldiers. During the war, he clashed with Fandral and Valstann Staghelm, the leaders of the night elf forces, and later personally executed Valstann by ripping him in two with his claws."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_rajaxxwaves = "Qiraji Waves"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_rajaxxwaves =
+    "Speak to Lieutenant General Andorov to start the encounter. Defeat the seven waves before General Rajaxx joins the fight."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_19134 = "Intimidating Shout"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_19134 =
+    "Wave 1. Captain Qeez fears nearby enemies."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25471 = "Attack Order"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25471 =
+    "Wave 2. Captain Tuubid marks a player for his troops to attack."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_26550 = "Lightning Cloud"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_26550 =
+    "Wave 3. Captain Drenn creates a lightning cloud that deals repeated Nature damage. Move out of it."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25425 = "Shockwave"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25425 =
+    "Wave 4. Captain Xurrem deals Nature damage and briefly stuns nearby enemies."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25282 = "Shield of Rajaxx"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25282 =
+    "Wave 5. Major Yeggeth shields himself from damage."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25322 = "Sweeping Slam"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25322 =
+    "Wave 6. Major Pakkon knocks nearby enemies back."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25462 = "Enlarge"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25462 =
+    "Wave 7. Colonel Zerran grows larger and deals more damage. Purge the buff."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25516 = "Aura of Command"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25516 =
+    "Lieutenant General Andorov periodically heals nearby allies and increases their melee attack and casting speed."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25599 = "Thundercrash"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25599 =
+    "Deals Nature damage based on each target's current health and knocks players back. In the logs the damage was typically half of the target's current health."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_6713 = "Disarm"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_6713 =
+    "Disarms the target."
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_8269 =
+    "At about 30% health, Rajaxx gains attack speed and deals more Physical damage."
 IJ_DB_RAID_AQ20_BOSS_NAME_15340 = "Moam"
 IJ_DB_RAID_AQ20_BOSS_STORY_15340 =
     "The Twin Emperors intended to use Moam as a colossal weapon, knowing that its strengths would help it survive in the thick of melee as well as magical combat-but they did not expect for the construct's abilities to advance further without their own assistance."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Drain Mana"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
+    "Drains mana from multiple players to replenish Moam's own mana. Use mana-draining abilities on Moam throughout the fight to keep him below 100% mana."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "Arcane Eruption"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+    "When Moam reaches full mana, he deals heavy Arcane damage in an area and hurls nearby players into the air. The eruption can wipe the raid."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Trample"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
+    "Tramples nearby enemies, dealing Physical damage."
 IJ_DB_RAID_AQ20_BOSS_NAME_15370 = "Buru the Gorger"
 IJ_DB_RAID_AQ20_BOSS_STORY_15370 =
     "Lurking beneath the ruins, Buru the Gorger is a massive silithid colossus with an insatiable appetite. It feeds on any intruders who stumble into its hatchery, crushing them with immense physical force before consuming them to sustain its massive bulk."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_burueggs = "Fixation and Eggs"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_burueggs =
+    "Buru fixates on a player. Kite him beside an egg and destroy it while he is close enough for the blast to hit him."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_19593 = "Egg Explosion"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_19593 =
+    "Destroying a Buru Egg triggers an explosion. Blast damage to Buru interrupts his current pursuit."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_1834 = "Gathering Speed"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_1834 =
+    "Buru moves faster the longer he pursues his target."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_96 = "Dismember"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_96 =
+    "Applies a stacking bleed to the target."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_25640 = "Thorns"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_25640 =
+    "Damages attackers who strike Buru in melee."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_24721 = "Buru Transform"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_24721 =
+    "At about 20% health Buru sheds his shell. Switch from the eggs to attacking him directly."
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_20512 = "Creeping Plague"
+IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_20512 =
+    "Deals periodic Nature damage to the raid after Buru transforms."
 IJ_DB_RAID_AQ20_BOSS_NAME_15369 = "Ayamiss the Hunter"
 IJ_DB_RAID_AQ20_BOSS_STORY_15369 =
     "Ayamiss is the matriarch of the deadly silithid wasp swarm that infests the Ruins of Ahn'Qiraj. From the air, she commands her brood to sacrifice any who enter her domain, using their life force to feed the writhing larvae waiting to hatch below."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_ayamissflight = "Air Phase"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_ayamissflight =
+    "Ayamiss starts in the air. Ranged players can attack her until she lands around 70% health."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25748 = "Poison Stinger"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25748 =
+    "Deals Nature damage to a target and poisons them for 10 seconds."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25749 = "Stinger Spray"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25749 =
+    "Deals Nature damage to nearby players."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25725 = "Paralyze"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25725 =
+    "Teleports a player to the altar and paralyzes them. Kill the Hive'Zara Larva before it reaches the player."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25852 = "Lash"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25852 =
+    "Stuns the target for 2 seconds and can disarm them."
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_8269 =
+    "Increases Ayamiss's attack speed and Physical damage."
 IJ_DB_RAID_AQ20_BOSS_NAME_15339 = "Ossirian the Unscarred"
 IJ_DB_RAID_AQ20_BOSS_STORY_15339 =
     "Ossirian serves the twin Emperors to the best of his ability, despite the frustration of being eternally bound to a single location. The bones of Grakkarond have become a sacred site to the Anubisaths; a testimony to their ability to defeat even the most powerful of enemies."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25176 = "Strength of Ossirian"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25176 =
+    "Ossirian's strength greatly increases his Physical damage. Tank him beside a crystal and activate it while he is close. It removes his strength and exposes a weakness to Arcane, Fire, Frost, Nature, or Shadow. Move him to the next crystal before the weakness expires."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25188 = "War Stomp"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25188 =
+    "Knocks nearby enemies back."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25189 = "Enveloping Winds"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25189 =
+    "Traps a player in a cyclone for up to 10 seconds."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25195 = "Curse of Tongues"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25195 =
+    "Curses nearby players, reducing their casting speed by 75% for 15 seconds."
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25161 = "Harsh Winds"
+IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25161 =
+    "Sand Vortices move around the arena. Avoid them to prevent damage, a slow, and silence."
 
 -- AQ20 Loot
 IJ_LOOT_NAME_20727 = "Formula: Enchant Gloves - Shadow Power"
@@ -7403,28 +8303,244 @@ IJ_DB_RAID_AQ40_LINK_AQ = "Temple of Ahn'Qiraj"
 -- AQ40 Bosses
 IJ_DB_RAID_AQ40_BOSS_NAME_15263 = "The Prophet Skeram"
 IJ_DB_RAID_AQ40_BOSS_STORY_15263 = "The Prophet Skeram is an important religious leader in Ahn'Qiraj, and author of The Prophecy of C'Thun."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_747 = "Summon Images"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_747 =
+    "At about 75%, 50%, and 25% health, Skeram creates two copies of himself. Pick up the images as soon as they appear."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_785 = "True Fulfillment"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_785 =
+    "Mind-controls a player. Use crowd control on the affected player until the effect ends."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_4801 = "Teleport"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_4801 =
+    "Skeram and his images teleport between platforms. Tanks should pick them up at their new positions."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26192 = "Arcane Explosion"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26192 =
+    "Deals Arcane damage to nearby enemies."
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26194 = "Earth Shock"
+IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26194 =
+    "Strikes a player with Nature damage."
 IJ_DB_RAID_AQ40_BOSS_NAME_15544 = "Silithid Royalty"
 IJ_DB_RAID_AQ40_BOSS_STORY_15544 =
     "The Silithid Royalty consists of Lord Kri, Princess Yauj, and Vem. This deadly trio serves the Qiraji empire by coordinating the insectoid swarms. They fight as one cohesive unit, flying into a blood-frenzied rage if one of their own falls in combat."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_lordkri = "Lord Kri"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_lordkri =
+    "Lord Kri poisons the raid. Move away from the cloud he leaves on death."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25812 = "Toxic Volley"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25812 =
+    "Poisons multiple players, dealing Nature damage over time. The poison stacks."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19983 = "Cleave"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19983 =
+    "Deals Physical damage to the target and nearby enemies in front of Lord Kri."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_3391 = "Thrash"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_3391 =
+    "Grants two extra attacks."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25786 = "Toxic Vapors"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25786 =
+    "Lord Kri leaves a poison cloud on death. Move out of the cloud to avoid Nature damage."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_princessyauj = "Princess Yauj"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_princessyauj =
+    "Interrupt Great Heal and be ready to pick up the brood that spawns when Yauj dies."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19408 = "Panic"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19408 =
+    "Fears nearby players."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_24213 = "Ravage"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_24213 =
+    "Deals Physical damage to the target."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25807 = "Great Heal"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25807 =
+    "Casts a large heal on herself or another member of the trio. Interrupt the cast."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_vem = "Vem"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_vem =
+    "Vem charges and knocks players away. The last member of the trio to die determines its loot."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_26561 = "Berserker Charge"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_26561 =
+    "Charges a player."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_18813 = "Knock Away"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_18813 =
+    "Knocks the target away."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19128 = "Knockdown"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19128 =
+    "Knocks the target down."
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25790 = "Vengeance"
+IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25790 =
+    "When Vem dies, the surviving members of the trio gain attack speed and deal more Physical damage."
 IJ_DB_RAID_AQ40_BOSS_NAME_15516 = "Battleguard Sartura"
 IJ_DB_RAID_AQ40_BOSS_STORY_15516 = "Battleguard Sartura is the leader of the Qiraji battleguards."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26084 = "Whirlwind"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26084 =
+    "Deals repeated Physical damage to nearby players while Sartura spins. Move out of her path."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_25174 = "Sundering Cleave"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_25174 =
+    "Deals Physical damage to the target and nearby enemies, reducing their armor."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_8269 = "Enrage"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_8269 =
+    "Below 20% health, Sartura enrages, increasing her damage and attack speed."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_royalguards = "Sartura's Royal Guards"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_royalguards =
+    "Sartura starts the fight with three guards. Prioritize the guards to reduce the number of active whirlwinds."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26686 = "Whirlwind"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26686 =
+    "A Royal Guard spins, dealing repeated Physical damage to nearby players."
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_19813 = "Knockback"
+IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_19813 =
+    "A Royal Guard knocks its target back."
 IJ_DB_RAID_AQ40_BOSS_NAME_15510 = "Fankriss the Unyielding"
 IJ_DB_RAID_AQ40_BOSS_STORY_15510 =
     "A colossal sand reaver and spawn of the legendary Ouro, Fankriss the Unyielding dwells deep within the tunnels of the Temple of Ahn'Qiraj. He fiercely guards the subterranean pathways of the temple, ambushing interlopers alongside endless waves of silithid hatchlings."
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_25646 = "Mortal Wound"
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_25646 =
+    "Reduces healing received with each stack. Swap tanks before the current tank accumulates too many stacks."
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_720 = "Entangle"
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_720 =
+    "Teleports a player to a side tunnel and immobilizes them. Pick up hatchlings that reach the raid."
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_spawnoffankriss = "Spawn of Fankriss"
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_spawnoffankriss =
+    "Worms join the fight. Kill them quickly before they go berserk."
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_26662 = "Berserk"
+IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_26662 =
+    "A surviving worm goes berserk, greatly increasing its damage."
 IJ_DB_RAID_AQ40_BOSS_NAME_15299 = "Viscidus"
 IJ_DB_RAID_AQ40_BOSS_STORY_15299 =
     "Viscidus is a massive, noxious slime lurking within the dark depths of the temple. Believed to be an ancient, gelatinous entity kept by the Qiraji, it is nearly impervious to physical harm and must be frozen solid before it can be shattered into vulnerable pieces."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25991 = "Poison Bolt Volley"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25991 =
+    "Deals Nature damage and poisons multiple players. Remove the poison to stop its periodic damage."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25993 = "Poison Shock"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25993 =
+    "Deals Nature damage to nearby players."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25989 = "Toxin"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25989 =
+    "Poison pools form on the ground. Move out of them to avoid damage."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25937 = "Freeze"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25937 =
+    "Land Frost hits to slow and eventually freeze Viscidus. Once frozen, strike him rapidly with melee attacks to shatter him."
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25938 = "Shatter"
+IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25938 =
+    "Viscidus breaks into one glob for every full 5% of health remaining. Each glob killed removes 5% of his maximum health. Kill the globs before they reach the center and rejoin him."
 IJ_DB_RAID_AQ40_BOSS_NAME_15509 = "Princess Huhuran"
 IJ_DB_RAID_AQ40_BOSS_STORY_15509 =
     "Princess Huhuran is a massive, highly toxic silithid wasp stationed deep within the Temple of Ahn'Qiraj. She relentlessly defends the hive, unleashing devastating volleys of acidic poison and frenzied attacks to melt through the armor of any who dare threaten the Qiraji brood."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26050 = "Acid Spit"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26050 =
+    "Applies a stacking poison to the target, dealing Nature damage over time."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26051 = "Frenzy"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26051 =
+    "Huhuran gains attack speed. Hunters should remove the frenzy with Tranquilizing Shot."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26053 = "Noxious Poison"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26053 =
+    "Poisons a player and nearby allies, dealing Nature damage and silencing them."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26180 = "Wyvern Sting"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26180 =
+    "Puts up to 10 targets to sleep for up to 12 seconds. Damage can wake them early. Dispelling the poison triggers an immediate burst of Nature damage on the affected target."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26052 = "Poison Bolt"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26052 =
+    "Fires poison bolts at multiple targets, dealing Nature damage and leaving a poison that deals additional damage over time. During Berserk, Huhuran fires a volley roughly every 2 seconds."
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26068 = "Berserk"
+IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26068 =
+    "At about 30% health, Huhuran goes berserk. Prepare for sustained Nature damage during the final stretch."
 IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "The Twin Emperors"
 IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "The clever brothers Vek'lor and Vek'nilash are known as the Twin Emperors. They rule over the qiraji from the sanctuary of their temple."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Twin Teleport"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
+    "The emperors swap positions. Tanks should stay on their assigned sides and establish threat on the emperor who arrives."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_7393 = "Heal Brother"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_7393 =
+    "The emperors share health and heal one another when they are too close. Keep them separated."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veknilash = "Emperor Vek'nilash"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veknilash =
+    "Vek'nilash attacks in melee. Use Physical and Holy damage against him and keep him away from Vek'lor."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26613 = "Unbalancing Strike"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26613 =
+    "Deals heavy Physical damage and temporarily reduces the target's Defense."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26007 = "Uppercut"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26007 =
+    "Strikes a nearby player and knocks them away."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veklor = "Emperor Vek'lor"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veklor =
+    "Vek'lor attacks with spells at range. A warlock wearing Shadow Resistance gear can tank him at range to reduce Shadow Bolt damage. Keep him away from Vek'nilash."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26006 = "Shadow Bolt"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26006 =
+    "Hurls a Shadow Bolt at his target, dealing Shadow damage."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26607 = "Blizzard"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26607 =
+    "Rains ice over an area, dealing Frost damage. Move out of the affected area."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_568 = "Arcane Burst"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_568 =
+    "Deals Arcane damage and knocks back players near Vek'lor. Stay out of melee range when possible."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_qirajibugs = "Qiraji Bugs"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_qirajibugs =
+    "Scarab and scorpion adds attack during the encounter. Keep them away from vulnerable players."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26050 = "Acid Spit"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26050 =
+    "The bugs apply a stacking poison to their target, dealing Nature damage over time."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_6016 = "Pierce Armor"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_6016 =
+    "The bugs reduce their target's armor."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26059 = "Explode"
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26059 =
+    "An exploding qiraji bug dies and deals Fire damage to nearby players. Move away from it."
 IJ_DB_RAID_AQ40_BOSS_NAME_15517 = "Ouro"
 IJ_DB_RAID_AQ40_BOSS_STORY_15517 =
     "The ancient sand worm, Ouro, is a being of legendary power. He is rumored to have been created by the Old God C'Thun himself as a mockery of life. His skin is unnaturally thick, nearly impregnable. It's flexible and allows him to move with the speed and grace of a much smaller creature."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26103 = "Sweep"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26103 =
+    "Deals Physical damage and knocks nearby players away."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26102 = "Sand Blast"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26102 =
+    "Deals Nature damage and stuns players in front of Ouro. Keep the raid away from his front."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26063 = "Submerge"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26063 =
+    "Ouro burrows underground and later resurfaces. Watch for moving dirt mounds and stay clear of their path."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26060 = "Summon Ouro Scarabs"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26060 =
+    "Ouro Scarabs can appear around the time Ouro resurfaces. Pick them up before they reach the raid."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26617 = "Summon Ouro Mound"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26617 =
+    "Dirt mounds can appear during the fight. Keep clear to avoid Quake."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26093 = "Quake"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26093 =
+    "A mound shakes the ground, dealing damage to nearby players."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26616 = "Boulder"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26616 =
+    "During Berserk, Ouro can throw a boulder at a player."
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26615 = "Berserk"
+IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26615 =
+    "At about 20% health, Ouro goes berserk and stops submerging."
 IJ_DB_RAID_AQ40_BOSS_NAME_15727 = "C'Thun"
 IJ_DB_RAID_AQ40_BOSS_STORY_15727 =
     "C'Thun is the Old God of madness and chaos, one of the four ancient and powerful creatures who ruled the world of Azeroth long ago before being defeated and imprisoned by servants of the titans. C'Thun created the qiraji and resided within the city of Ahn'Qiraj in Silithus."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stageone = "Stage One: Eye of C'Thun"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stageone =
+    "Spread out to limit Eye Beam jumps and move around the Eye to stay ahead of Dark Glare. Defeat the Eye to start Stage Two."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26134 = "Eye Beam"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26134 =
+    "Deals Nature damage and jumps to nearby players, increasing in damage with each jump. The Giant Eye Tentacles also cast it in Stage Two."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26029 = "Dark Glare"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26029 =
+    "The Eye sweeps a lethal beam around the room. Move in the direction of the sweep to stay ahead of it."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26143 = "Mind Flay"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26143 =
+    "Eye Tentacles channel Shadow damage and slow their targets. Interrupt the channel."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26141 = "Hamstring"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26141 =
+    "Claw Tentacles slow their targets. Giant Claw Tentacles also use it in Stage Two."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stagetwo = "Stage Two: C'Thun"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stagetwo =
+    "Control the giant tentacles while players inside the stomach kill the Flesh Tentacles to expose C'Thun to heavy damage."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26156 = "Carapace of C'Thun"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26156 =
+    "C'Thun takes 99% less damage while protected by his carapace. Kill the Flesh Tentacles in the stomach to open a window for damage."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_6524 = "Ground Tremor"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_6524 =
+    "Giant Claw Tentacles stun nearby players for 2 seconds."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26332 = "Summon Mouth Tentacle"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26332 =
+    "A Mouth Tentacle swallows a player and sends them into C'Thun's stomach."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26476 = "Digestive Acid"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26476 =
+    "Players in the stomach take increasing Nature damage as Digestive Acid stacks. Use the exit platform before the damage becomes lethal."
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26235 = "Weakened"
+IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26235 =
+    "Kill both Flesh Tentacles inside the stomach to make C'Thun vulnerable for about 45 seconds. Focus damage on C'Thun during this window."
 
 -- AQ40 Loot
 IJ_LOOT_NAME_22222 = "Plans: Thick Obsidian Breastplate"
@@ -7728,48 +8844,387 @@ IJ_DB_RAID_NAXX_LINK_NAXX = "Naxxramas"
 IJ_DB_RAID_NAXX_BOSS_NAME_16028 = "Patchwerk"
 IJ_DB_RAID_NAXX_BOSS_STORY_16028 =
     "Patchwerk is one of Kel'Thuzad's most powerful abominations. His strength and speed came as a shock to those that faced him in combat. Far from a sluggish, mindless undead, Patchwerk used his immense power to pulverize any adversary with a flurry of potent, powerful attacks. When word of his existence first reached the ears of the Brotherhood, none believed the tales of an abomination with such immense speed and strength. Fewer still believed it when he fell the first time."
+IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28308 = "Hateful Strike"
+IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28308 =
+    "Hateful Strike deals heavy Physical damage. It generally hits the eligible melee player with the most current health other than Patchwerk's main target. Keep the assigned off-tanks topped up."
+IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28131 = "Enrage"
+IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28131 =
+    "Below 5% health, Patchwerk attacks faster and deals more damage."
 IJ_DB_RAID_NAXX_BOSS_NAME_15931 = "Grobbulus"
 IJ_DB_RAID_NAXX_BOSS_STORY_15931 =
     "Carrying the same plague slime that flows through Naxxramas within its hulking form, Grobbulus is a flesh giant, the first successful one of its kind, created to build a formidable army capable of quickly spreading the undead plague by injecting the living ooze into the bodies of their foe. The recipient of this foul injection would usually flee to his allies, bringing them down with him."
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28169 = "Mutating Injection"
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28169 =
+    "Move away from the raid before the disease expires or is dispelled. Its removal causes an explosion and leaves a poison cloud at the affected player's location."
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28206 = "Mutagen Explosion"
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28206 =
+    "The injection explodes, dealing damage around the affected player."
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28240 = "Poison Cloud"
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28240 =
+    "Grobbulus leaves poison clouds along his path. Mutating Injection also creates a cloud. Keep moving the boss and stay out of the clouds."
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28157 = "Slime Spray"
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28157 =
+    "Sprays slime in front of Grobbulus. Face him away from the raid and pick up the Fallout Slimes that appear."
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28361 = "Disease Cloud"
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28361 =
+    "Fallout Slimes emit a damaging cloud around themselves. Tank them clear of the raid."
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28137 = "Slime Stream"
+IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28137 =
+    "Grobbulus launches a stream of slime at his target."
 IJ_DB_RAID_NAXX_BOSS_NAME_15932 = "Gluth"
 IJ_DB_RAID_NAXX_BOSS_STORY_15932 =
     "The undead plague-dog Gluth sits obediently within Naxxramas, awaiting orders from his masters. Gluth's appetite is so voracious that even the living were not enough to satisfy his hunger. It is rumored that Feugen was said to feed him an army of zombies daily, which Gluth uses to knit his own decaying flesh back together, recycling the remains of undead too weak to use in combat."
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_25646 = "Mortal Wound"
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_25646 =
+    "Reduces healing received with each stack. Swap tanks before the active tank accumulates too many stacks."
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28371 = "Frenzy"
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28371 =
+    "Increases Gluth's attack speed. Hunters should remove it with Tranquilizing Shot."
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29685 = "Terrifying Roar"
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29685 =
+    "Fears nearby players. Use Fear Ward on the active tank or time Berserker Rage before the roar. Tremor Totem can break fear on nearby party members."
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_zombiechow = "Zombie Chow"
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_zombiechow =
+    "Gluth can devour zombies that get close, restoring his health. Slow and kite them away from Gluth and the raid."
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29306 = "Infected Wound"
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29306 =
+    "Zombie attacks apply a stacking debuff that increases Physical damage taken."
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28374 = "Decimate"
+IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28374 =
+    "Reduces players and Zombie Chows to about 5% of their maximum health. The zombies head toward Gluth. Heal the raid and kill the zombies before they reach him."
 IJ_DB_RAID_NAXX_BOSS_NAME_15928 = "Thaddius"
 IJ_DB_RAID_NAXX_BOSS_STORY_15928 =
     "Pieced together from the flesh of innocent women and children, this massive abomination dwells in one of Naxxramas' experimental laboratories, flanked by two huge wights-Stalagg and Feugen. Powerful bolts of electricity arc through the laboratory, supercharging Thaddius and his wight minions. It is said that the souls contained in Thaddius are fused together - eternally bound within that foul prison of flesh."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stageone = "Stage One: Stalagg and Feugen"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stageone =
+    "Assign a tank to each platform and defeat both adds together."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28337 = "Magnetic Pull"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28337 =
+    "Stalagg and Feugen pull the tanks to opposite platforms. Pick up the new target after each swap."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28125 = "War Stomp"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28125 =
+    "Either add can stomp, dealing Physical damage and knocking back nearby players regardless of their resource type."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28134 = "Power Surge"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28134 =
+    "Stalagg gains attack speed."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28135 = "Static Field"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28135 =
+    "Feugen burns mana and deals Nature damage to mana users within 30 yards. This includes mana-using tanks while they tank Feugen. Rage and energy users avoid this effect."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stagetwo = "Stage Two: Thaddius"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stagetwo =
+    "Cross to Thaddius's platform after defeating Stalagg and Feugen. Agree on one side for each charge before the pull."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28089 = "Polarity Shift"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28089 =
+    "Assigns or changes each player's charge. Nearby players with opposite charges take damage. Stack with players of the same charge and move promptly if yours changes."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28059 = "Positive Charge"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28059 =
+    "Join the positive group. Nearby players with the same charge increase your damage."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28084 = "Negative Charge"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28084 =
+    "Join the negative group. Nearby players with the same charge increase your damage."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28167 = "Chain Lightning"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28167 =
+    "Deals Nature damage and jumps between players."
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28299 = "Ball Lightning"
+IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28299 =
+    "Thaddius hurls a ball of lightning, dealing Nature damage."
 IJ_DB_RAID_NAXX_BOSS_NAME_15956 = "Anub'Rekhan"
 IJ_DB_RAID_NAXX_BOSS_STORY_15956 =
     "One of the minions raised by the Lich King was the Crypt Lord Anub'Rekhan. In life, he was one of the nerubians' most powerful spider lords. Now, he guards the doors of the Spider Wing."
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28783 = "Impale"
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28783 =
+    "Spikes erupt in a line toward a player, damaging and launching anyone they hit. Spread out to limit the number of players caught."
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_cryptguards = "Crypt Guards"
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_cryptguards =
+    "Pick up the guards and face them away from the raid. Kill them before their damage overwhelms the tanks."
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_26350 = "Cleave"
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_26350 =
+    "Deals Physical damage to the target and nearby enemies."
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28969 = "Acid Spit"
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28969 =
+    "Applies a stacking poison that deals Nature damage over time."
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28991 = "Web"
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28991 =
+    "The guard immobilizes nearby players with webs."
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28747 = "Enrage"
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28747 =
+    "The guard becomes more dangerous at low health."
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28864 = "Summon Corpse Scarabs"
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28864 =
+    "Scarabs can emerge from corpses. Pick them up before they reach the raid."
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28785 = "Locust Swarm"
+IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28785 =
+    "Anub'Rekhan slows down and releases a swarm that damages and silences nearby players. Kite him away from the raid until the swarm ends."
 IJ_DB_RAID_NAXX_BOSS_NAME_15953 = "Grand Widow Faerlina"
 IJ_DB_RAID_NAXX_BOSS_STORY_15953 =
     "Once one of the high-ranking members of the Cult of the Damned under Kel'Thuzad, in death she breeds and takes care of the seemingly endless amount of arachnids that swarm from the depths of the citadel. A master of poisons, she has a keen understanding of what makes mortals suffer. The poisons she concocts come from the spiderlings produced by Maexxna."
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28794 = "Rain of Fire"
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28794 =
+    "Rains fire over an area. Move out of the affected area."
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28796 = "Poison Bolt Volley"
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28796 =
+    "Deals Nature damage and poisons multiple players. Remove the poison to stop the periodic damage."
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28798 = "Enrage"
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28798 =
+    "Faerlina enrages, increasing her damage and attack speed. Prepare additional healing and tank cooldowns."
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_followers = "Naxxramas Followers"
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_followers =
+    "Keep the Followers under control. Their charge and silence can disrupt players near them."
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_25821 = "Charge"
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_25821 =
+    "A Follower charges a player."
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_29943 = "Silence"
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_29943 =
+    "A Follower silences nearby players."
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_worshippers = "Naxxramas Worshippers"
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_worshippers =
+    "Keep the Worshippers alive so priests can use them to remove Faerlina's Enrage."
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "Widow's Embrace"
+IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
+    "Use Mind Control on a Naxxramas Worshipper, then have it cast Widow's Embrace on Faerlina as soon as she enrages. The spell sacrifices the Worshipper and briefly blocks her Nature spells."
 IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "Maexxna"
 IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
     "A massive spider taken from the depths of Northrend's mountains many ages ago. She was captured within the dread citadel Naxxramas, where she gives birth to her brood. She feasts on those foolish enough to enter the necropolis, feeding her spawn with their corpses and producing spider after spider that Kel'Thuzad uses to his own foul ends."
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28622 = "Web Wrap"
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28622 =
+    "Maexxna traps players in cocoons. Destroy the cocoons to free them."
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29484 = "Web Spray"
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29484 =
+    "Deals Nature damage and stuns the raid. Heal and protect the tank before the spray lands."
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28741 = "Poison Shock"
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28741 =
+    "Deals Nature damage in front of Maexxna. Face her away from the raid."
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28776 = "Necrotic Poison"
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28776 =
+    "Greatly reduces healing received. Remove the poison from the tank promptly."
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28747 = "Enrage"
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28747 =
+    "Below 30% health, Maexxna deals more damage and attacks faster. Save tank cooldowns for this part of the fight."
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29434 = "Summon Maexxna Spiderling"
+IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29434 =
+    "Maexxna summons spiderlings about 30 seconds after the pull and every 40 seconds thereafter. Kill them quickly with area damage."
 IJ_DB_RAID_NAXX_BOSS_NAME_15954 = "Noth the Plaguebringer"
 IJ_DB_RAID_NAXX_BOSS_STORY_15954 =
     "Noth the Plaguebringer was once a reputable mage of Dalaran, who heard the call of the Lich King in much the same way Kel'Thuzad did. Also driven by power, he accepted the summons to serve the needs of the Scourge with his skills in necromancy and curse-weaving. However, when Noth saw that the Third War was taking numerous innocent lives, he began second-guessing his decision to join Kel'Thuzad. Kel'Thuzad swiftly dealt with Noth's growing compassion by freezing the living heart in Noth's chest."
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29213 = "Curse of the Plaguebringer"
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29213 =
+    "Curses players. Remove the curse before it expires to prevent Wrath of the Plaguebringer."
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29214 = "Wrath of the Plaguebringer"
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29214 =
+    "An expired curse causes a burst of Shadow damage and applies damage over time to nearby players."
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29208 = "Blink"
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29208 =
+    "Noth teleports within the room. Tanks should pick him up at his new position."
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29212 = "Cripple"
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29212 =
+    "Slows movement and attacks and reduces Strength."
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29247 = "Summon Skeleton"
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29247 =
+    "Pick up the Plagued Warriors Noth summons. Kill the skeleton waves while he is on the balcony."
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_15623 = "Cleave"
+IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_15623 =
+    "Plagued Warriors strike their targets and nearby enemies. Face them away from the raid."
 IJ_DB_RAID_NAXX_BOSS_NAME_15936 = "Heigan the Unclean"
 IJ_DB_RAID_NAXX_BOSS_STORY_15936 =
     "The mastermind behind the magic of the cauldrons that quickly spread the undead plague through Lordaeron, corrupting not just the humans but flora and fauna in the area as well. The entire wilderness surrounding Lordaeron is now referred to as \"the Plaguelands\" - thanks in no small part to Heigan's handiwork."
+IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29371 = "Eruption"
+IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29371 =
+    "The floor erupts in a repeating pattern. Move through the safe sections in order. When Heigan teleports to the platform, the eruptions speed up and the whole raid must dance on the floor."
+IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29998 = "Decrepit Fever"
+IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29998 =
+    "Diseases nearby players, dealing periodic Nature damage and reducing their maximum health."
+IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29310 = "Mana Burn"
+IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29310 =
+    "Burns the mana of players near Heigan and damages them. Assign a tank who uses Rage and keep mana users at range when possible."
+IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_30211 = "Teleport"
+IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_30211 =
+    "Heigan teleports players into the passage. Avoid the creatures there and return to the room."
 IJ_DB_RAID_NAXX_BOSS_NAME_16011 = "Loatheb"
 IJ_DB_RAID_NAXX_BOSS_STORY_16011 =
     "A prime example of how the plague manifested in the local flora and fauna is the twisted fen creeper Loatheb. In a twisted mockery of the plant kingdom's natural ability to regenerate, Loatheb can summon deadly spores that quickly spread a sickening miasma that turns magical healing arts against those who wield them."
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29194 = "Corrupted Mind"
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29194 =
+    "Casting a heal locks the healer out of further healing spells for one minute. Assign a healing rotation before pulling."
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29204 = "Inevitable Doom"
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29204 =
+    "Applies a delayed burst of Shadow damage to the raid. Plan personal protection and consumables around the damage."
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29865 = "Poison Aura"
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29865 =
+    "Deals periodic Nature damage to players near Loatheb."
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_30281 = "Remove Curse"
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_30281 =
+    "Loatheb removes curses from himself."
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29232 = "Fungal Bloom"
+IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29232 =
+    "When a spore dies, Fungal Bloom increases the critical strike chance of affected players and prevents them from generating threat while the buff lasts. Rotate the assigned groups and kill each spore within 10 yards of its group, away from Loatheb and the active tank."
 IJ_DB_RAID_NAXX_BOSS_NAME_16061 = "Instructor Razuvious"
 IJ_DB_RAID_NAXX_BOSS_STORY_16061 =
     "The most feared of the Scourge’s death knight trainers, Instructor Razuvious was once the Lordaeronian knight Razuv Ivaldi, a veteran of the Horde’s siege during the Second War. In life he was a disciplined soldier, but in undeath he has become a ruthless instructor, shaping new death knights through brutality and absolute obedience. Surrounded by his loyal understudies, Razuvious enforces the will of the Scourge with unrelenting severity, forging his pupils into weapons as merciless as himself."
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_26613 = "Unbalancing Strike"
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_26613 =
+    "Deals heavy Physical damage and reduces the target's Defense. Use a controlled Understudy to take it."
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29107 = "Disrupting Shout"
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29107 =
+    "Drains mana and damages mana users. Break line of sight with Razuvious before the shout."
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_understudies = "Deathknight Understudies"
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_understudies =
+    "Have priests mind-control the Understudies to tank Razuvious. Rotate between Understudies as their defenses expire."
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29060 = "Taunt"
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29060 =
+    "Use a controlled Understudy's Taunt to direct Razuvious onto it."
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29061 = "Shield Wall"
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29061 =
+    "Greatly reduces damage taken by the Understudy. Activate it before taunting Razuvious."
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29051 = "Mind Exhaustion"
+IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29051 =
+    "Temporarily prevents controlling the same Understudy again. Rotate control between adds."
 IJ_DB_RAID_NAXX_BOSS_NAME_16060 = "Gothik the Harvester"
 IJ_DB_RAID_NAXX_BOSS_STORY_16060 =
     "A master of necromancy and conjuration, Gothik is said to be able to beckon forth legions of the undead at a moment's notice. It is with his guidance that even the weakest of Death Knights can raise the dead."
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stageone = "Stage One: Living and Spectral Waves"
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stageone =
+    "Split the raid across the gate. Enemies killed on the living side reappear as spectral enemies on the dead side. Assign a tank who uses Rage to the dead side because of Mana Burn. On both sides, focus Riders first when they are up and clear Trainees with area damage. Coordinate kills so neither side is overwhelmed."
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_trainees = "Unrelenting and Spectral Trainees"
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_trainees =
+    "Living trainees use Knockdown and Eagle Claw. Spectral trainees use Arcane Explosion and Fear."
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_deathknights = "Unrelenting and Spectral Deathknights"
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_deathknights =
+    "Living deathknights use Intercept and Shadow Mark. Spectral deathknights use Sunder Armor and Mana Burn. On the dead side, prioritize Deathknights after Riders if Mana Burn is putting pressure on the group."
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_riders = "Unrelenting and Spectral Riders"
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_riders =
+    "Riders use Unholy Aura. Living riders cast Shadow Bolt Volley. Spectral riders use Unholy Frenzy and Drain Life, and their horses stomp nearby players."
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stagetwo = "Stage Two: Gothik"
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stagetwo =
+    "Gothik joins the fight after the waves and teleports between the two sides. Be ready to pick him up on either side."
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28025 = "Teleport"
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28025 =
+    "Gothik teleports across the gate. The tank on the receiving side should pick him up."
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_29317 = "Shadow Bolt"
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_29317 =
+    "Gothik deals Shadow damage to his target."
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28679 = "Harvest Soul"
+IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28679 =
+    "Applies a stacking reduction to the raid's attributes. Finish Gothik before the stacks become overwhelming."
 IJ_DB_RAID_NAXX_BOSS_NAME_16065 = "The Four Horsemen"
 IJ_DB_RAID_NAXX_BOSS_STORY_16065 =
     "The Four Horsemen are extremely powerful elite death knights originally created by the lich Kel'Thuzad to serve as his royal guard. The most feared and powerful soldiers of all the Scourge, the Archlich considered them his greatest creation."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_marks = "Horsemen Marks"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_marks =
+    "Each Horseman applies a separate stacking mark to nearby players. After the first stack, each application deals increasing Shadow damage. Rotate at three stacks when possible and let old marks expire. The Horsemen's spirits continue applying marks after they die."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_29061 = "Shield Wall"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_29061 =
+    "Each Horseman can greatly reduce damage taken at around 50% and 20% health."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_korthazz = "Thane Korth'azz"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_korthazz =
+    "Group near Korth'azz's tank to split Meteor damage. Rotate as his mark stacks."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28832 = "Mark of Korth'azz"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28832 =
+    "Applies Korth'azz's stacking mark to nearby players."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28884 = "Meteor"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28884 =
+    "Deals heavy Fire damage split among players near the impact."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_mograine = "Highlord Mograine"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_mograine =
+    "Keep a tank on Mograine and rotate as his mark stacks."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28834 = "Mark of Mograine"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28834 =
+    "Applies Mograine's stacking mark to nearby players."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28882 = "Righteous Fire"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28882 =
+    "Mograine's attacks can inflict Fire damage over time on his target."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_blaumeux = "Lady Blaumeux"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_blaumeux =
+    "Keep players assigned to Blaumeux's corner and move out of the void zones."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28833 = "Mark of Blaumeux"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28833 =
+    "Applies Blaumeux's stacking mark to nearby players."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28865 = "Consumption"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28865 =
+    "Blaumeux's void zones deal Shadow damage to players standing in them. Move out promptly."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_zeliek = "Sir Zeliek"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_zeliek =
+    "Stay spread near Zeliek to limit bounces of Holy Wrath."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28835 = "Mark of Zeliek"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28835 =
+    "Applies Zeliek's stacking mark to nearby players."
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28883 = "Holy Wrath"
+IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28883 =
+    "Deals Holy damage that grows as it jumps between nearby players."
 IJ_DB_RAID_NAXX_BOSS_NAME_15989 = "Sapphiron"
 IJ_DB_RAID_NAXX_BOSS_STORY_15989 =
     "Sapphiron is an ancient agent of the blue dragonflight who was killed by Arthas Menethil and raised as a powerful frost wyrm. He was subsequently sent to the halls of Naxxramas, where he guards the inner sanctum of the citadel's dread master, Kel'Thuzad."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stageone = "Ground Stage"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stageone =
+    "Tank Sapphiron away from the raid. Stand at his sides to avoid his frontal cleave and tail sweep."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_19983 = "Cleave"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_19983 =
+    "Deals Physical damage to players in front of Sapphiron."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_15847 =
+    "Strikes players behind Sapphiron and knocks them away."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28542 = "Life Drain"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28542 =
+    "Curses players, dealing Shadow damage and healing Sapphiron. Remove the curse promptly."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28547 = "Blizzard"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28547 =
+    "A moving blizzard deals Frost damage and slows players in its path. Move out quickly."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28531 = "Frost Aura"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28531 =
+    "Deals periodic Frost damage to the raid throughout the fight."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stagetwo = "Air Stage"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stagetwo =
+    "Spread out when Sapphiron takes flight. Once ice blocks form, get behind one before Frost Breath."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28522 = "Icebolt"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28522 =
+    "Freezes a player in a block of ice and damages nearby players. Spread out until the blocks form."
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28524 = "Frost Breath"
+IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28524 =
+    "Sapphiron releases a lethal burst of Frost damage. Use an ice block to break line of sight with him."
 IJ_DB_RAID_NAXX_BOSS_NAME_15990 = "Kel'Thuzad"
 IJ_DB_RAID_NAXX_BOSS_STORY_15990 =
     "Once a prominent mage of the Kirin Tor, Kel'Thuzad was seduced by the dark whispers of the Lich King. Now a tremendously powerful Archlich, he serves as the ruler of Naxxramas and the commander of the Scourge in Lordaeron, zealously carrying out his master's will to extinguish all life on Azeroth."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stageone = "Stage One: Undead Waves"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stageone =
+    "Stay near the center and survive the timed waves of undead advancing from the alcoves. Let ranged players handle Soldiers and Soul Weavers while tanks pick up Abominations."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28457 = "Dark Blast"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28457 =
+    "Soldiers of the Frozen Wastes can explode near players. Kill them before they reach the group."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_25646 = "Mortal Wound"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_25646 =
+    "Unstoppable Abominations apply a stacking reduction to healing received."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28459 = "Wail of Souls"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28459 =
+    "Soul Weavers can damage and knock back nearby players. Kill them at range."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagetwo = "Stage Two: Kel'Thuzad"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagetwo =
+    "Spread out when Kel'Thuzad becomes active. Assign interrupts for his single-target Frostbolt."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28478 = "Frostbolt"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28478 =
+    "Deals heavy Frost damage to one target. Interrupt the cast."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28479 = "Frostbolt Volley"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28479 =
+    "Hits the raid with Frost damage and slows movement."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27819 = "Detonate Mana"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27819 =
+    "Marks a mana user. When the effect expires, it burns mana and damages nearby players. Move away from the group."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27810 = "Shadow Fissure"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27810 =
+    "Opens a fissure under a player that erupts after a short delay. Move out immediately."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27808 = "Frost Blast"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27808 =
+    "Freezes a player and can spread to nearby players, dealing severe damage over time. Spread out and heal affected players immediately."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28410 = "Chains of Kel'Thuzad"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28410 =
+    "Mind-controls players. Use crowd control on those affected until the effect ends."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagethree = "Stage Three: Guardians of Icecrown"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagethree =
+    "At about 40% health, Kel'Thuzad starts calling Guardians of Icecrown while continuing to use his spells. Pick up the Guardians and keep damage focused on Kel'Thuzad."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "Blood Tap"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
+    "Guardians gain Blood Tap stacks as the fight continues. Each stack increases their size and damage. Nearby Guardians can gain additional stacks when Kel’Thuzad or a Guardian kills a player."
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "Shackle Undead"
+IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
+    "Priests can shackle up to three Guardians at once. Keep the remaining Guardians tanked. Applying a fourth Shackle can free the others."
 
 -- Naxx Loot
 IJ_LOOT_NAME_22726 = "Splinter of Atiesh"
@@ -7938,6 +9393,23 @@ IJ_DB_RAID_WORLD_BOSS_STORY_12397 = "Kazzak is a battle-hardened doomlord and co
 IJ_DB_RAID_WORLD_BOSS_NAME_16184 = "Nerubian Overseer"
 IJ_DB_RAID_WORLD_BOSS_STORY_16184 =
     "While the scourge of the fallen spider-kingdom is well documented by the Explorers' League, this specific overseer operates entirely in the shadows. Its distinct directives and exact place within the nerubian hierarchy are currently undocumented."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603 = "Shadow Shock"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603 = "Blasts nearby players with Shadow damage."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111 = "Corrosive Poison"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111 =
+    "Poisons the target, reducing their armor and dealing Nature damage over time."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053 = "Venom Spit"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053 = "Poisons nearby players, dealing Nature damage immediately and over time."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484 = "Web Spray"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484 =
+    "Webs and stuns the farthest player within range. If the web is still active when the explosion triggers, it kills that player."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840 = "Poison Cloud"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840 =
+    "The webbed player explodes if the stun is still active when the explosion triggers. This kills the player, leaves a damaging poison cloud, and spawns four Nerublings. Move away from the cloud and pick up the adds."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407 = "Shadow Bolt Volley"
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407 =
+    "When the Overseer dies, it releases a volley that deals Shadow damage to nearby players."
+
 IJ_DB_RAID_WORLD_BOSS_NAME_80935 = "Ostarius"
 IJ_DB_RAID_WORLD_BOSS_STORY_80935 =
     "There are no surviving records in the great libraries of Dalaran or Ironforge that speak of Ostarius. The creature exists as a phantom in historical texts, with its motives and capabilities completely unknown to the scholars of the world."
@@ -7945,7 +9417,239 @@ IJ_DB_RAID_WORLD_BOSS_NAME_80936 = "Dark Reaver of Karazhan"
 IJ_DB_RAID_WORLD_BOSS_STORY_80936 =
     "Though the horrors of Medivh's tower are infamous, this particular dark rider leaves no trace in the histories of Deadwind Pass. Who this reaver was in life, and what specific curse binds it to the mortal plane now, is a secret lost to the arcane madness of Karazhan."
 
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21147 = "Arcane Vacuum"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21147 =
+    "Teleports nearby players to Azuregos and clears their threat. Let the tank regain control before resuming attacks."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_22067 = "Reflection"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_22067 =
+    "Reflects harmful spells back at their casters. Stop casting offensive spells until Reflection fades."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21099 = "Frost Breath"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21099 =
+    "Deals Frost damage, drains mana, and slows movement in a frontal cone. Face Azuregos away from the raid."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21098 = "Chill"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21098 =
+    "Deals Frost damage to nearby enemies and slows their attacks and movement."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21097 = "Manastorm"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21097 =
+    "Creates a storm at a target location that deals Frost damage and drains mana. Move out of the storm."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_15613 = "Cleave"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_15613 =
+    "Strikes the tank and the nearest player. Stay away from the tank."
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_23182 = "Mark of Frost"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_23182 =
+    "Players who die during the fight receive this mark. Returning to Azuregos while marked freezes them. Wait for the mark to wear off before rejoining the fight."
+
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21341 = "Shadow Bolt Volley"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21341 =
+    "Deals Shadow damage to players across the raid. Kazzak casts it much more frequently after enraging at around three minutes."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21056 = "Mark of Kazzak"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21056 =
+    "Drains the affected player’s mana. If they run out of mana, they explode and damage nearby allies. Keep enough mana to avoid the explosion."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21063 = "Twisted Reflection"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21063 =
+    "Kazzak heals when he hits a player affected by this debuff. Dispel it promptly."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21054 = "Capture Soul"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21054 =
+    "Heals Kazzak whenever he kills a player. Keep raid members alive to prevent him from recovering health."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21066 = "Void Bolt"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21066 =
+    "Deals Shadow damage to his current target."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_16044 = "Cleave"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_16044 =
+    "Strikes his current target and nearby allies. Stay away from the tank."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_8078 = "Thunderclap"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_8078 =
+    "Deals Nature damage to nearby players and slows their attacks and movement."
+
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818 = "Noxious Breath"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818 =
+    "Breathes a cone of Nature damage and applies a stacking debuff that increases ability cooldowns. Face the dragon away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847 =
+    "Deals damage and knocks back players behind the dragon. Stand at its sides."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813 = "Seeping Fog"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813 =
+    "Summons roaming clouds of Dream Fog. Move away from the clouds to avoid being put to sleep."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040 = "Mark of Nature"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040 =
+    "Players who die during the fight receive this mark. Returning to a Dragon of Nightmare while marked puts them to sleep. Wait for the mark to wear off before rejoining the fight."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928 = "Volatile Infection"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928 =
+    "Infects a player, causing them to periodically deal Nature damage to nearby allies. Move away from others while infected."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910 = "Corruption of the Earth"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910 =
+    "At around 75%, 50%, and 25% health, Emeriss afflicts the raid with a heavy damage-over-time effect. Keep players topped up before it hits."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904 = "Putrid Mushrooms"
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24904 =
+    "Players who die during the fight leave behind a mushroom that damages nearby players. Move away from the mushroom."
+
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818 = "Noxious Breath"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818 =
+    "Breathes a cone of Nature damage and applies a stacking debuff that increases ability cooldowns. Face the dragon away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847 =
+    "Deals damage and knocks back players behind the dragon. Stand at its sides."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813 = "Seeping Fog"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813 =
+    "Summons roaming clouds of Dream Fog. Move away from the clouds to avoid being put to sleep."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040 = "Mark of Nature"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040 =
+    "Players who die during the fight receive this mark. Returning to a Dragon of Nightmare while marked puts them to sleep. Wait for the mark to wear off before rejoining the fight."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834 = "Shadow Bolt Whirl"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834 =
+    "Fires volleys of Shadow Bolts along one side of Lethon and periodically switches sides. Move away from the side being hit."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811 = "Draw Spirit"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24811 =
+    "At around 75%, 50%, and 25% health, Lethon creates Spirit Shades in the likeness of affected players. Kill the shades before they reach him."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24804 = "Dark Offering"
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24804 =
+    "A Spirit Shade that reaches Lethon heals him."
+
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818 = "Noxious Breath"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818 =
+    "Breathes a cone of Nature damage and applies a stacking debuff that increases ability cooldowns. Face the dragon away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847 =
+    "Deals damage and knocks back players behind the dragon. Stand at its sides."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813 = "Seeping Fog"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813 =
+    "Summons roaming clouds of Dream Fog. Move away from the clouds to avoid being put to sleep."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040 = "Mark of Nature"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040 =
+    "Players who die during the fight receive this mark. Returning to a Dragon of Nightmare while marked puts them to sleep. Wait for the mark to wear off before rejoining the fight."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857 = "Arcane Blast"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857 =
+    "Deals Arcane damage and knocks back its target."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686 = "Bellowing Roar"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686 =
+    "Fears nearby players. Use Fear Ward or another fear protection on the tank if available."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841 = "Shades of Taerar"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24841 =
+    "At around 75%, 50%, and 25% health, Taerar becomes untargetable and summons three shades. Pick them up and kill all three to bring Taerar back into the fight."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24839 = "Acid Breath"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24839 =
+    "A shade breathes Nature damage in a frontal cone and applies damage over time. Face the shades away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24840 = "Poison Cloud"
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24840 =
+    "A shade creates a cloud that deals Nature damage to nearby players. Move out of it."
+
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818 = "Noxious Breath"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818 =
+    "Breathes a cone of Nature damage and applies a stacking debuff that increases ability cooldowns. Face the dragon away from the raid."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847 = "Tail Sweep"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847 =
+    "Deals damage and knocks back players behind the dragon. Stand at its sides."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813 = "Seeping Fog"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813 =
+    "Summons roaming clouds of Dream Fog. Move away from the clouds to avoid being put to sleep."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040 = "Mark of Nature"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040 =
+    "Players who die during the fight receive this mark. Returning to a Dragon of Nightmare while marked puts them to sleep. Wait for the mark to wear off before rejoining the fight."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819 = "Lightning Wave"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819 =
+    "Deals Nature damage and jumps to nearby players, dealing more damage with each jump. Spread out to limit the jumps."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795 = "Demented Druid Spirits"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24795 =
+    "At around 75%, 50%, and 25% health, Ysondre summons druid spirits. Pick them up and kill them before they overwhelm the raid."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_16247 = "Curse of Thorns"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_16247 =
+    "Curses a player, giving their attacks a chance to damage them. Remove the curse."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24957 = "Moonfire"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24957 =
+    "Deals Arcane damage and applies additional damage over time."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_6726 = "Silence"
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_6726 =
+    "Silences a player, temporarily preventing them from casting spells."
+
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning = "Summoning"
+IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
+    "Bring the Rite of Resurrection from Majordomo Executus’s Cache of the Firelord and 10 Blue Dragon Essence to the Spirit of Azuregos in Azshara."
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "Summoning"
+IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
+    "Bring a Twisting Rift Crystal from Majordomo Executus’s Cache of the Firelord and 10 Netherrich Demon Blood to Daio the Decrepit in the Blasted Lands."
+IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING =
+    "Expand this entry to follow your faction’s quest chain for activating Ostarius at the Uldum Pedestal in Tanaris."
+IJ_NPC_NAME_15481 = "Spirit of Azuregos"
+IJ_NPC_NAME_2020105 = "Altar of Cla’ckora"
+IJ_NPC_NAME_2020106 = "Mosscovered Chest (cave entrance)"
+IJ_QUEST_NAME_41935 = "Rite of Resurrection"
+IJ_QUEST_OBJECTIVE_41935 =
+    "Take the Rite of Resurrection from Majordomo Executus’s Cache of the Firelord and 10 Blue Dragon Essence to the Spirit of Azuregos in Azshara."
+IJ_QUEST_NAME_41936 = "Twisting Rift Crystal"
+IJ_QUEST_OBJECTIVE_41936 =
+    "Take the Twisting Rift Crystal from Majordomo Executus’s Cache of the Firelord and 10 Netherrich Demon Blood to Daio the Decrepit in the Blasted Lands."
+IJ_QUEST_NAME_41345 = "Altar of an Ancient Evil"
+IJ_QUEST_OBJECTIVE_41345 =
+    "The rough altar gives off an unsettling presence, and a troll lies beside it. Place the Ancient Idol of Cla’ckora, 10 Elemental Water, and 5 Lightning Eels on the altar as an offering."
+IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING =
+    "Collect the three idol pieces in any order. Use one of the pieces to assemble the Ancient Idol of Cla’ckora.\n\nFish up a Glowing Arctic Grayling from the docks at Icepoint Rock and open it for the top piece. Take the tuskarr boat from northern Darkshore to reach the island.\n\nLoot the middle piece from Gahz’ranka in Zul’Gurub. It has a 30% drop chance.\n\nComplete A Mossy Mystery on Tel’Abim for the bottom piece.\n\nOffer the assembled idol, 10 Elemental Water, and 5 Lightning Eels at the Altar of Cla’ckora in Azshara."
+IJ_QUEST_NAME_41346 = "A Mossy Mystery"
+IJ_QUEST_OBJECTIVE_41346 =
+    "Fish up a Barnacle Covered Key on Tel’Abim. Enter the gorilla cave near 56, 43 and follow the right wall to the Mosscovered Chest. Turn in the key at the chest for the bottom piece of the idol."
+IJ_NPC_NAME_5387 = "High Explorer Magellas"
+IJ_NPC_NAME_60400 = "Vess"
+IJ_NPC_NAME_60403 = "Grungi"
+IJ_NPC_NAME_60408 = "Logrash"
+IJ_NPC_NAME_60410 = "Re'than"
+IJ_NPC_NAME_142343 = "Uldum Pedestal"
+IJ_QUEST_NAME_40100 = "Unusual Partnership"
+IJ_QUEST_OBJECTIVE_40100 =
+    "Find Magellas’s contact Vess at the inn in Booty Bay."
+IJ_QUEST_NAME_40101 = "Original Owner"
+IJ_QUEST_OBJECTIVE_40101 =
+    "Recover Vess’s locket from Bannor on the island east of Booty Bay and bring it back to Vess."
+IJ_QUEST_NAME_40102 = "What Lurks in the Dark"
+IJ_QUEST_OBJECTIVE_40102 =
+    "Take Vess’s information to High Explorer Magellas in Ironforge’s Hall of Explorers."
+IJ_QUEST_NAME_40103 = "The Race"
+IJ_QUEST_OBJECTIVE_40103 =
+    "Defeat six Altar Guardians at the Titan’s Ruined Altar in northern Un’Goro Crater. Return to Magellas with the Plate of Uldum."
+IJ_QUEST_NAME_40104 = "The Missing Expedition"
+IJ_QUEST_OBJECTIVE_40104 =
+    "Find Magellas’s missing expedition in the eastern Swamp of Sorrows."
+IJ_QUEST_NAME_40105 = "Pride of the Dwarves"
+IJ_QUEST_OBJECTIVE_40105 =
+    "Kill four Twilight Cultists north of the Temple of Old and take the Second Plate of Uldum back to Magellas."
+IJ_QUEST_NAME_40106 = "Gates of Uldum"
+IJ_QUEST_OBJECTIVE_40106 =
+    "Bring both Plates of Uldum to the pedestal in the Valley of the Watchers in Tanaris and activate it."
+IJ_QUEST_NAME_40107 = "Gate Keeper"
+IJ_QUEST_OBJECTIVE_40107 =
+    "Defeat Ostarius at the gates of Uldum, then report to High Explorer Magellas in Ironforge."
+IJ_QUEST_NAME_40108 = "The Lone Wolf"
+IJ_QUEST_OBJECTIVE_40108 =
+    "Find Farseer Logrash in the northern Barrens on behalf of Sage Truthseeker."
+IJ_QUEST_NAME_40109 = "Scars of the Past"
+IJ_QUEST_OBJECTIVE_40109 =
+    "Slay Naxiar in eastern Ashenvale and return the wolf totem to Logrash in the Barrens."
+IJ_QUEST_NAME_40110 = "Unseen Enemy"
+IJ_QUEST_OBJECTIVE_40110 =
+    "Deliver the Inscribed Boar Pelt to Sage Truthseeker in Thunder Bluff."
+IJ_QUEST_NAME_40111 = "In a Rush"
+IJ_QUEST_OBJECTIVE_40111 =
+    "Defeat six Altar Guardians at the Titan’s Ruined Altar in northern Un’Goro Crater. Return to Sage Truthseeker with the Plate of Uldum."
+IJ_QUEST_NAME_40112 = "Disturbing Silence"
+IJ_QUEST_OBJECTIVE_40112 =
+    "Find Sage Truthseeker’s missing war party in the eastern Swamp of Sorrows."
+IJ_QUEST_NAME_40113 = "Might of the Horde"
+IJ_QUEST_OBJECTIVE_40113 =
+    "Kill four Twilight Cultists north of the Temple of Old and take the Second Plate of Uldum back to Sage Truthseeker."
+IJ_QUEST_NAME_40114 = "Uldum Awaits"
+IJ_QUEST_OBJECTIVE_40114 =
+    "Bring both Plates of Uldum to the pedestal in the Valley of the Watchers in Tanaris and activate it."
+IJ_QUEST_NAME_40115 = "Guardian of the Gate"
+IJ_QUEST_OBJECTIVE_40115 =
+    "Defeat Ostarius at the gates of Uldum, then report to Sage Truthseeker in Thunder Bluff."
+
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "Summoning"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
+    "Use the Plate of Uldum and the Second Plate of Uldum at the Uldum Pedestal in Tanaris. Accept Gate Keeper (Alliance) or Guardian of the Gate (Horde) to activate Ostarius."
+
 -- World Loot
+IJ_LOOT_NAME_18665 = "The Eye of Shadow"
+IJ_LOOT_NAME_83236 = "Void-Linked Satchel of Goods"
+IJ_LOOT_NAME_12717 = "Plans: Lionheart Helm"
+IJ_LOOT_NAME_22388 = "Plans: Titanic Leggings"
 IJ_LOOT_NAME_18704 = "Mature Blue Dragon Sinew"
 IJ_LOOT_NAME_17070 = "Fang of the Mystics"
 IJ_LOOT_NAME_18202 = "Eskhandar's Left Claw"
@@ -8089,27 +9793,366 @@ IJ_DB_RAID_TH_STORY =
 
 -- TH Bosses
 IJ_DB_RAID_TH_BOSS_NAME_karrsh = "Karrsh the Sentinel"
-IJ_DB_RAID_TH_BOSS_STORY_karrsh = "A sentinel stands watch over something worth protecting. What Karrsh guards now in the dark of Timbermaw Hold, no one has returned to report."
-IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "Rotgrowl"
-IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "No title. No history. Only a name that the tunnels seem to have grown around, as if it were always there."
+IJ_DB_RAID_TH_BOSS_STORY_karrsh = "Karrsh once stood guard over Timbermaw Hold as one of the tribe's proudest defenders. The corruption that drove Narkogg and his people from their home left Karrsh bloodthirsty. From the Maw of Ursoc, Narkogg calls on adventurers to stop his former kinsman and help reclaim the Hold."
+IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "Kodiak & Rotgrowl"
+IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "No title. No history. Only a name that the tunnels seem to have grown around, as if it were always there.\n\nRotgrowl hunts with Kodiak, a bear he calls back to the fight even after it falls."
 IJ_DB_RAID_TH_BOSS_NAME_loktanag = "Loktanag the Vile"
 IJ_DB_RAID_TH_BOSS_STORY_loktanag = "The epithet was given by someone. Under what circumstances, and whether they lived to regret the proximity, is not recorded."
 IJ_DB_RAID_TH_BOSS_NAME_trioch = "Trioch the Devourer"
 IJ_DB_RAID_TH_BOSS_STORY_trioch = "What Trioch has consumed, and what remains of it, are questions Timbermaw Hold has swallowed along with everything else."
 IJ_DB_RAID_TH_BOSS_NAME_selenaxx = "Selenaxx Foulheart"
-IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "Whether the heart was always foul, or became so within these walls, the caverns do not distinguish between the two."
+IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "Whether the heart was always foul, or became so within these walls, the caverns do not distinguish between the two.\n\nThe draenei of Moro'gai seek to recover the tainted draenethyst shards found in Selenaxx's possession and cleanse them of their corruption."
 IJ_DB_RAID_TH_BOSS_NAME_ormanos = "Ormanos the Cracked"
 IJ_DB_RAID_TH_BOSS_STORY_ormanos = "Something broke. The hold remembers neither what it was, nor what broke it - only that Ormanos remained after."
 IJ_DB_RAID_TH_BOSS_NAME_partath = "Chieftain Partath"
 IJ_DB_RAID_TH_BOSS_STORY_partath = "He leads what the hold has become. Whether he led it there, or merely inherited the ruin, is a distinction the tunnels do not make."
 IJ_DB_RAID_TH_BOSS_NAME_kronn = "Archdruid Kronn"
-IJ_DB_RAID_TH_BOSS_STORY_kronn = "The title of Archdruid speaks to what Kronn once devoted himself to. The vapors drifting from Timbermaw Hold speak to what he devotes himself to now."
+IJ_DB_RAID_TH_BOSS_STORY_kronn = "The title of Archdruid speaks to what Kronn once devoted himself to. The vapors drifting from Timbermaw Hold speak to what he devotes himself to now.\n\nKronn's body and his dreamform can be encountered apart from one another."
 IJ_DB_RAID_TH_BOSS_NAME_ursol = "Ursol"
-IJ_DB_RAID_TH_BOSS_STORY_ursol = "Ursol was a god of the wilds, twin to Ursoc, beloved among the furbolg since before the Sundering. He was many things. What he is now is something the old texts did not anticipate."
+IJ_DB_RAID_TH_BOSS_STORY_ursol = "Ursol was a Wild God, twin to Ursoc, revered by the furbolgs since before the Sundering. After he fell to the Burning Legion in the War of the Ancients, the furbolgs guarded his remains in Timbermaw Hold for millennia. When the Withermaw seized the sanctuary, corruption took hold of his remains. Narkogg asks adventurers to free Ursol so he can return to the Emerald Dream."
 IJ_DB_RAID_TH_BOSS_NAME_perotharn = "Peroth'arn"
-IJ_DB_RAID_TH_BOSS_STORY_perotharn = "He was a night elf, once. What he became afterward has many names, and what he is now has none that anyone has yet spoken aloud."
+IJ_DB_RAID_TH_BOSS_STORY_perotharn = "Once a night elf, Peroth'arn became a satyr and the right hand of Xavius. As the Herald of Nightmares, he hid in Timbermaw Hold. Gorn One Eye recognized the same corruption in a fragment of the satyr's horn and in the Withermaw totems, then prepared a torch to draw him out of Ursol's sanctuary."
+
+-- TH Abilities
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33034 = "Crushing Maul"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33034 =
+    "Deals a heavy blow to the current target, knocks them back, and clears their threat. Karrsh is immune to taunt, so keep backup tanks next on the threat list."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_40712 = "Sweep"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_40712 =
+    "Karrsh sweeps enemies within reach."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33037 = "Spear of Timbermaw"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33037 =
+    "Increases Karrsh's damage. He uses Furious Roar while wielding the spear."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33039 = "Furious Roar"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33039 =
+    "Deals Physical damage across a wide area, knocks back the current target, and clears that target's threat. The next tank on the threat list should take over."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33043 = "Stomp"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33043 =
+    "Karrsh stomps the Timbermaw Defenders and Sentinels."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33045 = "Demon Within"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33045 =
+    "Karrsh unleashes his demonic power in the second half of the fight and uses Seed of Corruption and Fel Stomp."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33046 = "Seed of Corruption"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33046 =
+    "Increases the target's damage dealt. When the effect ends, it damages nearby allies. Move away from the group before it expires or is dispelled."
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33048 = "Fel Stomp"
+IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33048 =
+    "Deals Shadow damage to nearby enemies and knocks them back."
+
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49046 = "Fire-Soaked Arrow"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49046 =
+    "Rotgrowl fires at a marked player, splitting Fire damage between the target and nearby allies."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49045 = "Untamed Fire"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49045 =
+    "Applies a Magic effect that deals periodic Fire damage after Fire-Soaked Arrow. Dispel affected players."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49047 = "Volley of Arrows"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49047 =
+    "Rotgrowl rains arrows on an area. Move out of the volley."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49048 = "Hunter's Mark"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49048 =
+    "Rotgrowl marks and reveals a target. Watch for Fire-Soaked Arrow on the marked player."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49044 = "Kill Command"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49044 =
+    "Rotgrowl commands Kodiak to chase a player. Keep moving while the bear pursues you."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_30208 = "Revive Pet"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_30208 =
+    "Rotgrowl revives Kodiak at full health. Use the time while Kodiak is down to damage Rotgrowl."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_62937 = "Kodiak"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_62937 =
+    "Kodiak fights alongside Rotgrowl."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49041 = "Lacerate"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49041 =
+    "Kodiak inflicts a bleed on his target."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49042 = "Fearful Roar"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49042 =
+    "Kodiak fears nearby enemies."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49043 = "Rage of the Ursa"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49043 =
+    "Kodiak gains attack speed and damage. Hunters can remove the frenzy with Tranquilizing Shot."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49039 = "Spirit Bond"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49039 =
+    "While Kodiak is alive, Rotgrowl takes 90% less damage. Focus Kodiak first."
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49040 = "Broken Bond"
+IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49040 =
+    "After Kodiak falls, Rotgrowl takes 30% more damage until Kodiak returns."
+
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52808 = "Aura of Infection"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52808 =
+    "Loktanag repeatedly applies infection to nearby enemies."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52806 = "Venomous Vines"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52806 =
+    "Afflicts the target with a Disease. Remove it promptly from the tank."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52813 = "Infected Secretion"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52813 =
+    "Marks a player with an infection and leaves a hazardous area. Move away from the group and keep clear of the secretion."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52812 = "Spores of Corruption"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52812 =
+    "Applies a Curse. Mages and druids can remove it."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_2141 = "Corrupted Globules"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_2141 =
+    "Corrupted blobs fight alongside Loktanag."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52810 = "Sickening Sludge"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52810 =
+    "The blobs spread sickening sludge."
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52811 = "Aggressive Corrosion"
+IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52811 =
+    "The blobs attack targets with a corrosive effect."
+
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34710 = "Coordinated Strike"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34710 =
+    "Trioch strikes the target for Physical damage."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34712 = "Flame Spew"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34712 =
+    "Trioch spews fire in front and to the sides."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34719 = "Oozing Expulsion"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34719 =
+    "Trioch releases Creeping Expulsions."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34716 = "Noxious Cloud"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34716 =
+    "The oozes create a noxious cloud. Move out of it."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34717 = "Poison Shock"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34717 =
+    "The oozes attack with Poison Shock."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34727 = "Elemental Onslaught"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34727 =
+    "Trioch shifts from fire to poison at about 75% health and to frost at about 50%. At about 25%, Elemental Onslaught causes Trioch to cycle through all three sets of attacks."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34715 = "Flame Spit"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34715 =
+    "Trioch spits fire at enemies."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34720 = "Corrosive Spit"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34720 =
+    "Trioch spits corrosive liquid at enemies."
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34723 = "Frozen Spit"
+IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34723 =
+    "Trioch attacks enemies with frozen spit."
+
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41372 = "Rain of Destruction"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41372 =
+    "Calls down molten rain that deals repeated Fire damage in the target area. Move out of it."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41373 = "Corruption"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41373 =
+    "Applies a Magic effect that deals periodic Shadow damage. Dispel affected players."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41375 = "Satyr Claws"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41375 =
+    "Selenaxx strikes the target with his claws."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41376 = "Impish Fiends"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41376 =
+    "Clear the nearby Foulheart packs before pulling to leave space for the encounter. Selenaxx summons waves of fire casters and warlocks at about 80%, 60%, 40%, and 20% health. Pick up each wave and prioritize the warlocks."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41377 = "Impish Fire"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41377 =
+    "The fire casters hurl bolts that deal initial and periodic Fire damage."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41378 = "Fear"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41378 =
+    "The warlocks cast Fear. Interrupt it when possible."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41379 = "Shadow Bolt"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41379 =
+    "The warlocks hurl bolts that deal Shadow damage."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_59816 = "Corrupted Draenethyst Geode"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_59816 =
+    "The corrupted geode channels a beam toward Selenaxx and can release bursts of Shadow energy."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_crystalbeam = "Crystal Beam"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_crystalbeam =
+    "Rotate three tanks through the beam so it does not reach Selenaxx. The intercepting tank takes over the highest threat and gains 10% increased Shadow damage taken per second in the beam. Use the beam for tank swaps without relying on taunt. Aim to swap at roughly 85%, 65%, 45%, and 25% boss health."
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41366 = "Overflowing Energy"
+IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41366 =
+    "The geode releases a burst of Shadow damage across the room."
+
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49024 = "Erosion"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49024 =
+    "Stuns the target and temporarily increases all damage they take."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49026 = "Crush Earth"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49026 =
+    "Creates a zone that deals initial and periodic Nature damage. Move out of it."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49031 = "Rampaging Earth"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49031 =
+    "Ormanos announces a target and charges them, knocking players back at the impact. Group near the target to share the damage."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49037 = "Attune to Earth"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49037 =
+    "In the second half of the fight, Ormanos changes his attunement. Check which school he is immune to and switch to a school that can damage him."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49032 = "Attunement of Granite"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49032 =
+    "Immune to Frost damage and takes double damage from Nature."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49033 = "Attunement of Slate"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49033 =
+    "Immune to Fire damage and takes double damage from Arcane."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49034 = "Attunement of Basalt"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49034 =
+    "Immune to Shadow damage and takes double damage from Fire."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49035 = "Attunement of Quartz"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49035 =
+    "Immune to Nature damage and takes double damage from Shadow."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49036 = "Attunement of Marble"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49036 =
+    "Immune to Arcane damage and takes double damage from Frost."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49028 = "Tremors of Ormanos"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49028 =
+    "Summons Tremors of Ormanos, which create ground effects that deal periodic Nature damage and slow players. Move out of their area."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49038 = "Throw Rock"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49038 =
+    "Throws a rock at a player, dealing Physical damage and stunning targets near the impact. A Son of Ormanos lands shortly afterward."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_51609 = "Son of Ormanos"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_51609 =
+    "Sons of Ormanos land after Throw Rock and attack in melee. Have a tank pick them up and kill them before they build up."
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_50103 = "Crash Landing"
+IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_50103 =
+    "The Son of Ormanos stuns itself for 3 seconds on landing."
+
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34740 = "Might of the Chieftain"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34740 =
+    "Partath gains stacks from healing effects, including Illumination Aura and Withering Rejuvenation. Each stack increases his Physical damage by 5%, up to 50 stacks. Keep him away from the Illuminators between shields and interrupt their healing casts."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34745 = "Dark Leech"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34745 =
+    "Applies a Magic debuff that deals Shadow damage when it ends, even if dispelled. It can restore health to Partath when it expires naturally. Avoid blanket dispels and prepare to heal the affected players."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34742 = "Withermaw Ritual"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34742 =
+    "The ritual brings Withermaw Illuminators and Shadowkeepers into the encounter. Keep the Illuminators available for Shade of the Withermaw and focus down the Shadowkeepers."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62942 = "Withermaw Illuminators"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62942 =
+    "Have an off-tank hold the Illuminators away from Partath. Interrupt Withering Rejuvenation and bring Partath into range of their aura during Shade of the Withermaw."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34749 = "Illumination Aura"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34749 =
+    "Burns nearby enemies and heals allies within 8 yards of the Illuminator. Use the healing pulse to remove Shade of the Withermaw."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34752 = "Cauterizing Fire"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34752 =
+    "Deals initial and periodic Fire damage to the target."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34753 = "Withering Rejuvenation"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34753 =
+    "Heals the target immediately and over time. Interrupt the Illuminator to prevent it from healing Partath between shields."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62943 = "Withermaw Shadowkeepers"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62943 =
+    "Pick up and focus the Shadowkeepers when they appear. Remove the curse from players hit by Witherbolt."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34754 = "Witherbolt"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34754 =
+    "Deals Shadow damage and leaves a Curse that deals more Shadow damage over time. Remove the Curse promptly."
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34748 = "Shade of the Withermaw"
+IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34748 =
+    "Makes Partath immune to attacks and spells. Move him within 8 yards of a Withermaw Illuminator so Illumination Aura heals him and removes the immunity. Move him away once the shield drops to limit further Might of the Chieftain stacks."
+
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_60699 = "Dreamform of Kronn"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_60699 =
+    "Hold damage when Kronn's body is nearly defeated. Heal the Dreamform to full health, then bring the body down during Return to Body."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34781 = "Return to Body"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34781 =
+    "The Dreamform begins this 10-second cast at full health. Bring Kronn's body down before the cast ends."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34780 = "Reform Body"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34780 =
+    "Kronn begins a 10-second cast to reform when his body falls."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34773 = "Thorn Burst"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34773 =
+    "Kronn attacks with a burst of thorns."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34774 = "Lucid Nightmare"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34774 =
+    "Puts a player to sleep and deals periodic Shadow damage. Dispel the Magic effect promptly to wake the player."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34775 = "Nightmare Burst"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34775 =
+    "Kronn unleashes a burst of nightmare energy."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34772 = "Dream Fever"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34772 =
+    "Reduces the target's damage dealt and inflicts periodic damage."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57647 = "Invading Miasmas"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57647 =
+    "Keep away from the miasmas and kill or control them before they reach the portal."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34776 = "Decaying Miasma"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34776 =
+    "An Invading Miasma lashes nearby enemies with Shadow damage."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57646 = "Dreadful Miasmas"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57646 =
+    "Keep the Dreamform topped up and move players away from the miasmas."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34769 = "Miasma"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34769 =
+    "Deals repeated Shadow damage to players and the Dreamform."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57649 = "Xavian Forms"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57649 =
+    "Control or kill the Xavian Forms before they can complete Ultimate Sacrifice."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34778 = "Satyr Strike"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34778 =
+    "Strikes the target and reduces healing received for 10 seconds."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34779 = "Ultimate Sacrifice"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34779 =
+    "A Xavian Form begins a 5-second cast to sacrifice itself and heal Archdruid Kronn. Stop the add before the cast finishes."
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34777 = "Restored Strength"
+IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34777 =
+    "A completed sacrifice restores Kronn's health and increases his attack speed."
+
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37078 = "Nightmare Fire"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37078 =
+    "Strips the target's armor and increases their threat generation. Prepare defensive cooldowns for the affected tank."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37079 = "Brutalizing Thrash"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37079 =
+    "Ursol strikes with a brutal thrash."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37081 = "Mind-Shattering Rumble"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37081 =
+    "Interrupts casting and applies a Curse that causes healing spells to deal damage instead. Stop healing when the curse lands and resume once it has been removed."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37083 = "Pool of Nightmares"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37083 =
+    "Creates pools that deal repeated Shadow damage. Keep out of the pools between Roar of Terror casts."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Roar of Terror"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
+    "Ursol casts a roar that fears enemies and deals damage over time. Briefly touch a Pool of Nightmares when he begins the cast, then step back out."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Presence of the Wild God"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
+    "At about 30% health, Ursol becomes immune and stops attacking. Switch to the Ursan Horrors as they arrive. Tank them facing away from the raid and finish any survivors when Ursol becomes vulnerable again."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37089 = "Blessing of the Bear God"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37089 =
+    "Roughly 30 seconds into the intermission, the raid gains a blessing that increases damage dealt by 30%, reduces damage taken by 15%, and periodically restores health. The blessing continues after Ursol returns."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_29481 = "Ursan Horrors"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_29481 =
+    "Pick up incoming bears as they spawn and keep their frontal attacks away from the group."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37091 = "Corrupted Sweep"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37091 =
+    "Deals Shadow damage in a frontal cone. Keep the Ursan Horror facing away from the raid."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37090 = "Gaze into the Void"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37090 =
+    "An Ursan Horror drains mana and deals Shadow damage based on the mana drained."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37085 = "Fixate"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37085 =
+    "Nightmare Fiends pursue a target before and after the intermission. Move away from a fiend that fixates on you."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37086 = "Possess"
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37086 =
+    "The Nightmare Fiend takes control of a player, increasing their movement speed and reducing the damage they take."
+
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36837 = "Dirk of the Beast"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36837 =
+    "Avoid the path of the sweeping blades during the nightmare phase."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36825 = "Flames of Purgation"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36825 =
+    "Burns marked players. When the effect expires, it explodes and fears targets around them. Spread out before it expires."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36759 = "Spiral of Hellfire"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36759 =
+    "The afflicted player takes Fire damage whenever they or a nearby ally take damage. Move away from the group."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36833 = "Satyr Curse"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36833 =
+    "Players caught in the nightmare effect can be mind-controlled."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36840 = "Nightmare Burst"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36840 =
+    "Damages nearby enemies and knocks them back."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36838 = "Tainted Blade"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36838 =
+    "Increases the target's Physical damage taken."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36832 = "Nightmarish Absorption"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36832 =
+    "Absorbs 300,000 damage and makes Peroth'arn immune to disarm. Break the shield with damage, then disarm him when he becomes vulnerable."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_60684 = "Foulheart Manipulators"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_60684 =
+    "Pick up the Foulheart Manipulators when they spawn and assign someone to stop each Alluring Power channel."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36827 = "Alluring Power"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36827 =
+    "Channels a charm on the target. Interrupt the channel to stop the mind control."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36830 = "Tearing Darkness"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36830 =
+    "Fires a bolt of Shadow damage at the target."
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36831 = "Energy Expulsion"
+IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36831 =
+    "When a Manipulator dies, it releases energy that increases the movement speed of nearby players."
 
 -- TH Loot
+IJ_LOOT_NAME_33335 = "Ritualistic Headdress"
+IJ_LOOT_NAME_33336 = "Ritualistic Mantle"
+IJ_LOOT_NAME_33337 = "Ritualistic Tunic"
+IJ_LOOT_NAME_33338 = "Ritualistic Gloves"
+IJ_LOOT_NAME_33339 = "Ritualistic Leggings"
+IJ_LOOT_NAME_33340 = "Ritualistic Boots"
+IJ_LOOT_NAME_42306 = "Corrupted Hide of Ursol"
 IJ_LOOT_NAME_42295 = "Mass of Writhing Tentacles"
 IJ_LOOT_NAME_42307 = "Runed Elementium Key"
 IJ_LOOT_NAME_33306 = "Cloak of Unwavering Will"
@@ -10192,7 +12235,9 @@ IJ_NPC_NAME_14524 = "Vartrus the Ancient"
 
 -- Quest 7604
 IJ_QUEST_NAME_7604 = "A Binding Contract"
-IJ_QUEST_OBJECTIVE_7604 = "Turn the Thorium Brotherhood Contract in to Lokhtos Darkbargainer if you would like to receive the plans for Sulfuron."
+IJ_QUEST_OBJECTIVE_7604 =
+    "Bring a Sulfuron Ingot to Lokhtos Darkbargainer in the Grim Guzzler in Blackrock Depths. Use the Thorium Brotherhood Contract he gives you to start the quest. Turn in the contract and ingot to Lokhtos to receive the Plans: Sulfuron Hammer."
+IJ_LOOT_NAME_18628 = "Thorium Brotherhood Contract"
 IJ_LOOT_NAME_18592 = "Plans: Sulfuron Hammer"
 
 -- Quest 7785
@@ -11721,6 +13766,12 @@ IJ_QUEST_OBJECTIVE_4742 =
     "Find the three gemstones of command: The Gemstone of Smolderthorn, Gemstone of Spirestone, and Gemstone of Bloodaxe. Return them, along with the Unadorned Seal of Ascension, to Vaelan.\n\nThe Generals, as told to you by Vaelan, are: War Master Voone of the Smolderthorn; Highlord Omokk of the Spirestone; and Overlord Wyrmthalak of the Bloodaxe."
 IJ_NPC_NAME_10299 = "Scarshield Infiltrator"
 
+-- Quest 4743
+IJ_QUEST_NAME_4743 = "Seal of Ascension"
+IJ_QUEST_OBJECTIVE_4743 =
+    "In the Wyrmbog in Dustwallow Marsh, weaken Emberstrife and place the Unforged Seal of Ascension near him. Use the Orb of Draconic Energy to control him, then breathe fire on the seal. Return the Forged Seal of Ascension to Vaelan."
+IJ_LOOT_NAME_12344 = "Seal of Ascension"
+
 -- Quest 5002
 IJ_QUEST_NAME_5002 = "Message to Maxwell"
 IJ_QUEST_OBJECTIVE_5002 = "Travel to the Burning Steppes and give Bijou's Information to Marshal Maxwell."
@@ -12879,3 +14930,24 @@ IJ_NPC_NAME_63019 = "Shovu"
 IJ_LOOT_NAME_58127 = "Hammer of Earthfury"
 IJ_LOOT_NAME_58128 = "Axe of Raging Winds"
 IJ_LOOT_NAME_58129 = "Claw of Tempered Fire"
+
+-- Encounter mechanics follow-up
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Spawn of Incindis"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "Two small adds hatch, one from each small egg. Pick them up when they hatch."
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "Flameskin Incendosaur"
+IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 =
+    "One large add hatches from the large egg. Tank it away from the raid to limit damage from Flameskin Aura."
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "Guardian's Ire"
+IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 =
+    "Medivh gains stacks of Guardian's Ire. Watch for Medivh's Fury, which increases his casting speed."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "Counterspell"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 =
+    "Interrupts a player's cast and prevents them from casting spells of that school for 15 seconds."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "Arcane Explosion"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 = "Deals Arcane damage to players near the Mana Fiend. Keep the adds away from the group."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "Mana Fiends"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 =
+    "Three Mana Fiends join Moam during Stone Form. Pick them up or control them while the raid drains Moam's mana."
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Stone Form: Energize"
+IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
+    "In a prolonged fight, Moam turns to stone, stops attacking, and regenerates mana. Keep draining his mana and handle the Mana Fiends."

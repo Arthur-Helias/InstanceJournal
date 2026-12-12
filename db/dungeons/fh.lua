@@ -74,7 +74,12 @@ FH.Bosses = {
                 }
             }
         },
-        Loot = {[1] = {IJDB.I[162], DropChance = 33}, [2] = {IJDB.I[184], DropChance = 33}, [3] = {IJDB.I[197], DropChance = 33}}
+        Loot = {
+            [1] = {IJDB.I[162], DropChance = 33},
+            [2] = {IJDB.I[184], DropChance = 33},
+            [3] = {IJDB.I[197], DropChance = 33},
+            [4] = {IJDB.I[33970], DropChance = 100}
+        }
     },
     [2] = {
         Id = "ubukaz",
@@ -96,7 +101,8 @@ FH.Bosses = {
         Loot = {
             [1] = {IJDB.I[150], DropChance = 33}, 
             [2] = {IJDB.I[134], DropChance = 33}, 
-            [3] = {IJDB.I[157], DropChance = 33}
+            [3] = {IJDB.I[157], DropChance = 33},
+            [4] = {IJDB.I[33971], DropChance = 100}
         }
     },
     [3] = {
@@ -142,7 +148,8 @@ FH.Bosses = {
         Loot = {
             [1] = {IJDB.I[205], DropChance = 33}, 
             [2] = {IJDB.I[241], DropChance = 33}, 
-            [3] = {IJDB.I[213], DropChance = 33}
+            [3] = {IJDB.I[213], DropChance = 33},
+            [4] = {IJDB.I[33972], DropChance = 100}
         }
     },
     [4] = {
@@ -187,7 +194,9 @@ FH.Bosses = {
         Loot = {
             [1] = {IJDB.I[110], DropChance = 33}, 
             [2] = {IJDB.I[126], DropChance = 33}, 
-            [3] = {IJDB.I[116], DropChance = 33}
+            [3] = {IJDB.I[116], DropChance = 33},
+            [4] = {IJDB.I[33973], DropChance = 100},
+            [5] = {IJDB.I[33974], DropChance = 100}
         }
     }
 }
