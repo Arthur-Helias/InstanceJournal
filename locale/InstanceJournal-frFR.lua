@@ -1069,7 +1069,7 @@ if GetLocale() == "frFR" then
 
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Âme en peine poudreuse"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
-        "L’Âme en peine poudreuse est un troll des sables rarement rencontré à Zul'Farrak. Il porte la Canne du marcheur du désert.\n\nDes observations le situent près du cimetière de Zum'rah, dans les huttes au pied de la pyramide et près du bassin de Gahz'rilla. Le marqueur de la carte utilise le cimetière comme point de repère."
+        "L'Âme en peine poudreuse est un troll des sables que l'on croise rarement à Zul'Farrak. Il porte la Canne du marcheur du désert.\n\nIl aurait été aperçu près du cimetière de Zum'rah, des huttes au pied de la pyramide et du bassin de Gahz'rilla."
 
     IJ_LOOT_NAME_12471 = "Canne du marcheur du désert"
 

@@ -1067,7 +1067,7 @@ if GetLocale() == "ptBR" then
 
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Assombração de Poeira"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
-        "A Assombração de Poeira é um troll da areia raramente encontrado em Zul'Farrak. Ele carrega a Bengala do Andarilho do Deserto.\n\nHá relatos de avistamentos perto do cemitério de Zum'rah, nas cabanas abaixo da pirâmide e na piscina de Gahz'rilla. O marcador do mapa usa o cemitério como referência."
+        "O Espectro da Poeira é um troll da areia raramente encontrado em Zul'Farrak. Ele carrega a Bengala do Andarilho do Deserto.\n\nHá relatos de que ele foi visto perto do cemitério de Zum'rah, das cabanas abaixo da pirâmide e do lago de Gahz'rilla."
 
     IJ_LOOT_NAME_12471 = "Bengala do Andarilho do Deserto"
 

@@ -1069,7 +1069,7 @@ if GetLocale() == "esES" then
 
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Suciespectro"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
-        "Suciespectro es un trol de arena poco común en Zul'Farrak. Lleva el Bastón del caminante del desierto.\n\nSe han comunicado avistamientos cerca del cementerio de Zum'rah, en las cabañas al pie de la pirámide y junto a la poza de Gahz'rilla. El marcador del mapa utiliza el cementerio como referencia."
+        "Ánima de polvo es un trol de arena que rara vez se deja ver en Zul'Farrak. Lleva el Bastón de Caminadesiertos.\n\nSegún los avistamientos, se le ha visto cerca del cementerio de Zum'rah, las cabañas situadas bajo la pirámide y el estanque de Gahz'rilla."
 
     IJ_LOOT_NAME_12471 = "Bastón del caminante del desierto"
 

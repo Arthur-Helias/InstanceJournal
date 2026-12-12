@@ -1071,7 +1071,7 @@ if GetLocale() == "deDE" then
 
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Karaburan"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
-        "Karaburan ist ein selten anzutreffender Sandtroll in Zul'Farrak. Er trägt den Wüstenläuferstock bei sich.\n\nSichtungen wurden in der Nähe von Zum'rahs Friedhof, bei den Hütten unterhalb der Pyramide und an Gahz'rillas Teich gemeldet. Die Kartenmarkierung verwendet den Friedhof als Orientierungspunkt."
+        "Staubgespenst ist ein selten anzutreffender Sandtroll in Zul'Farrak. Er trägt den Stab des Wüstenwanderers.\n\nBerichten zufolge wurde er in der Nähe von Zum'rahs Friedhof, bei den Hütten unterhalb der Pyramide und an Gahz'rillas Becken gesichtet."
 
     IJ_LOOT_NAME_12471 = "Wüstenläuferstock"
 

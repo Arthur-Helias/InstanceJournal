@@ -1259,7 +1259,7 @@ IJ_DB_DUNGEON_ZF_BOSS_10080_ABILITY_EFFECT_13730 =
 
 IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Dustwraith"
 IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
-    "Dustwraith is a rarely encountered sand troll within Zul'Farrak. He carries the Desertwalker Cane.\n\nReported sightings place him near Zum'rah's graveyard, the huts below the pyramid, and Gahz'rilla's pool. The map marker uses the graveyard as a reference."
+    "Dustwraith is a rarely encountered sand troll within Zul'Farrak. He carries the Desertwalker Cane.\n\nReported sightings place him near Zum'rah's graveyard, the huts below the pyramid, and Gahz'rilla's pool."
 
 -- ZF Loot
 IJ_LOOT_NAME_12470 = "Sandstalker Ankleguards"
