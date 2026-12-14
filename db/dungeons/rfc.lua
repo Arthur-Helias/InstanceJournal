@@ -50,7 +50,7 @@ RFC.Bosses = {
             [1] = {IJDB.I[80700], DropChance = 35}, 
             [2] = {IJDB.I[80701], DropChance = 35}, 
             [3] = {IJDB.I[80702], DropChance = 30}, 
-            [4] = {IJDB.I[17041], DropChance = 30}
+            [4] = {IJDB.I[17041], DropChance = 25}
         }
     },
     [2] = {

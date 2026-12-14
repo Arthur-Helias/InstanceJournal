@@ -71,7 +71,8 @@ DEADMINES.Bosses = {
         Loot = {
             [1] = {IJDB.I[55377], DropChance = 50}, 
             [2] = {IJDB.I[55375], DropChance = 25}, 
-            [3] = {IJDB.I[55376], DropChance = 25}
+            [3] = {IJDB.I[55376], DropChance = 25},
+            [4] = {IJDB.I[107], DropChance = 100}
         }
     },
     [2] = {
@@ -325,13 +326,14 @@ DEADMINES.Bosses = {
             }
         },
         Loot = {
-            [1] = {IJDB.I[29980], DropChance = 100},
+            [1] = {IJDB.I[29980], DropChance = 50},
             [2] = {IJDB.I[5193], DropChance = 30},
             [3] = {IJDB.I[5202], DropChance = 30},
             [4] = {IJDB.I[5191], DropChance = 20},
             [5] = {IJDB.I[10399], DropChance = 20},
             [6] = {IJDB.I[81005], DropChance = 8},
-            [7] = {IJDB.I[51217], DropChance = 1}
+            [7] = {IJDB.I[51217], DropChance = 1},
+            [8] = {IJDB.I[108], DropChance = 50}
         }
     },
     [10] = {

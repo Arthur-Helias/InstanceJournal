@@ -140,6 +140,7 @@ if GetLocale() == "deDE" then
     IJ_NOTES_YAUJ = "Prinzessin Yauj muss als Letzte sterben."
     IJ_NOTES_EMP = "Imperator Dagran Thaurissan muss als Letzter sterben."
     IJ_NOTES_TRIBUTE = "Droppt nur bei einem Tribut-Run."
+    IJ_NOTES_UNSTABLELANTERN = "Wird von Fel Steed oder Shadow Charger in den Stallungen von Burg Schattenfang fallen gelassen. Die angezeigte Chance gilt pro Pferd."
     IJ_NOTES_BURNINGBLADEGRIMOIRE = "Wird von Hexenmeistern der Sengenden Klinge im Flammenschlund fallen gelassen."
 
     -- Challenges
@@ -416,13 +417,16 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SV_BOSS_NAME_80851 = "Volkan Cruelblade"
     IJ_DB_DUNGEON_SV_BOSS_STORY_80851 = "Volkan Cruelblade ist Mitglied des Burning Blade-Clans. Er kämpft mit tödlichem Geschick und strebt nach Freiheit und Rache an allen, die sich ihm widersetzen."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23951 = "Kampfrausch"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 = "Erhöht das Nahkampfangriffstempo 15 Sekunden lang um 60%.\n\nEntfernt diesen magischen Effekt."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 =
+        "Volkan kann diesen Zauber bei 70%, 40% und 10% Gesundheit wirken. Der Effekt erhöht das Nahkampfangriffstempo 15 Sekunden lang um 60%. Bannt ihn, sobald er erscheint."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_7141 = "Einfacher Teleport"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 = "Teleportiert sich und wechselt zu einem anderen Ziel.\n\nDer Tank sollte bereit sein, den Boss zu spotten und wieder unter Kontrolle zu bringen."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 =
+        "Volkan teleportiert sich hinter einen anderen Spieler, setzt seine Bedrohung zurück und greift diesen Spieler an.\n\nDer Tank sollte bereit sein, den Boss zu spotten und wieder unter Kontrolle zu bringen."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23931 = "Donnerknall"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23931 = "Fügt Gegnern im Umkreis von 10 Metern Naturschaden zu, verlängert die Zeit zwischen ihren Nahkampfangriffen um 100% und verringert ihre Bewegungsgeschwindigkeit 10 Sekunden lang um 60%.\n\nEntfernt diesen magischen Effekt."
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_9632 = "Klingensturm"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 = "Kanalisiert Angriffe auf nahe Gegner und verursacht bis zu 9 Sekunden lang alle 3 Sekunden körperlichen Schaden.\n\nEntfernt euch, während Klingensturm aktiv ist."
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 =
+        "Bei 5% Gesundheit oder weniger kann Volkan bis zu seinem Tod wiederholt Klingensturm kanalisieren. Jeder Einsatz fügt Gegnern in der Nähe bis zu 9 Sekunden lang alle 3 Sekunden körperlichen Schaden zu.\n\nEntfernt euch, während Klingensturm aktiv ist."
     IJ_DB_DUNGEON_SV_BOSS_NAME_93107 = "Arc'Tiras"
     IJ_DB_DUNGEON_SV_BOSS_STORY_93107 =
         "Arc'Tiras ist ein empfindungsfähiger Kristall instabiler Magie, der aus einem Experiment entstand, bei dem Malygos das Eis Nordends mit seinem eigenen Mana durchdrang. Die Zauberer von Sturmwind entdeckten ihn und sperrten ihn tief im Sturmwind-Tresor ein, nachdem seine Macht wiederholt Unheil angerichtet hatte. Ohne zu ahnen, dass der Kristall einen eigenen Verstand besaß, brachten sie eine Gefahr in die Stadt, die die Wachen in den Wahnsinn treiben und den Tresor in Korridore des Irrsinns verwandeln sollte."
@@ -438,6 +442,8 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SV_BOSS_93107_ABILITY_EFFECT_12548 = "Fügt einem Ziel Frostschaden zu und verringert seine Bewegungsgeschwindigkeit 8 Sekunden lang um 50%."
 
     -- Deadmines
+    IJ_LOOT_NAME_107 = "Langbogen der Defias"
+    IJ_LOOT_NAME_108 = "Zerfetzte Defiaslumpen"
     IJ_DB_DUNGEON_DEADMINES_NAME = "Die Todesminen"
     IJ_DB_DUNGEON_DEADMINES_STORY =
         "Einst das größte Goldproduktionszentrum im Land der Menschen, wurden die Totenminen aufgegeben, als die Horde im Ersten Krieg die Stadt Stormwind zerstörte. Jetzt hat sich die Defias-Bruderschaft niedergelassen und die dunklen Tunnel in ihr privates Heiligtum verwandelt. Es wird gemunkelt, dass die Diebe die schlauen Kobolde rekrutiert haben, um ihnen beim Bau von etwas Schrecklichem auf dem Grund der Minen zu helfen – aber was das sein könnte, ist noch ungewiss. Gerüchten zufolge führt der Weg in die Deadmines über das ruhige, unscheinbare Dorf Moonbrook."
@@ -570,7 +576,8 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_18328 = "Lähmender Ruf"
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_18328 = "Verringert das Bewegungstempo von Gegnern im Umkreis von 20 Metern 60 Sekunden lang um 60%."
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_28131 = "Wutanfall"
-    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 = "Erhöht den verursachten Schaden um 25% und das Angriffstempo um 40%.\n\nHeiler sollten sich auf erhöhten Schaden beim Tank vorbereiten."
+    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 =
+        "Bei etwa 35% Gesundheit erhöht sich der verursachte Schaden um 25% und das Angriffstempo um 40%.\n\nHeiler sollten sich auf erhöhten Schaden beim Tank vorbereiten."
     IJ_DB_DUNGEON_BM_BOSS_NAME_61575 = "Epidamu"
     IJ_DB_DUNGEON_BM_BOSS_STORY_61575 =
         "Während sich die zeitlichen Anomalien im Morast verschärfen, werden Kreaturen jenseits der Zeitgrenzen von dem Konflikt angezogen. Epidamu dient als Vorbote des Willens des Unendlichen und nutzt seine realitätsverzerrenden Kräfte, um die Essenz des Sumpfes abzusaugen und den verdorbenen Sand zu manifestieren, der die zerbrochenen Zeitlinien heimsucht."
@@ -616,6 +623,9 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19777 = "Schlägt ein Ziel und verursacht Schattenschaden."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_11433 = "Tod & Verfall"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_11433 = "Kanalisiert bis zu 10 Sekunden lang alle 2 Sekunden Schattenschaden auf Gegner im ausgewählten Bereich.\n\nUnterbrecht den Zauber und verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19280 = "Verschlingende Seuche"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19280 =
+        "Befällt einen Spieler mit einer Krankheit, die 24 Sekunden lang Schattenschaden verursacht und den Zaubernden heilt."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65119 = "Echo von Lady Vashj"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_65119 = "Ein während Verbannen beschworenes Echo."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_15234 = "Blitzschlag"
@@ -624,6 +634,9 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_23106 = "Verursacht Naturschaden, der auf nahe Gegner überspringt und bis zu 3 Ziele trifft."
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_20545 = "Blitzschlagschild"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_20545 = "Umhüllt den Zaubernden mit 20 Blitzladungen, die Nahkampf- oder Fernkampfangreifern Naturschaden zufügen können. Jeder Gegenschlag verbraucht eine Ladung.\n\nEntfernt diesen magischen Effekt."
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_26550 = "Blitzwolke"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_26550 =
+        "Erzeugt eine Gewitterwolke, die beim Auftreffen und danach bis zu 15 Sekunden lang alle 3 Sekunden Naturschaden verursacht. Verlasst die Wolke."
     IJ_DB_DUNGEON_BM_BOSS_NAME_65124 = "Moosherz"
     IJ_DB_DUNGEON_BM_BOSS_STORY_65124 =
         "Die uralten Sumpfbestien des Schwarzen Morasts haben schon lange ein Gespür für die Energien des Landes. Mossheart, einst ein friedlicher Beschützer des Sumpfes, wurde durch die zeitliche Strahlung, die aus dem Dunklen Portal austritt, in einen Zustand ursprünglicher Wut getrieben. Es schlägt jetzt auf alles ein – Bronze oder Unendlich –, das die düsteren Tiefen seiner Heimat stört."
@@ -1058,7 +1071,7 @@ if GetLocale() == "deDE" then
 
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "Karaburan"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
-        "Karaburan ist ein selten anzutreffender Sandtroll in Zul'Farrak. Er trägt den Wüstenläuferstock bei sich.\n\nSichtungen wurden in der Nähe von Zum'rahs Friedhof, bei den Hütten unterhalb der Pyramide und an Gahz'rillas Teich gemeldet. Die Kartenmarkierung verwendet den Friedhof als Orientierungspunkt."
+        "Staubgespenst ist ein selten anzutreffender Sandtroll in Zul'Farrak. Er trägt den Stab des Wüstenwanderers.\n\nBerichten zufolge wurde er in der Nähe von Zum'rahs Friedhof, bei den Hütten unterhalb der Pyramide und an Gahz'rillas Becken gesichtet."
 
     IJ_LOOT_NAME_12471 = "Wüstenläuferstock"
 
@@ -1933,7 +1946,7 @@ if GetLocale() == "deDE" then
         "Entwaffnet einen Gegner für 6 Sek."
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "Alzzins Diener"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-        "Alzzins Diener greifen in den Kampf ein und attackieren die Gruppe. Seid bereit, sie abzufangen."
+        "Bei etwa 45% Gesundheit bricht die Wand ein und Alzzins Diener greifen ein. Fangt sie ab, sobald sie hereinkommen."
 
     IJ_LOOT_NAME_18354 = "Pimgibs Halsband"
 
@@ -2303,6 +2316,8 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_BRD_BOSS_NAME_9031 = "Ring des Gesetzes"
     IJ_DB_DUNGEON_BRD_BOSS_STORY_9031 =
         "Für Verbrechen gegen die Dunkeleisenzwerge gibt es nur eine Strafe: den Tod. Eine alte Tradition fordert, dass die Schuldigen den Blutpreis im Ring des Gesetzes bezahlen, indem sie gegen wilde Kreaturen aus ganz Azeroth kämpfen. Bis heute ist nicht bekannt, ob jemals jemand diesen brutalen Schmelztiegel überlebt hat."
+    IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION = "Wird von %s fallen gelassen."
+    IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPIONS = "Wird von jedem der sechs Champions im Ring des Gesetzes fallen gelassen."
     IJ_DB_DUNGEON_BRD_BOSS_NAME_9024 = "Pyromant Loregrain"
     IJ_DB_DUNGEON_BRD_BOSS_STORY_9024 =
         "Einst ein angesehenes Mitglied des Irdenen Rings, schloss sich Loregrain dem Twilight's Hammer-Kult aus Gründen an, die seinen ehemaligen Verbündeten noch immer ein Rätsel sind. Schließlich reiste er in die Schwarzfelstiefen, wo er plötzlich Interesse an dem berühmten Dunkeleisenarchitekten Franclorn Forgewright entwickelte. Der Zweck seiner aktuellen Besessenheit ist unklar, aber Loregrain bleibt seinem Kult treu und ein Feind aller, die sich ihm widersetzen."
@@ -3488,6 +3503,7 @@ if GetLocale() == "deDE" then
     IJ_LOOT_NAME_910013 = "Schrift der Ahnenpredigten"
     IJ_LOOT_NAME_910015 = "Heilige Texte des Prälaten"
     IJ_LOOT_NAME_910081 = "Robuster Umhang"
+    IJ_LOOT_NAME_910082 = "Instabile Laterne"
     IJ_LOOT_NAME_910083 = "Band des Schlächters"
     IJ_LOOT_NAME_910084 = "Silberleins Familienjuwel"
     IJ_LOOT_NAME_910101 = "Odos Reue"
@@ -3769,7 +3785,7 @@ if GetLocale() == "deDE" then
         "Fügt einem Ziel Arkanschaden zu."
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "Mondfeuer"
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-        "Fügt allen Spielern Arkanschaden und weiteren Schaden im Laufe der Zeit zu."
+        "Fügt einem Spieler Arkanschaden und weiteren Schaden im Laufe der Zeit zu."
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "Fenektis der Betrüger"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "Abgesehen von seinem Ruf als feindselige und listige Präsenz im Hain bleibt Fenektis der Betrüger für Gelehrte und Abenteurer gleichermaßen ein absolutes Rätsel."
     IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "Klingenwirbel"
@@ -3902,6 +3918,11 @@ if GetLocale() == "deDE" then
     IJ_DB_DUNGEON_SWR_BOSS_NAME_62670 = "Überreste der Unschuldigen"
 
     -- FH
+    IJ_LOOT_NAME_33970 = "Zorn der Frostmähnen"
+    IJ_LOOT_NAME_33971 = "Tomahawk des Berserkers"
+    IJ_LOOT_NAME_33972 = "Kan'zas Häutermesser"
+    IJ_LOOT_NAME_33973 = "Frostgebundener Brustpanzer"
+    IJ_LOOT_NAME_33974 = "Pike mit Frostspitze"
     IJ_DB_DUNGEON_FH_NAME = "Frostmähnenhöhle"
 
     -- FH Bosses
@@ -4330,6 +4351,18 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "Glühende Rüstung"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
         "Geschmolzener Biss hinterlässt einen stapelbaren Effekt auf dem Ziel, der der betroffenen Einheit zusätzlichen Feuerschaden zufügt."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "Feuereier"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs =
+        "Bei etwa 50% Gesundheit legt Incindis gleichzeitig zwei kleine und ein großes Ei. Entfernt euch, sobald die Eier erscheinen, und fangt die Gegner nach dem Schlüpfen ab."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "Feuriges Schlüpfen: Kleine Eier"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 =
+        "Jedes kleine Ei schlüpft nach kurzer Zeit und fügt Gegnern im Umkreis von 10 Metern Feuerschaden zu."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "Feuriges Schlüpfen: Großes Ei"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 =
+        "Das große Ei schlüpft zusammen mit den kleinen und fügt Gegnern im Umkreis von 10 Metern Feuerschaden zu."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "Flammenhautaura"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 =
+        "Der Flammenhautincendosaurier fügt Spielern im Umkreis von 20 Metern regelmäßig Feuerschaden zu."
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "Lucifron"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "In den Reihen der Flammenwecker kämpfen Aufseher und ihre Wachen ständig um einen höheren Status in der Hierarchie der Elementargeister, in der Hoffnung, bei Ragnaros Gunst zu erlangen. Lucifron ist keine Ausnahme. Er ist mehrmals mit Gehennas zusammengestoßen, insbesondere während ihrer Inhaftierung auf der Elementarebene. Diese Rivalität hat sich nun auf den geschmolzenen Kern ausgeweitet, wo Lucifron still auf seine Gelegenheit wartet, aus der Schwäche der anderen Flammenmacher Kapital zu schlagen. Lucifron und seine beiden Flamewaker-Beschützer wachen über den riesigen Kernhund Magmadar, das Lieblingshaustier von Ragnaros."
@@ -4617,10 +4650,67 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_ES_BOSS_NAME_60747 = "Erennius"
     IJ_DB_RAID_ES_BOSS_STORY_60747 =
         "Einst ein edler Held, der sich der Sache des Grünen Drachenschwarms verschrieben hatte, konnte Erennius der unerbittlichen Anziehungskraft des Albtraums nicht widerstehen. Die Verderbnis drang während des Rituals des Erwachens tief in sein Herz und verwandelte ihn in einen mächtigen Agenten des Bösen. Er steht jetzt als tragischer Wächter des Sanctum da, sein früherer Heldenmut ist durch einen unnachgiebigen Hunger ersetzt worden, den Makel zu verbreiten, der ihn heimgesucht hat."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_24099 = "Giftblitzsalve"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_24099 =
+        "Verschießt Giftblitze, die beim Treffer und im Verlauf von 10 Sekunden zusätzlichen Naturschaden verursachen."
+    IJ_DB_RAID_ES_ABILITY_NAME_46079 = "Ruf des Alptraums"
+    IJ_DB_RAID_ES_ABILITY_EFFECT_46079 =
+        "Versetzt das Ziel für 10 Sekunden in Schlaf und fügt ihm in dieser Zeit Naturschaden zu. Erennius und Solnius setzen diesen Zauber ein."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56506 = "Heulen von Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56506 =
+        "Bringt Gegner in der Nähe für 8 Sekunden zum Schweigen."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56505 = "Fluch von Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56505 =
+        "Verflucht das Ziel für 5 Minuten, verringert seinen Naturwiderstand und erhöht seinen erlittenen Naturschaden."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46080 = "Wehklagen von Erennius"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46080 =
+        "Versetzt Gegner in der Nähe für 3 Sekunden in Schlaf. Im Kampf gegen Solnius im schweren Modus beobachtet."
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46082 = "Bindung des grünen Drachen"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46082 =
+        "Erhöht Solnius' Körpergröße und Nahkampfangriffstempo."
 
     IJ_DB_RAID_ES_BOSS_NAME_60748 = "Solnius"
     IJ_DB_RAID_ES_BOSS_STORY_60748 =
         "Dieser als Solnius der Erwecker bekannte Drache war eines von Yseras am meisten geschätzten Kindern und der geschworene Beschützer des heiligen Erwachensrituals. Solnius ist den verlockenden Einflüsterungen des Albtraums erlegen und hat seine Abstammung verraten. Er verfügt nun über die heiligen Kräfte des Traums, um der Dunkelheit zu dienen und die Korruption genau des Reiches zu überwachen, zu dessen Schutz er geboren wurde."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_cleartrash = "Das Sanktum säubern"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_cleartrash =
+        "Räumt vor dem Kampf gegen Solnius alle Gegnergruppen im Schlachtzug aus dem Weg. Das gilt für den normalen und den schweren Modus."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_hardmode = "Schwerer Modus"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
+        "Ein eigener Tank hält Erennius außerhalb der Sichtlinie des Hauptschlachtzugs. Besiegt Solnius, während Erennius noch am Leben ist."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Nicht bannen"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
+        "Entfernt Traumfieber, Geistesverfall des Sanktums, Bann von Eranikus und Smaragdfäule nicht. Beim Entfernen wird das Ziel in Schlaf versetzt oder erhält einen anderen Schwächungszauber."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Säureatem"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
+        "Speit Säure in einem kegelförmigen Bereich vor Solnius, die sofort und im Laufe der Zeit Naturschaden verursacht. Dreht Solnius vom Schlachtzug weg."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507 = "Ätzender Blitz"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507 =
+        "Fügt dem Ziel Naturschaden zu und vergiftet es für 15 Sekunden. Wird nur vor der Schlafphase eingesetzt."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508 = "Smaragdfäule"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508 =
+        "Diese Krankheit verlängert 30 Sekunden lang die Zeit zwischen Angriffen um 80% und verringert das Zaubertempo um 80%. Beim Heilen tritt eine schwächere Version mit jeweils 50% an ihre Stelle, die 2 Minuten anhält."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510 = "Bann von Eranikus"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510 =
+        "Verringert das Zaubertempo für 30 Sekunden um 50%. Das Entfernen des Fluchs verlangsamt das Zaubertempo für 30 Sekunden um 30%."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512 = "Geistesverfall des Sanktums"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512 =
+        "Entzieht 30 Sekunden lang Mana. Das Heilen der Krankheit verringert das Zaubertempo für 30 Sekunden um 75%."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514 = "Traumfieber"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56514 =
+        "Verringert das Angriffstempo für 30 Sekunden um 60%. Das Entfernen des Gifts löst Fiebertraum aus."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56515 = "Fiebertraum"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56515 =
+        "Versetzt das Ziel für bis zu 10 Sekunden in Schlaf, wenn Traumfieber entfernt wird."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516 = "Smaragdinstabilität"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516 =
+        "Erhöht den erlittenen Magieschaden des Ziels."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148 = "Schlafphase"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148 =
+        "In beiden Modi schläft Solnius etwa 45 Sekunden. In dieser Zeit pausieren seine Hauptangriffe wie Säureatem und Ruf des Alptraums. Bann von Eranikus, Geistesverfall des Sanktums, Traumfieber und Smaragdinstabilität können weiterhin auftreten. Im schweren Modus kämpft Erennius weiter.\n\nBesiegt die Verstärkung, bevor Solnius erwacht. Sanktumstraumwandler versetzen Spieler mit Traumzustand in Schlaf. Wartet mit offensiven Zaubern auf Sanktumsdrachenkin, bis ihre Reflexion abklingt.\n\nNach dem Erwachen setzt Solnius seine Hauptangriffe und Schwächungen wieder ein. Ätzender Blitz kommt nur vor der Schlafphase zum Einsatz."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081 = "Ausstoß der Verderbnis"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_46081 =
+        "Fügt Gegnern im Umkreis von 10 Metern um Solnius Naturschaden zu. Im schweren Modus beobachtet."
 
     -- KARA40
     IJ_DB_RAID_KARA40_NAME = "Turm von Karazhan"
@@ -4635,29 +4725,281 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_KARA40_BOSS_NAME_61939 = "Bewahrer Gnarlmoon"
     IJ_DB_RAID_KARA40_BOSS_STORY_61939 =
         "Gnarlmoon, ein Blutmagier mit legendärer Macht und ein abscheulicher „Pricolich“, hat sich im Herzen des Turms verschanzt. Er greift auf die verfluchten Ley-Linien des Totenwindpasses zurück, um seine bösartige Blutmagie zu stärken und die dunklen Geheimnisse des Turms zu schützen."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51086 = "Mondwechsel"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51086 =
+        "Verursacht Feuerschaden und kann den Mondeffekt ändern. Nutzt Säulen, um die Sichtlinie zu unterbrechen, und prüft danach eure Farbe."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51081 = "Roter Mond"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51081 =
+        "Sendet Schattenimpulse um den Spieler aus. Weist Spieler mit Rotem Mond zum Entfernen von Blutentzug ein."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51080 = "Blauer Mond"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51080 =
+        "Sendet Arkanimpulse um den Spieler aus. Weist Spieler mit Blauem Mond zum Töten der Blutraben ein."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51082 = "Siedendes Blut"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51082 =
+        "Fügt Spielern in der Nähe Feuerschaden zu."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51084 = "Blutentzug"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51084 =
+        "Entzieht dem Ziel Gesundheit und heilt Gnarlmoon. Entfernt den Fluch zügig."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51083 = "Rabenschwarm"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51083 =
+        "Beschwört Blutraben in der Nähe von Spielern. Fangt sie ab und tötet sie schnell. Ihr Angriff verursacht regelmäßigen Schaden."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51096 = "Worgendimension"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51096 =
+        "Bei etwa 66 % und 33 % Gesundheit wird Gnarlmoon immun und rote sowie blaue Eulen erscheinen. Tötet die übrigen Eulen binnen etwa 10 Sekunden nach dem ersten Tod."
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51087 = "Eulenblick"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51087 =
+        "Die Eulen ändern damit den Mondeffekt eines Spielers."
     IJ_DB_RAID_KARA40_BOSS_NAME_61946 = "Ley-Wächter Incantagos"
     IJ_DB_RAID_KARA40_BOSS_STORY_61946 =
         "Dieser ehemalige Verteidiger von Kel'Theril ist von der unvorhersehbaren Macht des Turms fasziniert und fungiert nun als Wächter des Arkanen. Er ist nicht in der Lage, sich von den Energien zu befreien, die seinen Geist in eine Waffe des Turms verwandelt haben."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51178 = "Manaschuppen-Leysucher beschwören"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51178 =
+        "Incantagos beginnt mit Leysuchern und ruft im Kampf weitere. Fangt sie ab und tötet sie. Ihre Manawoge verursacht regelmäßigen Arkanschaden."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51179 = "Manaschuppenwelpen beschwören"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51179 =
+        "Ruft eine Gruppe Manaschuppenwelpen. Fangt sie ab und tötet sie mit Flächenschaden."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51185 = "Leylinienstörung"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51185 =
+        "Beschwört eine Affinität. Bevorzugt Natur für Grün, Schatten für Schwarz, Feuer für Rot, Frost für Blau, Arkan für Mana und physischen Schaden für Kristall."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_52011 = "Gelenkter Leystrahl"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_52011 =
+        "Kanalisiert einen Strahl, der wiederholt Arkanschaden verursacht. Der anvisierte Spieler sollte sich von der Gruppe entfernen."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51180 = "Blizzard"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51180 =
+        "Fügt im Zielgebiet Frostschaden zu. Verlasst den Sturm."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51181 = "Incantagos’ Blick"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51181 =
+        "Versetzt ein Ziel kurz in Furcht. Bannt den Effekt bei Bedarf."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51186 = "Fluch der Manaschuppen"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51186 =
+        "Erhöht die Manakosten erheblich. Entfernt den Fluch bei Mananutzern zügig."
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51184 = "Arkane Geschosse"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51184 =
+        "Kanalisiert eine Reihe arkaner Geschosse auf das Ziel."
     IJ_DB_RAID_KARA40_BOSS_NAME_61951 = "Anomalie"
     IJ_DB_RAID_KARA40_BOSS_STORY_61951 =
         "Eine flüchtige elementare Manifestation reinen arkanen Drucks, der durch die intensive magische Konvergenz des Turms entsteht. Sein „kosmischer Rückstand“ ist so mit Ley-Energie gesättigt, dass er für die Wiederherstellung der legendären Artefakte des Wächters unerlässlich ist."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51097 = "Arkane Aura"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51097 =
+        "Anomalus fügt dem Schlachtzug regelmäßig Arkanschaden zu."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51105 = "Managebundene Schläge"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51105 =
+        "Erhöhen stapelweise den durch Arkane Klauen erlittenen Schaden. Achtet auf die Stapel des aktiven Tanks."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51100 = "Arkane Überladung"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51100 =
+        "Erhöht Schaden und Bewegungstempo des Spielers und senkt seine Bedrohungserzeugung. Entfernt euch vor der Explosion von anderen Spielern."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51102 = "Instabile Magie"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51102 =
+        "Erzeugt eine Zone, die kurz darauf explodiert und Arkanschaden verursacht. Entfernt euch von der Zone."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51107 = "Arkanes Gefängnis"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51107 =
+        "Betäubt das Ziel, fügt ihm Schaden zu und entzieht Mana. Bannt den Effekt zügig."
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51101 = "Arkane Dämpfung"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51101 =
+        "Verringert den erlittenen Arkanschaden und erhöht den erlittenen physischen Schaden erheblich."
     IJ_DB_RAID_KARA40_BOSS_NAME_61958 = "Echo von Medivh"
     IJ_DB_RAID_KARA40_BOSS_STORY_61958 =
         "Eine gespenstische Spur des zweiten Lebens des Wächters, die im Gewebe der Ley-Linien des Turms verweilt. Dieses Echo repräsentiert Medivhs Macht und Bedauern und dient als letzter Torwächter für diejenigen, die das Wissen der Oberen Kammern suchen."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51111 = "Blick des Wächters"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51111 =
+        "Verringert die erhaltene Heilung kurzzeitig stark. Bereitet Heilung für das Ende des Effekts vor."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_40006 = "Medivhs Verderben"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_40006 =
+        "Belegt Spieler mit einem stapelbaren Effekt, der Schattenschaden verursachen kann. Achtet auf die Stapel und bereitet Gruppenheilung vor."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_52674 = "Medivhs Verderbnis"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_52674 =
+        "Verderbt einen Spieler und kann Verbündeten in der Nähe schaden. Entfernt euch von der Gruppe, wenn ihr markiert seid."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51110 = "Medivhs Zorn"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51110 =
+        "Erhöht Medivhs Zaubertempo. Macht euch bereit, gefährliche Zauber zu unterbrechen."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_spellschools = "Medivhs Zauber"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_spellschools =
+        "Medivh nutzt Pyroschlag und Flammenstoß, Frostblitz und Frostnova sowie Arkanschlag. Weicht dem Flammenstoß aus und reagiert auf die aktive Magieschule."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51125 = "Schattengestalt"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51125 =
+        "Bei etwa 50 % Gesundheit nimmt Medivh Schattengestalt an und erleidet weniger physischen Schaden. Er setzt nun Schattenblitz ein und wirkt weiterhin seine bisherigen Zauber."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_8269 =
+        "Medivh gerät bei etwa 20 % Gesundheit in Raserei. Bereitet defensive Tankfähigkeiten vor."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_unstoppableinfernal = "Unaufhaltsame Höllenbestie"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_unstoppableinfernal =
+        "Die Höllenbestie verursacht mit Feuerimpulsen Schaden in der Nähe und betäubt mit ihrem Flammensturmangriff."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51122 = "Schattenblitz"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51122 =
+        "Medivh schleudert einen Blitz, der hohen Schattenschaden verursacht. Er setzt ihn nach dem Wechsel in Schattengestalt ein."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_medivhshades = "Schatten"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_medivhshades =
+        "Im Kampf können Schatten erscheinen. Fangt sie ab und tötet sie, während ihr Medivh unter Kontrolle haltet."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51121 = "Schemenblitz"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51121 =
+        "Ein Schemen beschießt sein Ziel mit dunkler Magie und verursacht Schattenschaden."
     IJ_DB_RAID_KARA40_BOSS_NAME_59967 = "Schachereignis"
     IJ_DB_RAID_KARA40_BOSS_STORY_59967 =
         "Eine verdrehte Nachbildung von Medivhs Lieblingsspiel, bei dem die Spielsteine ​​von den Geistern der Opfer des Turms durchdrungen sind. Das Überleben erfordert sowohl taktische Beherrschung als auch die Fähigkeit, den tödlichen magischen Betrügereien zu widerstehen, die vom anhaltenden Bewusstsein des Turms inszeniert werden."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51229 = "Zorn des Königs"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51229 =
+        "Der König entfesselt eine starke Welle Heiligschaden. Nutzt Deckung, um die Sichtlinie zu unterbrechen."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51231 = "Fluch des Königs"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51231 =
+        "Der König verflucht Spieler und kann die Kontrolle über ein betroffenes Ziel übernehmen. Entfernt den Effekt zügig."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_52667 = "Fehlzug"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_52667 =
+        "Der König erschafft eine Leerenzone, die Schattenschaden verursacht. Verlasst die Zone."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41647 = "Dunkler Gehorsam"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41647 =
+        "Die Königin markiert einen Spieler für eine Schattenexplosion. Nehmt die Königin ins Ziel und benutzt /bow, solange der Effekt aktiv ist."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41644 = "Bezaubernde Präsenz"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41644 =
+        "Die Seite der Königin übernimmt die Kontrolle über betroffene Spieler. Achtet auf frisch bezauberte Verbündete."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pieces = "Schachfiguren"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pieces =
+        "Besiegt Läufer, Turm und Springer, um den König verwundbar zu machen. Nehmt zuerst Läufer und Turm und haltet die Bauern unter Kontrolle."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_bishop = "Läufer"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_bishop =
+        "Greift den Läufer vorrangig an und achtet auf seine Heilung und Schattenzauber."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51212 = "Schattenblitz"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51212 =
+        "Der Läufer fügt einem Ziel Schattenschaden zu."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51213 = "Machtvoller Schattenblitz"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51213 =
+        "Der Läufer schleudert einen stärkeren Schattenblitz auf sein Ziel."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51214 = "Heilen"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51214 =
+        "Der Läufer versucht, die Gesundheit eines verbündeten Ziels vollständig wiederherzustellen."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51215 = "Schattenblitzsalve"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51215 =
+        "Der Läufer fügt Spielern in der Nähe Schattenschaden zu."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51217 = "Stille"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51217 =
+        "Der Läufer bringt einen Spieler zum Schweigen. Bannt den Effekt bei Bedarf."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_rook = "Turm"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_rook =
+        "Kontrolliert den Turm und achtet auf seine Betäubung, seinen Sturmangriff und seinen defensiven Effekt."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51219 = "Schildhieb"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51219 =
+        "Der Turm fügt seinem Ziel physischen Schaden zu und betäubt es."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51220 = "Vorrücken"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51220 =
+        "Der Turm stürmt einen Spieler an, fügt Schaden zu und stößt das Ziel zurück."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51221 = "Verstärken"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51221 =
+        "Der Turm erleidet vorübergehend weniger Schaden und wirft Schaden auf Angreifer zurück."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_knight = "Springer"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_knight =
+        "Dreht den Springer vom Schlachtzug weg und fangt seine Reiter ab."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51218 = "Bischofswürde"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51218 =
+        "Erhöht jeden Schaden, den der Springer verursacht."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51224 = "Ruhm des Springers"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51224 =
+        "Erhöht das Angriffs- und Zaubertempo von Verbündeten in der Aura des Springers."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51225 = "Ruhmreicher Spalten"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51225 =
+        "Fügt dem Ziel des Springers und einem Verbündeten in der Nähe physischen Schaden zu."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51226 = "Niedertrampeln"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51226 =
+        "Der Springer verringert die Rüstung seines Ziels."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51227 = "Geisterreiter beschwören"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51227 =
+        "Der Springer ruft einen Geisterreiter. Fangt ihn ab und tötet ihn."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pawn = "Bauer"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pawn =
+        "Fangt die Bauern ab, wenn sie erscheinen, und tötet sie mit Flächenschaden."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51211 = "En passant"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51211 =
+        "Der Bauer fügt Spielern in der Nähe physischen Schaden zu."
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41648 = "Zorn der Königin"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41648 =
+        "Die Königin fügt dem Schlachtzug wiederholt Schaden zu. Bereitet Gruppenheilung vor, solange sie aktiv ist."
     IJ_DB_RAID_KARA40_BOSS_NAME_59981 = "Sanv Tas'dal"
     IJ_DB_RAID_KARA40_BOSS_NAME_59961 = "Rupturan der Zerbrochene"
     IJ_DB_RAID_KARA40_BOSS_STORY_59961 =
         "Eine riesige, empfindungsfähige Formation aus Stein und Erde, die bei der Zerstörung Draenors zerschmettert wurde. Dieser im wahrsten Sinne des Wortes „zerbrochene“ Monolith, der durch die chaotischen Energien des Turmrisses wiederhergestellt wurde, steht nun als gedankenlose, erdrückende Kraft der Natur da und verkörpert physisch die zerstörte Landschaft des Felsens der Verwüstung."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51288 = "Zertrümmerte Rüstung"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51288 =
+        "Verringert die Rüstung des Ziels. Achtet auf die Stapel des aktiven Tanks."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51289 = "Felsbrocken werfen"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51289 =
+        "Rupturan schleudert Felsbrocken, die Spielern Schaden zufügen. Achtet auf die Einschlagstellen."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51291 = "Erdbeben"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51291 =
+        "Rupturan erschüttert den Boden und fügt Spielern Schaden zu. Erdhügel setzen ebenfalls Beben ein. Haltet Abstand."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_52040 = "Erde entzünden"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_52040 =
+        "Setzt den Boden in Brand und verursacht Feuerschaden. Verlasst brennende Bereiche."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanshards = "Splitter von Rupturan"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanshards =
+        "Fangt die Splitter ab, sobald Rupturans Hauptgestalt fällt. Sie treffen mehrere Ziele, senken die Rüstung und rufen bröckelnde Verbannte. Ein besiegter Splitter beginnt die Wiedervereinigung. Tötet die übrigen zuvor."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51298 = "Fels entzünden"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51298 =
+        "Der Splitter erschafft eine brennende Fläche. Verlasst sie vor dem Einschlag."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51297 = "Brennendes Fleisch"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51297 =
+        "Verbrennt einen Spieler nach und nach. Bannt den Effekt."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanadds = "Bröckelnde Verbannte und lebende Steine"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanadds =
+        "Verbannte wirken Zerreißen und können mit Geschmolzener Woge anstürmen und betäuben. Lebende Steine nutzen Erdschlag. Haltet ihre Flächenangriffe vom Schlachtzug fern."
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_felheart = "Teufelsherz"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_felheart =
+        "Das Teufelsherz erzeugt im Kampf Energie. Haltet es intakt, während ihr Rupturan und seine Helfer bekämpft."
     IJ_DB_RAID_KARA40_BOSS_NAME_59991 = "Kruul"
     IJ_DB_RAID_KARA40_BOSS_STORY_59991 =
         "Hochlord Kruul, der „Brennende Schatten“, hat den Riss in Karazhan genutzt, um eine dämonische Vorhut anzuführen. Als Verdammnisfürst von ungeheurer Bosheit versucht er, die Macht des Wächters für sich zu beanspruchen, um die Eroberung der Legion durch den Wirbelnden Nether voranzutreiben."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51164 = "Gnadenlose Schläge"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51164 =
+        "Kruul schlägt wiederholt zu und erhöht stapelweise den erlittenen physischen Schaden. Achtet auf die Stapel des aktiven Tanks."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51166 = "Mal des Hochlords"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51166 =
+        "Verflucht einen Spieler und entzieht ihm regelmäßig Mana. Entfernt euch von Verbündeten, wenn ihr markiert seid, und lasst den Fluch schnell entfernen."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51170 = "Ruf aus dem Wirbelnden Nether"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51170 =
+        "Ruft einen Meteor herab, der Schaden verursacht und betäubt. Danach erscheint eine Höllenbestie. Fangt sie ab und haltet ihre Höllenfeueraura von der Gruppe fern."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51174 = "Leerenblitzsalve"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51174 =
+        "Fügt Gegnern in der Nähe Schattenschaden zu. Bereitet Gruppenheilung vor."
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51173 = "Zorn des Hochlords"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51173 =
+        "Bei etwa 25 % Gesundheit stößt Kruul Spieler in der Nähe mit Flügeln des Vergessens zurück und erhöht seinen physischen Schaden stark. Bereitet defensive Tankfähigkeiten vor."
 
     IJ_DB_RAID_KARA40_BOSS_NAME_93333 = "Mephistroth"
     IJ_DB_RAID_KARA40_BOSS_STORY_93333 =
         "Ein Meister der Nathrezim-Manipulation, der die Bewegungen der Legion aus den Schatten des Felsens der Verwüstung orchestriert. Mephistroth lebt von der Verzweiflung der im Turm gefangenen Geister und hat das Ziel, Karazhan in ein dauerhaftes Tor für den Burning Crusade zu verwandeln."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51906 = "Aasschwarm"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51906 =
+        "Verursacht eine Krankheit, die regelmäßig Schaden zufügt und erhaltene Heilung verringert. Entfernt die Krankheit nach Möglichkeit."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51907 = "Schrecken der Nathrezim"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51907 =
+        "Versetzt Spieler in der Nähe in Furcht. Schützt die Tanks davor und stellt die Kontrolle wieder her."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51909 = "Wachender Albtraum"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51909 =
+        "Versetzt Spieler in Schlaf. Beim Erwachen erscheint ein Albtraumkriecher. Fangt die Gegner ab und tötet sie."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51911 = "Vampiraura"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51911 =
+        "Entzieht Gegnern in der Nähe Gesundheit. Achtet auf die Aura und entfernt sie nach Möglichkeit."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51912 = "Verderben der Scherbenwelt"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51912 =
+        "Markiert Spieler und kann eine trostlose Verdammniswache beschwören. Achtet auf den Effekt und fangt die Wache ab, sobald sie erscheint."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51913 = "Schrecken der Scherbenwelt"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51913 =
+        "Markiert einen Spieler und kann einen Höllenfeuerwichtel beschwören. Kontrolliert und tötet die Wichtel schnell."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51916 = "Fesseln der Legion"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51916 =
+        "Bleibt gefesselt stehen. Das Zerbrechen einer Fessel kann eine Explosion auslösen und dem Schlachtzug schaden."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51942 = "Splitter der Höllenwut"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51942 =
+        "Mephistroth beschwört Splitter, die Höllenwut bündeln. Wechselt auf die Splitter und tötet sie vor Ende der Kanalisierung."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51982 = "Regen der Scherbenwelt"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51982 =
+        "Mephistroth wird immun, während Feuer auf den Schlachtzug regnet. Einschläge beschwören Höllenfeuerwichtel. Weicht aus und kümmert euch um die Wichtel."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51946 = "Brennender Hass"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51946 =
+        "Bei etwa 20 % Gesundheit erhält Mephistroth eine Aura, die nahen Gegnern wiederholt Feuerschaden zufügt. Bereitet Gruppenheilung vor."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51917 = "Fesseln zerschmettern"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51917 =
+        "Eine zerbrochene Fessel löst eine Explosion aus, die um den betroffenen Spieler Schattenschaden verursacht."
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51947 = "Bündelung der Höllenwut"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51947 =
+        "Die Splitter kanalisieren auf Mephistroth. Zerstört sie vor Ende der Kanalisierung."
 
     -- BWL
     IJ_DB_RAID_BWL_NAME = "Pechschwingenversteck"
@@ -4991,32 +5333,135 @@ if GetLocale() == "deDE" then
     -- AQ20 Bosses
     IJ_DB_RAID_AQ20_BOSS_NAME_15348 = "Kurinnaxx"
     IJ_DB_RAID_AQ20_BOSS_STORY_15348 = "Tief im Inneren des Bienenstocks stand die von Varok Saurfang angeführte Horde Kurinnaxx gegenüber, als sie die Ruinen überfiel."
-    IJ_DB_RAID_AQ20_BOSS_15348_NAME_26350 = "Spalten"
-    IJ_DB_RAID_AQ20_BOSS_15348_DESCRIPTION_26350 =
-        "Kurinnaxx schlägt bis zu drei Gegner vor sich und verursacht Waffenschaden sowie zusätzlich 200 physischen Schaden.\n\nDieser Angriff fügt dem Ziel tödliche Wunden zu."
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25814 = "Weit ausholender Hieb"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25814 =
+        "Fügt Gegnern in einem Kegel vor Kurinnaxx hohen körperlichen Schaden zu. Dreht ihn vom Schlachtzug weg."
     IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25646 = "Tödliche Wunde"
     IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25646 =
-        "Ein stapelbarer Debuff, der die erhaltene Heilung 30 Sekunden lang um 10 % reduziert.\n\nDieser Effekt stapelt sich schnell und erfordert, dass Tanks bei 3 bis 4 Stapeln wechseln, um nicht überwältigt zu werden."
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "Sandfang"
+        "Verringert die erhaltene Heilung pro Stapel um 10%. Wechselt den Tank, bevor sich zu viele Stapel ansammeln."
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "Sandfalle"
     IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25656 =
-        "Kurinnaxx erzeugt Sandfallen unter zufälligen Spielercharakteren, die sich mit der Zeit ausdehnen und nach einigen Sekunden explodieren.\n\nBetroffene Spieler werden zum Schweigen gebracht und ihre Nahkampf- und Fernkampftrefferwahrscheinlichkeit wird 20 Sekunden lang um 75 % verringert.\n\nSpieler sollten sich sofort aus den Fallen befreien. Durch die Aufteilung verringert sich das Risiko, dass mehrere Spieler betroffen sind."
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_kurinnaxxenrage = "Enrage"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_kurinnaxxenrage = "At 30% health. Kurinnaxx becomes enraged, increasing his damage dealt significantly."
+        "Sandfallen brechen unter Spielern hervor, verursachen Naturschaden, bringen sie zum Schweigen und verringern ihre Trefferchance 20 Sekunden lang um 75%. Verlasst den Bereich sofort."
+    IJ_DB_RAID_AQ20_ABILITY_NAME_3391 = "Zusatzangriffe"
+    IJ_DB_RAID_AQ20_ABILITY_EFFECT_3391 =
+        "Gewährt zwei zusätzliche Angriffe."
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_8269 =
+        "Bei etwa 30% Gesundheit greift Kurinnaxx schneller an und verursacht mehr körperlichen Schaden."
     IJ_DB_RAID_AQ20_BOSS_NAME_15341 = "General Rajaxx"
     IJ_DB_RAID_AQ20_BOSS_STORY_15341 =
         "Während des Krieges der Treibenden Sande befehligte der monströse, hoch aufragende Rajaxx die Qiraji und Silithiden im Kampf, indem er mit Krallen bewehrte Gliedmaßen schwang und seinen Soldaten Befehle zurief. Während des Krieges geriet er mit Fandral und Valstann Staghelm, den Anführern der Nachtelfenstreitkräfte, aneinander und richtete Valstann später persönlich hin, indem er ihn mit seinen Krallen in zwei Teile riss."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_rajaxxwaves = "Qiraji-Wellen"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_rajaxxwaves =
+        "Sprecht mit Generalleutnant Andorov, um den Kampf zu beginnen. Besiegt die sieben Wellen, bevor General Rajaxx eingreift."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_19134 = "Drohruf"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_19134 =
+        "Welle 1. Hauptmann Qeez versetzt Gegner in der Nähe in Furcht."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25471 = "Angriffsbefehl"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25471 =
+        "Welle 2. Hauptmann Tuubid markiert einen Spieler als Angriffsziel für seine Truppen."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_26550 = "Blitzwolke"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_26550 =
+        "Welle 3. Hauptmann Drenn erschafft eine Blitzwolke, die wiederholt Naturschaden verursacht. Verlasst den Bereich."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25425 = "Schockwelle"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25425 =
+        "Welle 4. Hauptmann Xurrem verursacht Naturschaden und betäubt nahe Gegner kurz."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25282 = "Schild von Rajaxx"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25282 =
+        "Welle 5. Major Yeggeth schützt sich vor Schaden."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25322 = "Fegender Hieb"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25322 =
+        "Welle 6. Major Pakkon stößt Gegner in der Nähe zurück."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25462 = "Vergrößern"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25462 =
+        "Welle 7. Oberst Zerran wächst und verursacht mehr Schaden. Bannt den Stärkungseffekt."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25516 = "Aura der Befehlsgewalt"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25516 =
+        "Generalleutnant Andorov heilt regelmäßig nahe Verbündete und erhöht ihr Nahkampfangriffs- und Zaubertempo."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25599 = "Donnerschlag"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25599 =
+        "Verursacht Naturschaden abhängig von der aktuellen Gesundheit des Ziels und stößt Spieler zurück. In den Protokollen entsprach der Schaden meist der Hälfte der aktuellen Gesundheit."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_6713 = "Entwaffnen"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_6713 =
+        "Entwaffnet das Ziel."
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_8269 =
+        "Bei etwa 30% Gesundheit greift Rajaxx schneller an und verursacht mehr körperlichen Schaden."
     IJ_DB_RAID_AQ20_BOSS_NAME_15340 = "Moam"
     IJ_DB_RAID_AQ20_BOSS_STORY_15340 =
         "Die Zwillingskaiser beabsichtigten, Moam als kolossale Waffe einzusetzen, da sie wussten, dass seine Stärken ihm helfen würden, sowohl im Nahkampf als auch in magischen Kämpfen zu überleben – aber sie rechneten nicht damit, dass die Fähigkeiten des Konstrukts ohne ihre eigene Hilfe weiter voranschreiten würden."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "Mana entziehen"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
+        "Entzieht mehreren Spielern Mana und füllt damit Moams Mana auf. Entzieht Moam während des gesamten Kampfes Mana, damit er keine 100% erreicht."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "Arkane Eruption"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+        "Bei vollem Mana verursacht Moam hohen Arkanschaden im Umkreis und schleudert nahe Spieler in die Luft. Die Eruption kann den Schlachtzug auslöschen."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "Trampeln"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
+        "Trampelt auf nahen Gegnern herum und verursacht körperlichen Schaden."
     IJ_DB_RAID_AQ20_BOSS_NAME_15370 = "Buru der Fresser"
     IJ_DB_RAID_AQ20_BOSS_STORY_15370 =
         "Unter den Ruinen lauert Buru der Verschlinger, ein gewaltiger Silithidenkoloss mit unstillbarem Appetit. Es ernährt sich von allen Eindringlingen, die in seine Brutstätte stolpern, und zerquetscht sie mit enormer physischer Kraft, bevor es sie verzehrt, um seine gewaltige Masse aufrecht zu erhalten."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_burueggs = "Verfolgung und Eier"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_burueggs =
+        "Buru verfolgt einen Spieler. Lockt ihn zu einem Ei und zerstört es, wenn ihn die Explosion erreichen kann."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_19593 = "Eierexplosion"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_19593 =
+        "Ein zerstörtes Buru-Ei explodiert. Trifft die Explosion Buru, beendet er die aktuelle Verfolgung."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_1834 = "Zunehmendes Tempo"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_1834 =
+        "Buru wird schneller, je länger er sein Ziel verfolgt."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_96 = "Zerfleischen"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_96 =
+        "Belegt das Ziel mit einer stapelbaren Blutung."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_25640 = "Dornen"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_25640 =
+        "Fügt Spielern Schaden zu, wenn sie Buru im Nahkampf treffen."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_24721 = "Burus Verwandlung"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_24721 =
+        "Bei etwa 20% Gesundheit verliert Buru seinen Panzer. Greift ihn jetzt direkt an."
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_20512 = "Schleichende Seuche"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_20512 =
+        "Fügt dem Schlachtzug nach Burus Verwandlung regelmäßig Naturschaden zu."
     IJ_DB_RAID_AQ20_BOSS_NAME_15369 = "Ayamiss der Jäger"
     IJ_DB_RAID_AQ20_BOSS_STORY_15369 =
         "Ayamiss ist die Matriarchin des tödlichen Silithidenwespenschwarms, der die Ruinen von Ahn'Qiraj heimsucht. Aus der Luft befiehlt sie ihrer Brut, jeden zu opfern, der ihr Reich betritt, und nutzt ihre Lebenskraft, um die sich windenden Larven zu füttern, die unten darauf warten, zu schlüpfen."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_ayamissflight = "Luftphase"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_ayamissflight =
+        "Ayamiss beginnt in der Luft. Fernkämpfer können sie angreifen, bis sie bei etwa 70% Gesundheit landet."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25748 = "Giftstachel"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25748 =
+        "Verursacht Naturschaden und vergiftet das Ziel 10 Sekunden lang."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25749 = "Stachelsalve"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25749 =
+        "Fügt Spielern in der Nähe Naturschaden zu."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25725 = "Lähmen"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25725 =
+        "Teleportiert einen Spieler zum Altar und lähmt ihn. Tötet die Larve des Zaraschwarms, bevor sie ihn erreicht."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25852 = "Peitschenhieb"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25852 =
+        "Betäubt das Ziel 2 Sekunden lang und kann es entwaffnen."
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_8269 =
+        "Erhöht Ayamiss' Angriffstempo und körperlichen Schaden."
     IJ_DB_RAID_AQ20_BOSS_NAME_15339 = "Ossirian der Narbenlose"
     IJ_DB_RAID_AQ20_BOSS_STORY_15339 =
         "Ossirian dient den Zwillingskaisern nach besten Kräften, trotz der Frustration, für immer an einen einzigen Ort gebunden zu sein. Die Knochen von Grakkarond sind für die Anubisaths zu einer heiligen Stätte geworden; ein Beweis für ihre Fähigkeit, selbst die mächtigsten Feinde zu besiegen."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25176 = "Stärke von Ossirian"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25176 =
+        "Ossirians Stärke erhöht seinen körperlichen Schaden stark. Zieht ihn zu einem Kristall und aktiviert ihn, sobald Ossirian nahe genug ist. Der Kristall entfernt die Stärke und macht ihn anfällig für Arkan, Feuer, Frost, Natur oder Schatten. Zieht ihn zum nächsten Kristall, bevor die Schwäche abklingt."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25188 = "Kriegsstampfen"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25188 =
+        "Stößt Gegner in der Nähe zurück."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25189 = "Einhüllende Winde"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25189 =
+        "Hält einen Spieler bis zu 10 Sekunden in einem Wirbelsturm gefangen."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25195 = "Fluch der Sprachen"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25195 =
+        "Verflucht nahe Spieler und verringert ihr Zaubertempo für 15 Sekunden um 75%."
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25161 = "Raue Winde"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25161 =
+        "Sandwirbel ziehen durch die Arena. Weicht ihnen aus, um Schaden, Verlangsamung und Stille zu vermeiden."
 
     -- AQ40
     IJ_DB_RAID_AQ40_NAME = "Tempel von Ahn'Qiraj"
@@ -5029,28 +5474,244 @@ if GetLocale() == "deDE" then
     -- AQ40 Bosses
     IJ_DB_RAID_AQ40_BOSS_NAME_15263 = "Der Prophet Skeram"
     IJ_DB_RAID_AQ40_BOSS_STORY_15263 = "Der Prophet Skeram ist ein wichtiger religiöser Führer in Ahn'Qiraj und Autor der Prophezeiung von C'Thun."
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_747 = "Spiegelbilder beschwören"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_747 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit erschafft Skeram zwei Abbilder von sich. Fangt die Abbilder ab, sobald sie erscheinen."
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_785 = "Wahre Erfüllung"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_785 =
+        "Übernimmt die Kontrolle über einen Spieler. Haltet den betroffenen Spieler unter Kontrolle, bis der Effekt endet."
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_4801 = "Teleportieren"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_4801 =
+        "Skeram und seine Abbilder teleportieren zwischen den Plattformen. Tanks sollten sie an ihren neuen Positionen abfangen."
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26192 = "Arkane Explosion"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26192 =
+        "Fügt Gegnern in der Nähe Arkanschaden zu."
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26194 = "Erdschock"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26194 =
+        "Fügt einem Spieler Naturschaden zu."
     IJ_DB_RAID_AQ40_BOSS_NAME_15544 = "Silithid-Königshaus"
     IJ_DB_RAID_AQ40_BOSS_STORY_15544 =
         "Das Silithid-Königshaus besteht aus Lord Kri, Prinzessin Yauj und Vem. Dieses tödliche Trio dient dem Qiraji-Reich, indem es die Insektenschwärme koordiniert. Sie kämpfen als geschlossene Einheit und geraten in rasende Wut, wenn einer der ihren im Kampf fällt."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_lordkri = "Lord Kri"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_lordkri =
+        "Lord Kri vergiftet den Schlachtzug. Entfernt euch von der Wolke, die er beim Tod hinterlässt."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25812 = "Toxische Salve"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25812 =
+        "Vergiftet mehrere Spieler und verursacht regelmäßigen Naturschaden. Das Gift ist stapelbar."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19983 = "Spalten"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19983 =
+        "Fügt dem Ziel und Gegnern in seiner Nähe vor Lord Kri körperlichen Schaden zu."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_3391 = "Hauen"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_3391 =
+        "Gewährt zwei zusätzliche Angriffe."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25786 = "Toxische Dämpfe"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25786 =
+        "Lord Kri hinterlässt beim Tod eine Giftwolke. Verlasst die Wolke, um Naturschaden zu vermeiden."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_princessyauj = "Prinzessin Yauj"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_princessyauj =
+        "Unterbrecht Große Heilung und fangt die Brut ab, die beim Tod von Yauj erscheint."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19408 = "Panik"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19408 =
+        "Versetzt Spieler in der Nähe in Furcht."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_24213 = "Verheeren"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_24213 =
+        "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25807 = "Große Heilung"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25807 =
+        "Wirkt eine starke Heilung auf sich selbst oder ein anderes Mitglied des Trios. Unterbrecht den Zauber."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_vem = "Vem"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_vem =
+        "Vem stürmt Spieler an und stößt sie zurück. Das zuletzt getötete Mitglied des Trios bestimmt die Beute."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_26561 = "Berserkeransturm"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_26561 =
+        "Stürmt einen Spieler an."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_18813 = "Wegschlagen"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_18813 =
+        "Stößt das Ziel zurück."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19128 = "Niederschlagen"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19128 =
+        "Schlägt das Ziel nieder."
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25790 = "Rache"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25790 =
+        "Wenn Vem stirbt, steigen Angriffstempo und körperlicher Schaden der überlebenden Mitglieder des Trios."
     IJ_DB_RAID_AQ40_BOSS_NAME_15516 = "Schlachtwache Sartura"
     IJ_DB_RAID_AQ40_BOSS_STORY_15516 = "Battleguard Sartura ist der Anführer der Qiraji Battleguards."
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26084 = "Wirbelwind"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26084 =
+        "Fügt Spielern in der Nähe wiederholt körperlichen Schaden zu, während Sartura wirbelt. Weicht ihr aus."
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_25174 = "Rüstungsspaltung"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_25174 =
+        "Fügt dem Ziel und Gegnern in seiner Nähe körperlichen Schaden zu und verringert ihre Rüstung."
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_8269 =
+        "Unter 20 % Gesundheit gerät Sartura in Wut und erhöht ihren Schaden und ihr Angriffstempo."
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_royalguards = "Sarturas königliche Wachen"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_royalguards =
+        "Sartura beginnt den Kampf mit drei Wachen. Tötet sie zuerst, um die Zahl der Wirbelwinde zu senken."
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26686 = "Wirbelwind"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26686 =
+        "Eine königliche Wache wirbelt und fügt Spielern in der Nähe wiederholt körperlichen Schaden zu."
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_19813 = "Rückstoß"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_19813 =
+        "Eine königliche Wache stößt ihr Ziel zurück."
     IJ_DB_RAID_AQ40_BOSS_NAME_15510 = "Fankriss der Unnachgiebige"
     IJ_DB_RAID_AQ40_BOSS_STORY_15510 =
         "Fankriss der Unnachgiebige, ein kolossaler Sandhäscher und Abkömmling des legendären Ouro, wohnt tief in den Tunneln des Tempels von Ahn'Qiraj. Er bewacht energisch die unterirdischen Gänge des Tempels und überfällt Eindringlinge neben endlosen Wellen schlüpfender Silithiden."
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_25646 = "Tödliche Wunde"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_25646 =
+        "Verringert die erhaltene Heilung mit jeder Stapelung. Wechselt den Tank, bevor er zu viele Stapel ansammelt."
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_720 = "Wurzeln"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_720 =
+        "Teleportiert einen Spieler in einen Seitentunnel und hält ihn fest. Fangt Jungtiere ab, die den Schlachtzug erreichen."
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_spawnoffankriss = "Brut von Fankriss"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_spawnoffankriss =
+        "Würmer greifen in den Kampf ein. Tötet sie schnell, bevor sie in Berserkerwut geraten."
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_26662 = "Berserkerwut"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_26662 =
+        "Ein überlebender Wurm gerät in Berserkerwut und verursacht deutlich mehr Schaden."
     IJ_DB_RAID_AQ40_BOSS_NAME_15299 = "Viscidus"
     IJ_DB_RAID_AQ40_BOSS_STORY_15299 =
         "Viscidus ist ein riesiger, schädlicher Schleim, der in den dunklen Tiefen des Tempels lauert. Es wird angenommen, dass es sich um ein uraltes, gallertartiges Wesen handelt, das von den Qiraji aufbewahrt wird. Es ist nahezu immun gegen körperlichen Schaden und muss festgefroren werden, bevor es in verletzliche Stücke zerschmettert werden kann."
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25991 = "Giftblitzsalve"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25991 =
+        "Fügt mehreren Spielern Naturschaden zu und vergiftet sie. Entfernt das Gift, um den regelmäßigen Schaden zu beenden."
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25993 = "Giftschock"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25993 =
+        "Fügt Spielern in der Nähe Naturschaden zu."
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25989 = "Toxin"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25989 =
+        "Giftlachen bilden sich auf dem Boden. Verlasst sie, um Schaden zu vermeiden."
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25937 = "Einfrieren"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25937 =
+        "Trefft Viscidus mit Frost, um ihn zu verlangsamen und schließlich einzufrieren. Zerschlagt ihn danach mit schnellen Nahkampfangriffen."
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25938 = "Zersplittern"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25938 =
+        "Viscidus zerfällt in einen Schleimtropfen pro volle 5 % verbleibender Gesundheit. Jeder getötete Tropfen entzieht ihm 5 % seiner maximalen Gesundheit. Tötet die Tropfen, bevor sie die Mitte erreichen und sich wieder mit ihm vereinen."
     IJ_DB_RAID_AQ40_BOSS_NAME_15509 = "Prinzessin Huhuran"
     IJ_DB_RAID_AQ40_BOSS_STORY_15509 =
         "Prinzessin Huhuran ist eine riesige, hochgiftige Silithidenwespe, die tief im Tempel von Ahn'Qiraj stationiert ist. Sie verteidigt unermüdlich den Bienenstock und entfesselt verheerende Salven sauren Giftes und rasende Angriffe, die die Rüstungen aller durchdringen, die es wagen, die Qiraji-Brut zu bedrohen."
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26050 = "Säurespucke"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26050 =
+        "Belegt das Ziel mit einem stapelbaren Gift, das regelmäßig Naturschaden verursacht."
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26051 = "Raserei"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26051 =
+        "Huhuran erhöht ihr Angriffstempo. Jäger sollten die Raserei mit Einlullendem Schuss entfernen."
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26053 = "Schädliches Gift"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26053 =
+        "Vergiftet einen Spieler und seine Verbündeten in der Nähe, fügt Naturschaden zu und bringt sie zum Schweigen."
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26180 = "Wyverngift"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26180 =
+        "Versetzt bis zu 10 Ziele für bis zu 12 Sekunden in Schlaf. Schaden kann sie vorzeitig wecken. Das Entfernen des Gifts verursacht beim betroffenen Ziel sofort Naturschaden."
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26052 = "Giftblitz"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26052 =
+        "Feuert Giftblitze auf mehrere Ziele ab, die Naturschaden verursachen und ein Gift mit regelmäßigem Schaden hinterlassen. Während der Berserkerwut feuert Huhuran etwa alle 2 Sekunden eine Salve."
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26068 = "Berserkerwut"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26068 =
+        "Bei etwa 30 % Gesundheit gerät Huhuran in Berserkerwut. Bereitet euch auf anhaltenden Naturschaden im letzten Abschnitt vor."
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "Die Zwillingskaiser"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "Die klugen Brüder Vek'lor und Vek'nilash sind als Zwillingskaiser bekannt. Sie regieren über die Qiraji vom Heiligtum ihres Tempels aus."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Zwillingsteleport"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
+        "Die Imperatoren tauschen ihre Positionen. Tanks bleiben auf ihrer zugewiesenen Seite und bauen Bedrohung auf den Imperator auf, der dort erscheint."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_7393 = "Bruder heilen"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_7393 =
+        "Die Imperatoren teilen sich ihre Gesundheit und heilen einander, wenn sie zu nah beieinander stehen. Haltet sie auseinander."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veknilash = "Imperator Vek'nilash"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veknilash =
+        "Vek'nilash greift im Nahkampf an. Setzt körperlichen Schaden und Heiligschaden gegen ihn ein und haltet ihn von Vek'lor fern."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26613 = "Schlag aus dem Gleichgewicht"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26613 =
+        "Fügt hohen körperlichen Schaden zu und verringert vorübergehend die Verteidigung des Ziels."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26007 = "Aufwärtshaken"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26007 =
+        "Trifft einen Spieler in der Nähe und stößt ihn zurück."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veklor = "Imperator Vek'lor"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veklor =
+        "Vek'lor greift aus der Distanz mit Zaubern an. Ein Hexenmeister mit Schattenwiderstandsausrüstung kann ihn auf Abstand tanken und so den Schaden seiner Schattenblitze verringern. Haltet ihn von Vek'nilash fern."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26006 = "Schattenblitz"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26006 =
+        "Schleudert einen Schattenblitz auf sein Ziel und fügt Schattenschaden zu."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26607 = "Blizzard"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26607 =
+        "Lässt Eis auf ein Gebiet regnen und verursacht Frostschaden. Verlasst den betroffenen Bereich."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_568 = "Arkaner Ausbruch"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_568 =
+        "Fügt Spielern in Vek'lors Nähe Arkanschaden zu und stößt sie zurück. Bleibt nach Möglichkeit außerhalb der Nahkampfreichweite."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_qirajibugs = "Qirajikäfer"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_qirajibugs =
+        "Skarabäen und Skorpione greifen während des Kampfes an. Haltet sie von gefährdeten Spielern fern."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26050 = "Säurespucke"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26050 =
+        "Die Käfer belegen ihr Ziel mit einem stapelbaren Gift, das regelmäßig Naturschaden verursacht."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_6016 = "Rüstung durchstoßen"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_6016 =
+        "Die Käfer verringern die Rüstung ihres Ziels."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26059 = "Explodieren"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26059 =
+        "Ein explodierender Qirajikäfer stirbt und fügt Spielern in der Nähe Feuerschaden zu. Haltet Abstand."
     IJ_DB_RAID_AQ40_BOSS_NAME_15517 = "Ouro"
     IJ_DB_RAID_AQ40_BOSS_STORY_15517 =
         "Der uralte Sandwurm Ouro ist ein Wesen von legendärer Macht. Gerüchten zufolge wurde er vom alten Gott C'Thun selbst als Verspottung des Lebens erschaffen. Seine Haut ist unnatürlich dick, fast uneinnehmbar. Es ist flexibel und ermöglicht ihm, sich mit der Geschwindigkeit und Anmut einer viel kleineren Kreatur zu bewegen."
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26103 = "Feger"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26103 =
+        "Fügt Spielern in der Nähe körperlichen Schaden zu und stößt sie zurück."
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26102 = "Sandstoß"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26102 =
+        "Fügt Spielern vor Ouro Naturschaden zu und betäubt sie. Der Schlachtzug sollte sich von seiner Vorderseite fernhalten."
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26063 = "Abtauchen"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26063 =
+        "Ouro gräbt sich ein und taucht später wieder auf. Achtet auf wandernde Erdhügel und geht ihnen aus dem Weg."
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26060 = "Ouros Skarabäen beschwören"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26060 =
+        "Ouros Skarabäen können erscheinen, wenn Ouro wieder auftaucht. Fangt sie ab, bevor sie den Schlachtzug erreichen."
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26617 = "Ouros Erdhügel beschwören"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26617 =
+        "Im Kampf können Erdhügel erscheinen. Haltet Abstand, um Beben zu vermeiden."
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26093 = "Beben"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26093 =
+        "Ein Erdhügel erschüttert den Boden und schadet Spielern in der Nähe."
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26616 = "Felsbrocken"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26616 =
+        "Während der Berserkerwut kann Ouro einen Felsbrocken auf einen Spieler werfen."
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26615 = "Berserkerwut"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26615 =
+        "Bei etwa 20 % Gesundheit gerät Ouro in Berserkerwut und taucht nicht mehr ab."
     IJ_DB_RAID_AQ40_BOSS_NAME_15727 = "C'Thun"
     IJ_DB_RAID_AQ40_BOSS_STORY_15727 =
         "C'Thun ist der alte Gott des Wahnsinns und des Chaos, eine der vier uralten und mächtigen Kreaturen, die vor langer Zeit die Welt von Azeroth regierten, bevor sie von Dienern der Titanen besiegt und eingesperrt wurden. C'Thun schuf die Qiraji und residierte in der Stadt Ahn'Qiraj in Silithus."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stageone = "Phase Eins: Auge von C'Thun"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stageone =
+        "Verteilt euch, um Sprünge des Augenstrahls zu begrenzen. Lauft um das Auge herum, um dem Dunklen Blick auszuweichen. Besiegt das Auge, um Phase Zwei zu beginnen."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26134 = "Augenstrahl"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26134 =
+        "Verursacht Naturschaden und springt auf Spieler in der Nähe über. Der Schaden steigt bei jedem Sprung. Riesige Augententakel wirken ihn auch in Phase Zwei."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26029 = "Dunkler Blick"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26029 =
+        "Das Auge zieht einen tödlichen Strahl durch den Raum. Bewegt euch in seiner Drehrichtung, um vor ihm zu bleiben."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26143 = "Gedankenschinden"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26143 =
+        "Augententakel kanalisieren Schattenschaden und verlangsamen ihre Ziele. Unterbrecht die Kanalisierung."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26141 = "Kniesehne"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26141 =
+        "Klauententakel verlangsamen ihre Ziele. Riesige Klauententakel nutzen dies auch in Phase Zwei."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stagetwo = "Phase Zwei: C'Thun"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stagetwo =
+        "Haltet die riesigen Tentakel unter Kontrolle. Spieler im Magen töten die Fleischtentakel, damit C'Thun hohen Schaden erleidet."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26156 = "C'Thuns Panzer"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26156 =
+        "C'Thun erleidet 99 % weniger Schaden, solange sein Panzer ihn schützt. Tötet die Fleischtentakel im Magen, um ein Zeitfenster für Schaden zu öffnen."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_6524 = "Bodenbeben"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_6524 =
+        "Riesige Klauententakel betäuben Spieler in der Nähe 2 Sekunden lang."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26332 = "Maultentakel beschwören"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26332 =
+        "Ein Maultentakel verschluckt einen Spieler und befördert ihn in C'Thuns Magen."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26476 = "Verdauungssäure"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26476 =
+        "Mit jeder Stapelung der Verdauungssäure erleiden Spieler im Magen mehr Naturschaden. Benutzt die Ausgangsplattform, bevor der Schaden tödlich wird."
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26235 = "Geschwächt"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26235 =
+        "Tötet beide Fleischtentakel im Magen, um C'Thun etwa 45 Sekunden lang verwundbar zu machen. Konzentriert in dieser Zeit euren Schaden auf ihn."
 
     -- KARA10
     IJ_DB_RAID_KARA10_NAME = "Untere Karazhan-Hallen"
@@ -5143,46 +5804,367 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_NAXX_BOSS_NAME_16028 = "Patchwork"
     IJ_DB_RAID_NAXX_BOSS_STORY_16028 =
         "Patchwerk ist eine der mächtigsten Abscheulichkeiten Kel'Thuzads. Seine Stärke und Schnelligkeit waren für diejenigen, die ihm im Kampf gegenüberstanden, ein Schock. Weit davon entfernt, ein träger, geistloser Untoter zu sein, nutzte Patchwerk seine immense Kraft, um jeden Gegner mit einer Flut mächtiger, mächtiger Angriffe zu pulverisieren. Als die Nachricht von seiner Existenz zum ersten Mal die Ohren der Bruderschaft erreichte, glaubte niemand den Geschichten über eine Abscheulichkeit mit solch immenser Geschwindigkeit und Stärke. Noch weniger glaubten es, als er zum ersten Mal fiel."
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28308 = "Hasserfüllter Stoß"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28308 =
+        "Der hasserfüllte Stoß verursacht hohen körperlichen Schaden. Er trifft in der Regel den berechtigten Nahkämpfer mit der höchsten aktuellen Gesundheit außer Patchworks Hauptziel. Haltet die zugewiesenen zweiten Tanks auf voller Gesundheit."
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28131 = "Wutanfall"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28131 =
+        "Unter 5 % Gesundheit greift Patchwork schneller an und verursacht mehr Schaden."
     IJ_DB_RAID_NAXX_BOSS_NAME_15931 = "Grobbulus"
     IJ_DB_RAID_NAXX_BOSS_STORY_15931 =
         "Grobbulus trägt denselben Seuchenschleim in sich, der in seiner gewaltigen Gestalt durch Naxxramas fließt. Er ist ein Fleischriese, der erste erfolgreiche seiner Art, der geschaffen wurde, um eine beeindruckende Armee aufzubauen, die in der Lage ist, die Seuche der Untoten schnell zu verbreiten, indem sie den lebenden Schleim in die Körper ihrer Feinde injiziert. Der Empfänger dieser üblen Injektion flüchtete normalerweise zu seinen Verbündeten und riss sie mit sich."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28169 = "Mutierende Injektion"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28169 =
+        "Entfernt euch vom Schlachtzug, bevor die Krankheit ausläuft oder entfernt wird. Beim Entfernen kommt es zu einer Explosion und einer Giftwolke an der Position des betroffenen Spielers."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28206 = "Mutagenexplosion"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28206 =
+        "Die Injektion explodiert und verursacht Schaden um den betroffenen Spieler."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28240 = "Giftwolke"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28240 =
+        "Grobbulus hinterlässt Giftwolken auf seinem Weg. Auch die Mutierende Injektion erzeugt eine Wolke. Zieht den Boss weiter und meidet die Wolken."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28157 = "Schleimsprüher"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28157 =
+        "Versprüht Schleim vor Grobbulus. Dreht ihn vom Schlachtzug weg und fangt die entstehenden Brühschlammer ab."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28361 = "Krankheitswolke"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28361 =
+        "Brühschlammer geben in ihrer Nähe eine schädliche Wolke ab. Tankt sie abseits des Schlachtzugs."
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28137 = "Schleimstrom"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28137 =
+        "Grobbulus schleudert einen Schleimstrom auf sein Ziel."
     IJ_DB_RAID_NAXX_BOSS_NAME_15932 = "Gluth"
     IJ_DB_RAID_NAXX_BOSS_STORY_15932 =
         "Der untote Seuchenhund Gluth sitzt gehorsam in Naxxramas und wartet auf die Befehle seiner Herren. Gluths Appetit ist so unersättlich, dass selbst die Lebenden nicht ausreichten, um seinen Hunger zu stillen. Gerüchten zufolge soll Feugen ihn täglich mit einer Armee von Zombies gefüttert haben, mit denen Gluth sein eigenes verwesendes Fleisch wieder zusammenfügt und die Überreste von Untoten recycelt, die zu schwach für den Kampf sind."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_25646 = "Tödliche Wunde"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_25646 =
+        "Jede Stapelung verringert die erhaltene Heilung. Wechselt den Tank, bevor er zu viele Stapel erhält."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28371 = "Raserei"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28371 =
+        "Erhöht Gluths Angriffstempo. Jäger sollten die Raserei mit Einlullendem Schuss entfernen."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29685 = "Schreckliches Brüllen"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29685 =
+        "Versetzt Spieler in der Nähe in Furcht. Belegt den aktiven Tank mit Furchtzauberschutz oder nutzt Berserkerwut vor dem Brüllen. Das Totem des Erdstoßes kann Furcht bei nahen Gruppenmitgliedern aufheben."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_zombiechow = "Zombiefutter"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_zombiechow =
+        "Gluth kann Zombies verschlingen, die ihm zu nahe kommen, und dadurch Gesundheit wiederherstellen. Verlangsamt sie und zieht sie von Gluth und dem Schlachtzug weg."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29306 = "Infizierte Wunde"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29306 =
+        "Zombieangriffe verursachen einen stapelbaren Effekt, der den erlittenen körperlichen Schaden erhöht."
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28374 = "Dezimieren"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28374 =
+        "Reduziert die Gesundheit von Spielern und Zombiefutter auf etwa 5 % des Maximums. Die Zombies laufen zu Gluth. Heilt den Schlachtzug und tötet sie, bevor sie ihn erreichen."
     IJ_DB_RAID_NAXX_BOSS_NAME_15928 = "Thaddius"
     IJ_DB_RAID_NAXX_BOSS_STORY_15928 =
         "Diese gewaltige Abscheulichkeit, zusammengesetzt aus dem Fleisch unschuldiger Frauen und Kinder, haust in einem der Versuchslabore von Naxxramas, flankiert von zwei riesigen Unholden – Stalagg und Feugen. Mächtige Blitze schießen durch das Labor und laden Thaddius und seine Wight-Lakaien auf. Es wird gesagt, dass die in Thaddius enthaltenen Seelen miteinander verschmolzen sind – für immer in diesem widerlichen Gefängnis aus Fleisch gebunden."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stageone = "Phase Eins: Stalagg und Feugen"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stageone =
+        "Weist jeder Plattform einen Tank zu und besiegt beide Gegner gleichzeitig."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28337 = "Magnetischer Sog"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28337 =
+        "Stalagg und Feugen ziehen die Tanks auf die jeweils andere Plattform. Übernehmt nach jedem Wechsel das neue Ziel."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28125 = "Kriegsdonner"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28125 =
+        "Beide Gegner können stampfen, nahen Spielern körperlichen Schaden zufügen und sie unabhängig von ihrer Ressource zurückstoßen."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28134 = "Kraftschub"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28134 =
+        "Stalaggs Angriffstempo steigt."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28135 = "Statisches Feld"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28135 =
+        "Feugen verbrennt Mana und fügt Mananutzern im Umkreis von 30 Metern Naturschaden zu. Das betrifft auch Tanks mit Mana, solange sie Feugen tanken. Spieler mit Wut oder Energie bleiben verschont."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stagetwo = "Phase Zwei: Thaddius"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stagetwo =
+        "Wechselt nach dem Tod von Stalagg und Feugen auf Thaddius' Plattform. Legt vor dem Kampf eine Seite für jede Ladung fest."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28089 = "Polaritätswechsel"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28089 =
+        "Weist Spielern eine Ladung zu oder ändert sie. Spieler mit entgegengesetzter Ladung in unmittelbarer Nähe erleiden Schaden. Sammelt euch bei gleicher Ladung und wechselt sofort die Seite, wenn sich eure Ladung ändert."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28059 = "Positive Ladung"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28059 =
+        "Schließt euch der positiven Gruppe an. Nahe Spieler mit gleicher Ladung erhöhen euren Schaden."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28084 = "Negative Ladung"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28084 =
+        "Schließt euch der negativen Gruppe an. Nahe Spieler mit gleicher Ladung erhöhen euren Schaden."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28167 = "Kettenblitzschlag"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28167 =
+        "Verursacht Naturschaden und springt zwischen Spielern über."
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28299 = "Kugelblitz"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28299 =
+        "Thaddius schleudert einen Kugelblitz, der Naturschaden verursacht."
     IJ_DB_RAID_NAXX_BOSS_NAME_15956 = "Anub'Rekhan"
     IJ_DB_RAID_NAXX_BOSS_STORY_15956 =
         "Einer der vom Lichkönig erzogenen Diener war der Gruftlord Anub'Rekhan. Zu Lebzeiten war er einer der mächtigsten Spinnenlords der Nerubier. Jetzt bewacht er die Türen des Spinnenflügels."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28783 = "Aufspießen"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28783 =
+        "Stacheln brechen in einer Linie zu einem Spieler hervor. Sie fügen getroffenen Spielern Schaden zu und schleudern sie hoch. Verteilt euch."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_cryptguards = "Gruftwachen"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_cryptguards =
+        "Fangt die Wachen ab und dreht sie vom Schlachtzug weg. Tötet sie, bevor ihr Schaden die Tanks überfordert."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_26350 = "Spalten"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_26350 =
+        "Fügt dem Ziel und Gegnern in seiner Nähe körperlichen Schaden zu."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28969 = "Säurespucke"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28969 =
+        "Belegt das Ziel mit einem stapelbaren Gift, das regelmäßig Naturschaden verursacht."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28991 = "Netz"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28991 =
+        "Die Wache hält Spieler in der Nähe mit Netzen fest."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28747 = "Wutanfall"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28747 =
+        "Die Wache wird bei niedriger Gesundheit gefährlicher."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28864 = "Leichenskarabäen beschwören"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28864 =
+        "Skarabäen können aus Leichen hervorkommen. Fangt sie ab, bevor sie den Schlachtzug erreichen."
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28785 = "Heuschreckenschwarm"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28785 =
+        "Anub'Rekhan wird langsamer und setzt einen Schwarm frei, der Spieler in der Nähe schädigt und zum Schweigen bringt. Zieht ihn vom Schlachtzug weg, bis der Schwarm endet."
     IJ_DB_RAID_NAXX_BOSS_NAME_15953 = "Großwitwe Faerlina"
     IJ_DB_RAID_NAXX_BOSS_STORY_15953 =
         "Einst eines der hochrangigen Mitglieder des Kults der Verdammten unter Kel'Thuzad, züchtet und kümmert sie sich im Tod um die scheinbar endlose Menge an Spinnentieren, die aus den Tiefen der Zitadelle schwärmen. Als Meisterin der Gifte hat sie ein tiefes Verständnis dafür, was Sterbliche leiden lässt. Die Gifte, die sie herstellt, stammen von den Spinnentieren, die Maexxna hervorgebracht hat."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28794 = "Feuerregen"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28794 =
+        "Lässt Feuer auf ein Gebiet regnen. Verlasst den betroffenen Bereich."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28796 = "Giftblitzsalve"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28796 =
+        "Fügt mehreren Spielern Naturschaden zu und vergiftet sie. Entfernt das Gift, um den regelmäßigen Schaden zu beenden."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28798 = "Wutanfall"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28798 =
+        "Faerlina gerät in Wut und erhöht ihren Schaden und ihr Angriffstempo. Haltet zusätzliche Heilung und defensive Fähigkeiten bereit."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_followers = "Anhänger von Naxxramas"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_followers =
+        "Haltet die Anhänger unter Kontrolle. Ihr Ansturm und ihr Stilleeffekt können Spieler in der Nähe stören."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_25821 = "Ansturm"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_25821 =
+        "Ein Anhänger stürmt einen Spieler an."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_29943 = "Stille"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_29943 =
+        "Ein Anhänger bringt Spieler in der Nähe zum Schweigen."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_worshippers = "Naxxramasanbeter"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_worshippers =
+        "Lasst die Anbeter am Leben, damit Priester mit ihrer Hilfe Faerlinas Raserei beenden können."
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "Umarmung der Witwe"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 =
+        "Übernehmt einen Anbeter von Naxxramas mit Gedankenkontrolle und lasst ihn Umarmung der Witwe auf Faerlina wirken, sobald sie in Wut gerät. Der Zauber opfert den Anbeter und blockiert kurz Faerlinas Naturzauber."
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "Maexxna"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "Eine riesige Spinne, die vor vielen Jahrhunderten aus den Tiefen der Berge Nordends gefangen wurde. Sie wurde in der schrecklichen Zitadelle Naxxramas gefangen genommen, wo sie ihre Brut zur Welt bringt. Sie ernährt sich von denen, die dumm genug sind, die Nekropole zu betreten, füttert ihre Brut mit deren Leichen und produziert eine Spinne nach der anderen, die Kel'Thuzad für seine eigenen bösen Zwecke nutzt."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28622 = "Gespinst"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28622 =
+        "Maexxna sperrt Spieler in Kokons ein. Zerstört die Kokons, um sie zu befreien."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29484 = "Netzspray"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29484 =
+        "Fügt dem Schlachtzug Naturschaden zu und betäubt ihn. Heilt und schützt den Tank vor dem Netzspray."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28741 = "Giftschock"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28741 =
+        "Fügt Spielern vor Maexxna Naturschaden zu. Dreht sie vom Schlachtzug weg."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28776 = "Nekrotisches Gift"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28776 =
+        "Verringert die erhaltene Heilung stark. Entfernt das Gift sofort vom Tank."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28747 = "Wutanfall"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28747 =
+        "Unter 30 % Gesundheit verursacht Maexxna mehr Schaden und greift schneller an. Hebt die defensiven Fähigkeiten der Tanks dafür auf."
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29434 = "Maexxnas Spinnlinge beschwören"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29434 =
+        "Maexxna beschwört etwa 30 Sekunden nach Kampfbeginn und danach alle 40 Sekunden Jungspinnen. Tötet sie schnell mit Flächenschaden."
     IJ_DB_RAID_NAXX_BOSS_NAME_15954 = "Noth der Seuchenbringer"
     IJ_DB_RAID_NAXX_BOSS_STORY_15954 =
         "Noth der Seuchenbringer war einst ein angesehener Magier von Dalaran, der den Ruf des Lichkönigs auf die gleiche Weise hörte wie Kel'Thuzad. Da er ebenfalls von Macht getrieben war, nahm er den Ruf an, mit seinen Fähigkeiten in der Nekromantie und im Weben von Flüchen den Bedürfnissen der Geißel zu dienen. Als Noth jedoch sah, dass der Dritte Krieg zahlreiche unschuldige Leben forderte, begann er seine Entscheidung, sich Kel'Thuzad anzuschließen, zu überdenken. Kel'Thuzad reagierte schnell auf Noths wachsendes Mitgefühl, indem er das lebende Herz in Noths Brust einfrierte."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29213 = "Fluch des Seuchenfürsten"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29213 =
+        "Verflucht Spieler. Entfernt den Fluch vor seinem Ablauf, um den Zorn des Seuchenfürsten zu verhindern."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29214 = "Zorn des Seuchenfürsten"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29214 =
+        "Ein abgelaufener Fluch verursacht Schattenschaden und belegt nahe Spieler mit regelmäßigem Schaden."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29208 = "Blinzeln"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29208 =
+        "Noth teleportiert sich innerhalb des Raums. Tanks sollten ihn an seiner neuen Position übernehmen."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29212 = "Verkrüppeln"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29212 =
+        "Verlangsamt Bewegung und Angriffe und verringert die Stärke."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29247 = "Skelett beschwören"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29247 =
+        "Fangt die verseuchten Krieger ab, die Noth beschwört. Tötet die Skelettwellen, während er auf dem Balkon steht."
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_15623 = "Spalten"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_15623 =
+        "Verseuchte Krieger treffen ihre Ziele und Gegner in der Nähe. Dreht sie vom Schlachtzug weg."
     IJ_DB_RAID_NAXX_BOSS_NAME_15936 = "Heigan der Unreine"
     IJ_DB_RAID_NAXX_BOSS_STORY_15936 =
         "Der Mastermind hinter der Magie der Kessel, die schnell die Untotenplage in Lordaeron verbreitete und nicht nur die Menschen, sondern auch die Flora und Fauna in der Gegend verdarb. Die gesamte Wildnis rund um Lordaeron wird heute als „die Pestländer“ bezeichnet – nicht zuletzt dank Heigans Werk."
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29371 = "Eruption"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29371 =
+        "Der Boden bricht in einem wiederkehrenden Muster auf. Lauft der Reihe nach durch die sicheren Abschnitte. Wenn Heigan auf die Plattform teleportiert, werden die Eruptionen schneller und der ganze Schlachtzug muss auf dem Boden ausweichen."
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29998 = "Siechfieber"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29998 =
+        "Erkrankt Spieler in der Nähe, fügt ihnen regelmäßig Naturschaden zu und verringert ihre maximale Gesundheit."
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29310 = "Manabrand"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29310 =
+        "Verbrennt das Mana von Spielern nahe Heigan und fügt ihnen Schaden zu. Weist einen Tank zu, der Wut verwendet, und lasst Mananutzer möglichst Abstand halten."
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_30211 = "Teleportieren"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_30211 =
+        "Heigan teleportiert Spieler in den Gang. Weicht den Kreaturen dort aus und kehrt in den Raum zurück."
     IJ_DB_RAID_NAXX_BOSS_NAME_16011 = "Ekel"
     IJ_DB_RAID_NAXX_BOSS_STORY_16011 =
         "Ein Paradebeispiel dafür, wie sich die Pest in der lokalen Flora und Fauna manifestierte, ist die Sumpfmoorpflanze Loatheb. In einer perversen Verhöhnung der natürlichen Regenerationsfähigkeit des Pflanzenreichs kann Loatheb tödliche Sporen beschwören, die schnell ein widerliches Miasma verbreiten, das magische Heilkünste gegen diejenigen wendet, die sie nutzen."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29194 = "Verderbter Geist"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29194 =
+        "Nach einem Heilzauber kann der Heiler eine Minute lang keine weiteren Heilzauber wirken. Legt vor dem Kampf eine Heilreihenfolge fest."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29204 = "Unausweichliches Schicksal"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29204 =
+        "Fügt dem Schlachtzug nach einer Verzögerung Schattenschaden zu. Plant persönliche Schutzfähigkeiten und Verbrauchsgüter für diesen Moment."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29865 = "Giftaura"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29865 =
+        "Fügt Spielern nahe Loatheb regelmäßig Naturschaden zu."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_30281 = "Fluch aufheben"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_30281 =
+        "Loatheb entfernt Flüche von sich selbst."
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29232 = "Pilzblüte"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29232 =
+        "Wenn eine Spore stirbt, erhöht Pilzblüte die kritische Trefferchance betroffener Spieler und verhindert, dass sie während des Effekts Bedrohung erzeugen. Wechselt die eingeteilten Gruppen ab und tötet jede Spore im Umkreis von 10 Metern um ihre Gruppe, abseits von Loatheb und dem aktiven Tank."
     IJ_DB_RAID_NAXX_BOSS_NAME_16061 = "Ausbilder Razuvious"
     IJ_DB_RAID_NAXX_BOSS_NAME_16060 = "Gothik der Ernter"
     IJ_DB_RAID_NAXX_BOSS_STORY_16060 =
         "Gothik ist ein Meister der Nekromantie und Beschwörung und soll in der Lage sein, im Handumdrehen Legionen von Untoten herbeizurufen. Mit seiner Führung können selbst die schwächsten Todesritter die Toten zum Leben erwecken."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stageone = "Phase Eins: Lebende und spektrale Wellen"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stageone =
+        "Teilt den Schlachtzug am Tor auf. Lebende Gegner erscheinen nach ihrem Tod als Geister auf der anderen Seite. Setzt wegen Manabrand auf der Geisterseite einen Tank mit Wut ein. Greift auf beiden Seiten zuerst aktive Reiter an und beseitigt Lehrlinge mit Flächenschaden. Stimmt die Tötungen aufeinander ab, damit keine Seite überrannt wird."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_trainees = "Unerbittliche und spektrale Lehrlinge"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_trainees =
+        "Lebende Lehrlinge setzen Niederschlagen und Adlerklaue ein. Spektrale Lehrlinge wirken Arkane Explosion und Furcht."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_deathknights = "Unerbittliche und spektrale Todesritter"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_deathknights =
+        "Lebende Todesritter setzen Abfangen und Schattenmal ein. Spektrale Todesritter verwenden Rüstung zerreißen und Manabrand. Wenn der Manabrand die Gruppe auf der Geisterseite unter Druck setzt, greift nach den Reitern zuerst die Todesritter an."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_riders = "Unerbittliche und spektrale Reiter"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_riders =
+        "Reiter benutzen die Unheilige Aura. Lebende Reiter wirken Schattenblitzsalve. Spektrale Reiter setzen Unheilige Raserei und Blutsauger ein, und ihre Pferde stampfen."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stagetwo = "Phase Zwei: Gothik"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stagetwo =
+        "Gothik greift nach den Wellen ein und teleportiert zwischen beiden Seiten. Übernehmt ihn auf beiden Seiten schnell."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28025 = "Teleportieren"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28025 =
+        "Gothik teleportiert auf die andere Seite des Tors. Der dortige Tank übernimmt ihn."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_29317 = "Schattenblitz"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_29317 =
+        "Gothik fügt seinem Ziel Schattenschaden zu."
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28679 = "Seele ernten"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28679 =
+        "Verringert die Attribute des Schlachtzugs mit jeder Stapelung. Besiegt Gothik, bevor sich zu viele Stapel ansammeln."
     IJ_DB_RAID_NAXX_BOSS_NAME_16065 = "Die vier Reiter"
     IJ_DB_RAID_NAXX_BOSS_STORY_16065 =
         "Die Vier Reiter sind äußerst mächtige Elite-Todesritter, die ursprünglich vom Lich Kel'Thuzad als königliche Wache erschaffen wurden. Der Erzlich betrachtete sie als die gefürchtetsten und mächtigsten Soldaten aller Geißeln als seine größte Schöpfung."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_marks = "Male der Reiter"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_marks =
+        "Jeder Reiter belegt Spieler in der Nähe mit einem eigenen stapelbaren Mal. Nach dem ersten Stapel verursacht jede Anwendung mehr Schattenschaden. Wechselt nach Möglichkeit bei drei Stapeln und lasst die alten Male auslaufen. Die Geister der Reiter verteilen weiterhin Male."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_29061 = "Schildwall"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_29061 =
+        "Jeder Reiter kann seinen erlittenen Schaden bei etwa 50 % und 20 % Gesundheit stark verringern."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_korthazz = "Than Korth'azz"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_korthazz =
+        "Sammelt euch bei Korth'azz' Tank, um den Meteorschaden zu teilen. Wechselt, wenn sich sein Mal stapelt."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28832 = "Mal von Korth'azz"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28832 =
+        "Belegt Spieler in der Nähe mit Korth'azz' stapelbarem Mal."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28884 = "Meteor"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28884 =
+        "Fügt hohen Feuerschaden zu, der unter Spielern nahe dem Einschlag aufgeteilt wird."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_mograine = "Hochlord Mograine"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_mograine =
+        "Haltet einen Tank bei Mograine und wechselt, wenn sich sein Mal stapelt."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28834 = "Mal von Mograine"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28834 =
+        "Belegt Spieler in der Nähe mit Mograines stapelbarem Mal."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28882 = "Rechtschaffenes Feuer"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28882 =
+        "Mograines Angriffe können seinem Ziel regelmäßig Feuerschaden zufügen."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_blaumeux = "Lady Blaumeux"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_blaumeux =
+        "Besetzt Blaumeux' Ecke und weicht den Leerzonen aus."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28833 = "Mal von Blaumeux"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28833 =
+        "Belegt Spieler in der Nähe mit Blaumeux' stapelbarem Mal."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28865 = "Verzehr"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28865 =
+        "Blaumeux' Leerzonen fügen Spielern darin Schattenschaden zu. Verlasst sie sofort."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_zeliek = "Sir Zeliek"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_zeliek =
+        "Verteilt euch in Zelieks Nähe, damit Heiliger Zorn seltener überspringt."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28835 = "Mal von Zeliek"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28835 =
+        "Belegt Spieler in der Nähe mit Zelieks stapelbarem Mal."
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28883 = "Heiliger Zorn"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28883 =
+        "Fügt Heiligschaden zu, der beim Überspringen zwischen nahen Spielern zunimmt."
     IJ_DB_RAID_NAXX_BOSS_NAME_15989 = "Saphiron"
     IJ_DB_RAID_NAXX_BOSS_STORY_15989 =
         "Sapphiron ist ein uralter Agent des blauen Drachenschwarms, der von Arthas Menethil getötet und als mächtiger Frostwyrm erzogen wurde. Anschließend wurde er in die Hallen von Naxxramas geschickt, wo er das innere Heiligtum des Schreckensmeisters der Zitadelle, Kel'Thuzad, bewacht."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stageone = "Bodenphase"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stageone =
+        "Dreht Saphiron vom Schlachtzug weg. Steht an seinen Seiten, um Spalten und Schwanzfeger zu vermeiden."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_19983 = "Spalten"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_19983 =
+        "Fügt Spielern vor Saphiron körperlichen Schaden zu."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_15847 =
+        "Trifft Spieler hinter Saphiron und stößt sie zurück."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28542 = "Blutsauger"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28542 =
+        "Verflucht Spieler, fügt Schattenschaden zu und heilt Saphiron. Entfernt den Fluch schnell."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28547 = "Blizzard"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28547 =
+        "Ein wandernder Blizzard fügt Spielern auf seinem Weg Frostschaden zu und verlangsamt sie. Weicht schnell aus."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28531 = "Frostaura"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28531 =
+        "Fügt dem Schlachtzug während des gesamten Kampfes regelmäßig Frostschaden zu."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stagetwo = "Luftphase"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stagetwo =
+        "Verteilt euch, wenn Saphiron abhebt. Geht hinter einen Eisblock, sobald sie entstehen, und bleibt dort bis nach dem Frostatem."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28522 = "Eisblitz"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28522 =
+        "Friert einen Spieler in einem Eisblock ein und fügt Spielern in der Nähe Schaden zu. Bleibt verteilt, bis die Blöcke entstanden sind."
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28524 = "Frostatem"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28524 =
+        "Saphiron setzt tödlichen Frostschaden frei. Unterbrecht mit einem Eisblock die Sichtlinie zu ihm."
     IJ_DB_RAID_NAXX_BOSS_NAME_15990 = "Kel'Thuzad"
     IJ_DB_RAID_NAXX_BOSS_STORY_15990 =
         "Kel'Thuzad, einst ein prominenter Magier der Kirin Tor, wurde von den dunklen Einflüsterungen des Lichkönigs verführt. Jetzt ist er ein enorm mächtiger Erzlich, der als Herrscher von Naxxramas und Kommandant der Geißel in Lordaeron dient und eifrig den Willen seines Meisters ausführt, alles Leben auf Azeroth auszulöschen."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stageone = "Phase Eins: Untotenwellen"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stageone =
+        "Bleibt in der Mitte und übersteht die in festen Abständen aus den Nischen vorrückenden Untotenwellen. Fernkämpfer kümmern sich um Soldaten und Seelenwirker, während Tanks die Monstrositäten abfangen."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28457 = "Dunkler Schlag"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28457 =
+        "Soldaten der Eisigen Weiten können in Spielernähe explodieren. Tötet sie, bevor sie die Gruppe erreichen."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_25646 = "Tödliche Wunde"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_25646 =
+        "Unaufhaltsame Monstrositäten verringern die erhaltene Heilung mit jeder Stapelung."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28459 = "Klage der Seelen"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28459 =
+        "Seelenwirker können Spieler in der Nähe verletzen und zurückstoßen. Tötet sie aus der Distanz."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagetwo = "Phase Zwei: Kel'Thuzad"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagetwo =
+        "Verteilt euch, wenn Kel'Thuzad aktiv wird. Weist Spieler für die Unterbrechung seines Einzelziel-Frostblitzes zu."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28478 = "Frostblitz"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28478 =
+        "Fügt einem Ziel hohen Frostschaden zu. Unterbrecht den Zauber."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28479 = "Frostblitzsalve"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28479 =
+        "Fügt dem Schlachtzug Frostschaden zu und verlangsamt die Bewegung."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27819 = "Mana detonieren"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27819 =
+        "Markiert einen Mananutzer. Beim Ablauf verbrennt der Effekt Mana und schadet Spielern in der Nähe. Entfernt euch von der Gruppe."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27810 = "Schattenspalt"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27810 =
+        "Öffnet unter einem Spieler einen Spalt, der kurz darauf ausbricht. Weicht sofort aus."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27808 = "Frostschlag"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27808 =
+        "Friert einen Spieler ein und kann auf nahe Spieler überspringen. Verursacht hohen regelmäßigen Schaden. Verteilt euch und heilt Betroffene sofort."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28410 = "Ketten von Kel'Thuzad"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28410 =
+        "Übernimmt die Kontrolle über Spieler. Haltet Betroffene mit Kontrolleffekten fest, bis der Effekt endet."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagethree = "Phase Drei: Wächter von Eiskrone"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagethree =
+        "Bei etwa 40 % Gesundheit ruft Kel'Thuzad Wächter von Eiskrone und wirkt seine Zauber weiter. Übernehmt die Wächter und konzentriert den Schaden auf Kel'Thuzad."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "Blutsauger"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
+        "Die Wächter erhalten im Laufe des Kampfes Stapel für „Blutsauger“. Jeder Stapel erhöht ihre Größe und ihren Schaden. Wenn Kel’Thuzad oder ein Wächter einen Spieler tötet, können Wächter in der Nähe zusätzliche Stapel erhalten."
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "Untote fesseln"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
+        "Priester können bis zu drei Wächter gleichzeitig fesseln. Tanks übernehmen die übrigen Wächter. Eine vierte Fessel kann die anderen lösen."
 
     -- WORLD
     IJ_DB_RAID_WORLD_NAME = "Azeroth"
@@ -5229,6 +6211,234 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_WORLD_BOSS_NAME_80936 = "Dunkler Häscher von Karazhan"
     IJ_DB_RAID_WORLD_BOSS_STORY_80936 =
         "Obwohl die Schrecken von Medivhs Turm berüchtigt sind, hinterlässt dieser besondere dunkle Reiter keine Spuren in der Geschichte von Deadwind Pass. Wer dieser Plünderer zu Lebzeiten war und welcher spezifische Fluch ihn jetzt an die sterbliche Ebene bindet, ist ein Geheimnis, das dem arkanen Wahnsinn von Karazhan verloren gegangen ist."
+
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21147 = "Arkanes Vakuum"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21147 =
+        "Teleportiert Spieler in der Nähe zu Azuregos und setzt ihre Bedrohung zurück. Wartet mit weiteren Angriffen, bis der Tank die Kontrolle zurückerlangt hat."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_22067 = "Reflexion"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_22067 =
+        "Wirft schädliche Zauber auf ihre Wirker zurück. Wirkt erst wieder offensive Zauber, wenn die Reflexion abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21099 = "Frostatem"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21099 =
+        "Verursacht in einem Kegel vor Azuregos Frostschaden, entzieht Mana und verlangsamt die Bewegung. Dreht Azuregos vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21098 = "Frost"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21098 =
+        "Fügt Gegnern in der Nähe Frostschaden zu und verlangsamt ihre Angriffe und Bewegungen."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21097 = "Manasturm"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21097 =
+        "Erzeugt am Zielort einen Sturm, der Frostschaden verursacht und Mana entzieht. Verlasst den Sturm."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_15613 = "Spalten"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_15613 =
+        "Trifft den Tank und den Spieler, der ihm am nächsten steht. Haltet Abstand zum Tank."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_23182 = "Mal des Frosts"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_23182 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu Azuregos zurückkehrt, wird eingefroren. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21341 = "Schattenblitzsalve"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21341 =
+        "Fügt Spielern im gesamten Schlachtzug Schattenschaden zu. Kazzak setzt den Zauber nach seiner Raserei bei etwa drei Minuten deutlich häufiger ein."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21056 = "Mal von Kazzak"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21056 =
+        "Entzieht dem betroffenen Spieler Mana. Bei null Mana explodiert er und fügt Verbündeten in der Nähe Schaden zu. Behaltet genug Mana, um die Explosion zu vermeiden."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21063 = "Verdrehte Reflexion"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21063 =
+        "Kazzak heilt sich, wenn er einen Spieler mit diesem Schwächungseffekt trifft. Bannt den Effekt umgehend."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21054 = "Seele einfangen"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21054 =
+        "Heilt Kazzak jedes Mal, wenn er einen Spieler tötet. Haltet den Schlachtzug am Leben, damit er keine Gesundheit zurückerhält."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21066 = "Leerenblitz"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21066 =
+        "Fügt seinem aktuellen Ziel Schattenschaden zu."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_16044 = "Spalten"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_16044 =
+        "Trifft sein aktuelles Ziel und Verbündete in dessen Nähe. Haltet Abstand zum Tank."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_8078 = "Donnerknall"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_8078 =
+        "Fügt Spielern in der Nähe Naturschaden zu und verlangsamt ihre Angriffe und Bewegungen."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818 = "Giftiger Atem"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818 =
+        "Verursacht Naturschaden in einem Kegel und belegt Spieler mit einem stapelbaren Effekt, der die Abklingzeit ihrer Fähigkeiten verlängert. Dreht den Drachen vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847 =
+        "Fügt Spielern hinter dem Drachen Schaden zu und stößt sie zurück. Stellt euch an seine Flanken."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813 = "Kriechender Nebel"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813 =
+        "Beschwört umherziehende Traumnebelwolken. Haltet Abstand zu den Wolken, damit ihr nicht einschlaft."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040 = "Mal der Natur"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu einem Alptraumdrachen zurückkehrt, schläft ein. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928 = "Flüchtige Infektion"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928 =
+        "Infiziert einen Spieler, der dadurch Verbündeten in der Nähe regelmäßig Naturschaden zufügt. Haltet Abstand zu anderen Spielern, solange ihr infiziert seid."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910 = "Verderbnis der Erde"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit belegt Emeriss den Schlachtzug mit einem starken periodischen Schadenseffekt. Heilt die Spieler vorher hoch."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904 = "Faulige Pilze"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24904 =
+        "Sterbende Spieler hinterlassen im Kampf einen Pilz, der Spielern in der Nähe Schaden zufügt. Entfernt euch vom Pilz."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818 = "Giftiger Atem"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818 =
+        "Verursacht Naturschaden in einem Kegel und belegt Spieler mit einem stapelbaren Effekt, der die Abklingzeit ihrer Fähigkeiten verlängert. Dreht den Drachen vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847 =
+        "Fügt Spielern hinter dem Drachen Schaden zu und stößt sie zurück. Stellt euch an seine Flanken."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813 = "Kriechender Nebel"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813 =
+        "Beschwört umherziehende Traumnebelwolken. Haltet Abstand zu den Wolken, damit ihr nicht einschlaft."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040 = "Mal der Natur"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu einem Alptraumdrachen zurückkehrt, schläft ein. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834 = "Schattenblitzwirbel"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834 =
+        "Feuert Salven von Schattenblitzen entlang einer Flanke von Lethon und wechselt regelmäßig die Seite. Verlasst die betroffene Seite."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811 = "Geist entziehen"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24811 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit erschafft Lethon Geistschatten nach dem Abbild betroffener Spieler. Tötet sie, bevor sie Lethon erreichen."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24804 = "Dunkles Opfer"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24804 =
+        "Ein Geistschatten, der Lethon erreicht, heilt ihn."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818 = "Giftiger Atem"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818 =
+        "Verursacht Naturschaden in einem Kegel und belegt Spieler mit einem stapelbaren Effekt, der die Abklingzeit ihrer Fähigkeiten verlängert. Dreht den Drachen vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847 =
+        "Fügt Spielern hinter dem Drachen Schaden zu und stößt sie zurück. Stellt euch an seine Flanken."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813 = "Kriechender Nebel"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813 =
+        "Beschwört umherziehende Traumnebelwolken. Haltet Abstand zu den Wolken, damit ihr nicht einschlaft."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040 = "Mal der Natur"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu einem Alptraumdrachen zurückkehrt, schläft ein. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857 = "Arkanschlag"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857 =
+        "Fügt dem Ziel Arkanschaden zu und stößt es zurück."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686 = "Dröhnendes Gebrüll"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686 =
+        "Versetzt Spieler in der Nähe in Furcht. Belegt den Tank, wenn möglich, mit Furchtzauberschutz oder einem anderen Schutz vor Furcht."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841 = "Taerars Schatten"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24841 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit wird Taerar unangreifbar und beschwört drei Schatten. Tankt und tötet alle drei, damit Taerar wieder angreifbar wird."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24839 = "Säureatem"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24839 =
+        "Ein Schatten verursacht in einem Kegel vor sich Naturschaden und belegt Spieler mit periodischem Schaden. Dreht die Schatten vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24840 = "Giftwolke"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24840 =
+        "Ein Schatten erzeugt eine Wolke, die Spielern in der Nähe Naturschaden zufügt. Verlasst die Wolke."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818 = "Giftiger Atem"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818 =
+        "Verursacht Naturschaden in einem Kegel und belegt Spieler mit einem stapelbaren Effekt, der die Abklingzeit ihrer Fähigkeiten verlängert. Dreht den Drachen vom Schlachtzug weg."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847 = "Schwanzfeger"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847 =
+        "Fügt Spielern hinter dem Drachen Schaden zu und stößt sie zurück. Stellt euch an seine Flanken."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813 = "Kriechender Nebel"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813 =
+        "Beschwört umherziehende Traumnebelwolken. Haltet Abstand zu den Wolken, damit ihr nicht einschlaft."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040 = "Mal der Natur"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040 =
+        "Spieler, die im Kampf sterben, erhalten dieses Mal. Wer damit zu einem Alptraumdrachen zurückkehrt, schläft ein. Wartet, bis das Mal abgeklungen ist."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819 = "Blitzwelle"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819 =
+        "Fügt Naturschaden zu und springt auf Spieler in der Nähe über. Der Schaden steigt mit jedem Sprung. Verteilt euch, um die Sprünge zu begrenzen."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795 = "Geister wahnsinniger Druiden"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24795 =
+        "Bei etwa 75 %, 50 % und 25 % Gesundheit beschwört Ysondre Druidengeister. Tankt und tötet sie, bevor sie den Schlachtzug überwältigen."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_16247 = "Fluch der Dornen"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_16247 =
+        "Verflucht einen Spieler, dessen eigene Angriffe ihm dadurch mit einer gewissen Chance Schaden zufügen. Entfernt den Fluch."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24957 = "Mondfeuer"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24957 =
+        "Verursacht Arkanschaden und weiteren Schaden über Zeit."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_6726 = "Stille"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_6726 =
+        "Bringt einen Spieler zum Schweigen und hindert ihn kurzzeitig daran, Zauber zu wirken."
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning = "Beschwörung"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
+        "Bringt den Ritus der Wiedererweckung aus Majordomus Exekutus’ Truhe des Feuerlords und 10 Essenzen blauer Drachen zu Azuregos’ Geist in Azshara."
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "Beschwörung"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
+        "Bringt einen Kristall des wirbelnden Risses aus Majordomus Exekutus’ Truhe des Feuerlords und 10 Phiolen Dämonenblut aus dem Nether zu Daio dem Altersschwachen in den Verwüsteten Landen."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "Beschwörung"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
+        "Benutzt die Platte von Uldum und die zweite Platte von Uldum am Podest von Uldum in Tanaris. Nehmt Torwächter (Allianz) oder Hüter des Tors (Horde) an, um Ostarius zu aktivieren."
+    IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING =
+        "Klappt diesen Eintrag auf, um die Questreihe eurer Fraktion zur Aktivierung von Ostarius am Podest von Uldum in Tanaris zu sehen."
+    IJ_NPC_NAME_15481 = "Geist von Azuregos"
+    IJ_NPC_NAME_2020105 = "Altar von Cla’ckora"
+    IJ_NPC_NAME_2020106 = "Moosbewachsene Truhe (Höhleneingang)"
+    IJ_QUEST_NAME_41935 = "Ritus der Wiedererweckung"
+    IJ_QUEST_OBJECTIVE_41935 =
+        "Bringt den Ritus der Wiedererweckung aus Majordomus Exekutus’ Truhe des Feuerlords und 10 Essenzen blauer Drachen zu Azuregos’ Geist in Azshara."
+    IJ_QUEST_NAME_41936 = "Kristall des wirbelnden Risses"
+    IJ_QUEST_OBJECTIVE_41936 =
+        "Bringt einen Kristall des wirbelnden Risses aus Majordomus Exekutus’ Truhe des Feuerlords und 10 Phiolen Dämonenblut aus dem Nether zu Daio dem Altersschwachen in den Verwüsteten Landen."
+    IJ_QUEST_NAME_41345 = "Altar eines uralten Übels"
+    IJ_QUEST_OBJECTIVE_41345 =
+        "Der grobe Altar wirkt unheimlich. Neben ihm liegt ein Troll. Legt das uralte Götzenbild von Cla’ckora, 10 Elementarwasser und 5 Zitteraale als Opfergabe auf den Altar."
+    IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING =
+        "Sammelt die drei Teile in beliebiger Reihenfolge. Benutzt eines davon, um das uralte Götzenbild von Cla’ckora zusammenzusetzen.\n\nAngelt an den Docks von Eisspitzenfels eine Leuchtende Arktische Äsche und öffnet sie für das obere Fragment. Das Tuskarr-Boot von der nördlichen Dunkelküste bringt euch zur Insel.\n\nDas mittlere Fragment fällt bei Gahz’ranka in Zul’Gurub mit 30 % Chance.\n\nSchließt Ein moosiges Rätsel auf Tel’Abim für das untere Fragment ab.\n\nOpfert das Götzenbild, 10 Elementarwasser und 5 Zitteraale am Altar von Cla’ckora in Azshara."
+    IJ_QUEST_NAME_41346 = "Ein moosiges Rätsel"
+    IJ_QUEST_OBJECTIVE_41346 =
+        "Angelt auf Tel’Abim einen mit Seepocken bedeckten Schlüssel. Betretet die Gorillahöhle nahe 56, 43 und folgt der rechten Wand bis zur moosbewachsenen Truhe. Gebt den Schlüssel dort für das untere Götzenbildfragment ab."
+    IJ_NPC_NAME_5387 = "Oberster Forscher Magellas"
+    IJ_NPC_NAME_60400 = "Vess"
+    IJ_NPC_NAME_60403 = "Grungi"
+    IJ_NPC_NAME_60408 = "Logrash"
+    IJ_NPC_NAME_60410 = "Re’than"
+    IJ_NPC_NAME_142343 = "Podest von Uldum"
+    IJ_QUEST_NAME_40100 = "Ungewöhnliche Partnerschaft"
+    IJ_QUEST_OBJECTIVE_40100 =
+        "Findet Magellas’ Kontaktperson Vess im Gasthaus von Beutebucht."
+    IJ_QUEST_NAME_40101 = "Ursprünglicher Besitzer"
+    IJ_QUEST_OBJECTIVE_40101 =
+        "Holt Vess’ Medaillon von Bannor auf der Insel östlich von Beutebucht und bringt es zu Vess zurück."
+    IJ_QUEST_NAME_40102 = "Was im Dunkeln lauert"
+    IJ_QUEST_OBJECTIVE_40102 =
+        "Bringt Vess’ Informationen zu Oberster Forscher Magellas in die Halle der Forscher in Eisenschmiede."
+    IJ_QUEST_NAME_40103 = "Der Wettlauf"
+    IJ_QUEST_OBJECTIVE_40103 =
+        "Besiegt sechs Altarwächter an den Ruinen des Titanenaltars im Norden des Un’Goro-Kraters. Bringt die Platte von Uldum anschließend zu Magellas."
+    IJ_QUEST_NAME_40104 = "Die vermisste Expedition"
+    IJ_QUEST_OBJECTIVE_40104 =
+        "Sucht Magellas’ vermisste Expedition im Osten der Sümpfe des Elends."
+    IJ_QUEST_NAME_40105 = "Stolz der Zwerge"
+    IJ_QUEST_OBJECTIVE_40105 =
+        "Tötet vier Kultisten des Schattenhammers nördlich des uralten Tempels und bringt die zweite Platte von Uldum zu Magellas."
+    IJ_QUEST_NAME_40106 = "Die Tore von Uldum"
+    IJ_QUEST_OBJECTIVE_40106 =
+        "Bringt beide Platten von Uldum zum Podest im Tal der Behüter in Tanaris und aktiviert es."
+    IJ_QUEST_NAME_40107 = "Torwächter"
+    IJ_QUEST_OBJECTIVE_40107 =
+        "Besiegt Ostarius vor den Toren von Uldum und erstattet Oberster Forscher Magellas in Eisenschmiede Bericht."
+    IJ_QUEST_NAME_40108 = "Der einsame Wolf"
+    IJ_QUEST_OBJECTIVE_40108 =
+        "Sucht im Auftrag von Weiser Wahrheitssucher nach Scharfseher Logrash im nördlichen Brachland."
+    IJ_QUEST_NAME_40109 = "Narben der Vergangenheit"
+    IJ_QUEST_OBJECTIVE_40109 =
+        "Tötet Naxiar im Osten von Eschental und bringt das Wolfstotem zu Logrash im Brachland zurück."
+    IJ_QUEST_NAME_40110 = "Unsichtbarer Feind"
+    IJ_QUEST_OBJECTIVE_40110 =
+        "Bringt den beschrifteten Eberpelz zu Weiser Wahrheitssucher in Donnerfels."
+    IJ_QUEST_NAME_40111 = "In Eile"
+    IJ_QUEST_OBJECTIVE_40111 =
+        "Besiegt sechs Altarwächter an den Ruinen des Titanenaltars im Norden des Un’Goro-Kraters. Bringt die Platte von Uldum zu Weiser Wahrheitssucher."
+    IJ_QUEST_NAME_40112 = "Beunruhigende Stille"
+    IJ_QUEST_OBJECTIVE_40112 =
+        "Sucht im Osten der Sümpfe des Elends nach dem vermissten Kriegszug von Weiser Wahrheitssucher."
+    IJ_QUEST_NAME_40113 = "Macht der Horde"
+    IJ_QUEST_OBJECTIVE_40113 =
+        "Tötet vier Kultisten des Schattenhammers nördlich des uralten Tempels und bringt die zweite Platte von Uldum zu Weiser Wahrheitssucher."
+    IJ_QUEST_NAME_40114 = "Uldum wartet"
+    IJ_QUEST_OBJECTIVE_40114 =
+        "Bringt beide Platten von Uldum zum Podest im Tal der Behüter in Tanaris und aktiviert es."
+    IJ_QUEST_NAME_40115 = "Hüter des Tors"
+    IJ_QUEST_OBJECTIVE_40115 =
+        "Besiegt Ostarius vor den Toren von Uldum und erstattet Weiser Wahrheitssucher in Donnerfels Bericht."
+    IJ_LOOT_NAME_42180 = "Kristall des wirbelnden Risses"
+    IJ_LOOT_NAME_56084 = "Mittleres Stück eines uralten Götzen"
+    IJ_LOOT_NAME_56085 = "Unteres Fragment eines uralten Götzenbilds"
+    IJ_LOOT_NAME_18665 = "Das Auge des Schattens"
+    IJ_LOOT_NAME_83236 = "Leerengebundene Vorratstasche"
+    IJ_LOOT_NAME_12717 = "Pläne: Löwenherzhelm"
+    IJ_LOOT_NAME_22388 = "Pläne: Gamaschen der Titanen"
 
     -- TH
     IJ_DB_RAID_TH_NAME = "Holzschlundfestung"
@@ -5484,23 +6694,23 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_ONY_BOSS_10184_ABILITY_EFFECT_33441 = "Fügt Gegnern vor dem Brutwächter Feuerschaden zu."
 
     IJ_DB_RAID_TH_BOSS_NAME_karrsh = "Karrsh der Wächter"
-    IJ_DB_RAID_TH_BOSS_STORY_karrsh = "Ein Wächter wacht über etwas, das es zu schützen gilt. Niemand ist zurückgekehrt, um darüber zu berichten, was Karrsh jetzt in der Dunkelheit der Holzschlundfeste bewacht."
-    IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "Rotgrowl"
-    IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "Kein Titel. Keine Geschichte. Nur ein Name, um den die Tunnel herumgewachsen zu sein scheinen, als ob er schon immer da wäre."
+    IJ_DB_RAID_TH_BOSS_STORY_karrsh = "Karrsh bewachte einst als einer der angesehensten Verteidiger des Stammes die Holzschlundfeste. Die Verderbnis, die Narkogg und sein Volk aus ihrer Heimat vertrieb, machte Karrsh blutrünstig. Vom Schlund von Ursoc aus bittet Narkogg Abenteurer, seinen einstigen Stammesbruder aufzuhalten und bei der Rückeroberung der Feste zu helfen."
+    IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "Kodiak & Rotgrowl"
+    IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "Kein Titel. Keine Geschichte. Nur ein Name, um den die Tunnel herumgewachsen zu sein scheinen, als ob er schon immer da wäre.\n\nRotgrowl jagt mit Kodiak, einem Bären, den er selbst nach dessen Sturz in den Kampf zurückruft."
     IJ_DB_RAID_TH_BOSS_NAME_loktanag = "Loktanag der Abscheuliche"
     IJ_DB_RAID_TH_BOSS_STORY_loktanag = "Der Beiname wurde von jemandem gegeben. Unter welchen Umständen und ob sie die Nähe noch bereuen mussten, ist nicht überliefert."
     IJ_DB_RAID_TH_BOSS_NAME_trioch = "Trioch der Verschlinger"
     IJ_DB_RAID_TH_BOSS_STORY_trioch = "Was Trioch verzehrt hat und was davon übrig bleibt, sind Fragen, die Timbermaw Hold zusammen mit allem anderen geschluckt hat."
     IJ_DB_RAID_TH_BOSS_NAME_selenaxx = "Selenaxx Foulheart"
-    IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "Ob das Herz schon immer verdorben war oder es innerhalb dieser Mauern wurde, die Höhlen unterscheiden nicht zwischen beiden."
+    IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "Ob das Herz schon immer verdorben war oder es innerhalb dieser Mauern wurde, die Höhlen unterscheiden nicht zwischen beiden.\n\nDie Draenei von Moro'gai wollen die verderbten Draenethystsplitter aus Selenaxx' Besitz zurückholen und reinigen."
     IJ_DB_RAID_TH_BOSS_NAME_ormanos = "Ormanos der Gebrochene"
     IJ_DB_RAID_TH_BOSS_STORY_ormanos = "Etwas ist kaputt gegangen. Die Festung erinnert sich weder daran, was sie war, noch daran, was sie zerstört hat – nur daran, dass Ormanos danach geblieben ist."
     IJ_DB_RAID_TH_BOSS_NAME_partath = "Häuptling Partath"
     IJ_DB_RAID_TH_BOSS_STORY_partath = "Er führt, was aus der Festung geworden ist. Ob er es dorthin führte oder nur die Ruine erbte, ist ein Unterschied, den die Tunnel nicht machen."
     IJ_DB_RAID_TH_BOSS_NAME_kronn = "Erzdruide Kronn"
-    IJ_DB_RAID_TH_BOSS_STORY_kronn = "Der Titel Erzdruide spiegelt wider, wofür sich Kronn einst engagierte. Die Dämpfe, die aus der Holzschlundfestung strömen, verraten, wofür er sich jetzt widmet."
+    IJ_DB_RAID_TH_BOSS_STORY_kronn = "Der Titel Erzdruide spiegelt wider, wofür sich Kronn einst engagierte. Die Dämpfe, die aus der Holzschlundfestung strömen, verraten, wofür er sich jetzt widmet.\n\nKronns Körper und seine Traumgestalt begegnen den Eindringlingen getrennt voneinander."
     IJ_DB_RAID_TH_BOSS_NAME_ursol = "Ursol"
-    IJ_DB_RAID_TH_BOSS_STORY_ursol = "Ursol war ein Gott der Wildnis, der Zwilling von Ursoc und seit der Teilung bei den Furbolgs beliebt. Er war vieles. Was er jetzt ist, haben die alten Texte nicht vorhergesehen."
+    IJ_DB_RAID_TH_BOSS_STORY_ursol = "Ursol war ein Wilder Gott, Ursocs Zwillingsbruder, und wurde von den Furbolgs schon vor der Zerschlagung verehrt. Nachdem er im Krieg der Ahnen der Brennenden Legion zum Opfer gefallen war, bewachten die Furbolgs seine Überreste Jahrtausende lang in der Holzschlundfeste. Als die Withermaw das Heiligtum einnahmen, erfasste die Verderbnis seine Überreste. Narkogg bittet Abenteurer, Ursol zu befreien, damit er in den Smaragdgrünen Traum zurückkehren kann."
     IJ_GUI_QUESTIN = "Suche ein"
     IJ_GUI_SHOWSTART = "Start anzeigen"
     IJ_GUI_SHOWEND = "Ende anzeigen"
@@ -5587,10 +6797,55 @@ if GetLocale() == "deDE" then
         "Bei 50% Gesundheit beschwört Thaurissan ein Abbild von sich, das ebenfalls Arkaner Riss und Arkanbeschuss wirkt."
     IJ_DB_RAID_KARA40_BOSS_STORY_59981 =
         "Ein Draenei, dessen Geist durch die räumlichen Anomalien in diesem Flügel des Turms noch weiter gebrochen wurde. Gefangen im Felsen der Verwüstung wurde Sanv Tas'dal in eine wilde Verzweiflung getrieben und nutzte die Überreste seines schamanischen Erbes und dunklen Voodoo, um sein karges Territorium vor Eindringlingen zu verteidigen."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51194 = "Verstrickung des Risses"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51194 =
+        "Erhöht den erlittenen Schaden und den verursachten Schattenschaden des Ziels. Schützt betroffene Spieler."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51195 = "Netherverbannung"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51195 =
+        "Macht das Ziel vorübergehend handlungsunfähig und unverwundbar. Übernehmt bei Bedarf für einen verbannten Tank."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51196 = "Fluch des Risses"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51196 =
+        "Verringert Bewegungs-, Angriffs- und Zaubertempo. Entfernt den Fluch von betroffenen Spielern."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51197 = "Phasenversetzt"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51197 =
+        "Verursacht regelmäßigen Schattenschaden und versetzt Spieler in eine andere Phase. Betroffene Spieler greifen die Netherwandler an."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51203 = "Überquellender Hass"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51203 =
+        "Sanv beginnt einen gefährlichen Zauber. Nutzt Deckung, um die Sichtlinie zu unterbrechen."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51209 = "Öffnung des Risses"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51209 =
+        "Sanv öffnet den Riss bei etwa 40 % Gesundheit. Kontrolliert die anrückenden Gegner und bereitet euch auf die Rückkopplung vor."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51205 = "Rissrückkopplung"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51205 =
+        "Fügt dem Schlachtzug Schaden zu. Bereitet Gruppenheilung vor."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51206 = "Wutanfall"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51206 =
+        "Bei etwa 20 % Gesundheit greift Sanv schneller an und verursacht mehr physischen Schaden. Entfernt die Raserei nach Möglichkeit."
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51199 = "Risselementar formen"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51199 =
+        "Risswandler versuchen, ein Elementar zu erschaffen. Gelingt der Zauber, opfern sie sich und ihr Ziel. Konzentriert euch auf die Risswandler."
     IJ_DB_RAID_BWL_BOSS_STORY_ezzel =
         "Ezzel Darkbrewer mag ein Goblin von kleiner Statur sein, aber er ist keineswegs ein Schwächling. Mit einem Arsenal an chemischen Präparaten und einem brillanten Verstand, der durch viele Jahre auf diesem Gebiet geschärft wurde, ist er bereit, jeden Eindringling zu vereiteln, der das Labor seines Arbeitgebers betritt. Oh, und vergessen Sie nicht den schwerfälligen Oger, auf dem er sitzt.\n\nVon Nefarian angeheuert, um die Verteidigung des Pechschwingenhorts zu verstärken, bewacht Ezzel das Alchemielabor gemeinsam mit seinem schwerfälligen Gefährten Ton'Raka."
     IJ_DB_RAID_NAXX_BOSS_STORY_16061 =
         "Ausbilder Razuvious, der am meisten gefürchtete Todesritterausbilder der Geißel, war einst der Lordaeronische Ritter Razuv Ivaldi, ein Veteran der Belagerung durch die Horde im Zweiten Krieg. Im Leben war er ein disziplinierter Soldat, aber im Untoten ist er zu einem rücksichtslosen Ausbilder geworden, der durch Brutalität und absoluten Gehorsam neue Todesritter formt. Umgeben von seinen treuen Schülern setzt Razuvious den Willen der Geißel mit unerbittlicher Härte durch und schmiedet aus seinen Schülern Waffen, die ebenso gnadenlos sind wie er selbst."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_26613 = "Schlag aus dem Gleichgewicht"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_26613 =
+        "Fügt hohen körperlichen Schaden zu und verringert die Verteidigung des Ziels. Lasst einen kontrollierten Reservisten den Schlag abfangen."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29107 = "Unterbrechender Ruf"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29107 =
+        "Entzieht Mananutzern Mana und fügt ihnen Schaden zu. Unterbrecht vor dem Ruf die Sichtlinie zu Razuvious."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_understudies = "Reservisten der Todesritter"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_understudies =
+        "Priester übernehmen die Reservisten, damit diese Razuvious tanken. Wechselt die Reservisten ab, sobald ihre Schutzfähigkeiten auslaufen."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29060 = "Spott"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29060 =
+        "Setzt den Spott eines kontrollierten Reservisten ein, damit Razuvious ihn angreift."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29061 = "Schildwall"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29061 =
+        "Verringert den erlittenen Schaden des Reservisten stark. Aktiviert ihn vor dem Spott auf Razuvious."
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29051 = "Geistige Erschöpfung"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29051 =
+        "Verhindert vorübergehend die erneute Kontrolle desselben Reservisten. Wechselt zwischen den Gegnern."
     IJ_QUEST_NAME_41386 = "Pricolich Lycan"
     IJ_QUEST_OBJECTIVE_41386 = "Töte Pater Lycan im Kreis der Macht."
     IJ_QUEST_NAME_41394 = "Sense der Göttin"
@@ -6530,7 +7785,9 @@ if GetLocale() == "deDE" then
     IJ_QUEST_OBJECTIVE_7632 = "Finden Sie den Besitzer des alten versteinerten Blattes."
     IJ_NPC_NAME_14524 = "Vartrus der Alte"
     IJ_QUEST_NAME_7604 = "Ein verbindlicher Vertrag"
-    IJ_QUEST_OBJECTIVE_7604 = "Geben Sie den Vertrag der Thorium-Bruderschaft bei Lokhtos Darkbargainer ab, wenn Sie die Pläne für Sulfuron erhalten möchten."
+    IJ_QUEST_OBJECTIVE_7604 =
+        "Bringt einen Sulfuronbarren zu Lokhtos Darkbargainer in die Taverne Zum Grimmigen Säufer in den Schwarzfelstiefen. Benutzt den Vertrag der Thoriumbruderschaft, den er euch gibt, um die Quest zu beginnen. Gebt Lokhtos den Vertrag und den Barren, um die Pläne für den Sulfuronhammer zu erhalten."
+    IJ_LOOT_NAME_18628 = "Vertrag der Thoriumbruderschaft"
     IJ_QUEST_NAME_7785 = "Untersuche das Schiff"
     IJ_QUEST_OBJECTIVE_7785 = "Untersuchen Sie das Gefäß der Wiedergeburt und geben Sie es Hochlord Demitrian zurück."
     IJ_NPC_NAME_14347 = "Hochlord Demitrian"
@@ -7312,6 +8569,12 @@ if GetLocale() == "deDE" then
     IJ_QUEST_OBJECTIVE_4742 =
         "Finden Sie die drei Edelsteine ​​der Herrschaft: den Edelstein von Smolderthorn, den Edelstein von Spirestone und den Edelstein von Bloodaxe. Bringt sie zusammen mit dem schmucklosen Siegel des Aufstiegs nach Vaelan zurück.\n\nDie Generäle, wie Ihnen Vaelan erzählt hat, sind: Kriegsmeister Voone vom Smolderthorn; Hochlord Omokk von Spirestone; und Overlord Wyrmthalak von der Blutaxt."
     IJ_NPC_NAME_10299 = "Narbenschild-Infiltrator"
+
+    -- Quest 4743
+    IJ_QUEST_NAME_4743 = "Siegel des Aufstiegs"
+    IJ_QUEST_OBJECTIVE_4743 =
+        "Schwächt Glutstreit im Wyrmbog in den Düstermarschen und legt das Ungeschmiedete Siegel des Aufstiegs neben ihn. Kontrolliert ihn mit der Kugel der Drachenenergie und speit Feuer auf das Siegel. Bringt das Geschmiedete Siegel des Aufstiegs zu Vaelan."
+    IJ_LOOT_NAME_12344 = "Siegel des Aufstiegs"
     IJ_QUEST_NAME_5002 = "Nachricht an Maxwell"
     IJ_QUEST_OBJECTIVE_5002 = "Reist in die Brennende Steppe und übergebt Marschall Maxwell Bijous Informationen."
     IJ_NPC_NAME_10257 = "Bijou"
@@ -7871,7 +9134,349 @@ if GetLocale() == "deDE" then
     IJ_NPC_NAME_1952 = "Hoher Testamentsvollstrecker Hadrec"
     IJ_NPC_NAME_4444 = "Todespirscher Vincent"
     IJ_DB_RAID_TH_BOSS_NAME_perotharn = "Peroth'arn"
-    IJ_DB_RAID_TH_BOSS_STORY_perotharn = "Er war einst ein Nachtelf. Was er danach wurde, trägt viele Namen, und was er jetzt ist, hat keinen, den je jemand laut ausgesprochen hätte."
+    IJ_DB_RAID_TH_BOSS_STORY_perotharn = "Peroth'arn war einst ein Nachtelf, wurde zum Satyr und zur rechten Hand von Xavius. Als Herold der Alpträume verbarg er sich in der Holzschlundfeste. Gorn Einauge erkannte in einem Bruchstück seines Horns dieselbe Verderbnis wie in den Totems der Withermaw und bereitete eine Fackel vor, um ihn in Ursols Heiligtum hervorzulocken."
+
+    -- TH Abilities
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33034 = "Zermalmender Hieb"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33034 =
+        "Trifft das aktuelle Ziel schwer, stößt es zurück und löscht seine Bedrohung. Karrsh ist gegen Spott immun. Haltet die Ersatztanks in der Bedrohungsliste direkt dahinter."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_40712 = "Schwung"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_40712 =
+        "Karrsh trifft Gegner in seiner Reichweite mit einem weiten Schwung."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33037 = "Speer der Holzschlundfurbolgs"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33037 =
+        "Erhöht Karrshs Schaden. Solange er den Speer führt, setzt er Wütendes Gebrüll ein."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33039 = "Wütendes Gebrüll"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33039 =
+        "Verursacht körperlichen Schaden in einem großen Bereich, stößt das aktuelle Ziel zurück und löscht seine Bedrohung. Der nächste Tank auf der Bedrohungsliste übernimmt."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33043 = "Stampfen"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33043 =
+        "Karrsh zertrampelt die Verteidiger und Wachen der Holzschlundfurbolgs."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33045 = "Innerer Dämon"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33045 =
+        "In der zweiten Kampfhälfte entfesselt Karrsh seine dämonische Macht und setzt Saat der Verderbnis und Teufelsstampfer ein."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33046 = "Saat der Verderbnis"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33046 =
+        "Erhöht den verursachten Schaden des Ziels. Beim Ende des Effekts erleiden Verbündete in der Nähe Schaden. Entfernt euch vor Ablauf oder Bannung von der Gruppe."
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33048 = "Teufelsstampfer"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33048 =
+        "Fügt Gegnern in der Nähe Schattenschaden zu und stößt sie zurück."
+
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49046 = "Feuergetränkter Pfeil"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49046 =
+        "Rotgrowl schießt auf einen markierten Spieler. Der Feuerschaden wird auf das Ziel und seine nahen Verbündeten verteilt."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49045 = "Ungezähmtes Feuer"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49045 =
+        "Nach dem feuergetränkten Pfeil verursacht ein Magieeffekt regelmäßigen Feuerschaden. Bannt den Effekt von betroffenen Spielern."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49047 = "Pfeilsalve"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49047 =
+        "Rotgrowl lässt Pfeile auf ein Gebiet regnen. Verlasst den betroffenen Bereich."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49048 = "Mal des Jägers"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49048 =
+        "Rotgrowl markiert ein Ziel und macht es sichtbar. Achtet auf den feuergetränkten Pfeil gegen den markierten Spieler."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49044 = "Tötungsbefehl"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49044 =
+        "Rotgrowl befiehlt Kodiak, einen Spieler zu verfolgen. Bleibt in Bewegung, solange der Bär euch jagt."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_30208 = "Tier wiederbeleben"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_30208 =
+        "Rotgrowl belebt Kodiak mit voller Gesundheit wieder. Nutzt die Zeit, in der Kodiak am Boden liegt, um Rotgrowl anzugreifen."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_62937 = "Kodiak"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_62937 =
+        "Kodiak kämpft an Rotgrowls Seite."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49041 = "Aufschlitzen"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49041 =
+        "Kodiak fügt seinem Ziel eine Blutung zu."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49042 = "Furchterregendes Gebrüll"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49042 =
+        "Kodiak versetzt Gegner in der Nähe in Furcht."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49043 = "Zorn des Bären"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49043 =
+        "Kodiaks Angriffstempo und Schaden steigen. Jäger können die Raserei mit Einlullender Schuss entfernen."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49039 = "Geistbande"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49039 =
+        "Solange Kodiak lebt, erleidet Rotgrowl 90 % weniger Schaden. Greift zuerst Kodiak an."
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49040 = "Gebrochenes Band"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49040 =
+        "Nach Kodiaks Sturz erleidet Rotgrowl bis zu dessen Rückkehr 30 % mehr Schaden."
+
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52808 = "Aura der Infektion"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52808 =
+        "Loktanag infiziert wiederholt Gegner in der Nähe."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52806 = "Giftige Ranken"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52806 =
+        "Belegt das Ziel mit einer Krankheit. Entfernt sie umgehend vom Tank."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52813 = "Infiziertes Sekret"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52813 =
+        "Markiert einen Spieler mit einer Infektion und hinterlässt einen gefährlichen Bereich. Entfernt euch von der Gruppe und meidet das Sekret."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52812 = "Sporen der Verderbnis"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52812 =
+        "Belegt das Ziel mit einem Fluch. Magier und Druiden können ihn entfernen."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_2141 = "Verderbte Klumpen"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_2141 =
+        "Verderbte Klumpen kämpfen an Loktanags Seite."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52810 = "Übler Schlamm"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52810 =
+        "Die Klumpen verteilen üblen Schlamm."
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52811 = "Aggressive Korrosion"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52811 =
+        "Die Klumpen greifen Ziele mit einem ätzenden Effekt an."
+
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34710 = "Koordinierter Schlag"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34710 =
+        "Trioch trifft das Ziel und verursacht körperlichen Schaden."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34712 = "Flammenausstoß"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34712 =
+        "Trioch speit Feuer nach vorn und zu den Seiten."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34719 = "Schleimausstoß"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34719 =
+        "Trioch setzt kriechende Schleime frei."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34716 = "Giftwolke"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34716 =
+        "Die Schleime erzeugen eine giftige Wolke. Verlasst sie."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34717 = "Giftschock"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34717 =
+        "Die Schleime greifen mit Giftschock an."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34727 = "Elementarer Ansturm"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34727 =
+        "Trioch wechselt bei etwa 75 % Gesundheit von Feuer zu Gift und bei 50 % zu Frost. Ab etwa 25 % lässt der Elementare Ansturm ihn alle drei Angriffsfolgen abwechseln."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34715 = "Flammenspucke"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34715 =
+        "Trioch spuckt Feuer auf seine Gegner."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34720 = "Ätzender Speichel"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34720 =
+        "Trioch spuckt ätzende Flüssigkeit auf seine Gegner."
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34723 = "Gefrorener Speichel"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34723 =
+        "Trioch greift seine Gegner mit gefrorenem Speichel an."
+
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41372 = "Regen der Zerstörung"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41372 =
+        "Lässt glühenden Regen auf ein Gebiet fallen, der wiederholt Feuerschaden verursacht. Verlasst die Fläche."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41373 = "Verderbnis"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41373 =
+        "Verursacht durch einen Magieeffekt regelmäßigen Schattenschaden. Bannt ihn von betroffenen Spielern."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41375 = "Satyrklauen"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41375 =
+        "Selenaxx schlägt mit seinen Klauen nach dem Ziel."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41376 = "Wichteldämonen"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41376 =
+        "Beseitigt vor dem Pull die Foulheart-Gruppen in der Nähe, um Platz zu schaffen. Bei etwa 80, 60, 40 und 20 % Gesundheit erscheinen Feuermagier und Hexenmeister. Fangt jede Welle ab und priorisiert die Hexenmeister."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41377 = "Wichtelfeuer"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41377 =
+        "Die Feuermagier schleudern Geschosse, die sofort und regelmäßig Feuerschaden verursachen."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41378 = "Furcht"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41378 =
+        "Die Hexenmeister wirken Furcht. Unterbrecht sie nach Möglichkeit."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41379 = "Schattenblitz"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41379 =
+        "Die Hexenmeister schleudern Geschosse, die Schattenschaden verursachen."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_59816 = "Verderbte Draenethystgeode"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_59816 =
+        "Die verderbte Geode richtet einen Strahl auf Selenaxx und kann Schattenenergie freisetzen."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_crystalbeam = "Kristallstrahl"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_crystalbeam =
+        "Drei Tanks fangen den Strahl abwechselnd ab, damit er Selenaxx nicht erreicht. Der abfangende Tank übernimmt die höchste Bedrohung und erleidet pro Sekunde im Strahl 10 % mehr Schattenschaden. Wechselt ohne Spott über den Strahl bei etwa 85, 65, 45 und 25 % Gesundheit."
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41366 = "Überströmende Energie"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41366 =
+        "Die Geode setzt eine Entladung frei, die im ganzen Raum Schattenschaden verursacht."
+
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49024 = "Erosion"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49024 =
+        "Betäubt das Ziel und erhöht vorübergehend jeden erlittenen Schaden."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49026 = "Zermalmte Erde"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49026 =
+        "Erzeugt eine Zone, die sofort und danach regelmäßig Naturschaden verursacht. Verlasst sie."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49031 = "Tosende Erde"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49031 =
+        "Ormanos kündigt ein Ziel an und stürmt darauf zu. Beim Aufprall werden Spieler zurückgestoßen. Sammelt euch beim Ziel, um den Schaden zu teilen."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49037 = "Erdverbundenheit"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49037 =
+        "In der zweiten Kampfhälfte wechselt Ormanos seine Einstimmung. Achtet auf seine aktuelle Immunität und wechselt zu einer wirksamen Schadensart."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49032 = "Graniteinstimmung"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49032 =
+        "Immun gegen Frostschaden. Erleidet doppelten Naturschaden."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49033 = "Schiefereinstimmung"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49033 =
+        "Immun gegen Feuerschaden. Erleidet doppelten Arkanschaden."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49034 = "Basalteinstimmung"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49034 =
+        "Immun gegen Schattenschaden. Erleidet doppelten Feuerschaden."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49035 = "Quarzeinstimmung"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49035 =
+        "Immun gegen Naturschaden. Erleidet doppelten Schattenschaden."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49036 = "Marmoreinstimmung"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49036 =
+        "Immun gegen Arkanschaden. Erleidet doppelten Frostschaden."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49028 = "Ormanos' Erschütterungen"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49028 =
+        "Ruft Erschütterungen herbei, die am Boden regelmäßig Naturschaden verursachen und Spieler verlangsamen. Verlasst die betroffenen Bereiche."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49038 = "Felswurf"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49038 =
+        "Wirft einen Felsen auf einen Spieler, verursacht körperlichen Schaden und betäubt Ziele nahe dem Aufprall. Kurz darauf landet ein Sohn des Ormanos."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_51609 = "Sohn des Ormanos"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_51609 =
+        "Die Söhne des Ormanos landen nach dem Felswurf und greifen im Nahkampf an. Ein Tank sollte sie abfangen und die Gruppe sie töten, bevor sie sich ansammeln."
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_50103 = "Bruchlandung"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_50103 =
+        "Der Sohn des Ormanos betäubt sich bei der Landung selbst für 3 Sekunden."
+
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34740 = "Macht des Häuptlings"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34740 =
+        "Heileffekte wie Erleuchtungsaura und Verdorrende Verjüngung geben Partath Stapel. Jeder erhöht seinen körperlichen Schaden um 5 %, bis zu 50 Stapel. Haltet ihn zwischen den Schilden von den Lichtbringern fern und unterbrecht ihre Heilzauber."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34745 = "Dunkler Lebensentzug"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34745 =
+        "Ein Magieeffekt verursacht beim Ende Schattenschaden, auch wenn er gebannt wird. Läuft er aus, kann er Partath heilen. Vermeidet wahlloses Bannen und bereitet Heilung für betroffene Spieler vor."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34742 = "Ritual der Welkschlünde"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34742 =
+        "Das Ritual ruft Lichtbringer und Schattenwächter der Welkschlünde in den Kampf. Haltet die Lichtbringer für Schatten der Welkschlünde bereit und tötet die Schattenwächter zuerst."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62942 = "Lichtbringer der Welkschlünde"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62942 =
+        "Ein zusätzlicher Tank hält die Lichtbringer von Partath fern. Unterbrecht Verdorrende Verjüngung und bringt Partath während Schatten der Welkschlünde in die Reichweite ihrer Aura."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34749 = "Erleuchtungsaura"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34749 =
+        "Verbrennt Gegner in der Nähe und heilt Verbündete im Umkreis von 8 Metern um den Lichtbringer. Nutzt den Heilimpuls, um Schatten der Welkschlünde zu entfernen."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34752 = "Kauterisierendes Feuer"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34752 =
+        "Verursacht sofortigen und regelmäßigen Feuerschaden am Ziel."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34753 = "Verdorrende Verjüngung"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34753 =
+        "Heilt das Ziel sofort und im Laufe der Zeit. Unterbrecht den Lichtbringer, damit er Partath zwischen den Schilden nicht heilt."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62943 = "Schattenwächter der Welkschlünde"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62943 =
+        "Fangt die Schattenwächter ab und greift sie vorrangig an. Entfernt den Fluch von Spielern, die ein Welkender Blitz trifft."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34754 = "Welkender Blitz"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34754 =
+        "Verursacht Schattenschaden und hinterlässt einen Fluch, der regelmäßig weiteren Schattenschaden verursacht. Entfernt den Fluch umgehend."
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34748 = "Schatten der Welkschlünde"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34748 =
+        "Macht Partath immun gegen Angriffe und Zauber. Bringt ihn bis auf 8 Meter an einen Lichtbringer heran, damit dessen Erleuchtungsaura ihn heilt und die Immunität aufhebt. Zieht ihn danach weg, um weitere Stapel Macht des Häuptlings zu vermeiden."
+
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_60699 = "Kronns Traumgestalt"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_60699 =
+        "Stoppt den Schaden, wenn Kronns Körper fast besiegt ist. Heilt die Traumgestalt vollständig und besiegt den Körper während Rückkehr in den Körper."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34781 = "Rückkehr in den Körper"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34781 =
+        "Bei voller Gesundheit beginnt die Traumgestalt diesen 10-sekündigen Zauber. Besiegt Kronns Körper, bevor der Zauber abgeschlossen ist."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34780 = "Körper wiederherstellen"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34780 =
+        "Wenn sein Körper fällt, beginnt Kronn einen 10 Sekunden langen Zauber, um ihn wiederherzustellen."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34773 = "Dornenexplosion"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34773 =
+        "Kronn greift mit einer Explosion aus Dornen an."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34774 = "Klarer Albtraum"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34774 =
+        "Versetzt einen Spieler in Schlaf und verursacht regelmäßig Schattenschaden. Bannt den Magieeffekt umgehend, um den Spieler zu wecken."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34775 = "Albtraumexplosion"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34775 =
+        "Kronn entfesselt eine Explosion aus Albtraumenergie."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34772 = "Traumfieber"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34772 =
+        "Verringert den verursachten Schaden des Ziels und fügt ihm regelmäßig Schaden zu."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57647 = "Eindringende Miasmen"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57647 =
+        "Haltet Abstand und tötet oder kontrolliert die Miasmen, bevor sie das Portal erreichen."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34776 = "Zersetzendes Miasma"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34776 =
+        "Ein eindringendes Miasma fügt Gegnern in der Nähe Schattenschaden zu."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57646 = "Schreckliche Miasmen"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57646 =
+        "Haltet die Gesundheit der Traumgestalt hoch und bringt Spieler von den Miasmen weg."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34769 = "Miasma"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34769 =
+        "Verursacht wiederholt Schattenschaden bei Spielern und der Traumgestalt."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57649 = "Xavianische Gestalten"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57649 =
+        "Kontrolliert oder tötet die Gestalten, bevor sie ihr Letztes Opfer vollenden."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34778 = "Satyrschlag"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34778 =
+        "Trifft das Ziel und verringert 10 Sekunden lang die erhaltene Heilung."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34779 = "Letztes Opfer"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34779 =
+        "Eine Xavianische Gestalt beginnt einen 5 Sekunden langen Zauber, um sich zu opfern und Erzdruide Kronn zu heilen. Haltet sie vor Abschluss auf."
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34777 = "Wiedererlangte Stärke"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34777 =
+        "Ein vollendetes Opfer heilt Kronn und erhöht sein Angriffstempo."
+
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37078 = "Albtraumfeuer"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37078 =
+        "Entzieht dem Ziel seine Rüstung und erhöht seine erzeugte Bedrohung. Bereitet defensive Fähigkeiten für den betroffenen Tank vor."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37079 = "Brutale Prügel"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37079 =
+        "Ursol schlägt mit brutaler Wucht zu."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37081 = "Geistbrechendes Grollen"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37081 =
+        "Unterbricht Zauber und belegt Spieler mit einem Fluch, durch den Heilzauber stattdessen Schaden verursachen. Stoppt die Heilung beim Fluch und setzt sie erst nach der Entfernung fort."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37083 = "Teich der Albträume"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37083 =
+        "Erzeugt Teiche, die wiederholt Schattenschaden verursachen. Haltet euch zwischen den Einsätzen von Gebrüll des Schreckens von ihnen fern."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Gebrüll des Schreckens"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
+        "Ursol versetzt Gegner in Furcht und verursacht Schaden über Zeit. Berührt beim Beginn des Zaubers kurz einen Teich der Albträume und tretet dann wieder heraus."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Gegenwart des Wilden Gottes"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
+        "Bei etwa 30 % Gesundheit wird Ursol immun und greift nicht mehr an. Wechselt zu den ankommenden Ursaschrecken. Tankt sie mit dem Gesicht vom Schlachtzug weg und beseitigt Überlebende, sobald Ursol wieder verwundbar ist."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37089 = "Segen des Bärengottes"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37089 =
+        "Etwa 30 Sekunden nach Beginn der Zwischenphase erhält der Schlachtzug einen Segen. Er erhöht den verursachten Schaden um 30 %, verringert den erlittenen Schaden um 15 % und stellt regelmäßig Gesundheit wieder her. Der Segen bleibt nach Ursols Rückkehr bestehen."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_29481 = "Ursaschrecken"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_29481 =
+        "Fangt die Bären bei ihrem Erscheinen ab und richtet ihre Frontalangriffe vom Schlachtzug weg."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37091 = "Verderbter Schwung"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37091 =
+        "Verursacht Schattenschaden in einem frontalen Kegel. Dreht den Ursaschrecken vom Schlachtzug weg."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37090 = "Blick in die Leere"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37090 =
+        "Ein Ursaschrecken entzieht Mana und verursacht Schattenschaden abhängig von der entzogenen Menge."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37085 = "Fixieren"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37085 =
+        "Albtraumdämonen verfolgen vor und nach der Zwischenphase ein Ziel. Entfernt euch von einem Dämon, der euch fixiert."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37086 = "Besessenheit"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37086 =
+        "Der Albtraumdämon übernimmt die Kontrolle über einen Spieler. Der Spieler bewegt sich schneller und erleidet weniger Schaden."
+
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36837 = "Dolch der Bestie"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36837 =
+        "Weicht in der Albtraumphase den Schneisen der Klingen aus."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36825 = "Flammen der Läuterung"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36825 =
+        "Verbrennt markierte Spieler. Beim Ablauf explodiert der Effekt und versetzt Ziele in der Nähe in Furcht. Verteilt euch vor dem Ablauf."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36759 = "Spirale des Höllenfeuers"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36759 =
+        "Der betroffene Spieler erleidet Feuerschaden, sobald er oder ein naher Verbündeter Schaden erleidet. Entfernt euch von der Gruppe."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36833 = "Satyrfluch"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36833 =
+        "Spieler im Albtraumeffekt können unter Gedankenkontrolle geraten."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36840 = "Albtraumstoß"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36840 =
+        "Fügt Gegnern in der Nähe Schaden zu und stößt sie zurück."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36838 = "Besudelte Klinge"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36838 =
+        "Erhöht den körperlichen Schaden, den das Ziel erleidet."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36832 = "Albtraumabsorption"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36832 =
+        "Absorbiert 300.000 Schaden und macht Peroth'arn immun gegen Entwaffnen. Brecht den Schild mit Schaden und entwaffnet ihn, sobald er verwundbar ist."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_60684 = "Foulheart-Manipulatoren"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_60684 =
+        "Fangt die Manipulatoren bei ihrem Erscheinen ab und teilt für jede Kanalisierung von Verlockende Macht eine Unterbrechung ein."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36827 = "Verlockende Macht"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36827 =
+        "Kanalisiert eine Bezauberung auf das Ziel. Unterbrecht die Kanalisierung, um die Gedankenkontrolle zu beenden."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36830 = "Zerreißende Dunkelheit"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36830 =
+        "Schleudert ein Geschoss auf das Ziel, das Schattenschaden verursacht."
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36831 = "Energieentladung"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36831 =
+        "Wenn ein Manipulator stirbt, setzt er Energie frei, die das Bewegungstempo naher Spieler erhöht."
+
+    -- TH Loot
+    IJ_LOOT_NAME_33335 = "Ritueller Kopfschmuck"
+    IJ_LOOT_NAME_33336 = "Ritueller Mantel"
+    IJ_LOOT_NAME_33337 = "Rituelle Tunika"
+    IJ_LOOT_NAME_33338 = "Rituelle Handschuhe"
+    IJ_LOOT_NAME_33339 = "Rituelle Gamaschen"
+    IJ_LOOT_NAME_33340 = "Rituelle Stiefel"
+    IJ_LOOT_NAME_42306 = "Verderbter Balg von Ursol"
+
     IJ_QUEST_NAME_4735 = "Eiersammlung"
     IJ_QUEST_OBJECTIVE_4735 = "Bringt 8 gesammelte Dracheneier und das Kollektronic-Modul zu Tinkee Steamboil bei Flame Crest in den Brennenden Steppen."
     IJ_QUEST_NAME_41976 = "Auf der Suche nach Taurenrelikten"
@@ -7929,4 +9534,523 @@ if GetLocale() == "deDE" then
     IJ_NPC_NAME_63019 = "Shovu"
     IJ_QUEST_NAME_2041 = "Sprich mit Shoni"
     IJ_QUEST_OBJECTIVE_2041 = "Sprecht mit Shoni dem Shilent in Sturmwind."
+
+    -- Encounter mechanics follow-up
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Ausgeburt von Incindis"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 =
+        "Zwei kleine Gegner schlüpfen, einer aus jedem kleinen Ei. Fangt sie direkt nach dem Schlüpfen ab."
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "Flammenhautincendosaurier"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 =
+        "Ein großer Gegner schlüpft aus dem großen Ei. Tankt ihn abseits der Gruppe, um den Schaden seiner Aura zu begrenzen."
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "Zorn des Wächters"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 =
+        "Medivh erhält Stapel von Zorn des Wächters. Achtet auf Medivhs Furor, der sein Zaubertempo erhöht."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "Gegenzauber"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 = "Unterbricht den Zauber eines Spielers und sperrt dessen Zauberschule für 15 Sekunden."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "Arkane Explosion"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 =
+        "Fügt Spielern in der Nähe des Manageists Arkanschaden zu. Haltet die Gegner von der Gruppe fern."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "Manageister"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 =
+        "Drei Manageister schließen sich Moam in der Steinform an. Fangt sie ab oder kontrolliert sie, während der Schlachtzug Moams Mana entzieht."
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Steinform: Aufladen"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
+        "In einem längeren Kampf erstarrt Moam zu Stein, stellt seine Angriffe ein und regeneriert Mana. Entzieht ihm weiterhin Mana und kümmert euch um die Manageister."
+
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 =
+        "Bei 50% Gesundheit versetzt Velthelaxx Spieler in der Nähe in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 =
+        "Bei 20% Gesundheit greift Velthelaxx schneller an und verursacht mehr körperlichen Schaden."
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "Heulen des Schreckens"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_11314 =
+        "Rufen Sie ein Totem ein, das explodiert und Feuerschäden an die nahe gelegenen Spieler verursacht."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_12557 =
+        "Frost beschädigt einen Vorderkegel und verlangsamt die betroffenen Spieler."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13323 =
+        "Verwandelt einen Spieler in ein Schaf. Das Schaf kann weder angreifen noch Zauber wirken. Schaden beendet den Effekt."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13809 =
+        "Es stellt eine Falle, die Spieler verlangsamt, die in das betroffene Gebiet gelangen."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13878 = "Fügt einem Spieler Feuerschaden zu."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_15786 = "Er ruft ein Totem ein, das die Spieler in der Nähe verlangsamt."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17138 = "Heilt einen verletzten Verbündeten."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17273 =
+        "Wirft einen großen Feuerball, der sofort und im Laufe der Zeit Brandschäden verursacht."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17547 =
+        "Fügt Theldrens Ziel körperlichen Schaden zu und verringert dessen erhaltene Heilung."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_18399 =
+        "Brennschäden in einer Gegend verursacht und Flammen hinterlässt, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_19134 =
+        "Theldren erschreckt sein aktuelles Ziel und schickt nahegelegene Spieler zur Flucht."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20697 = "Sie schützt einen Verbündeten und absorbiert die Schäden."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20735 =
+        "Schießt einen Volley auf einen Spieler und seine nahe gelegenen Verbündeten."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20902 = "Er schießt einen starken Schuss auf einen Spieler in Reichweite."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_21401 = "Frost beschädigt und verlangsamt die Bewegung des Ziels."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_22911 =
+        "Theldren belastet einen Spieler in Reichweite, verursacht körperliche Schäden und stört ihn kurz."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_23895 =
+        "Wird eine Heilung im Laufe der Zeit auf einen Verbündeten angewendet."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27618 =
+        "Kanalisiert einen Blizzard, der Spielern im Zielgebiet Frostschaden zufügt. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27673 = "Lefty verursacht seinem Ziel eine potenziell tödliche Wunde."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_5384 =
+        "Malgen stellt kurz den Tod vor, stellt dann eine Frost-Fall und nimmt den Kampf wieder an."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_malgen = "Malgen bringt sein Haustier Gnashjaw in den Kampf."
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_11314 = "Totem der Feuernova"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_12557 = "Kältekegel"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13323 = "Verwandlung"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13809 = "Frostfalle"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13878 = "Versengen"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_15786 = "Totem der Erdbindung"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17138 = "Blitzheilung"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17273 = "Pyroschlag"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17547 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_18399 = "Flammenstoß"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_19134 = "Drohruf"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20697 = "Machtwort: Schild"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20735 = "Mehrfachschuss"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20902 = "Gezielter Schuss"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_21401 = "Frostschock"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_22911 = "Sturmangriff"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_23895 = "Erneuerung"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27618 = "Schneesturm"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27673 = "Herzsprengtechnik der fünf dicken Finger"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_5384 = "Totstellen"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_korv = "Korv"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_lefty = "Lefty"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_malgen = "Malgen Langspeer"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_snokh = "Snokh Schwarzrücken"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_theldren = "Theldren"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_vajashni = "Va'jashni"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_volida = "Volida"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_12493 = "Verflucht das Ziel und verringert den körperlichen Schaden."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13323 =
+        "Verwandelt einen Spieler in ein Schaf. Das Schaf kann weder angreifen noch Zauber wirken. Schaden beendet den Effekt."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13747 = "Verlangsamt die Bewegung und begleitet Angriffe."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13787 = "Erhöht Anub'shiahs Rüstung, Schattenwiderstand und Gesundheit."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_14331 =
+        "Verursacht das Ziel zu bluten für körperliche Schäden im Laufe der Zeit."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15245 =
+        "Wirft mehrere Bolzen, die Schatten Schäden an die nahe gelegenen Spieler verursachen."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15254 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Arkanschaden."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15453 = "Fügt Spielern in der Nähe Arkanschaden zu."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15470 = "Verflucht Spieler, verlangsamt ihre Zaubersprüche."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15471 =
+        "Er verwurzelt einen Spieler, verlangsamt seine Mitstreit-Angriffe und verhindert, dass er Zaubersprüche auswirft."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15472 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15474 = "Deckt die nahe gelegenen Spieler in Netzwerken und verwurzelt sie."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15475 =
+        "Vergiftet Spieler in der Nähe und fügt ihnen sofort und im Verlauf der Zeit Naturschaden zu."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15589 = "Fügt Spielern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15708 =
+        "Fügt dem Ziel körperlichen Schaden zu und verringert dessen erhaltene Heilung."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_21049 =
+        "Nach fast 50% Gesundheit erhöht sich Gorosh seine Angriffsgeschwindigkeit."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_3609 = "Vergiftet und stört einen Spieler."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_6524 = "Stört die Spieler mit einem Zittern."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_7121 = "Shields Eviscerator, was ihn für kurze Zeit gegen Magie immun macht."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_8269 =
+        "Fast 50% gesund, Grizzle greift schneller an und verursacht mehr körperliche Schäden."
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_12493 = "Fluch der Schwäche"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13323 = "Verwandlung"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13747 = "Verlangsamen"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13787 = "Dämonenrüstung"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_14331 = "Heimtückisches Verwunden"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15245 = "Schattenblitzsalve"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15254 = "Arkanblitz"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15453 = "Arkane Explosion"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15470 = "Fluch der Sprachen"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15471 = "Umhüllendes Netz"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15472 = "Schattenblitz"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15474 = "Netzexplosion"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15475 = "Unheilvolles Gift"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15589 = "Wirbelwind"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15708 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_21049 = "Blutdurst"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_3609 = "Lähmendes Gift"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_6524 = "Bodenbeben"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_7121 = "Antimagischer Schild"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_8269 = "Wutanfall"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_anubshiah = "Anub'shiah"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_eviscerator = "Ausweider"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_gorosh = "Gorosh der Derwisch"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_grizzle = "Grizzle"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_hedrum = "Hedrum der Krabbler"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_okthor = "Ok'thor der Zerstörer"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_12544 =
+        "Erhöht Seeth'rels Rüstung und kühlt Feinde ab, die ihn im Kampf treffen."
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_15582 = "Körperliche Schäden, wenn Dope'rel von hinten angreift."
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_22766 = "Dope'rel schleicht vor dem Kampf. Dabei bewegt er sich langsamer."
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "Frostrüstung"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "Meucheln"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "Schleichen"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "Körperliche Schäden anrichten und das Ziel zurückschlagen."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "Wird eine Heilung im Laufe der Zeit."
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "Wegschlagen"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "Schlag"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "Verjüngung"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 =
+        "Hält einen Spieler fest und fügt ihm im Laufe der Zeit Naturschaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Naturschaden."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 =
+        "Er heilt einen Verbündeten sofort und heilt sie im Laufe der Zeit weiter."
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "Wucherwurzeln"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "Zorn"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "Nachwachsen"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 =
+        "Brennschäden in einer Gegend verursacht und Flammen hinterlässt, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "Fügt dem Ziel und Spielern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "Flammenstoß"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "Schattenblitz"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "Spalten"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 =
+        "Vergiftet einen Spieler, verursacht im Laufe der Zeit Naturschaden und verlangsamt seine Bewegung und seine Nahkampfangriffe."
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "Finsterer Stoß"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "Giftiger Stich"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 =
+        "Beide Wächter können nahe Spieler festhalten und ihnen im Laufe der Zeit Naturschaden zufügen."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Naturschaden."
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "Wucherwurzeln"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "Zorn"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 =
+        "In Satyrgestalt kann sich Alzzin mit Dornen umgeben, die Nahkampfangreifern Naturschaden zufügen."
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "Dornen"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 =
+        "Frost beschädigt die Spieler in der Nähe, schlägt sie zurück und entwaffnet sie."
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "Springflut"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "Schießt einen Schuss, der körperliche Schäden verursacht."
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "Schießen"
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 =
+        "Bei niedriger Gesundheit bewegt sich Kreeg schneller und kann die Bedrohung zurücksetzen. Der Tank sollte ihn wieder an sich binden."
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "Betrunkene Wut"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 =
+        "Fügt körperlichen Schaden zu und verringert die vom Ziel erhaltene Heilung für 5 Sek. um 50%."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "Fügt dem Ziel und Spielern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers =
+        "Unter 50% Gesundheit ruft Krombruch zwei Gordokhäscher zu Hilfe. Der Tank sollte sie bei ihrer Ankunft abfangen."
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "Gordokhäscher"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "Spalten"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "Häscher rufen"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52042 =
+        "Er übernimmt vorübergehend die Kontrolle über einen Spieler und verlangsamt die Angriffe."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52044 =
+        "Bei 50% Gesundheit betäubt sich Zuluhed kurz selbst. Anschließend wirkt er Geschwächte Seele und stärkt sich."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52045 =
+        "Verringert die Stärke und Größe der nahe gelegenen Spieler nach Withering Soul."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52046 =
+        "Zuluhed wächst größer und greift schneller an, bewegt sich aber langsamer."
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52042 = "Seelenbeherrschung"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52044 = "Verdorrende Seele"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52045 = "Geschwächte Seele"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52046 = "Ermächtigte Seele"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15038 =
+        "Er ruft ein Totem ein, das wiederholt einen nahe gelegenen Spieler mit Brandschäden angreift."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15786 =
+        "Er ruft ein Totem ein, das die Spieler in der Nähe regelmäßig verlangsamt."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_6041 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Naturschaden."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_8264 = "Ein Lava-Spout-Totem, das mit Feuer die nächsten Spieler beschädigt."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_930 = "Verursacht Naturschaden und springt auf Spieler in der Nähe über."
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15038 = "Versengendes Totem"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15786 = "Totem der Erdbindung"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_6041 = "Blitzschlag"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_8264 = "Totem der Lavafontäne"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_930 = "Kettenblitzschlag"
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_EFFECT_8715 =
+        "Bei 50% Gesundheit versetzt Gowlfang nahe Spieler in Furcht und setzt die Bedrohung zurück. Der Tank muss ihn wieder an sich binden."
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_NAME_8715 = "Furchterregendes Heulen"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_13884 =
+        "Vergiftet einen Spieler, fügt ihm im Laufe der Zeit Naturschaden zu und senkt seine Stärke und Beweglichkeit."
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_22595 = "Fügt Spielern in der Nähe des Einschlags Naturschaden zu."
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_13884 = "Siechendes Gift"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_22595 = "Giftschock"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_3815 =
+        "Vergiftet Spieler im betroffenen Bereich und fügt ihnen im Laufe der Zeit Naturschaden zu."
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_5416 =
+        "Sticht einen Spieler und verursacht sofort sowie im Laufe der Zeit Naturschaden."
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_3815 = "Giftwolke"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_5416 = "Giftstachel"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_12734 =
+        "Das verursacht körperliche Schäden an den Spielern in der Nähe und stört sie."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_3574 =
+        "Erhöht die Rüstung des Slagfist Destroyer und verlangsamt seine Bewegung."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_6864 =
+        "Vergrößert den physischen Schaden des Slagfist Destroyer und verlangsamt seine Bewegung."
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_12734 = "Bodenzerkracher"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_3574 = "Felsenhaut"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_6864 = "Steinkraft"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_11711 =
+        "Verflucht einen Spieler, der im Laufe der Zeit Schattenschäden verursacht."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_17311 =
+        "Kanalisiert einen Zauber, der einem Spieler Schattenschaden zufügt und seine Bewegung verlangsamt."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_22884 = "Versetzt Spieler in der Nähe in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_11711 = "Fluch der Pein"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_17311 = "Gedankenschinden"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_22884 = "Psychischer Schrei"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_13444 = "Verringert die Rüstung des Ziels. Der Effekt ist stapelbar."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_15588 =
+        "Fügt nahen Spielern Naturschaden zu und verlangsamt ihre Bewegung und ihre Nahkampfangriffe."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_16095 =
+        "Verursacht das Ziel zu bluten, was im Laufe der Zeit körperliche Schäden verursacht."
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_13444 = "Rüstung zerreißen"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_15588 = "Donnerknall"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_16095 = "Heimtückisches Verwunden"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_10452 = "Bewältigt die Brandschäden und erhöht die Brandschäden des Ziels."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_18958 = "Schäden durch Feuer und reduziert den Feuerwiderstand des Ziels."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_6725 =
+        "Brennschäden in einer Gegend verursacht und Flammen hinterlässt, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_10452 = "Flammenpuffer"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_18958 = "Flammenpeitsche"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_6725 = "Flammensäule"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_12882 =
+        "Schlägt seine Flügel und schlägt die Spieler in einem frontalen Kegel zurück."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_16396 = "Atmet Feuer in einem frontalen Kegel."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_52249 =
+        "Solange die Verzauberer des Drachenmals Searistrasz schützen, erleidet er erheblich weniger Schaden. Besiegt zuerst die Verzauberer."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_8401 =
+        "Wirft einen Feuerball, der sofort und im Laufe der Zeit Schäden durch Feuer verursacht."
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_12882 = "Flügelschlag"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_16396 = "Flammenatem"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_52249 = "Verzaubernde Flammen"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_8401 = "Feuerball"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_11671 =
+        "Celia setzt einen Debug ein, der Schattenschäden im Laufe der Zeit verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_13021 =
+        "Sowohl Celia als auch Mortimer können Feuerschäden an nahegelegene Spieler verursachen und ihre Bewegung verlangsamen."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_20924 =
+        "Mortimer weiht den Boden unter sich und verursacht im Laufe der Zeit Schäden an den Spielern, die in der Nähe bleiben."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2495 = "Mortimer schlägt das Ziel für Schaden."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_25309 =
+        "Celia verbrennt einen Spieler mit Brandschäden sofort und im Laufe der Zeit."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2767 =
+        "Celia setzt einen Debug ein, der Schattenschäden im Laufe der Zeit verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_11671 = "Verderbnis"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_13021 = "Druckwelle"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_20924 = "Weihe"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2495 = "Heiliger Schlag"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_25309 = "Opfern"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2767 = "Schattenwort: Schmerz"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_celia = "Celia"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_mortimer = "Mortimer"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_11711 =
+        "Verflucht einen Spieler, der im Laufe der Zeit Schattenschäden verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_17620 =
+        "Entleert die Gesundheit eines Spielers im Laufe der Zeit und heilt Genn."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_21551 =
+        "Fügt körperlichen Schaden zu und verringert die vom Ziel erhaltene Heilung."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_22678 = "Versetzt einen Spieler in Furcht und lässt ihn fliehen."
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_11711 = "Fluch der Pein"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_17620 = "Blutsauger"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_21551 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_22678 = "Furcht"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_13608 =
+        "Werft ein Netz, das körperliche Schäden verursacht und das Ziel an Ort und Stelle verwurzelt."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_2643 = "Feuer auf mehrere Spieler und körperliche Schäden."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_8413 = "Fügt einem Spieler Feuerschaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_13608 = "Hakennetz"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_2643 = "Mehrfachschuss"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_8413 = "Feuerschlag"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_11660 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_5484 = "Versetzt Spieler in der Nähe in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_11660 = "Schattenblitz"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_5484 = "Heulen des Schreckens"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_10945 = "Fügt einem Spieler Schattenschaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_13019 =
+        "Fügt Spielern in der Nähe Feuerschaden zu und verlangsamt ihre Bewegung."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_6060 = "Fügt einem Gegner Heiligschaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_8402 =
+        "Wirft einen Feuerball, der sofort und im Laufe der Zeit Schäden durch Feuer verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_10945 = "Gedankenschlag"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_13019 = "Druckwelle"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_6060 = "Göttliche Pein"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_8402 = "Feuerball"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_11574 =
+        "Verursacht das Ziel zu bluten, was im Laufe der Zeit körperliche Schäden verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_12540 =
+        "Fügt dem Ziel Schaden zu und setzt es kurz außer Gefecht. Weiterer Schaden beendet den Effekt."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_15583 =
+        "Verursacht das Ziel zu bluten, was im Laufe der Zeit körperliche Schäden verursacht."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_5277 = "Das erhöht Dustivan's Wahrscheinlichkeit, auszuweichen."
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_11574 = "Verwunden"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_12540 = "Solarplexus"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_15583 = "Blutung"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_5277 = "Entrinnen"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_11605 = "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_17142 =
+        "Feuer beschädigt einen Spieler und verbrennt ihn mit der Zeit weiter."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_8380 = "Verringert die Rüstung des Ziels. Der Effekt ist stapelbar."
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_11605 = "Zerschmettern"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_17142 = "Heiliges Feuer"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_8380 = "Rüstung zerreißen"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_14266 = "Fügt dem Ziel körperlichen Schaden zu."
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "Verringert die Rüstung des Ziels."
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "Raptorstoß"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "Rüstung durchstechen"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 =
+        "Schleudert Gift auf einen Spieler und verursacht sofort sowie im Laufe der Zeit Naturschaden."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 =
+        "Schleudert Gift auf Spieler in der Nähe und verursacht sofort sowie im Laufe der Zeit Naturschaden."
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "Giftblitz"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "Giftblitzsalve"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_12096 = "Versetzt einen Spieler in Furcht und lässt ihn fliehen."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_17715 =
+        "Kanalisiert einen Schatten-Effekt, der die Spieler im betroffenen Bereich regelmäßig schädigt und verlangsamt."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18099 =
+        "Frost beschädigt die Spieler in der Nähe, schlägt sie zurück und verlangsamt sie."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18763 =
+        "Befriert einen Spieler, beeindruckt ihn und verursacht Frost Schäden im Laufe der Zeit."
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_12096 = "Furcht"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_17715 = "Verzehrende Schatten"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18099 = "Frostschocknova"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18763 = "Einfrieren"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_25052 = "Spuckt Säure auf einen Spieler und fügt ihm Naturschaden zu."
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_26103 =
+        "Schlägt die Spieler in der Nähe aus, verursacht körperliche Schäden und schlägt sie zurück."
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_25052 = "Säurespucke"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_26103 = "Feger"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_15708 =
+        "Fügt körperlichen Schaden zu und verringert die vom Ziel erhaltene Heilung."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_16867 =
+        "Verflucht die Spieler in der Nähe und verringert die Chance, zu treffen."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_26048 = "Fügt dem Ziel Schattenschaden zu."
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_15708 = "Tödlicher Stoß"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_16867 = "Bansheefluch"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_26048 = "Gedankenschlag"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_10101 = "Körperliche Schäden anrichten und das Ziel zurückschlagen."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_15579 = "Fügt dem Ziel und Spielern in der Nähe körperlichen Schaden zu."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_16727 =
+        "Stürzt den Boden, verursacht körperliche Schäden und beeindruckende Spieler in der Nähe."
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_10101 = "Wegschlagen"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_15579 = "Spalten"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_16727 = "Kriegsdonner"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_15232 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_16431 = "Deckt Alarus in Knochenrüstung, die Schäden absorbiert."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_17738 =
+        "Verflucht einen Spieler und verwandelt ihn in eine umherirrende Ratte, die nahen Verbündeten regelmäßig Schaden zufügt. Der Verwandelte kann weder angreifen noch Zauber wirken."
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_15232 = "Schattenblitz"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_16431 = "Knochenrüstung"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_17738 = "Fluch der Seuchenratte"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_12252 = "Wurzel-Spieler in einem frontalen Kegel mit Netzwerken."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_19469 =
+        "Vergiftet einen Spieler, übernimmt vorübergehend die Kontrolle über ihn und fügt ihm im Laufe der Zeit Naturschaden zu."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_3609 = "Vergiftet und stört einen Spieler."
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_12252 = "Netzspray"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_19469 = "Geist vergiften"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609 = "Lähmendes Gift"
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 =
+        "Verflucht die Spieler in der Nähe und verringert die Chance, zu treffen."
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "Bansheefluch"
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_EFFECT_3393 = "Entzieht dem Ziel Gesundheit und heilt damit Dagar."
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_NAME_3393 = "Fleisch verzehren"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_10101 = "Körperliche Schäden anrichten und das Ziel zurückschlagen."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11433 =
+        "Erschafft einen Bereich, der regelmäßig Schattenschaden verursacht. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11660 =
+        "Schleudert einen Zauberblitz auf einen Spieler und verursacht Schattenschaden."
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_10101 = "Wegschlagen"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11433 = "Tod & Verfall"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11660 = "Schattenblitz"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_13704 = "Versetzt Spieler in der Nähe in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_22574 = "Fügt dem Ziel Schattenschaden zu."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_47386 =
+        "Kanalisiert einen Zauber, der einem Spieler Schattenschaden zufügt und seine Bewegung verlangsamt."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_7713 = "Verflucht die Spieler in der Nähe und verringert ihre Attribute."
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_13704 = "Psychischer Schrei"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_22574 = "Dunkler Schlag"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_47386 = "Gedankenschinden"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_7713 = "Klagende Tote"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_11990 =
+        "Kanalisiert einen Feuerregen, der Spielern im Zielgebiet Schaden zufügt. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_17631 =
+        "Verursacht Schattenschäden für die Spieler in der Nähe, schlägt sie zurück und verbrennt Mana."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_18270 =
+        "Infiziert einen Spieler und verursacht sofort sowie im Laufe der Zeit Naturschaden."
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_11990 = "Feuerregen"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_17631 = "Klage der Seelen"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_18270 = "Dunkle Seuche"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_16497 =
+        "Wirft eine Bombe, die die Spieler im Zielgebiet beschädigt und stört."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_20299 = "Fügt Spielern in einem Kegel vor dem Zauberwirker Naturschaden zu."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_52422 = "Schlägt das Ziel mit einem Blitzschlag."
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_16497 = "Betäubungsbombe"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_20299 = "Gegabelter Blitz"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_52422 = "Blitzschlag"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_10159 =
+        "Frost beschädigt einen Vorderkegel und verlangsamt die betroffenen Spieler."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_30093 =
+        "Kanalisiert einen Blizzard, der im Zielgebiet regelmäßig Frostschaden verursacht. Verlasst den betroffenen Bereich."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_44100 =
+        "Bei 50% Gesundheit beschwört Theodorus einen Elementar, der in den Kampf eingreift."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_8406 = "Frost beschädigt und verlangsamt die Bewegung des Ziels."
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_10159 = "Kältekegel"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_30093 = "Schneesturm"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_44100 = "Elementar beschwören"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_8406 = "Frostblitz"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_11829 =
+        "Brennschäden in einer Gegend verursacht und Flammen hinterlässt, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_15859 =
+        "Er übernimmt vorübergehend die Kontrolle über einen Spieler und verlangsamt die Angriffe."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_27641 = "Versetzt betroffene Spieler in Furcht und lässt sie fliehen."
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_11829 = "Flammenstoß"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_15859 = "Gedankenkontrolle"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_27641 = "Furcht"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44041 =
+        "Körperliche Schäden an einem Spieler innerhalb der Strecke und schlägt ihn zurück."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44042 =
+        "Eldermaw heilt im Laufe der Zeit und gewinnt Rüstung und magischen Widerstand während des Call of the Primordial."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44043 =
+        "Bei 50% Gesundheit ruft Eldermaw Krokilisken in den Kampf und beginnt sich zu regenerieren. Fangt die Krokilisken bei ihrer Ankunft ab."
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44041 = "Schwanzhieb"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44042 = "Urtümliche Regeneration"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44043 = "Ruf des Urtümlichen"
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_EFFECT_44050 =
+        "Infiziert nahe Spieler mit einer Krankheit, die im Laufe der Zeit Naturschaden verursacht."
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_NAME_44050 = "Fauler Schimmel"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_21070 =
+        "Erschafft eine Wolke, die Spielern im Inneren im Laufe der Zeit Naturschaden zufügt."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_6907 =
+        "Er erkrankt einen Spieler, verlangsamt seine Bewegung und begleitet seine Angriffe."
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_21070 = "Giftwolke"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_6907 = "Verseuchter Schleim"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_11712 =
+        "Ich halte einen Spieler für verflucht und verursache Schattenschaden im Laufe der Zeit."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_6789 =
+        "Ighal'for verursacht Schattenschäden, fürchtet kurz einen Spieler und heilt sich."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8423 =
+        "Ighal'for verursacht Brandschäden in einer Gegend und hinterlässt Flammen, die weiterhin Spieler verbrennen, die im Inneren bleiben."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8734 =
+        "Unter 25% Gesundheit wird Ighal'for unangreifbar und kanalisiert einen Zauber am Altar. Bekämpft die Wellen von Netherwichteln, bis Mergothid eingreift und Ighal'for wieder angreifbar wird."
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_11712 = "Fluch der Pein"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "Todesmantel"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "Flammenstoß"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "Tiefschwarze Kanalisierung"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603 = "Fügt Spielern in der Nähe Schattenschaden zu."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111 =
+        "Vergiftet das Ziel, verringert seine Rüstung und fügt ihm im Laufe der Zeit Naturschaden zu."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840 =
+        "Wenn die Betäubung bei der Explosion noch aktiv ist, explodiert der eingesponnene Spieler und stirbt. Dabei entstehen eine schädliche Giftwolke und vier junge Neruber. Verlasst die Giftwolke und fangt die jungen Neruber ab."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053 =
+        "Vergiftet Spieler in der Nähe und fügt ihnen sofort und im Verlauf der Zeit Naturschaden zu."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407 =
+        "Wenn der Aufseher stirbt, gibt er einen Volley frei, der Schatten Schäden an die nahe gelegenen Spieler anrichtet."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484 =
+        "Fesselt und betäubt den am weitesten entfernten Spieler in Reichweite. Ist das Netz bei der Explosion noch aktiv, stirbt dieser Spieler."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603 = "Schattenschock"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111 = "Ätzendes Gift"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840 = "Giftwolke"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053 = "Giftspucke"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407 = "Schattenblitzsalve"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484 = "Netzspray"
 end

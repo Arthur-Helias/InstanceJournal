@@ -297,7 +297,7 @@ WC.Bosses = {
             [2] = {IJDB.I[6446], DropChance = 25}, 
             [3] = {IJDB.I[10412], DropChance = 25}, 
             [4] = {IJDB.I[80709], DropChance = 25}, 
-            [5] = {IJDB.I[23800], DropChance = 1},
+            [5] = {IJDB.I[23800], DropChance = 0.2},
             [6] = {IJDB.I[2190], DropChance = 50},
             [7] = {IJDB.I[2189], DropChance = 50}
         }

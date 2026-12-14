@@ -183,7 +183,7 @@ SV.Bosses = {
         -- OctoWoW logs show this spell set; the database NPC page still lists the former abilities.
         Abilities = {
             [1] = {
-                -- TODO: Confirm the Bloodlust buff is applied; casts appear in OctoWoW logs without its aura.
+                -- Health thresholds are from Tortoise. OctoWoW logs show casts without the aura.
                 Id = "23951",
                 Icon = "Spell_Nature_BloodLust",
                 Name = IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23951,
@@ -191,6 +191,7 @@ SV.Bosses = {
                 Flags = {IMAF.Magic}
             },
             [2] = {
+                -- OctoWoW logs confirm the target switch. The destination and threat reset are from Tortoise.
                 Id = "7141",
                 Icon = "Spell_Magic_LesserInvisibilty",
                 Name = IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_7141,
@@ -205,6 +206,7 @@ SV.Bosses = {
                 Flags = {IMAF.Magic}
             },
             [4] = {
+                -- The threshold and recasts are from Tortoise. OctoWoW logs confirm casts at low health.
                 Id = "9632",
                 Icon = "Ability_Whirlwind",
                 Name = IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_9632,

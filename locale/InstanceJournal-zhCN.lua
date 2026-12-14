@@ -165,6 +165,7 @@ if GetLocale() == "zhCN" then
     IJ_NOTES_YAUJ = "亚尔基公主必须最后被击杀。"
     IJ_NOTES_EMP = "达格兰·索瑞森大帝必须最后被击杀。"
     IJ_NOTES_TRIBUTE = "仅在完美贡品中掉落。"
+    IJ_NOTES_UNSTABLELANTERN = "由影牙城堡马厩中的 Fel Steed 或 Shadow Charger 掉落。显示的概率按每匹马计算。"
     IJ_NOTES_BURNINGBLADEGRIMOIRE = "由怒焰裂谷内的火刃术士掉落。"
 
     -- Challenges
@@ -509,13 +510,14 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_SV_BOSS_NAME_80851 = "沃肯·冷刃"
     IJ_DB_DUNGEON_SV_BOSS_STORY_80851 = "沃尔坎·残酷之刃 (沃肯·冷刃) 是燃烧之刃氏族的成员。他以致命的技巧进行战斗，寻求自由并对所有反对他的人进行复仇。"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23951 = "嗜血"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 = "使近战攻击速度提高60%，持续15秒。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23951 = "沃尔坎可在生命值降至70%、40%和10%时施放此技能。该效果使近战攻击速度提高60%，持续15秒。效果出现后将其驱散。"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_7141 = "简单传送"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 = "传送并转而攻击另一个目标。\n\n坦克应准备嘲讽首领，重新控制其攻击目标。"
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_7141 = "沃尔坎传送到另一名玩家身后，重置仇恨并攻击该玩家。\n\n坦克应准备嘲讽首领，重新控制其攻击目标。"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_23931 = "雷霆一击"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_23931 = "对10码内的敌人造成自然伤害，使其近战攻击间隔延长100%，移动速度降低60%，持续10秒。\n\n驱散此魔法效果。"
     IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_NAME_9632 = "剑刃风暴"
-    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 = "引导攻击附近敌人，每3秒造成一次物理伤害，最多持续9秒。\n\n剑刃风暴期间远离首领。"
+    IJ_DB_DUNGEON_SV_BOSS_80851_ABILITY_EFFECT_9632 =
+        "生命值降至5%或更低时，沃尔坎可反复引导剑刃风暴，直至被击败。每次施法最多持续9秒，每3秒对附近的敌人造成一次物理伤害。\n\n剑刃风暴期间远离首领。"
     IJ_DB_DUNGEON_SV_BOSS_NAME_93107 = "阿克提阿斯"
     IJ_DB_DUNGEON_SV_BOSS_STORY_93107 =
         "阿克提拉斯诞生于玛里苟斯将自身法力注入诺森德寒冰的一次实验，是一块拥有意识、蕴含不稳定魔法的水晶。暴风城的法师发现了它，在它的力量接连引发事故后，将其封存在地牢深处。他们并不知道水晶拥有自己的意志，带入城中的危险最终使守卫陷入疯狂，也将地牢变成了充斥癫狂的长廊。"
@@ -572,6 +574,8 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_83570 = "技巧：剑下亡魂"
 
     -- Deadmines
+    IJ_LOOT_NAME_107 = "迪菲亚长弓"
+    IJ_LOOT_NAME_108 = "破烂的迪菲亚外衣"
     IJ_DB_DUNGEON_DEADMINES_NAME = "死亡矿井"
     IJ_DB_DUNGEON_DEADMINES_STORY =
         "死亡矿井曾经是人类土地上最大的黄金生产中心，但在第一次战争期间部落夷平暴风城后，死亡矿井就被废弃了。现在迪菲亚兄弟会已经占据了住所，并将黑暗的隧道变成了他们的私人圣所。有传言说，盗贼们征召了聪明的妖精来帮助他们在矿井底部建造一些可怕的东西——但这可能是什么仍然不确定。有传言说，进入死亡矿井的道路位于安静、低调的月溪村。"
@@ -740,7 +744,7 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_18328 = "破胆怒吼"
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_18328 = "使20码内敌人的移动速度降低60%，持续60秒。"
     IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_NAME_28131 = "激怒"
-    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 = "造成的伤害提高25%，攻击速度提高40%。\n\n治疗应准备应对坦克受到的额外伤害。"
+    IJ_DB_DUNGEON_BM_BOSS_65113_ABILITY_EFFECT_28131 = "生命值降至约35%时，造成的伤害提高25%，攻击速度提高40%。\n\n治疗应准备应对坦克受到的额外伤害。"
     IJ_DB_DUNGEON_BM_BOSS_NAME_61575 = "埃皮达姆"
     IJ_DB_DUNGEON_BM_BOSS_STORY_61575 =
         "随着沼泽内的时间异常加剧，来自跨越时间界限的生物被吸引到冲突中。埃皮达姆是无限意志的预兆，利用其扭曲现实的力量吸取沼泽的精华，并显现出困扰破碎时间线的腐化之沙。"
@@ -786,6 +790,8 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19777 = "打击一个目标，造成暗影伤害。"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_11433 = "死亡凋零"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_11433 = "引导法术，对选定区域内的敌人每2秒造成一次暗影伤害，最多持续10秒。\n\n打断施法，并离开受影响区域。"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_19280 = "噬灵瘟疫"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_19280 = "使一名玩家染病，在24秒内持续造成暗影伤害，并治疗施法者。"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_65119 = "瓦丝琪女士的回响"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_65119 = "放逐期间召唤的回响。"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_15234 = "闪电箭"
@@ -794,6 +800,8 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_23106 = "造成自然伤害，并跳跃至附近的敌人，最多影响3个目标。"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_20545 = "闪电之盾"
     IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_20545 = "使施法者被20层闪电能量包围，可对近战或远程攻击者造成自然伤害。每次反击消耗一层能量。\n\n驱散此魔法效果。"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_NAME_26550 = "闪电之云"
+    IJ_DB_DUNGEON_BM_BOSS_65116_ABILITY_EFFECT_26550 = "制造一片闪电云，立即造成自然伤害，随后每3秒造成一次伤害，最多持续15秒。离开闪电云。"
     IJ_DB_DUNGEON_BM_BOSS_NAME_65124 = "莫斯哈特"
     IJ_DB_DUNGEON_BM_BOSS_STORY_65124 =
         "黑色沼泽的远古沼泽野兽长期以来对大地的能量非常敏感。莫斯哈特曾经是泥潭的和平保护者，但由于黑暗之门泄漏的时​​间辐射而陷入了原始愤怒的状态。现在，它会猛烈攻击任何扰乱其家园黑暗深处的东西——青铜或无限。"
@@ -1342,7 +1350,7 @@ if GetLocale() == "zhCN" then
 
     IJ_DB_DUNGEON_ZF_BOSS_NAME_10081 = "灰尘怨灵"
     IJ_DB_DUNGEON_ZF_BOSS_STORY_10081 =
-        "灰尘怨灵是祖尔法拉克中一名罕见的沙地巨魔。他携带着沙漠行者藤杖。\n\n据玩家报告，他曾出现在祖穆拉恩的墓地附近、金字塔下方的小屋旁以及加兹瑞拉的水池附近。地图标记以墓地作为参考位置。"
+        "灰尘怨灵是一个在祖尔法拉克中很少遇见的沙地巨魔。他携带着沙漠行者藤条。\n\n据报告，曾有人在祖穆拉恩的墓地、金字塔下方的小屋和加兹瑞拉的水池附近目击到他。"
 
     -- ZF Loot
     IJ_LOOT_NAME_12470 = "沙行者护足"
@@ -2466,7 +2474,7 @@ if GetLocale() == "zhCN" then
         "缴械一名敌人，持续6秒。"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS = "奥兹恩的爪牙"
     IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS =
-        "奥兹恩的爪牙加入战斗并攻击队伍。做好接住它们的准备。"
+        "当奥兹恩的生命值降至约45%时，墙壁会坍塌，他的爪牙随即加入战斗。它们出现后，坦克应立即接住。"
 
     -- Isalien
     IJ_DB_DUNGEON_DME_BOSS_NAME_16097 = "伊萨利恩"
@@ -2865,6 +2873,8 @@ if GetLocale() == "zhCN" then
     IJ_DB_DUNGEON_BRD_BOSS_NAME_9031 = "秩序竞技场"
     IJ_DB_DUNGEON_BRD_BOSS_STORY_9031 =
         "对黑铁矮人犯下的罪行只有一种惩罚：死亡。古老的传统要求罪人在法则之环中与来自艾泽拉斯各地的野蛮生物战斗，付出血的代价。迄今为止，尚不清楚是否有人在这场残酷的考验中幸存下来。"
+    IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPION = "由%s掉落。"
+    IJ_DB_DUNGEON_BRD_LOOT_NOTE_CHAMPIONS = "秩序竞技场的六名勇士均可掉落。"
     IJ_DB_DUNGEON_BRD_BOSS_NAME_9024 = "控火师罗格雷恩"
     IJ_DB_DUNGEON_BRD_BOSS_STORY_9024 =
         "洛雷格兰曾经是大地之环中一位受人尊敬的成员，但他加入暮光之锤邪教的原因对他的前盟友来说仍然是个谜。他最终前往黑石深渊，在那里他突然对著名的黑铁建筑师弗兰克洛恩·福格赖特产生了兴趣。他目前痴迷的目的尚不清楚，但洛雷格兰仍然忠于他的邪教，并且是所有反对者的敌人。"
@@ -4622,6 +4632,7 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_910013 = "先祖布道经文"
     IJ_LOOT_NAME_910015 = "主教的神圣典籍"
     IJ_LOOT_NAME_910081 = "结实的披风"
+    IJ_LOOT_NAME_910082 = "不稳定的灯笼"
     IJ_LOOT_NAME_910083 = "屠夫指环"
     IJ_LOOT_NAME_910084 = "席瓦莱恩的传家宝"
     IJ_LOOT_NAME_910101 = "奥杜的悔恨"
@@ -5114,7 +5125,7 @@ if GetLocale() == "zhCN" then
         "对一个目标造成奥术伤害。"
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_NAME_moonfire = "月火术"
     IJ_DB_DUNGEON_CG_BOSS_92108_ABILITY_EFFECT_moonfire =
-        "对所有玩家造成奥术伤害，并持续造成伤害。"
+        "对一名玩家造成奥术伤害，并持续造成伤害。"
     IJ_DB_DUNGEON_CG_BOSS_NAME_92111 = "欺诈者弗纳克提斯"
     IJ_DB_DUNGEON_CG_BOSS_STORY_92111 = "除了在树林中充满敌意和狡猾的存在之外，欺骗者费内克提斯对学者和冒险家来说仍然是一个谜。"
     IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_bladeflurry = "剑刃乱舞"
@@ -5469,6 +5480,11 @@ if GetLocale() == "zhCN" then
     IJ_LOOT_NAME_58198 = "拆解钩刃"
 
     -- FH
+    IJ_LOOT_NAME_33970 = "霜鬃之怒"
+    IJ_LOOT_NAME_33971 = "狂战士的战斧"
+    IJ_LOOT_NAME_33972 = "坎扎的剥皮刀"
+    IJ_LOOT_NAME_33973 = "冰缚胸甲"
+    IJ_LOOT_NAME_33974 = "霜尖长矛"
     IJ_DB_DUNGEON_FH_NAME = "霜鬃峡谷"
     IJ_DB_DUNGEON_FH_STORY =
         "霜鬃峡谷坐落在丹莫罗的冰冻山峰深处，早在矮人在山上凿出宏伟的大厅之前，霜鬃峡谷就一直是霜鬃部落的据点。霜鬃人曾经是一个骄傲而扩张的民族，但由于铁炉堡的无情扩张，他们已被推入越来越寒冷的境地。他们的狩猎场被占领，他们的神殿被玷污。部落的残余力量变得狂暴起来，他们对矮人的定居点进行袭击，其凶猛不是出于野蛮，而是出于绝望。对于霜鬃来说，这不是战争。这是生存。"
@@ -6175,6 +6191,14 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42039 = "熔火护甲"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42039 =
         "熔火撕咬在目标身上留下可叠加的效果，对受影响的单位造成额外火焰伤害。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs = "火焰蛋"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs = "因森迪斯在生命值约50%时一次产下两枚小蛋和一枚大蛋。蛋一出现就远离，孵化时接住小怪。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041 = "烈焰孵化：小蛋"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041 = "每枚小蛋在短暂延迟后孵化，对10码内的敌人造成火焰伤害。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043 = "烈焰孵化：大蛋"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043 = "大蛋与小蛋一同孵化，对10码内的敌人造成火焰伤害。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045 = "焰皮光环"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045 = "火肤焚化龙会周期性对20码内的玩家造成火焰伤害。"
     IJ_DB_RAID_MC_BOSS_NAME_12118 = "鲁西弗隆"
     IJ_DB_RAID_MC_BOSS_STORY_12118 =
         "在火焰唤醒者的队伍中，监督者和他们的守卫不断地在元素等级中争夺更高的地位，希望赢得拉格纳罗斯的青睐。路西弗隆也不例外。他曾多次与地狱火族发生冲突，尤其是在元素位面被监禁期间。这场竞争现在已经扩展到了熔火之心，路西弗隆静静地等待机会，利用其他火焰唤醒者表现出的任何弱点。路西弗隆和他的两名烈焰守护者守卫正在监视拉格纳罗斯最喜爱的宠物——巨大的核心猎犬玛格玛达尔。"
@@ -6646,9 +6670,66 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_ES_BOSS_NAME_60747 = "埃伦纽斯"
     IJ_DB_RAID_ES_BOSS_STORY_60747 =
         "埃伦尼乌斯曾经是一位献身于绿龙军团事业的高贵英雄，但他无法承受梦魇的无情牵引。在觉醒仪式期间，腐败深深地渗入他的内心，将他扭曲成一个强大的邪恶代理人。他现在是圣殿的悲惨哨兵，他以前的英雄主义被一种不屈的渴望所取代，他想要散布他的污点。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_24099 = "毒箭之雨"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_24099 =
+        "发射毒箭，在命中时造成自然伤害，并在接下来的10秒内造成额外自然伤害。"
+    IJ_DB_RAID_ES_ABILITY_NAME_46079 = "梦魇召唤"
+    IJ_DB_RAID_ES_ABILITY_EFFECT_46079 =
+        "使目标沉睡10秒，并在此期间造成自然伤害。埃伦纽斯和索尔纽斯都会施放此技能。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56506 = "埃伦纽斯之嚎"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56506 =
+        "使附近的敌人沉默8秒。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_56505 = "埃伦纽斯的诅咒"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_56505 =
+        "诅咒目标5分钟，降低其自然抗性，并提高其受到的自然伤害。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46080 = "埃伦纽斯的哀嚎"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46080 =
+        "使附近的敌人沉睡3秒。在困难模式的索尔纽斯战斗中出现。"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_NAME_46082 = "绿龙羁绊"
+    IJ_DB_RAID_ES_BOSS_60747_ABILITY_EFFECT_46082 =
+        "增大索尔纽斯的体型，并提高其近战攻击速度。"
     IJ_DB_RAID_ES_BOSS_NAME_60748 = "索尔纽斯"
     IJ_DB_RAID_ES_BOSS_STORY_60748 =
         "这条龙被称为觉醒者索尔纽斯，是伊瑟拉最珍视的孩子之一，也是神圣觉醒仪式的宣誓保护者。在屈服于梦魇的诱人低语之后，索尔纽斯背叛了他的血统。他现在运用梦境的神圣力量为黑暗服务，监督他生来要守护的领域的腐败。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_cleartrash = "清理圣殿"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_cleartrash =
+        "普通和困难模式下，开打索尔纽斯前都要清掉副本内的所有小怪。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_hardmode = "困难模式"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
+        "安排一名坦克将埃伦纽斯拉到团队主力的视线之外。必须在埃伦纽斯仍然存活时击败索尔纽斯。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "请勿驱散"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
+        "不要驱散梦热、圣殿心智衰退、伊兰尼库斯之灾或翡翠腐烂。移除这些减益会使目标沉睡或施加新的减益。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "酸液吐息"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
+        "向正面锥形范围喷吐酸液，造成即时及持续自然伤害。让索尔纽斯背对团队。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507 = "腐蚀箭"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507 =
+        "对目标造成自然伤害，并使其中毒15秒。仅在沉睡阶段前施放。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508 = "翡翠腐烂"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508 =
+        "在30秒内使攻击间隔延长80%，并使施法速度降低80%。驱除疾病后会替换成持续2分钟的较弱版本，两项效果均为50%。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510 = "伊兰尼库斯之灾"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510 =
+        "使施法速度降低50%，持续30秒。解除诅咒会使施法速度降低30%，持续30秒。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512 = "圣殿心智衰退"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512 =
+        "在30秒内持续吸取法力。驱除疾病后，施法速度会降低75%，持续30秒。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514 = "梦热"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56514 =
+        "使攻击速度降低60%，持续30秒。解除毒素会触发热病之梦。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56515 = "热病之梦"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56515 =
+        "梦热被驱除时，使目标沉睡最多10秒。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516 = "翡翠不稳定"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516 =
+        "提高目标受到的魔法伤害。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148 = "沉睡阶段"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148 =
+        "两种模式下，索尔纽斯都会沉睡约45秒，并暂停酸液吐息和梦魇召唤等主要攻击。期间仍可能施加伊兰尼库斯之灾、圣殿心智衰退、梦热和翡翠不稳定。困难模式下，埃伦纽斯会继续战斗。\n\n在索尔纽斯醒来前击败援军。圣所梦游者会用梦境使玩家入睡。圣所龙人的反射生效期间，避免对其施放攻击性法术。\n\n索尔纽斯醒来后恢复主要攻击和减益技能。腐蚀箭仅在沉睡阶段前施放。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081 = "驱逐腐化"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_46081 =
+        "对索尔纽斯周围10码内的敌人造成自然伤害。在困难模式下出现。"
 
     -- ES Loot
     IJ_LOOT_NAME_61652 = "埃伦纽斯之爪"
@@ -6712,29 +6793,308 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_KARA40_BOSS_NAME_61939 = "守护者纳尔穆恩"
     IJ_DB_RAID_KARA40_BOSS_STORY_61939 =
         "巨月是一位拥有传奇力量的血法师，同时也是一名邪恶的“普里科利希”，他已经在塔的中心扎下了根。他利用逆风小径被诅咒的地脉来为他邪恶的血魔法提供燃料，并守护塔楼的黑暗秘密。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51086 = "月相转换"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51086 =
+        "造成火焰伤害，并可能改变玩家的月相减益。利用柱子阻挡视线，施法结束后查看自己的颜色。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51081 = "红月"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51081 =
+        "在玩家周围发出暗影脉冲。安排带有红月的玩家驱散鲜血虹吸。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51080 = "蓝月"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51080 =
+        "在玩家周围发出奥术脉冲。安排带有蓝月的玩家击杀血乌鸦。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51082 = "鲜血沸腾"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51082 =
+        "对附近玩家造成火焰伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51084 = "鲜血虹吸"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51084 =
+        "吸取目标生命值并治疗首领。尽快驱散诅咒。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51083 = "鸦群"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51083 =
+        "在玩家附近召唤血乌鸦。坦克接住并迅速击杀。血乌鸦的鲜血撕扯会造成周期性伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51096 = "狼人次元"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51096 =
+        "首领生命值约为66%和33%时会变得免疫，并召唤红枭和蓝枭。第一只死亡后，应在约10秒内击杀其余枭，避免它们狂暴。"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_NAME_51087 = "猫头鹰凝视"
+    IJ_DB_RAID_KARA40_BOSS_61939_ABILITY_EFFECT_51087 =
+        "枭会改变一名玩家的月相减益。"
     IJ_DB_RAID_KARA40_BOSS_NAME_61946 = "魔网观察者因塔苟斯"
     IJ_DB_RAID_KARA40_BOSS_STORY_61946 = "这位凯瑟利尔的前守护者被这座塔不可预测的力量所吸引，现在成为了奥术的哨兵。他无法摆脱将他的思想扭曲成塔的武器的能量。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51178 = "召唤魔鳞魔网搜寻者"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51178 =
+        "因坎塔苟斯开战时已有魔网搜寻者，战斗中还会召唤更多。坦克接住并击杀它们。法力涌动会造成周期性奥术伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51179 = "召唤魔鳞幼龙"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51179 =
+        "召唤一群魔鳞幼龙。坦克接住，再用范围伤害清理。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51185 = "魔网扰动"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51185 =
+        "召唤一种亲和。优先用自然伤害攻击绿色、暗影伤害攻击黑色、火焰伤害攻击红色、冰霜伤害攻击蓝色、奥术伤害攻击魔力、物理伤害攻击水晶。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_52011 = "引导魔网光束"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_52011 =
+        "引导一道反复造成奥术伤害的光束。被选中的玩家应远离人群。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51180 = "暴风雪"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51180 =
+        "对目标区域造成冰霜伤害。离开暴风雪范围。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51181 = "因坎塔苟斯的凝视"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51181 =
+        "短暂恐惧一名目标。必要时驱散。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51186 = "魔鳞诅咒"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51186 =
+        "大幅提高法力消耗。尽快驱散法力使用者身上的诅咒。"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_NAME_51184 = "奥术飞弹"
+    IJ_DB_RAID_KARA40_BOSS_61946_ABILITY_EFFECT_51184 =
+        "对目标引导一连串奥术飞弹。"
     IJ_DB_RAID_KARA40_BOSS_NAME_61951 = "阿诺玛鲁斯"
     IJ_DB_RAID_KARA40_BOSS_STORY_61951 =
         "由塔楼强烈的魔法汇聚所产生的纯粹奥术压力的不稳定元素表现。它的“宇宙残留物”充满了魔力能量，对于修复守护者的传奇文物至关重要。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51097 = "奥术光环"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51097 =
+        "阿诺玛鲁斯对团队造成周期性奥术伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51105 = "法力束缚打击"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51105 =
+        "每层效果都会提高受到的奥术之爪伤害。留意当前坦克的层数。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51100 = "奥术过载"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51100 =
+        "提高玩家的伤害和移动速度，并降低其产生的仇恨。在效果结束并爆炸前远离他人。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51102 = "不稳定魔法"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51102 =
+        "制造一个区域，短暂延迟后爆炸并造成奥术伤害。远离该区域。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51107 = "奥术牢笼"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51107 =
+        "使目标昏迷，造成伤害并消耗其法力。尽快驱散。"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_NAME_51101 = "奥术抑制"
+    IJ_DB_RAID_KARA40_BOSS_61951_ABILITY_EFFECT_51101 =
+        "降低受到的奥术伤害，大幅提高受到的物理伤害。"
     IJ_DB_RAID_KARA40_BOSS_NAME_61958 = "麦迪文的回响"
     IJ_DB_RAID_KARA40_BOSS_STORY_61958 =
         "守护者第二次生命的幽灵痕迹，徘徊在塔的地脉结构中。这个回声代表了麦迪文的力量和遗憾，他是那些寻求上庭知识的人的最后守门人。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51111 = "守护者凝视"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51111 =
+        "短时间内大幅降低受到的治疗。准备在效果结束时补血。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_40006 = "麦迪文的末日"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_40006 =
+        "施加可叠加的效果，可能造成暗影伤害。留意层数并准备团队治疗。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_52674 = "麦迪文的腐化"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_52674 =
+        "腐化一名玩家，并可能伤害附近的盟友。被标记后远离人群。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51110 = "麦迪文之怒"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51110 =
+        "提高麦迪文的施法速度。准备打断危险法术。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_spellschools = "麦迪文的法术"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_spellschools =
+        "麦迪文使用炎爆术、烈焰风暴、寒冰箭、冰霜新星和奥术冲击。避开烈焰风暴，并根据当前法术系别应对。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51125 = "暗影形态"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51125 =
+        "生命值约为50%时，麦迪文进入暗影形态，受到的物理伤害降低。他开始施放暗影箭，并继续使用此前的法术。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_8269 =
+        "生命值约为20%时，麦迪文进入激怒状态。坦克准备减伤技能。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_unstoppableinfernal = "势不可挡的地狱火"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_unstoppableinfernal =
+        "用火焰脉冲伤害附近玩家，并用火焰冲锋冲撞和昏迷目标。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51122 = "暗影箭"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51122 =
+        "麦迪文发射暗影箭，造成大量暗影伤害。他进入暗影形态后才会开始使用。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_medivhshades = "暗影仆从"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_medivhshades =
+        "战斗中可能出现暗影仆从。坦克接住并击杀它们，同时控制住麦迪文。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51121 = "幽影箭"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51121 =
+        "暗影仆从发射一道黑暗魔法箭，对目标造成暗影伤害。"
     IJ_DB_RAID_KARA40_BOSS_NAME_59967 = "国际象棋"
     IJ_DB_RAID_KARA40_BOSS_STORY_59967 =
         "麦迪文最喜欢的游戏的扭曲再现，其中的棋子充满了塔楼受害者的灵魂。生存不仅需要精通战术，还需要有能力抵御塔内挥之不去的意识精心策划的致命魔法作弊。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51229 = "国王之怒"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51229 =
+        "国王释放强力的神圣伤害爆炸。利用掩体阻挡视线。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51231 = "国王诅咒"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51231 =
+        "国王诅咒玩家，并可能控制受影响的目标。尽快移除该效果。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_52667 = "失误"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_52667 =
+        "国王制造一个造成暗影伤害的虚空区域。离开该区域。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41647 = "黑暗臣服"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41647 =
+        "皇后标记一名玩家，随后造成暗影爆炸。效果持续期间选中皇后并使用 /bow。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41644 = "魅惑气场"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41644 =
+        "皇后一方控制受影响的玩家。留意刚被魅惑的盟友。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pieces = "棋子"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pieces =
+        "击败主教、战车和骑士后，国王才会失去免疫。优先击杀主教和战车，并控制兵卒。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_bishop = "主教"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_bishop =
+        "优先击杀主教，留意它的治疗和暗影法术。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51212 = "暗影箭"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51212 =
+        "主教对一名目标造成暗影伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51213 = "强化暗影箭"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51213 =
+        "主教向目标发射一枚威力更强的暗影箭。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51214 = "治疗术"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51214 =
+        "主教试图为一名盟友恢复全部生命值。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51215 = "暗影箭雨"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51215 =
+        "主教对附近玩家造成暗影伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51217 = "沉默"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51217 =
+        "主教使一名玩家沉默。必要时驱散该效果。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_rook = "战车"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_rook =
+        "控制战车，留意它的昏迷、冲锋和防御增益。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51219 = "盾击"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51219 =
+        "战车对目标造成物理伤害并使其昏迷。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51220 = "推进"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51220 =
+        "战车冲向一名玩家，造成伤害并将其击退。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51221 = "加固"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51221 =
+        "战车暂时降低受到的伤害，并向攻击者反弹伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_knight = "骑士"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_knight =
+        "让骑士背对人群，并接住其召唤的骑兵。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51218 = "主教之权"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51218 =
+        "提高骑士造成的所有伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51224 = "骑士荣耀"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51224 =
+        "提高骑士光环范围内盟友的攻击和施法速度。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51225 = "荣耀顺劈"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51225 =
+        "对骑士的目标和附近一名盟友造成物理伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51226 = "践踏"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51226 =
+        "骑士降低目标的护甲。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51227 = "召唤苍白骑兵"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51227 =
+        "骑士召唤一名苍白骑兵。坦克接住并击杀它。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_pawn = "兵卒"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_pawn =
+        "兵卒出现时由坦克接住，再用范围伤害清理。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_51211 = "吃过路兵"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_51211 =
+        "兵卒对附近玩家造成物理伤害。"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_NAME_41648 = "皇后之怒"
+    IJ_DB_RAID_KARA40_BOSS_59967_ABILITY_EFFECT_41648 =
+        "皇后反复对团队造成伤害。她在场时准备群体治疗。"
     IJ_DB_RAID_KARA40_BOSS_NAME_59981 = "桑夫·塔斯达尔"
     IJ_DB_RAID_KARA40_BOSS_STORY_59981 =
         "一名破碎的德莱尼人，其精神因塔翼内的空间异常而进一步破碎。桑夫·塔斯达尔被困在荒凉之石中，陷入了狂野的绝望之中，他利用萨满遗产和黑暗巫术的残余力量来保卫他那片贫瘠的领土免受任何入侵者的侵害。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51194 = "裂隙缠绕"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51194 =
+        "提高目标受到的伤害和造成的暗影伤害。保护受影响的玩家。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51195 = "虚空放逐"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51195 =
+        "暂时使目标无法行动并免疫伤害。准备接替被放逐的坦克。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51196 = "裂隙诅咒"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51196 =
+        "降低移动、攻击和施法速度。驱散受影响玩家身上的诅咒。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51197 = "相位转移"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51197 =
+        "造成周期性暗影伤害并改变玩家所处的相位。受影响的玩家应优先攻击虚无行者。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51203 = "仇恨溢出"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51203 =
+        "桑夫开始施放危险法术。利用附近的掩体阻挡视线。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51209 = "开启裂隙"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51209 =
+        "生命值约为40%时，桑夫开启裂隙。控制出现的敌人，并准备应对裂隙反馈。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51205 = "裂隙反馈"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51205 =
+        "对团队造成伤害。准备群体治疗。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51206 = "激怒"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51206 =
+        "生命值约为20%时，桑夫提高攻击速度和物理伤害。尽可能解除激怒。"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_NAME_51199 = "形成裂隙元素"
+    IJ_DB_RAID_KARA40_BOSS_59981_ABILITY_EFFECT_51199 =
+        "裂隙行者试图制造裂隙元素。施法完成时会牺牲自身和目标。优先击杀裂隙行者。"
     IJ_DB_RAID_KARA40_BOSS_NAME_59961 = "破碎者鲁普图兰"
     IJ_DB_RAID_KARA40_BOSS_STORY_59961 =
         "一个由石头和泥土组成的巨大的、有感知能力的结构，在德拉诺的毁灭中被粉碎。这座真正的“破碎”巨石被塔裂痕的混乱能量重新构成，现在代表着一股无意识的、毁灭性的自然力量，物理上体现了荒凉之岩破碎的景观。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51288 = "碾碎护甲"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51288 =
+        "降低目标的护甲。留意当前坦克身上的层数。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51289 = "投掷巨石"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51289 =
+        "鲁普图兰投掷巨石伤害玩家。留意巨石砸落的位置。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51291 = "地震"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51291 =
+        "鲁普图兰震动地面，伤害玩家。土堆也会施放震颤，远离它们。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_52040 = "点燃大地"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_52040 =
+        "点燃地面并造成火焰伤害。离开燃烧区域。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanshards = "鲁普图兰的碎块"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanshards =
+        "鲁普图兰的主体倒下后，坦克接住碎块。碎块会顺劈、降低护甲并召唤摇摇欲坠的流放者。碎块倒下后会开始重组，务必在重组完成前击败其余碎块。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51298 = "点燃岩石"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51298 =
+        "碎块制造一片燃烧区域。在攻击命中前离开。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_51297 = "燃烧之躯"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_51297 =
+        "持续灼烧一名玩家。驱散该效果。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_rupturanadds = "摇摇欲坠的流放者与活体石块"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_rupturanadds =
+        "流放者使用破裂，还会用熔岩奔涌冲锋并昏迷玩家。活体石块会践踏地面。让它们的范围攻击远离团队。"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_NAME_felheart = "恶魔之心"
+    IJ_DB_RAID_KARA40_BOSS_59961_ABILITY_EFFECT_felheart =
+        "战斗中会产生能量。与鲁普图兰及其援军交战时，保护恶魔之心不被摧毁。"
     IJ_DB_RAID_KARA40_BOSS_NAME_59991 = "库鲁尔"
     IJ_DB_RAID_KARA40_BOSS_STORY_59991 =
         "“燃烧之影”克鲁尔大领主利用卡拉赞内部的裂痕领导了一支恶魔先锋队。作为一位充满恶意的末日领主，他寻求夺取守护者的力量，以推动燃烧军团征服扭曲虚空。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51164 = "无情打击"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51164 =
+        "库鲁尔连续打击，并施加可叠加的物理易伤。留意当前坦克身上的层数。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51166 = "大领主印记"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51166 =
+        "诅咒一名玩家，周期性吸取其法力。被标记后远离盟友，并尽快请队友驱散诅咒。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51170 = "扭曲虚空的召唤"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51170 =
+        "召唤陨石，造成伤害并昏迷玩家，随后生成地狱火。坦克接住它，并让其地狱烈焰光环远离人群。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51174 = "虚空箭雨"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51174 =
+        "对附近敌人造成暗影伤害。准备团队治疗。"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_NAME_51173 = "大领主之怒"
+    IJ_DB_RAID_KARA40_BOSS_59991_ABILITY_EFFECT_51173 =
+        "生命值约为25%时，库鲁尔使用湮灭之翼击退附近玩家，并大幅提高自身的物理伤害。坦克准备减伤技能。"
     IJ_DB_RAID_KARA40_BOSS_NAME_93333 = "孟菲斯托斯"
     IJ_DB_RAID_KARA40_BOSS_STORY_93333 =
         "操纵纳斯雷兹姆的大师，他在荒凉之岩的阴影下精心策划燃烧军团的行动。孟菲斯托斯在高塔中被困灵魂的绝望中茁壮成长，他的目标是将卡拉赞变成燃烧远征的永久门户。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51906 = "腐臭蜂群"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51906 =
+        "施加一种疾病，造成周期性伤害并降低受到的治疗。尽可能驱散疾病。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51907 = "纳斯雷兹姆恐惧"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51907 =
+        "恐惧附近玩家。保护坦克免受恐惧，并准备重新控制战局。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51909 = "清醒梦魇"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51909 =
+        "让玩家陷入睡眠。目标醒来时会出现梦魇爬行者。坦克接住并击杀它们。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51911 = "吸血光环"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51911 =
+        "吸取附近敌人的生命值。留意光环并尽可能移除。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51912 = "外域末日"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51912 =
+        "标记玩家，并可能召唤荒芜末日守卫。留意减益并在守卫出现时接住它。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51913 = "外域恐惧"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51913 =
+        "标记一名玩家，并可能召唤狱火小鬼。控制并迅速击杀小鬼。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51916 = "军团枷锁"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51916 =
+        "被束缚时保持不动。挣断枷锁可能引发爆炸，伤害团队。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51942 = "地狱之怒碎片"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51942 =
+        "孟菲斯托斯召唤碎片引导地狱之怒汇聚。转火碎片，在引导结束前将其摧毁。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51982 = "外域之雨"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51982 =
+        "孟菲斯托斯降下火雨时处于免疫状态。火雨落点会召唤狱火小鬼。避开落点并处理小鬼。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51946 = "燃烧之恨"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51946 =
+        "生命值约为20%时，孟菲斯托斯获得持续伤害附近敌人的火焰光环。准备团队治疗。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51917 = "枷锁碎裂"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51917 =
+        "枷锁断裂时，以受影响的玩家为中心释放暗影伤害爆炸。"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_NAME_51947 = "地狱之怒汇聚"
+    IJ_DB_RAID_KARA40_BOSS_93333_ABILITY_EFFECT_51947 =
+        "碎片向孟菲斯托斯引导能量。在引导结束前摧毁碎片。"
 
     -- KARA40 Loot
     IJ_LOOT_NAME_55078 = "魔网调谐项圈"
@@ -7382,30 +7742,135 @@ if GetLocale() == "zhCN" then
     -- AQ20 Bosses
     IJ_DB_RAID_AQ20_BOSS_NAME_15348 = "库林纳克斯"
     IJ_DB_RAID_AQ20_BOSS_STORY_15348 = "在蜂巢的深处，瓦罗克·萨鲁法尔领导的部落在突袭废墟时遭遇了库林纳克斯。"
-    IJ_DB_RAID_AQ20_BOSS_15348_NAME_26350 = "劈开"
-    IJ_DB_RAID_AQ20_BOSS_15348_DESCRIPTION_26350 = "库林纳克斯 攻击他面前最多 3 名敌人，造成武器伤害并额外造成 200 点物理伤害。\n \n该攻击会对目标造成致命伤害。"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25646 = "重伤"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25646 = "一种叠加减益效果，可减少 30 秒内受到的治疗效果 10%。\n \n该效果叠加速度很快，需要坦克交换 3 到 4 层以避免被淹没。"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "沙漠陷阱"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25814 = "横扫斩"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25814 =
+        "对库林纳克斯正面锥形范围内的敌人造成大量物理伤害。让他背对团队。"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25646 = "致死创伤"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25646 =
+        "每层使受到的治疗效果降低10%。在当前坦克层数过高前换坦。"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_25656 = "沙尘陷阱"
     IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_25656 =
-        "库林纳克斯 在随机玩家下方制造沙坑，这些沙坑会随着时间的推移而扩大并在几秒钟后爆炸。\n \n受影响的玩家会被沉默，近战和远程命中率降低 75%，持续 20 秒。\n \n玩家应立即离开陷阱。分散部署可以降低多个玩家受到影响的风险。"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_kurinnaxxenrage = "激怒"
-    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_kurinnaxxenrage = "当生命值降至 30% 时，库林纳克斯会进入激怒状态，大幅提高其造成的伤害。"
+        "从玩家脚下爆发，造成自然伤害，使玩家沉默，并使其命中几率降低75%，持续20秒。立即离开陷阱区域。"
+    IJ_DB_RAID_AQ20_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_RAID_AQ20_ABILITY_EFFECT_3391 =
+        "额外进行两次攻击。"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_NAME_8269 = "狂暴"
+    IJ_DB_RAID_AQ20_BOSS_15348_ABILITY_EFFECT_8269 =
+        "生命值降至约30%时，库林纳克斯的攻击速度和物理伤害提高。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15341 = "拉贾克斯将军"
     IJ_DB_RAID_AQ20_BOSS_STORY_15341 =
         "在流沙之战期间，巨大的拉贾克斯在战斗中指挥其拉虫和异种蝎，挥舞着利爪四肢，向他的士兵们大喊命令。战争期间，他与暗夜精灵军队的领袖范达尔和瓦尔斯坦鹿盔发生冲突，后来亲自用爪子将瓦尔斯坦撕成两半处决。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_rajaxxwaves = "其拉虫群"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_rajaxxwaves =
+        "与安多洛夫中将交谈开始战斗。击败七波敌人后，拉贾克斯将军会加入战斗。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_19134 = "破胆怒吼"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_19134 =
+        "第一波。奎兹上尉恐惧附近的敌人。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25471 = "攻击命令"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25471 =
+        "第二波。图比德上尉标记一名玩家，让部下集中攻击。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_26550 = "闪电之云"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_26550 =
+        "第三波。德雷恩上尉制造持续造成自然伤害的闪电云。立即离开云团。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25425 = "震荡波"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25425 =
+        "第四波。瑟瑞姆上尉对附近的敌人造成自然伤害，并短暂击晕他们。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25282 = "拉贾克斯之盾"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25282 =
+        "第五波。耶吉斯少校给自己加盾，免受伤害。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25322 = "横扫猛击"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25322 =
+        "第六波。帕库隆少校击退附近的敌人。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25462 = "增大"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25462 =
+        "第七波。泽兰上校体型增大，并造成更多伤害。驱散这个增益。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25516 = "指挥光环"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25516 =
+        "安多洛夫中将会定期治疗附近的盟友，提高他们的近战攻击速度和施法速度。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_25599 = "雷霆碰撞"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_25599 =
+        "根据目标当前生命值造成自然伤害，并击退玩家。战斗记录中的伤害通常约为目标当前生命值的一半。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_6713 = "缴械"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_6713 =
+        "使目标无法使用武器。"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_NAME_8269 = "狂暴"
+    IJ_DB_RAID_AQ20_BOSS_15341_ABILITY_EFFECT_8269 =
+        "生命值降至约30%时，拉贾克斯的攻击速度和物理伤害提高。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15340 = "莫阿姆"
     IJ_DB_RAID_AQ20_BOSS_STORY_15340 =
         "双子皇帝打算使用莫阿姆作为一个巨大的武器，因为他们知道它的力量将帮助它在激烈的混战和魔法战斗中生存——但他们没想到这个构装体的能力在没有他们自己的帮助的情况下会进一步进步。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25676 = "吸取法力"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25676 =
+        "吸取多名玩家的法力，为莫阿姆恢复自身的法力。整场战斗都要抽取莫阿姆的法力，避免其法力达到100%。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25672 = "奥术爆发"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25672 =
+        "法力值达到上限时，莫阿姆造成大量范围奥术伤害，并将附近的玩家抛向空中。这次爆发可能导致团灭。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15550 = "践踏"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15550 =
+        "践踏附近的敌人并造成物理伤害。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15370 = "吞咽者布鲁"
     IJ_DB_RAID_AQ20_BOSS_STORY_15370 =
         "贪吃者布鲁潜伏在废墟之下，是一头有着贪得无厌的巨大异种虫。它以任何闯入其孵化场的入侵者为食，用巨大的体力将其压碎，然后将其吃掉以维持其庞大的体型。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_burueggs = "凝视与虫卵"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_burueggs =
+        "布鲁锁定并追赶一名玩家。把布鲁引到虫卵旁，在爆炸能够击中他时摧毁虫卵。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_19593 = "虫卵爆炸"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_19593 =
+        "摧毁布鲁的虫卵会引发爆炸。爆炸击中布鲁时会打断他当前的追击。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_1834 = "加速"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_1834 =
+        "布鲁追赶目标的时间越长，移动速度越快。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_96 = "肢解"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_96 =
+        "对目标施加可叠加的流血效果。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_25640 = "荆棘"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_25640 =
+        "对近战攻击布鲁的敌人造成伤害。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_24721 = "布鲁变形"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_24721 =
+        "生命值降至约20%时，布鲁脱去甲壳。此时直接攻击布鲁。"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_20512 = "蔓延瘟疫"
+    IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_EFFECT_20512 =
+        "布鲁变形后，对团队持续造成自然伤害。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15369 = "狩猎者阿亚米斯"
     IJ_DB_RAID_AQ20_BOSS_STORY_15369 =
         "阿亚米斯是寄生在安其拉废墟的致命异种虫黄蜂群的女族长。她从空中命令她的巢穴牺牲任何进入她领地的人，用它们的生命力喂养下面等待孵化的蠕动幼虫。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_ayamissflight = "空中阶段"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_ayamissflight =
+        "阿亚米斯在空中开始战斗。远程玩家可以持续攻击，直到她在约70%生命值时降落。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25748 = "毒性钉刺"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25748 =
+        "对目标造成自然伤害，并使其中毒10秒。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25749 = "钉刺喷射"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25749 =
+        "对附近的玩家造成自然伤害。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25725 = "麻痹"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25725 =
+        "将一名玩家传送到祭坛并使其麻痹。在札拉幼虫接近该玩家之前击杀它。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25852 = "鞭笞"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25852 =
+        "使目标昏迷2秒，并可能使其被缴械。"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_8269 = "狂暴"
+    IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_8269 =
+        "提高阿亚米斯的攻击速度和物理伤害。"
     IJ_DB_RAID_AQ20_BOSS_NAME_15339 = "无疤者奥斯里安"
     IJ_DB_RAID_AQ20_BOSS_STORY_15339 =
         "奥西里安尽其所能为双子皇帝服务，尽管他因永远被束缚在一个地方而感到沮丧。格拉卡隆德的骸骨已成为阿努比萨斯的圣地；证明他们有能力击败最强大的敌人。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25176 = "奥斯里安之力"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25176 =
+        "奥斯里安之力大幅提高其物理伤害。将他拉到水晶旁并在他靠近时激活水晶，移除其强化，使其暴露出奥术、火焰、冰霜、自然或暗影弱点。在弱点消失前将他拉向下一块水晶。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25188 = "战争践踏"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25188 =
+        "击退附近的敌人。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25189 = "笼罩之风"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25189 =
+        "用旋风困住一名玩家，最多持续10秒。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25195 = "语言诅咒"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25195 =
+        "诅咒附近玩家，使其施法速度降低75%，持续15秒。"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25161 = "狂风"
+    IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25161 =
+        "沙尘旋风会在场地内移动。避开它们，以免受到伤害、减速和沉默。"
 
     -- AQ20 Loot
     IJ_LOOT_NAME_20727 = "公式：附魔手套 - 暗影能量"
@@ -7516,28 +7981,244 @@ if GetLocale() == "zhCN" then
     -- AQ40 Bosses
     IJ_DB_RAID_AQ40_BOSS_NAME_15263 = "预言者斯克拉姆"
     IJ_DB_RAID_AQ40_BOSS_STORY_15263 = "先知斯克拉姆是安其拉重要的宗教领袖，也是《克苏恩预言》的作者。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_747 = "召唤镜像"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_747 =
+        "斯克拉姆在生命值约为75%、50%和25%时召唤两个镜像。镜像出现后立即接住。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_785 = "真正的实现"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_785 =
+        "精神控制一名玩家。对该玩家使用控制技能，直到效果结束。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_4801 = "传送"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_4801 =
+        "斯克拉姆和镜像会在平台之间传送。坦克应在新位置接住它们。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26192 = "魔爆术"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26192 =
+        "对附近的敌人造成奥术伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26194 = "地震术"
+    IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26194 =
+        "对一名玩家造成自然伤害。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15544 = "异种虫皇族"
     IJ_DB_RAID_AQ40_BOSS_STORY_15544 =
         "异种蝎王族由克里领主、亚乌吉公主和维姆组成。这个致命的三人组通过协调昆虫群来为其拉帝国服务。他们作为一个有凝聚力的整体进行战斗，如果自己的一个人在战斗中倒下，他们就会陷入血腥的愤怒之中。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_lordkri = "克里勋爵"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_lordkri =
+        "克里勋爵会使团队中毒。远离他死亡时留下的毒云。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25812 = "毒性箭雨"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25812 =
+        "使多名玩家中毒并持续受到自然伤害。毒药效果可叠加。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19983 = "顺劈斩"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19983 =
+        "对目标和克里勋爵前方附近的敌人造成物理伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_3391 = "痛击"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_3391 =
+        "获得两次额外攻击。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25786 = "毒性蒸汽"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25786 =
+        "克里勋爵死亡时会留下毒云。离开毒云以免受到自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_princessyauj = "亚尔基公主"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_princessyauj =
+        "打断强效治疗，并准备接住亚尔基死亡时出现的幼虫。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19408 = "恐慌"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19408 =
+        "使附近的玩家陷入恐惧。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_24213 = "毁灭"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_24213 =
+        "对目标造成物理伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25807 = "强效治疗"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25807 =
+        "对自己或三人组中的另一名成员施放大量治疗。打断施法。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_vem = "维姆"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_vem =
+        "维姆会冲锋并击退玩家。三名首领中最后死亡的一位决定掉落。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_26561 = "狂暴冲锋"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_26561 =
+        "冲向一名玩家。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_18813 = "击飞"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_18813 =
+        "击退目标。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19128 = "击倒"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19128 =
+        "击倒目标。"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25790 = "复仇"
+    IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25790 =
+        "维姆死亡时，三人组中仍存活的成员会提高攻击速度和物理伤害。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15516 = "沙尔图拉"
     IJ_DB_RAID_AQ40_BOSS_STORY_15516 = "战斗卫士萨图拉是其拉战斗卫士的领袖。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26084 = "旋风斩"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26084 =
+        "沙尔图拉旋转时反复对附近玩家造成物理伤害。避开她的移动路线。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_25174 = "破甲顺劈"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_25174 =
+        "对目标及附近敌人造成物理伤害，并降低其护甲。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_8269 =
+        "沙尔图拉的生命值低于20%后会激怒，提高伤害和攻击速度。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_royalguards = "沙尔图拉的皇家卫士"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_royalguards =
+        "沙尔图拉开战时带有三名卫士。优先击杀卫士以减少场上的旋风斩。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26686 = "旋风斩"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26686 =
+        "皇家卫士旋转，反复对附近的玩家造成物理伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_19813 = "击退"
+    IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_19813 =
+        "皇家卫士击退它的目标。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15510 = "顽强的范克瑞斯"
     IJ_DB_RAID_AQ40_BOSS_STORY_15510 =
         "不屈者范克里斯是一只巨大的沙掠食者，也是传说中欧鲁的后裔，它居住在安其拉神庙的隧道深处。他凶猛地守卫着神殿的地下通道，与无尽的异种虫幼体一起伏击闯入者。"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_25646 = "致死创伤"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_25646 =
+        "每层都会降低受到的治疗效果。当前坦克叠层过多前换坦。"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_720 = "纠缠"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_720 =
+        "将一名玩家传送到侧边隧道并限制其移动。接住冲向团队的幼虫。"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_spawnoffankriss = "范克瑞斯的爪牙"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_spawnoffankriss =
+        "沙虫会加入战斗。在它们进入狂暴前尽快击杀。"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_26662 = "狂暴"
+    IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_26662 =
+        "存活的沙虫会进入狂暴，大幅提高造成的伤害。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15299 = "维希度斯"
     IJ_DB_RAID_AQ40_BOSS_STORY_15299 =
         "粘液是一种巨大的有毒粘液，潜伏在神殿的黑暗深处。据信，它是其拉人保管的一种古老的凝胶状实体，它几乎不会受到物理伤害，必须先冻结成固体，然后才能粉碎成易碎的碎片。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25991 = "毒箭之雨"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25991 =
+        "对多名玩家造成自然伤害并使其中毒。驱散毒药可停止持续伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25993 = "剧毒震击"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25993 =
+        "对附近的玩家造成自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25989 = "毒素"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25989 =
+        "地面上会出现毒池。离开毒池以免受到伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25937 = "冻结"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25937 =
+        "用冰霜攻击命中维希度斯，使其减速直至冻结。冻结后迅速进行近战攻击，将其击碎。"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25938 = "碎裂"
+    IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25938 =
+        "维希度斯每剩余整5%的生命值，就会分裂出一个水滴。每击杀一个水滴，维希度斯就会失去5%的最大生命值。在水滴到达中央并重新融合前消灭它们。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15509 = "哈霍兰公主"
     IJ_DB_RAID_AQ40_BOSS_STORY_15509 =
         "胡胡兰公主是一只巨大、剧毒的异种虫黄蜂，驻扎在安其拉神庙深处。她不懈地保卫蜂巢，释放毁灭性的酸性毒药和疯狂的攻击，融化任何敢于威胁其拉虫族的人的盔甲。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26050 = "酸液喷吐"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26050 =
+        "对目标施加可叠加的毒药，持续造成自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26051 = "狂乱"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26051 =
+        "哈霍兰的攻击速度提高。猎人应使用宁神射击移除狂乱。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26053 = "剧毒"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26053 =
+        "使一名玩家及其附近的盟友中毒，造成自然伤害并使其沉默。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26180 = "翼龙钉刺"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26180 =
+        "使最多10个目标沉睡，持续最多12秒。受到伤害时可能提前醒来。驱散毒药会立即对受影响的目标造成一阵自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26052 = "毒箭"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26052 =
+        "向多个目标发射毒箭，造成自然伤害并留下持续造成额外伤害的毒药。狂暴期间，哈霍兰大约每2秒发射一轮毒箭。"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26068 = "狂暴"
+    IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26068 =
+        "哈霍兰在生命值约为30%时进入狂暴。为战斗最后阶段的持续自然伤害做好准备。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "双子皇帝"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "聪明的维克洛尔和维克尼拉斯兄弟被称为“双子皇帝”。他们在其神庙的圣殿中统治其拉人。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "双子传送"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
+        "两位皇帝交换位置。坦克应留在各自负责的一侧，并对传送过来的皇帝建立仇恨。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_7393 = "治疗兄弟"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_7393 =
+        "两位皇帝共享生命值，靠得太近时会互相治疗。将他们拉开。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veknilash = "维克尼拉斯大帝"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veknilash =
+        "维克尼拉斯使用近战攻击。用物理和神圣伤害攻击他，并让他远离维克洛尔。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26613 = "重压打击"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26613 =
+        "造成大量物理伤害，并暂时降低目标的防御技能。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26007 = "上勾拳"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26007 =
+        "击中并击飞附近的一名玩家。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veklor = "维克洛尔大帝"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veklor =
+        "维克洛尔使用远程法术攻击。穿戴暗影抗性装备的术士可以远程坦住他，降低暗影箭造成的伤害。让他远离维克尼拉斯。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26006 = "暗影箭"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26006 =
+        "向目标发射暗影箭，造成暗影伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26607 = "暴风雪"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26607 =
+        "向一片区域降下冰雨，造成冰霜伤害。离开受影响的区域。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_568 = "奥术爆发"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_568 =
+        "对维克洛尔附近的玩家造成奥术伤害并将其击退。尽量保持在近战范围外。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_qirajibugs = "其拉虫"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_qirajibugs =
+        "圣甲虫和蝎子会在战斗中攻击。将它们拉离容易受到伤害的玩家。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26050 = "酸液喷吐"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26050 =
+        "其拉虫对目标施加可叠加的毒药，持续造成自然伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_6016 = "刺破护甲"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_6016 =
+        "其拉虫降低目标的护甲。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26059 = "爆炸"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26059 =
+        "其拉虫爆炸时会死亡，并对附近玩家造成火焰伤害。远离爆炸的其拉虫。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15517 = "奥罗"
     IJ_DB_RAID_AQ40_BOSS_STORY_15517 =
         "远古沙虫奥鲁是一种拥有传奇力量的生物。据传他是上古之神克苏恩亲自创造的，作为对生命的嘲弄。他的脸皮异常厚重，几乎坚不可摧。它很灵活，可以让他像一个小得多的生物一样以速度和优雅的方式移动。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26103 = "横扫"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26103 =
+        "对附近的玩家造成物理伤害并将其击退。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26102 = "沙尘冲击"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26102 =
+        "对奥罗前方的玩家造成自然伤害并使其昏迷。团队应避开首领正面。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26063 = "钻地"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26063 =
+        "奥罗钻入地下，随后重新出现。留意移动的土堆并避开其路线。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26060 = "召唤奥罗甲虫"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26060 =
+        "奥罗重新钻出地面时，可能出现奥罗甲虫。在它们接近团队前将其拉住。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26617 = "召唤奥罗土堆"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26617 =
+        "战斗中可能出现土堆。远离土堆以躲避地震。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26093 = "地震"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26093 =
+        "土堆震动地面，对附近的玩家造成伤害。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26616 = "巨石"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26616 =
+        "狂暴期间，奥罗可能向一名玩家投掷巨石。"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26615 = "狂暴"
+    IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26615 =
+        "奥罗在生命值约为20%时进入狂暴，不再钻入地下。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15727 = "克苏恩"
     IJ_DB_RAID_AQ40_BOSS_STORY_15727 =
         "克苏恩是疯狂与混乱的上古之神，是很久以前统治艾泽拉斯世界的四大古老而强大的生物之一，后来被泰坦的仆人击败并囚禁。克苏恩创造了其拉并居住在希利苏斯的安其拉城内。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stageone = "第一阶段：克苏恩之眼"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stageone =
+        "分散站位以减少眼棱弹跳，并绕着眼球移动以避开黑暗闪耀。击败眼球后进入第二阶段。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26134 = "眼棱"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26134 =
+        "造成自然伤害并弹跳至附近玩家，每次弹跳都会提高伤害。第二阶段的巨眼触须也会施放眼棱。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26029 = "黑暗闪耀"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26029 =
+        "眼球用致命光束横扫房间。沿光束扫动的方向移动，保持在光束前方。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26143 = "精神鞭笞"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26143 =
+        "眼球触须引导暗影伤害并使目标减速。打断引导。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26141 = "断筋"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26141 =
+        "利爪触须使目标减速。第二阶段的巨型利爪触须也会使用此技能。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stagetwo = "第二阶段：克苏恩"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stagetwo =
+        "控制巨型触须，同时由胃内的玩家击杀血肉触须，使克苏恩进入易伤状态。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26156 = "克苏恩的甲壳"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26156 =
+        "受到甲壳保护时，克苏恩受到的伤害降低99%。击杀胃中的血肉触须以打开输出窗口。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_6524 = "大地震颤"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_6524 =
+        "巨型利爪触须使附近玩家昏迷2秒。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26332 = "召唤巨口触须"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26332 =
+        "巨口触须吞下一名玩家，将其送入克苏恩的胃中。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26476 = "消化酸液"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26476 =
+        "随着消化酸液层数增加，胃中的玩家会受到越来越高的自然伤害。在伤害变得致命前使用出口平台。"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26235 = "虚弱"
+    IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26235 =
+        "击杀胃中的两条血肉触须，使克苏恩进入约45秒的易伤状态。在此期间集中攻击克苏恩。"
 
     -- AQ40 Loot
     IJ_LOOT_NAME_22222 = "设计图：厚重黑曜石胸甲"
@@ -7841,45 +8522,383 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_NAXX_BOSS_NAME_16028 = "帕奇维克"
     IJ_DB_RAID_NAXX_BOSS_STORY_16028 =
         "帕奇维克是克尔苏加德最强大的憎恶之一。他的力量和速度让那些在战斗中面对他的人感到震惊。帕奇维克绝不是一个迟钝、无意识的不死生物，他利用自己巨大的力量，通过一连串强有力的攻击粉碎任何对手。当他的存在的消息第一次传到兄弟会的耳朵时，没有人相信这个拥有如此巨大速度和力量的怪物的故事。当他第一次跌倒时，很少有人还相信这一点。"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28308 = "仇恨打击"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28308 =
+        "仇恨打击造成大量物理伤害，通常命中当前生命值最高的合格近战玩家，帕奇维克的主目标除外。保持指定副坦满血。"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28131 = "激怒"
+    IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28131 =
+        "帕奇维克的生命值低于5%后，攻击速度和伤害提高。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15931 = "格罗布鲁斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_15931 =
         "格罗布鲁斯是一个血肉巨人，它的庞大身躯携带着流经纳克萨玛斯的同样的瘟疫粘液，是同类中第一个成功的血肉巨人，他被创造来建立一支强大的军队，能够通过将活体软泥注入敌人的身体来快速传播不死瘟疫。受到这种污秽注射的人通常会逃到他的盟友那里，将他们一起打倒。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28169 = "变异注射"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28169 =
+        "疾病到期或被驱散前远离团队。疾病移除时会爆炸，并在受影响玩家的位置留下毒云。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28206 = "变异爆炸"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28206 =
+        "注射效果爆炸，对受影响玩家周围造成伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28240 = "毒云"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28240 =
+        "格罗布鲁斯沿途留下毒云，变异注射也会产生毒云。保持首领移动，并避开毒云。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28157 = "喷射淤泥"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28157 =
+        "向格罗布鲁斯前方喷射淤泥。让首领背对团队，并接住出现的辐射软泥怪。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28361 = "疾病之云"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28361 =
+        "辐射软泥怪会在周围释放造成伤害的云雾。将它们拉离团队。"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28137 = "淤泥流"
+    IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28137 =
+        "格罗布鲁斯向目标喷出一道淤泥流。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15932 = "格拉斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_15932 =
         "不死瘟疫犬格鲁斯乖乖地坐在纳克萨玛斯体内，等待主人的命令。格鲁斯的胃口如此贪婪，即使是活着的人也不足以满足他的饥饿。有传言说，福根每天都会给他喂食一支僵尸大军，格鲁斯用这些僵尸大军将自己腐烂的肉体重新编织在一起，回收那些因太弱而无法在战斗中使用的不死生物的残骸。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_25646 = "致死创伤"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_25646 =
+        "每层都会降低受到的治疗效果。当前坦克叠层过多前换坦。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28371 = "狂乱"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28371 =
+        "提高格拉斯的攻击速度。猎人应使用宁神射击移除。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29685 = "恐惧咆哮"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29685 =
+        "使附近玩家陷入恐惧。给当前坦克施放防护恐惧结界，或在咆哮前使用狂暴之怒。战栗图腾可以解除附近小队成员的恐惧。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_zombiechow = "食用僵尸"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_zombiechow =
+        "格拉斯会吞食靠近的僵尸并恢复生命值。减速并风筝僵尸，使其远离格拉斯和团队。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29306 = "感染之伤"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29306 =
+        "僵尸的攻击会施加可叠加的负面效果，提高受到的物理伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28374 = "残杀"
+    IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28374 =
+        "将玩家和僵尸的生命值降至最大值的约5%。僵尸会跑向格拉斯。治疗团队，并在僵尸抵达首领前将其消灭。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15928 = "塔迪乌斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_15928 =
         "这个巨大的怪物由无辜妇女和儿童的肉体拼凑而成，居住在纳克萨玛斯的一个实验实验室中，两侧是两个巨大的尸鬼——斯塔拉格和费根。强大的闪电穿过实验室，为撒迪乌斯和他的尸鬼爪牙提供了强大的能量。据说，塔迪乌斯体内的灵魂融合在一起——永远被束缚在肮脏的肉体监狱里。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stageone = "第一阶段：斯塔拉格和费尔根"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stageone =
+        "每个平台安排一名坦克，同时击杀两名敌人。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28337 = "磁力牵引"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28337 =
+        "斯塔拉格和费尔根将坦克拉到对面的平台。每次交换后接住新目标。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28125 = "战争践踏"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28125 =
+        "两名敌人都会践踏，对附近玩家造成物理伤害并将其击退，无论玩家使用何种资源。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28134 = "能量激增"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28134 =
+        "斯塔拉格的攻击速度提高。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28135 = "静电力场"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28135 =
+        "费尔根燃烧30码内玩家的法力并造成自然伤害。正在坦住费尔根的法力型坦克也会受到影响。使用怒气或能量的玩家可以避开此效果。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_stagetwo = "第二阶段：塔迪乌斯"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_stagetwo =
+        "击败斯塔拉格和费尔根后跳到塔迪乌斯的平台。开战前约定正负电荷各自的站位。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28089 = "极性转换"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28089 =
+        "分配或改变每名玩家的电荷。站得太近的异极性玩家会彼此造成伤害。与同极性的玩家集合，电荷改变后立即换边。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28059 = "正电荷"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28059 =
+        "加入正电荷组。附近同电荷的玩家会提高你的伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28084 = "负电荷"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28084 =
+        "加入负电荷组。附近同电荷的玩家会提高你的伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28167 = "闪电链"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28167 =
+        "造成自然伤害，并在玩家之间弹跳。"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_NAME_28299 = "球状闪电"
+    IJ_DB_RAID_NAXX_BOSS_15928_ABILITY_EFFECT_28299 =
+        "塔迪乌斯投掷一团闪电，造成自然伤害。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15956 = "阿努布雷坎"
     IJ_DB_RAID_NAXX_BOSS_STORY_15956 = "地穴领主阿努雷坎是巫妖王养大的爪牙之一。生前，他是尼鲁布人最强大的蜘蛛领主之一。现在，他守护着蜘蛛之翼的大门。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28783 = "穿刺"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28783 =
+        "尖刺朝一名玩家直线冒出，对沿途玩家造成伤害并将其击飞。分散站位以减少受影响的人数。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_cryptguards = "地穴卫士"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_cryptguards =
+        "接住卫士，并让它们背对团队。在坦克承受不住伤害前击杀它们。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_26350 = "顺劈斩"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_26350 =
+        "对目标和附近的敌人造成物理伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28969 = "酸液喷吐"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28969 =
+        "施加可叠加的毒药，持续造成自然伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28991 = "蛛网"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28991 =
+        "卫士用蛛网定住附近的玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28747 = "激怒"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28747 =
+        "地穴卫士生命值较低时会变得更危险。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28864 = "召唤尸甲虫"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28864 =
+        "尸体中可能钻出甲虫。在它们接近团队前将其拉住。"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28785 = "蝗虫风暴"
+    IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28785 =
+        "阿努布雷坎移动速度降低，并释放虫群，对附近玩家造成伤害并使其沉默。虫群消散前将首领带离团队。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15953 = "黑女巫法琳娜"
     IJ_DB_RAID_NAXX_BOSS_STORY_15953 =
         "她曾经是克尔苏加德领导下的诅咒教派的高级成员之一，在死后，她繁殖并照顾着从城堡深处涌出的看似无穷无尽的蜘蛛。作为毒药大师，她对凡人受苦的原因有着敏锐的洞察力。她调制的毒药来自于 迈克斯纳 生产的小蜘蛛。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28794 = "火焰之雨"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28794 =
+        "向一片区域降下火雨。离开受影响的区域。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28796 = "毒箭之雨"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28796 =
+        "对多名玩家造成自然伤害并使其中毒。驱散毒药可停止持续伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28798 = "激怒"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28798 =
+        "法琳娜被激怒，提高伤害和攻击速度。准备额外的治疗和坦克减伤技能。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_followers = "纳克萨玛斯追随者"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_followers =
+        "控制好追随者。它们的冲锋和沉默会干扰附近的玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_25821 = "冲锋"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_25821 =
+        "追随者冲向一名玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_29943 = "沉默"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_29943 =
+        "追随者使附近的玩家沉默。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_worshippers = "纳克萨玛斯膜拜者"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_worshippers =
+        "让膜拜者存活，以便牧师利用他们解除法琳娜的激怒。"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28732 = "黑女巫的拥抱"
+    IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28732 = "对一名纳克萨玛斯膜拜者使用精神控制，并在法琳娜激怒后立即让其对她施放黑女巫的拥抱。该法术会牺牲膜拜者，并短时间封锁法琳娜的自然系法术。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15952 = "迈克斯纳"
     IJ_DB_RAID_NAXX_BOSS_STORY_15952 =
         "许多年前从诺森德山脉深处捕获的一只巨大蜘蛛。她在可怕的纳克萨玛斯城堡中被俘虏，并在那里生下了她的孩子。她以那些愚蠢到进入墓地的人为食，用他们的尸体喂养她的后代，并生产出一只又一只蜘蛛，克尔苏加德利用这些蜘蛛来达到自己的肮脏目的。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28622 = "蛛网裹体"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28622 =
+        "迈克斯纳将玩家困在蛛网茧中。摧毁蛛网茧以解救玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29484 = "蛛网喷射"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29484 =
+        "对全团造成自然伤害并使其昏迷。喷射命中前治疗并保护坦克。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28741 = "剧毒震击"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28741 =
+        "对迈克斯纳前方造成自然伤害。让她背对团队。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28776 = "死灵之毒"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28776 =
+        "大幅降低受到的治疗效果。立即驱散坦克身上的毒药。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28747 = "激怒"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28747 =
+        "生命值低于30%时，迈克斯纳造成的伤害提高，攻击速度加快。坦克应留好防御技能。"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29434 = "召唤迈克斯纳的小蜘蛛"
+    IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29434 =
+        "开战约30秒后，迈克斯纳首次召唤小蜘蛛，之后每40秒召唤一次。用范围伤害迅速消灭它们。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15954 = "瘟疫使者诺斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_15954 =
         "瘟疫使者诺斯曾经是达拉然一位享有盛名的法师，他听到巫妖王召唤的方式与克尔苏加德的方式大致相同。同样在力量的驱使下，他接受了召唤，用自己的死灵术和咒语技能来满足天灾军团的需要。然而，当诺斯看到第三次战争夺走了无数无辜者的生命时，他开始重新审视自己加入克尔苏加德的决定。克尔苏加德迅速冻结了诺斯胸口中活生生的心脏，以应对诺斯日益增长的同情心。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29213 = "瘟疫使者的诅咒"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29213 =
+        "诅咒玩家。在诅咒到期前将其驱散，以避免触发瘟疫使者之怒。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29214 = "瘟疫使者之怒"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29214 =
+        "诅咒到期时造成一阵暗影伤害，并使附近玩家受到持续伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29208 = "闪现术"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29208 =
+        "诺斯在房间内传送。坦克应在他的新位置接住他。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29212 = "残废术"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29212 =
+        "降低移动速度、攻击速度和力量。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29247 = "召唤骷髅"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29247 =
+        "接住诺斯召唤的瘟疫战士。他在阳台上时，消灭一波波骷髅。"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_15623 = "顺劈斩"
+    IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_15623 =
+        "瘟疫战士打击目标及附近敌人。让它们背对团队。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15936 = "肮脏的希尔盖"
     IJ_DB_RAID_NAXX_BOSS_STORY_15936 =
         "大锅魔法背后的主谋，迅速在洛丹伦传播不死瘟疫，不仅腐蚀了人类，还腐蚀了该地区的动植物群。洛丹伦周围的整个荒野现在被称为“瘟疫之地”——这在很大程度上要归功于海根的杰作。"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29371 = "地面喷发"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29371 =
+        "地面按固定顺序喷发。依次穿过安全区域。希尔盖传送到平台后，喷发加快，全团都必须在地面上躲避。"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29998 = "衰弱热疫"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29998 =
+        "使附近玩家染病，持续造成自然伤害并降低其最大生命值。"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29310 = "法力燃烧"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29310 =
+        "燃烧希尔盖附近玩家的法力并造成伤害。安排使用怒气的坦克，并尽量让使用法力的玩家保持距离。"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_30211 = "传送"
+    IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_30211 =
+        "希尔盖将玩家传送到通道。避开沿途的怪物并返回房间。"
     IJ_DB_RAID_NAXX_BOSS_NAME_16011 = "洛欧塞布"
     IJ_DB_RAID_NAXX_BOSS_STORY_16011 =
         "扭曲的沼泽爬行物 洛欧塞布 是瘟疫如何在当地动植物群中表现出来的一个典型例子。在对植物王国自然再生能力的扭曲嘲笑中，洛欧塞布可以召唤致命的孢子，迅速传播令人作呕的瘴气，使魔法治疗艺术对那些使用它们的人产生影响。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29194 = "腐化心灵"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29194 =
+        "施放治疗后，治疗者在一分钟内无法继续施放治疗法术。开战前安排治疗轮换。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29204 = "必然的厄运"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29204 =
+        "短暂延迟后对全团造成暗影伤害。提前安排个人减伤技能和消耗品。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29865 = "毒性光环"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29865 =
+        "周期性地对洛欧塞布附近的玩家造成自然伤害。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_30281 = "解除诅咒"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_30281 =
+        "洛欧塞布移除自身受到的诅咒。"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29232 = "真菌蔓延"
+    IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29232 =
+        "孢子死亡时，真菌蔓延会提高受影响玩家的暴击几率，并使其在增益持续期间无法产生仇恨。让指定小组轮流获取增益，在远离洛欧塞布和当前坦克的位置击杀孢子，并让指定小组站在孢子10码内。"
     IJ_DB_RAID_NAXX_BOSS_NAME_16061 = "教官拉苏维奥斯"
     IJ_DB_RAID_NAXX_BOSS_STORY_16061 = "拉祖维乌斯是天灾军团最令人畏惧的死亡骑士训练师，身边有四名死亡骑士替补。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_26613 = "重压打击"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_26613 =
+        "造成大量物理伤害并降低目标的防御技能。让受控的学员承受这次打击。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29107 = "瓦解怒吼"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29107 =
+        "消耗法力并伤害使用法力的玩家。在怒吼前躲到拉苏维奥斯的视线之外。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_understudies = "死亡骑士学员"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_understudies =
+        "让牧师精神控制学员来坦住拉苏维奥斯。学员的减伤效果结束时轮换。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29060 = "嘲讽"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29060 =
+        "用受控学员的嘲讽让拉苏维奥斯攻击它。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29061 = "盾墙"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29061 =
+        "大幅降低学员受到的伤害。在嘲讽拉苏维奥斯前开启。"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_NAME_29051 = "精神疲惫"
+    IJ_DB_RAID_NAXX_BOSS_16061_ABILITY_EFFECT_29051 =
+        "暂时无法再次控制同一名学员。轮换控制目标。"
     IJ_DB_RAID_NAXX_BOSS_NAME_16060 = "收割者戈提克"
     IJ_DB_RAID_NAXX_BOSS_STORY_16060 = "哥提克是死灵术和咒语大师，据说能够在接到通知后立即召唤出不死军团。在他的指导下，即使是最弱的死亡骑士也能起死回生。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stageone = "第一阶段：生者与亡灵的攻势"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stageone =
+        "在大门两侧分配团队。生者一侧的敌人死亡后会在亡者一侧以幽灵形态出现。由于法力燃烧，亡者一侧应安排使用怒气的坦克。两侧都优先击杀在场的骑兵，并用范围伤害清掉学员。协调两侧的击杀节奏，以免压力过大。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_trainees = "顽强的学徒与鬼灵学徒"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_trainees =
+        "生者学徒使用击倒和鹰爪。鬼灵学徒使用魔爆术和恐惧。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_deathknights = "顽强的死亡骑士与鬼灵死亡骑士"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_deathknights =
+        "生者死亡骑士使用拦截和暗影印记。鬼灵死亡骑士使用破甲攻击和法力燃烧。 在亡者一侧，如果法力燃烧给队伍带来压力，击杀骑兵后优先处理死亡骑士。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_riders = "顽强的骑兵与鬼灵骑兵"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_riders =
+        "骑兵会使用邪恶光环。生者骑兵施放暗影箭雨。鬼灵骑兵使用邪恶狂热和吸取生命，它们的战马还会践踏附近玩家。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_stagetwo = "第二阶段：戈提克"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_stagetwo =
+        "清完波次后，戈提克加入战斗并在两侧之间传送。两侧都要准备接住他。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28025 = "传送"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28025 =
+        "戈提克传送到门的另一侧。由那一侧的坦克接住他。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_29317 = "暗影箭"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_29317 =
+        "戈提克对目标造成暗影伤害。"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_NAME_28679 = "灵魂收割"
+    IJ_DB_RAID_NAXX_BOSS_16060_ABILITY_EFFECT_28679 =
+        "对全团施加可叠加的属性降低效果。在层数过高前击败戈提克。"
     IJ_DB_RAID_NAXX_BOSS_NAME_16065 = "天启四骑士"
     IJ_DB_RAID_NAXX_BOSS_STORY_16065 =
         "天启四骑士是极其强大的精英死亡骑士，最初由巫妖克尔苏加德创造，作为他的皇家卫队。作为所有天灾军团中最令人恐惧和最强大的士兵，大巫妖认为他们是他最伟大的创造物。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_marks = "四骑士印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_marks =
+        "每名骑士都会给附近玩家施加各自可叠加的印记。从第二层起，每次施加印记都会造成逐渐提高的暗影伤害。尽量在三层时轮换，等待旧印记消失。骑士死亡后，其灵魂仍会施加印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_29061 = "盾墙"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_29061 =
+        "每名骑士的生命值降到约50%和20%时，都可能大幅降低受到的伤害。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_korthazz = "库尔塔兹领主"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_korthazz =
+        "在库尔塔兹的坦克身边集合以分摊陨石伤害。印记叠加后轮换。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28832 = "库尔塔兹印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28832 =
+        "对附近玩家施加可叠加的库尔塔兹印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28884 = "陨石"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28884 =
+        "造成大量火焰伤害，由落点附近的玩家分摊。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_mograine = "大领主莫格莱尼"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_mograine =
+        "让一名坦克接住莫格莱尼，并在印记叠加后轮换。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28834 = "莫格莱尼印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28834 =
+        "对附近玩家施加可叠加的莫格莱尼印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28882 = "正义之火"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28882 =
+        "莫格莱尼的攻击可能对目标持续造成火焰伤害。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_blaumeux = "布劳缪克丝女公爵"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_blaumeux =
+        "安排玩家驻守女公爵所在的角落，并离开虚空区域。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28833 = "布劳缪克丝印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28833 =
+        "对附近玩家施加可叠加的布劳缪克丝印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28865 = "吞噬"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28865 =
+        "布劳缪克丝的虚空区域对站在其中的玩家造成暗影伤害。立即离开。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_zeliek = "瑟里耶克爵士"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_zeliek =
+        "在瑟里耶克附近分散站位，以减少神圣愤怒的弹跳。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28835 = "瑟里耶克印记"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28835 =
+        "对附近玩家施加可叠加的瑟里耶克印记。"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_NAME_28883 = "神圣愤怒"
+    IJ_DB_RAID_NAXX_BOSS_16065_ABILITY_EFFECT_28883 =
+        "造成神圣伤害，并在附近玩家之间弹跳，每次弹跳都会提高伤害。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15989 = "萨菲隆"
     IJ_DB_RAID_NAXX_BOSS_STORY_15989 =
         "萨菲隆是蓝龙军团的远古特工，被阿尔萨斯·米奈希尔杀死并被养育为强大的冰霜巨龙。随后他被送往纳克萨玛斯的大厅，在那里看守城堡的恐惧大师克尔苏加德的内部密室。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stageone = "地面阶段"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stageone =
+        "让萨菲隆背对团队。站在它的两侧以避开正面的顺劈斩和尾部的扫尾。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_19983 = "顺劈斩"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_19983 =
+        "对萨菲隆前方的玩家造成物理伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_15847 =
+        "打击并击退萨菲隆身后的玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28542 = "生命吸取"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28542 =
+        "诅咒玩家，造成暗影伤害并治疗萨菲隆。迅速驱散诅咒。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28547 = "暴风雪"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28547 =
+        "移动的暴风雪会对沿途玩家造成冰霜伤害并使其减速。迅速离开。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28531 = "冰霜光环"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28531 =
+        "整个战斗中周期性地对全团造成冰霜伤害。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stagetwo = "空中阶段"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_stagetwo =
+        "萨菲隆起飞时分散站位。冰块形成后，在冰霜吐息前躲到一块冰块后面。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28522 = "寒冰箭"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28522 =
+        "将一名玩家封入冰块并伤害附近玩家。在冰块形成前保持分散。"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28524 = "冰霜吐息"
+    IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28524 =
+        "萨菲隆释放致命的冰霜伤害。利用冰块挡住它的视线。"
     IJ_DB_RAID_NAXX_BOSS_NAME_15990 = "克尔苏加德"
     IJ_DB_RAID_NAXX_BOSS_STORY_15990 =
         "克尔苏加德曾经是肯瑞托的一位杰出法师，他被巫妖王的黑暗低语所诱惑。现在，他是一位极其强大的大巫妖，作为纳克萨玛斯的统治者和洛丹伦天灾军团的指挥官，热心地执行着主人的意志，消灭艾泽拉斯上的所有生命。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stageone = "第一阶段：亡灵攻势"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stageone =
+        "留在场地中央附近，应对定时从壁龛涌出的亡灵。远程玩家负责士兵和灵魂编织者，坦克拉住憎恶。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28457 = "黑暗冲击"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28457 =
+        "冰冻废土的士兵可能在玩家附近爆炸。在它们靠近团队前击杀。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_25646 = "致死创伤"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_25646 =
+        "不可阻挡的憎恶会叠加降低目标受到的治疗效果。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28459 = "灵魂哀嚎"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28459 =
+        "灵魂编织者会伤害并击退附近的玩家。从远处击杀它们。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagetwo = "第二阶段：克尔苏加德"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagetwo =
+        "克尔苏加德加入战斗后分散站位。安排玩家打断单体寒冰箭。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28478 = "寒冰箭"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28478 =
+        "对单个目标造成大量冰霜伤害。打断施法。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28479 = "寒冰箭雨"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28479 =
+        "对全团造成冰霜伤害并降低移动速度。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27819 = "法力爆炸"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27819 =
+        "标记一名使用法力的玩家。效果到期时燃烧法力，并伤害附近玩家。远离团队。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27810 = "暗影裂隙"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27810 =
+        "在一名玩家脚下打开裂隙，短暂延迟后爆发。立即离开。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_27808 = "冰霜冲击"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_27808 =
+        "冻结一名玩家，并可能蔓延到附近的玩家，持续造成大量伤害。分散站位，并立即治疗受影响的玩家。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28410 = "克尔苏加德的锁链"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28410 =
+        "精神控制玩家。对被控制的玩家使用控制技能，直到效果结束。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagethree = "第三阶段：寒冰皇冠卫士"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_stagethree =
+        "生命值降到约40%时，克尔苏加德开始召唤寒冰皇冠卫士，同时继续施法。接住卫士，并集中攻击克尔苏加德。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_28470 = "鲜血分流"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_28470 =
+        "战斗期间，守护者会叠加鲜血分流。每层都会使其体型变大、伤害提高。克尔苏加德或守护者击杀玩家时，附近的守护者可以获得额外层数。"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_10955 = "束缚亡灵"
+    IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_EFFECT_10955 =
+        "牧师可以同时束缚最多三名守护者。由坦克拉住其余守护者。束缚第四名守护者可能会解除其他守护者的束缚。"
 
     -- Naxx Loot
     IJ_LOOT_NAME_22726 = "埃提耶什的碎片"
@@ -8056,6 +9075,234 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_WORLD_BOSS_STORY_80936 =
         "尽管麦迪文之塔的恐怖声名狼藉，但这位特殊的黑暗骑士却没有在逆风小径的历史中留下任何痕迹。这个掠夺者生前是谁，现在是什么特定的诅咒将它与凡人位面联系在一起，这些都是卡拉赞的奥术疯狂所遗失的秘密。"
 
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21147 = "奥术真空"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21147 =
+        "将附近玩家传送到艾索雷葛斯身边并清除他们的威胁值。等坦克重新拉稳后再继续攻击。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_22067 = "反射"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_22067 =
+        "将有害法术反射给施法者。反射结束前暂停施放攻击性法术。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21099 = "冰息术"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21099 =
+        "对正面锥形范围内的玩家造成冰霜伤害、抽取法力并降低移动速度。让艾索雷葛斯背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21098 = "寒冷"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21098 =
+        "对附近敌人造成冰霜伤害，并降低其攻击和移动速度。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_21097 = "法力风暴"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_21097 =
+        "在目标位置生成风暴，造成冰霜伤害并抽取法力。离开风暴范围。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_15613 = "顺劈斩"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_15613 =
+        "攻击坦克及距离坦克最近的玩家。远离坦克。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_23182 = "冰霜印记"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_23182 =
+        "战斗中死亡的玩家会获得此印记。带着印记返回艾索雷葛斯身边会被冻结。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21341 = "暗影箭雨"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21341 =
+        "对全团玩家造成暗影伤害。卡扎克在约三分钟后激怒，施放频率会大幅提高。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21056 = "卡扎克印记"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21056 =
+        "抽取受影响玩家的法力值。法力耗尽时，玩家会爆炸并伤害附近队友。保留足够法力以避免爆炸。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21063 = "扭曲反射"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21063 =
+        "卡扎克击中带有此减益的玩家时会恢复生命值。尽快驱散。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21054 = "捕获灵魂"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21054 =
+        "卡扎克每击杀一名玩家就会恢复生命值。让团队成员存活以阻止他回血。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_21066 = "虚空箭"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_21066 =
+        "对当前目标造成暗影伤害。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_16044 = "顺劈斩"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_16044 =
+        "攻击当前目标及其附近的队友。远离坦克。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_8078 = "雷霆一击"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_8078 =
+        "对附近玩家造成自然伤害，并降低其攻击和移动速度。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818 = "毒性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818 =
+        "对锥形范围内的玩家造成自然伤害，并施加可叠加的减益，延长技能冷却时间。让龙背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847 =
+        "对龙身后的玩家造成伤害并将其击退。站在龙的侧面。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813 = "渗漏之雾"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813 =
+        "召唤四处移动的梦境迷雾。远离雾团，以免陷入睡眠。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040 = "自然印记"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040 =
+        "战斗中死亡的玩家会获得此印记。带着印记靠近梦魇之龙会陷入睡眠。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928 = "不稳定感染"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928 =
+        "感染一名玩家，使其周期性地对附近队友造成自然伤害。感染期间远离其他玩家。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910 = "大地腐蚀"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910 =
+        "生命值降至约75%、50%和25%时，艾莫莉丝对全团施加强力的持续伤害效果。每次触发前将团员血量抬满。"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904 = "腐烂蘑菇"
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24904 =
+        "战斗中死亡的玩家会留下蘑菇，对附近玩家造成伤害。远离蘑菇。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818 = "毒性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818 =
+        "对锥形范围内的玩家造成自然伤害，并施加可叠加的减益，延长技能冷却时间。让龙背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847 =
+        "对龙身后的玩家造成伤害并将其击退。站在龙的侧面。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813 = "渗漏之雾"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813 =
+        "召唤四处移动的梦境迷雾。远离雾团，以免陷入睡眠。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040 = "自然印记"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040 =
+        "战斗中死亡的玩家会获得此印记。带着印记靠近梦魇之龙会陷入睡眠。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834 = "暗影箭旋风"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834 =
+        "沿雷索的一侧发射暗影箭，并定期换边。离开受到攻击的一侧。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811 = "抽取灵魂"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24811 =
+        "生命值降至约75%、50%和25%时，雷索会召唤受影响玩家的影子。赶在影子到达雷索身边前击杀它们。"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24804 = "黑暗献祭"
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24804 =
+        "影子到达雷索身边时会为他恢复生命值。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818 = "毒性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818 =
+        "对锥形范围内的玩家造成自然伤害，并施加可叠加的减益，延长技能冷却时间。让龙背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847 =
+        "对龙身后的玩家造成伤害并将其击退。站在龙的侧面。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813 = "渗漏之雾"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813 =
+        "召唤四处移动的梦境迷雾。远离雾团，以免陷入睡眠。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040 = "自然印记"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040 =
+        "战斗中死亡的玩家会获得此印记。带着印记靠近梦魇之龙会陷入睡眠。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857 = "奥术冲击"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857 =
+        "对目标造成奥术伤害并将其击退。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686 = "低沉咆哮"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686 =
+        "使附近玩家陷入恐惧。条件允许时，为坦克施加防护恐惧结界或其他防恐效果。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841 = "泰拉尔的影子"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24841 =
+        "生命值降至约75%、50%和25%时，泰拉尔无法被选中并召唤三个影子。由坦克拉住影子，击杀三个影子后泰拉尔会重新参战。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24839 = "酸性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24839 =
+        "影子对正面锥形范围内的玩家造成自然伤害，并附加持续伤害。让影子背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24840 = "毒云"
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24840 =
+        "影子制造毒云，对附近玩家造成自然伤害。离开毒云。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818 = "毒性吐息"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818 =
+        "对锥形范围内的玩家造成自然伤害，并施加可叠加的减益，延长技能冷却时间。让龙背对团队。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847 = "扫尾"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847 =
+        "对龙身后的玩家造成伤害并将其击退。站在龙的侧面。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813 = "渗漏之雾"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813 =
+        "召唤四处移动的梦境迷雾。远离雾团，以免陷入睡眠。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040 = "自然印记"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040 =
+        "战斗中死亡的玩家会获得此印记。带着印记靠近梦魇之龙会陷入睡眠。等印记消失后再参战。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819 = "闪电波"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819 =
+        "造成自然伤害并跳向附近玩家，每次跳跃伤害都会提高。分散站位以减少跳跃次数。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795 = "疯狂的德鲁伊之魂"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24795 =
+        "生命值降至约75%、50%和25%时，伊森德雷会召唤德鲁伊之魂。由坦克拉住并尽快击杀，避免它们淹没团队。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_16247 = "荆棘诅咒"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_16247 =
+        "诅咒一名玩家，使其攻击有几率伤到自己。解除诅咒。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24957 = "月火术"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24957 =
+        "造成奥术伤害并附加持续伤害。"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_6726 = "沉默"
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_6726 =
+        "使一名玩家沉默，暂时无法施放法术。"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning = "召唤"
+    IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_EFFECT_summoning =
+        "将管理者埃克索图斯的炎魔之箱中的复活仪式和10份蓝龙精华交给艾萨拉的艾索雷葛斯之魂。"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_NAME_summoning = "召唤"
+    IJ_DB_RAID_WORLD_BOSS_12397_ABILITY_EFFECT_summoning =
+        "将管理者埃克索图斯的炎魔之箱中的扭曲裂隙水晶和10份富含虚空能量的恶魔之血交给诅咒之地的衰老的戴奥。"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning = "召唤"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning =
+        "在塔纳利斯的奥丹姆基座使用奥丹姆石板和第二块奥丹姆石板。接受“守门人”（联盟）或“大门守卫者”（部落）来激活奥兹塔里亚斯。"
+    IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING =
+        "展开此条目，查看所属阵营在塔纳利斯的奥丹姆基座激活奥兹塔里亚斯所需的任务链。"
+    IJ_NPC_NAME_15481 = "艾索雷葛斯之魂"
+    IJ_NPC_NAME_2020105 = "克拉科拉祭坛"
+    IJ_NPC_NAME_2020106 = "长满苔藓的箱子（洞穴入口）"
+    IJ_QUEST_NAME_41935 = "复活仪式"
+    IJ_QUEST_OBJECTIVE_41935 =
+        "将管理者埃克索图斯的炎魔之箱中的复活仪式和10份蓝龙精华交给艾萨拉的艾索雷葛斯之魂。"
+    IJ_QUEST_NAME_41936 = "扭曲裂隙水晶"
+    IJ_QUEST_OBJECTIVE_41936 =
+        "将管理者埃克索图斯的炎魔之箱中的扭曲裂隙水晶和10份富含虚空能量的恶魔之血交给诅咒之地的衰老的戴奥。"
+    IJ_QUEST_NAME_41345 = "远古邪恶祭坛"
+    IJ_QUEST_OBJECTIVE_41345 =
+        "粗糙的祭坛散发出令人不安的气息，旁边躺着一名巨魔。将克拉科拉的远古雕像、10份元素之水和5条电鳗作为祭品放在祭坛上。"
+    IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING =
+        "按任意顺序收集三块碎片，使用其中任意一块组装克拉科拉的远古雕像。\n\n在冰点岩岛的码头钓到发光的北极茴鱼，打开即可获得顶部碎片。从黑海岸北部乘坐海象人的船前往该岛。\n\n祖尔格拉布的加兹兰卡有30%的几率掉落中部碎片。\n\n完成泰尔阿比姆的“苔藓之谜”任务，获得底部碎片。\n\n将组装好的雕像、10份元素之水和5条电鳗献给艾萨拉的克拉科拉祭坛。"
+    IJ_QUEST_NAME_41346 = "苔藓之谜"
+    IJ_QUEST_OBJECTIVE_41346 =
+        "在泰尔阿比姆钓到覆满藤壶的钥匙。从约56、43处进入猩猩洞穴，沿右侧墙壁走到长满苔藓的箱子。交付钥匙即可获得雕像的底部碎片。"
+    IJ_NPC_NAME_5387 = "高级探险家麦格拉斯"
+    IJ_NPC_NAME_60400 = "维丝"
+    IJ_NPC_NAME_60403 = "格伦吉"
+    IJ_NPC_NAME_60408 = "洛格拉什"
+    IJ_NPC_NAME_60410 = "雷桑"
+    IJ_NPC_NAME_142343 = "奥丹姆基座"
+    IJ_QUEST_NAME_40100 = "不同寻常的合作"
+    IJ_QUEST_OBJECTIVE_40100 =
+        "在藏宝海湾的旅店找到麦格拉斯的联系人维丝。"
+    IJ_QUEST_NAME_40101 = "原来的主人"
+    IJ_QUEST_OBJECTIVE_40101 =
+        "前往藏宝海湾东面的岛屿，从班诺尔手中夺回维丝的吊坠并归还。"
+    IJ_QUEST_NAME_40102 = "潜伏在黑暗中的东西"
+    IJ_QUEST_OBJECTIVE_40102 =
+        "将维丝的情报带给铁炉堡探险者大厅的高级探险家麦格拉斯。"
+    IJ_QUEST_NAME_40103 = "争分夺秒"
+    IJ_QUEST_OBJECTIVE_40103 =
+        "在安戈洛环形山北部的泰坦祭坛遗迹击败六名祭坛守卫，然后带着奥丹姆石板回去找麦格拉斯。"
+    IJ_QUEST_NAME_40104 = "失踪的探险队"
+    IJ_QUEST_OBJECTIVE_40104 =
+        "在悲伤沼泽东部寻找麦格拉斯失踪的探险队。"
+    IJ_QUEST_NAME_40105 = "矮人的荣耀"
+    IJ_QUEST_OBJECTIVE_40105 =
+        "在古老神殿北面击杀四名暮光教徒，并将第二块奥丹姆石板带给麦格拉斯。"
+    IJ_QUEST_NAME_40106 = "奥丹姆之门"
+    IJ_QUEST_OBJECTIVE_40106 =
+        "带着两块奥丹姆石板前往塔纳利斯的守卫之谷，激活基座。"
+    IJ_QUEST_NAME_40107 = "守门人"
+    IJ_QUEST_OBJECTIVE_40107 =
+        "在奥丹姆之门击败奥兹塔里亚斯，然后向铁炉堡的高级探险家麦格拉斯汇报。"
+    IJ_QUEST_NAME_40108 = "孤狼"
+    IJ_QUEST_OBJECTIVE_40108 =
+        "应圣者图希克的请求，在贫瘠之地北部找到先知洛格拉什。"
+    IJ_QUEST_NAME_40109 = "往日的伤痕"
+    IJ_QUEST_OBJECTIVE_40109 =
+        "在灰谷东部击杀纳克希亚尔，将狼图腾带回贫瘠之地交给洛格拉什。"
+    IJ_QUEST_NAME_40110 = "看不见的敌人"
+    IJ_QUEST_OBJECTIVE_40110 =
+        "将刻有铭文的野猪皮交给雷霆崖的圣者图希克。"
+    IJ_QUEST_NAME_40111 = "刻不容缓"
+    IJ_QUEST_OBJECTIVE_40111 =
+        "在安戈洛环形山北部的泰坦祭坛遗迹击败六名祭坛守卫，然后将奥丹姆石板带给圣者图希克。"
+    IJ_QUEST_NAME_40112 = "令人不安的寂静"
+    IJ_QUEST_OBJECTIVE_40112 =
+        "在悲伤沼泽东部寻找圣者图希克失踪的战团。"
+    IJ_QUEST_NAME_40113 = "部落的力量"
+    IJ_QUEST_OBJECTIVE_40113 =
+        "在古老神殿北面击杀四名暮光教徒，并将第二块奥丹姆石板带给圣者图希克。"
+    IJ_QUEST_NAME_40114 = "奥丹姆在等待"
+    IJ_QUEST_OBJECTIVE_40114 =
+        "带着两块奥丹姆石板前往塔纳利斯的守卫之谷，激活基座。"
+    IJ_QUEST_NAME_40115 = "大门守卫者"
+    IJ_QUEST_OBJECTIVE_40115 =
+        "在奥丹姆之门击败奥兹塔里亚斯，然后向雷霆崖的圣者图希克汇报。"
+    IJ_LOOT_NAME_42180 = "扭曲裂隙水晶"
+    IJ_LOOT_NAME_56084 = "远古雕像的中部碎片"
+    IJ_LOOT_NAME_56085 = "远古雕像的底部碎片"
+    IJ_LOOT_NAME_18665 = "暗影之眼"
+    IJ_LOOT_NAME_83236 = "虚空缚契补给袋"
+    IJ_LOOT_NAME_12717 = "设计图：狮心头盔"
+    IJ_LOOT_NAME_22388 = "设计图：泰坦护腿"
+
     -- World Loot
     IJ_LOOT_NAME_18704 = "成年蓝龙的肌腱"
     IJ_LOOT_NAME_17070 = "秘法之牙"
@@ -8200,27 +9447,366 @@ if GetLocale() == "zhCN" then
 
     -- TH Bosses
     IJ_DB_RAID_TH_BOSS_NAME_karrsh = "哨兵卡什"
-    IJ_DB_RAID_TH_BOSS_STORY_karrsh = "守望者总会守护值得守护之物。如今卡什在木喉要塞的黑暗中守着什么，至今无人返回述说。"
-    IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "腐嚎"
-    IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "没有头衔，没有过往，只有一个名字。仿佛这些隧道本就是围绕着它生长出来的一样。"
+    IJ_DB_RAID_TH_BOSS_STORY_karrsh = "卡什曾是部族最受尊敬的守卫之一，负责守护木喉要塞。迫使纳尔科格和族人流离失所的腐化也让卡什变得嗜血。纳尔科格在乌索克之喉请求冒险者阻止昔日的同族，帮助他们夺回要塞。"
+    IJ_DB_RAID_TH_BOSS_NAME_rotgrowl = "科迪亚克与腐嚎"
+    IJ_DB_RAID_TH_BOSS_STORY_rotgrowl = "没有头衔，没有过往，只有一个名字。仿佛这些隧道本就是围绕着它生长出来的一样。\n\n腐嚎与熊伙伴科迪亚克一起狩猎，即使科迪亚克倒下，他也会将它召回战场。"
     IJ_DB_RAID_TH_BOSS_NAME_loktanag = "落潭"
     IJ_DB_RAID_TH_BOSS_STORY_loktanag = "这个恶名必定出自某人之口。它是在何种情形下得来，那人是否因靠近它而后悔至死，已无从考证。"
     IJ_DB_RAID_TH_BOSS_NAME_trioch = "吞噬者提里奥克"
     IJ_DB_RAID_TH_BOSS_STORY_trioch = "提里奥克究竟吞噬了什么，又还剩下什么，这些问题早已连同其他一切一起，被木喉要塞吞没。"
     IJ_DB_RAID_TH_BOSS_NAME_selenaxx = "塞雷纳克斯·腐心"
-    IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "这颗心究竟天生污秽，还是在这些洞窟中才腐化至此，洞穴并不区分二者。"
+    IJ_DB_RAID_TH_BOSS_STORY_selenaxx = "这颗心究竟天生污秽，还是在这些洞窟中才腐化至此，洞穴并不区分二者。\n\n莫罗盖的德莱尼人想要夺回塞莱纳克斯手中遭到污染的德莱尼水晶碎片，并将其净化。"
     IJ_DB_RAID_TH_BOSS_NAME_ormanos = "裂地者欧曼诺斯"
     IJ_DB_RAID_TH_BOSS_STORY_ormanos = "有什么东西碎裂了。要塞已不记得那是什么，也不记得是谁将其打碎，只记得最后留下的是欧曼诺斯。"
     IJ_DB_RAID_TH_BOSS_NAME_partath = "大酋长帕萨斯"
     IJ_DB_RAID_TH_BOSS_STORY_partath = "他统领着如今的要塞。究竟是他将其带向如此境地，还是只是继承了这片废墟，隧道从不在乎这种区别。"
     IJ_DB_RAID_TH_BOSS_NAME_kronn = "大德鲁伊科罗恩"
-    IJ_DB_RAID_TH_BOSS_STORY_kronn = "“大德鲁伊”的头衔说明科罗恩曾将一切奉献给什么；而自木喉要塞飘出的瘴气，则说明他如今又在为谁效力。"
+    IJ_DB_RAID_TH_BOSS_STORY_kronn = "“大德鲁伊”的头衔说明科罗恩曾将一切奉献给什么；而自木喉要塞飘出的瘴气，则说明他如今又在为谁效力。\n\n科罗恩的肉身与梦境化身可以分别被找到。"
     IJ_DB_RAID_TH_BOSS_NAME_ursol = "乌索尔"
-    IJ_DB_RAID_TH_BOSS_STORY_ursol = "乌索尔曾是荒野之神，与乌索克同为双生神，自大分裂前便深受熊怪敬奉。他曾有过许多身份。而如今的他，早已超出古老典籍的预料。"
+    IJ_DB_RAID_TH_BOSS_STORY_ursol = "乌索尔是荒野之神，也是乌索克的孪生兄弟。早在大分裂之前，熊怪就已敬奉他。乌索尔在上古之战中死于燃烧军团之手后，熊怪在木喉要塞守护了他的遗骸数千年。枯喉夺取圣所后，腐化侵染了他的遗骸。纳尔科格请求冒险者解救乌索尔，让他重返翡翠梦境。"
     IJ_DB_RAID_TH_BOSS_NAME_perotharn = "佩罗萨恩"
-    IJ_DB_RAID_TH_BOSS_STORY_perotharn = "他曾是一名暗夜精灵。此后他成了什么，人们赋予过他许多名字；而如今的他，还没有任何人敢将其名号宣之于口。"
+    IJ_DB_RAID_TH_BOSS_STORY_perotharn = "佩罗萨恩曾是暗夜精灵，后来成为萨特，并做了萨维斯的得力助手。他以梦魇先驱之名藏身木喉要塞。独眼高恩发现，这名萨特的断角与枯喉图腾中蕴含着相同的腐化力量，于是准备了一支火炬，在乌索尔的圣所将他引出来。"
+
+    -- TH Abilities
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33034 = "粉碎重击"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33034 =
+        "重击并击退当前目标，清除其威胁值。卡什免疫嘲讽，副坦应保持在威胁列表的前列。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_40712 = "横扫"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_40712 =
+        "卡什横扫攻击范围内的敌人。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33037 = "木喉之矛"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33037 =
+        "提高卡什造成的伤害。持矛时他会施放狂怒咆哮。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33039 = "狂怒咆哮"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33039 =
+        "对大范围内的敌人造成物理伤害，击退当前目标并清除其威胁值。由威胁列表中的下一名坦克接手。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33043 = "践踏"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33043 =
+        "卡什践踏木喉防御者和哨兵。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33045 = "心魔"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33045 =
+        "卡什在战斗后半段释放恶魔之力，施放腐蚀之种和邪能践踏。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33046 = "腐蚀之种"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33046 =
+        "提高目标造成的伤害。效果结束时伤害附近的盟友。效果到期或被驱散前，请远离团队。"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_NAME_33048 = "邪能践踏"
+    IJ_DB_RAID_TH_BOSS_karrsh_ABILITY_EFFECT_33048 =
+        "对附近敌人造成暗影伤害并将其击退。"
+
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49046 = "浸火之箭"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49046 =
+        "腐嚎射击被标记的玩家，由目标及附近盟友分摊火焰伤害。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49045 = "桀骜之炎"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49045 =
+        "浸火之箭命中后留下周期性火焰伤害的魔法效果。驱散受影响的玩家。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49047 = "箭雨"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49047 =
+        "腐嚎向一片区域倾泻箭雨。离开受影响的区域。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49048 = "猎人印记"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49048 =
+        "腐嚎标记并显露一个目标。留意射向该玩家的浸火之箭。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49044 = "杀戮命令"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49044 =
+        "腐嚎命令科迪亚克追击一名玩家。被熊追赶时保持移动。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_30208 = "复活宠物"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_30208 =
+        "腐嚎以满生命值复活科迪亚克。趁科迪亚克倒下时攻击腐嚎。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_62937 = "科迪亚克"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_62937 =
+        "科迪亚克与腐嚎并肩作战。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49041 = "割伤"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49041 =
+        "科迪亚克使目标流血。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49042 = "恐惧咆哮"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49042 =
+        "科迪亚克恐惧附近的敌人。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49043 = "巨熊之怒"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49043 =
+        "提高科迪亚克的攻击速度和伤害。猎人可用宁神射击解除狂乱。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49039 = "灵魂联结"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49039 =
+        "科迪亚克存活时，腐嚎受到的伤害降低90%。优先攻击科迪亚克。"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_NAME_49040 = "联结破裂"
+    IJ_DB_RAID_TH_BOSS_rotgrowl_ABILITY_EFFECT_49040 =
+        "科迪亚克倒下后，腐嚎受到的伤害提高30%，直到科迪亚克返回。"
+
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52808 = "感染光环"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52808 =
+        "落潭反复感染附近的敌人。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52806 = "毒藤"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52806 =
+        "使目标染病。尽快解除坦克身上的疾病。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52813 = "感染分泌"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52813 =
+        "标记并感染一名玩家，留下危险区域。远离团队并避开分泌物。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52812 = "腐化孢子"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52812 =
+        "施加诅咒。法师和德鲁伊可以解除它。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_2141 = "腐化脂滴"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_2141 =
+        "腐化脂滴与落潭并肩作战。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52810 = "致病淤泥"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52810 =
+        "腐化脂滴散布致病淤泥。"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_NAME_52811 = "强烈腐蚀"
+    IJ_DB_RAID_TH_BOSS_loktanag_ABILITY_EFFECT_52811 =
+        "腐化脂滴用腐蚀效果攻击目标。"
+
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34710 = "协同打击"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34710 =
+        "提里奥克击打目标，造成物理伤害。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34712 = "喷涌烈焰"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34712 =
+        "提里奥克向前方和两侧喷火。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34719 = "淤泥渗出"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34719 =
+        "提里奥克释放蠕动的异质。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34716 = "毒云"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34716 =
+        "软泥制造毒云。离开毒云。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34717 = "毒性冲击"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34717 =
+        "软泥使用毒性冲击攻击。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34727 = "元素猛攻"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34727 =
+        "提里奥克在约75%生命值时从火焰切换到毒素，约50%时切换到冰霜。约25%时，它会轮流使用三套攻击。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34715 = "烈焰喷吐"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34715 =
+        "提里奥克向敌人喷出火焰。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34720 = "酸腐唾液"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34720 =
+        "提里奥克向敌人喷出腐蚀性液体。"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_NAME_34723 = "冰霜喷吐"
+    IJ_DB_RAID_TH_BOSS_trioch_ABILITY_EFFECT_34723 =
+        "提里奥克用冰冻唾液攻击敌人。"
+
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41372 = "毁灭之雨"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41372 =
+        "召唤熔火之雨，对目标区域持续造成火焰伤害。离开该区域。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41373 = "腐蚀术"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41373 =
+        "施加周期性暗影伤害的魔法效果。驱散受影响的玩家。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41375 = "萨特利爪"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41375 =
+        "塞雷纳克斯用利爪攻击目标。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41376 = "小鬼来袭"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41376 =
+        "开怪前清理附近的腐心小怪，为战斗腾出空间。塞雷纳克斯在约80%、60%、40%和20%生命值时召唤投火者和术士。接住每一波并优先击杀术士。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41377 = "小鬼之火"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41377 =
+        "投火者发射火球，造成初始及周期性火焰伤害。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41378 = "恐惧"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41378 =
+        "术士施放恐惧。尽可能打断。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41379 = "暗影箭"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41379 =
+        "术士发射暗影箭，造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_59816 = "腐化的德莱尼晶簇"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_59816 =
+        "腐化晶簇向塞雷纳克斯引导光束，并能释放暗影能量。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_crystalbeam = "水晶连线"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_crystalbeam =
+        "三名坦克轮流截断连线，避免它连到塞雷纳克斯。截线坦克接管最高威胁值，每秒叠加10%暗影易伤。无需依赖嘲讽，通过连线在约85%、65%、45%和25%生命值时换坦。"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_NAME_41366 = "能量溢流"
+    IJ_DB_RAID_TH_BOSS_selenaxx_ABILITY_EFFECT_41366 =
+        "晶簇释放能量，对房间内的目标造成暗影伤害。"
+
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49024 = "侵蚀"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49024 =
+        "使目标昏迷，并暂时提高其受到的所有伤害。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49026 = "破碎大地"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49026 =
+        "制造一片区域，造成初始及周期性自然伤害。离开该区域。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49031 = "冲撞大地"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49031 =
+        "欧曼诺斯点名后向目标冲锋，撞击时击退玩家。在目标附近集合分摊伤害。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49037 = "大地链接"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49037 =
+        "欧曼诺斯在战斗后半段切换岩石共鸣。确认他当前免疫的伤害类型，再切换到能造成伤害的类型。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49032 = "花岗岩共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49032 =
+        "免疫冰霜伤害，受到的自然伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49033 = "板岩共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49033 =
+        "免疫火焰伤害，受到的奥术伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49034 = "玄武岩共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49034 =
+        "免疫暗影伤害，受到的火焰伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49035 = "石英岩共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49035 =
+        "免疫自然伤害，受到的暗影伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49036 = "大理石共鸣"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49036 =
+        "免疫奥术伤害，受到的冰霜伤害翻倍。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49028 = "欧曼诺斯的颤岩"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49028 =
+        "召唤颤岩，制造持续造成自然伤害并使玩家减速的区域。离开这些区域。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_49038 = "投掷岩石"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_49038 =
+        "向一名玩家投掷岩石，造成物理伤害并击晕落点附近的目标。随后一名欧曼诺斯之子落地。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_51609 = "欧曼诺斯之子"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_51609 =
+        "欧曼诺斯之子在投掷岩石后落地并进行近战攻击。坦克应接住它们，团队应及时击杀以免堆积。"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_NAME_50103 = "坠地"
+    IJ_DB_RAID_TH_BOSS_ormanos_ABILITY_EFFECT_50103 =
+        "欧曼诺斯之子落地时会使自己昏迷3秒。"
+
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34740 = "酋长之力"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34740 =
+        "启发光环、枯萎复苏等治疗效果会为帕萨斯叠加层数。每层使其物理伤害提高5%，最多50层。两次护盾之间让首领远离照明者，并打断它们的治疗。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34745 = "黑暗虹吸"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34745 =
+        "施加魔法效果，结束时造成暗影伤害，即使被驱散也是如此。自然到期时可能治疗帕萨斯。避免不加区分地驱散，并准备治疗受影响的玩家。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34742 = "枯喉仪式"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34742 =
+        "仪式会引来枯喉照明者和枯喉暗影守卫。留下照明者处理枯喉之影，优先击杀暗影守卫。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62942 = "枯喉照明者"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62942 =
+        "让副坦把照明者拉离帕萨斯。打断枯萎复苏，首领获得枯喉之影时再把他带进光环范围。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34749 = "启发光环"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34749 =
+        "灼烧附近敌人，并治疗照明者8码内的盟友。利用治疗脉冲解除枯喉之影。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34752 = "灼伤之火"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34752 =
+        "对目标造成初始及周期性火焰伤害。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34753 = "枯萎复苏"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34753 =
+        "立即并持续治疗目标。打断照明者，防止它在两次护盾之间治疗帕萨斯。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_62943 = "枯喉暗影守卫"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_62943 =
+        "接住暗影守卫并优先击杀。解除枯萎之箭施加在玩家身上的诅咒。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34754 = "枯萎之箭"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34754 =
+        "造成暗影伤害，并施加持续造成暗影伤害的诅咒。尽快解除诅咒。"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_NAME_34748 = "枯喉之影"
+    IJ_DB_RAID_TH_BOSS_partath_ABILITY_EFFECT_34748 =
+        "使帕萨斯免疫攻击和法术。将他带到枯喉照明者8码内，用启发光环的治疗解除免疫。盾破后立即把他拉开，减少酋长之力叠层。"
+
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_60699 = "科罗恩的梦境化身"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_60699 =
+        "科罗恩的肉身快被击败时停手。先将梦境化身治疗至满血，再在回归肉身的读条期间击倒肉身。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34781 = "回归肉身"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34781 =
+        "梦境化身满血时开始10秒施法。在施法结束前击倒科罗恩的肉身。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34780 = "重塑躯体"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34780 =
+        "科罗恩的肉身倒下后，他开始施放持续10秒的重塑法术。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34773 = "荆棘爆发"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34773 =
+        "科罗恩用爆发的荆棘攻击。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34774 = "清醒梦魇"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34774 =
+        "使一名玩家沉睡并周期性受到暗影伤害。尽快驱散魔法效果将其唤醒。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34775 = "噩梦降临"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34775 =
+        "科罗恩释放一阵梦魇能量。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34772 = "狂热梦境"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34772 =
+        "降低目标造成的伤害，并周期性对其造成伤害。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57647 = "入侵的瘴魔"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57647 =
+        "远离瘴魔，在它们到达传送门前击杀或控制它们。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34776 = "腐朽瘴气"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34776 =
+        "入侵的瘴魔对附近敌人造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57646 = "恐怖瘴魔"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57646 =
+        "保持梦境化身的生命值，并让玩家远离瘴魔。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34769 = "瘴气"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34769 =
+        "对玩家和梦境化身反复造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_57649 = "萨维亚形态"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_57649 =
+        "在萨维亚形态完成终极牺牲前控制或击杀它们。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34778 = "萨特打击"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34778 =
+        "击打目标，并在10秒内降低其受到的治疗。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34779 = "终极牺牲"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34779 =
+        "萨维亚形态开始5秒施法，试图牺牲自己来治疗大德鲁伊科罗恩。在施法结束前阻止它。"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_NAME_34777 = "力量复苏"
+    IJ_DB_RAID_TH_BOSS_kronn_ABILITY_EFFECT_34777 =
+        "牺牲完成后，科罗恩恢复生命值并提高攻击速度。"
+
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37078 = "梦魇之火"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37078 =
+        "移除目标的护甲，并提高其产生的威胁值。为受影响的坦克准备减伤技能。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37079 = "残暴猛击"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37079 =
+        "乌索尔对目标发动猛烈一击。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37081 = "震天撼地"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37081 =
+        "打断施法并施加诅咒，使治疗法术转而造成伤害。中了诅咒后立即停疗，解除后再继续。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37083 = "梦魇之池"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37083 =
+        "生成持续造成暗影伤害的池子。恐惧怒吼施放间隙请远离池子。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "恐惧怒吼"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
+        "乌索尔的怒吼恐惧敌人并造成持续伤害。开始读条时短暂踏入梦魇之池，随后离开。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "荒野之神降临"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
+        "乌索尔在约30%生命值时免疫并停止攻击。转火陆续出现的乌萨恐熊，让它们背对团队。乌索尔恢复可攻击后清掉剩余的恐熊。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37089 = "熊神祝福"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37089 =
+        "转阶段约30秒后，团队获得祝福，造成的伤害提高30%，受到的伤害降低15%，并定期恢复生命值。乌索尔回来后祝福仍持续。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_29481 = "乌萨恐熊"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_29481 =
+        "恐熊出现时立即接住，使它们的正面攻击避开团队。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37091 = "腐化横扫"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37091 =
+        "对前方锥形范围造成暗影伤害。让乌萨恐熊背对团队。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37090 = "凝视虚空"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37090 =
+        "乌萨恐熊吸取法力，并按吸取的法力量造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37085 = "锁定"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37085 =
+        "梦魇魔在转阶段前后追击目标。被锁定时远离梦魇魔。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37086 = "附身"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37086 =
+        "梦魇魔控制一名玩家，提高其移动速度并降低其受到的伤害。"
+
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36837 = "野蛮短刃"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36837 =
+        "在梦魇阶段避开横扫利刃的路径。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36825 = "净化之焰"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36825 =
+        "灼烧被标记的玩家。效果到期时爆炸并恐惧周围目标。到期前分散站位。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36759 = "地狱烈焰漩涡"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36759 =
+        "当受影响的玩家或其附近盟友受到伤害时，该玩家会受到火焰伤害。远离团队。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36833 = "萨特诅咒"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36833 =
+        "陷入梦魇效果的玩家可能被精神控制。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36840 = "梦魇冲击"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36840 =
+        "对附近敌人造成伤害并将其击退。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36838 = "腐化之刃"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36838 =
+        "提高目标受到的物理伤害。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36832 = "噩梦吸收"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36832 =
+        "吸收30万点伤害，使佩罗萨恩免疫缴械。用伤害打破护盾，等首领进入易受缴械状态后立即缴械。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_60684 = "腐心操纵者"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_60684 =
+        "操纵者出现时立即接住，并安排人员打断每次诱惑之力的引导。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36827 = "诱惑之力"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36827 =
+        "引导魅惑来控制目标。打断引导以终止精神控制。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36830 = "撕裂黑暗"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36830 =
+        "向目标发射一道暗影箭，造成暗影伤害。"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_NAME_36831 = "能量喷发"
+    IJ_DB_RAID_TH_BOSS_perotharn_ABILITY_EFFECT_36831 =
+        "操纵者死亡时释放能量，提高附近玩家的移动速度。"
 
     -- TH Loot
+    IJ_LOOT_NAME_33335 = "仪式头饰"
+    IJ_LOOT_NAME_33336 = "仪式披肩"
+    IJ_LOOT_NAME_33337 = "仪式外衣"
+    IJ_LOOT_NAME_33338 = "仪式手套"
+    IJ_LOOT_NAME_33339 = "仪式护腿"
+    IJ_LOOT_NAME_33340 = "仪式长靴"
+    IJ_LOOT_NAME_42306 = "乌索尔的腐化兽皮"
     IJ_LOOT_NAME_42295 = "蠕动的触手"
     IJ_LOOT_NAME_42307 = "符文源质钥匙"
     IJ_LOOT_NAME_33306 = "坚定意志斗篷"
@@ -10302,7 +11888,9 @@ if GetLocale() == "zhCN" then
 
     -- Quest 7604
     IJ_QUEST_NAME_7604 = "瑟银兄弟会契约"
-    IJ_QUEST_OBJECTIVE_7604 = "如果你愿意接受萨弗隆的设计图，请将瑟银兄弟会契约交给罗克图斯·暗契。"
+    IJ_QUEST_OBJECTIVE_7604 =
+        "带一块萨弗隆铁锭到黑石深渊的黑铁酒吧，与罗克图斯·暗契交谈。使用他交给你的瑟银兄弟会契约来接受任务，再把契约和铁锭交给他，获得萨弗隆战锤的设计图。"
+    IJ_LOOT_NAME_18628 = "瑟银兄弟会契约"
     IJ_LOOT_NAME_18592 = "设计图：萨弗隆之锤"
 
     -- Quest 7785
@@ -11824,6 +13412,12 @@ if GetLocale() == "zhCN" then
         "找到三块命令宝石：燃棘宝钻、尖石宝钻和血斧宝钻。把它们和原始晋升印章一起交给维埃兰。$B$B可能携带者三块宝石的将军是：燃棘氏族的指挥官沃恩、尖石氏族的欧莫克大王，以及血斧氏族的督军维姆萨拉克。"
     IJ_NPC_NAME_10299 = "裂盾渗透者"
 
+    -- Quest 4743
+    IJ_QUEST_NAME_4743 = "晋升印章"
+    IJ_QUEST_OBJECTIVE_4743 =
+        "前往尘泥沼泽的巨龙沼泽，削弱艾博斯塔夫，并将未铸造的晋升印章放在他旁边。使用龙力宝珠控制他，让他向印章喷吐火焰。将铸造好的晋升印章交给瓦埃兰。"
+    IJ_LOOT_NAME_12344 = "晋升印章"
+
     -- Quest 5002
     IJ_QUEST_NAME_5002 = "给麦克斯韦尔的消息"
     IJ_QUEST_OBJECTIVE_5002 = "到燃烧平原去，把比修的情报交给麦克斯韦尔元帅。"
@@ -12957,4 +14551,400 @@ if GetLocale() == "zhCN" then
     IJ_NPC_NAME_63019 = "绍武"
     IJ_QUEST_NAME_2041 = "与肖尼交谈"
     IJ_QUEST_OBJECTIVE_2041 = "与暴风城的沉默者肖尼交谈。"
+
+    -- Encounter mechanics follow-up
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "因森迪斯的子嗣"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "每枚小蛋孵化出一只小怪，共两只。孵化后立即接住它们。"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149 = "火肤焚化龙"
+    IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149 = "大蛋孵化出一只大型小怪。将它拉离团队，以减少烈焰之肤光环造成的伤害。"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_NAME_51109 = "守护者之怒"
+    IJ_DB_RAID_KARA40_BOSS_61958_ABILITY_EFFECT_51109 = "麦迪文会叠加守护者之怒。留意能加快其施法速度的麦迪文之怒。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15122 = "法术反制"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15122 = "打断一名玩家的施法，并使其在15秒内无法施放该系法术。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25679 = "魔爆术"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25679 = "对法力恶魔附近的玩家造成奥术伤害。将小怪拉离团队。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_15527 = "法力恶魔"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 = "莫阿姆进入石化形态时，三只法力恶魔加入战斗。团队抽取莫阿姆的法力时，接住或控制它们。"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "石化形态：充能"
+    IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 = "战斗持续较久时，莫阿姆变成石像，停止攻击并恢复法力。继续抽取他的法力并处理法力恶魔。"
+
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 = "生命值降至50%时，维尔瑟拉克斯会恐惧附近的玩家，使其逃跑。"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_8269 = "生命值降至20%时，维尔瑟拉克斯的攻击速度和物理伤害提高。"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_5484 = "恐惧嚎叫"
+    IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_11314 = "召唤一个会爆炸的图腾，对附近的玩家造成火焰伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_12557 = "对前方锥形范围内的玩家造成冰霜伤害，并使其减速。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13323 = "将一名玩家变成绵羊，使其无法攻击或施法。受到伤害会解除效果。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13809 = "放置一个陷阱，使进入其范围的玩家减速。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_13878 = "对一名玩家造成火焰伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_15786 = "召唤一个图腾，使附近的玩家减速。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17138 = "治疗一名受伤的盟友。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17273 = "投出一个巨大的火球，立即造成火焰伤害，并持续灼烧目标。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17547 = "对塞尔德林的目标造成物理伤害，并降低其受到的治疗效果。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_18399 = "对范围内的玩家造成火焰伤害，并留下持续灼烧其中玩家的火焰。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_19134 = "Theldren恐吓当前目标，并使附近的玩家逃跑。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20697 = "为一名盟友施加护盾，吸收其受到的伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20735 = "向一名玩家及其附近的盟友齐射。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_20902 = "向远处的一名玩家发射强力一击。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_21401 = "造成冰霜伤害并降低目标的移动速度。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_22911 = "Theldren冲向远处的一名玩家，造成物理伤害并使其短暂昏迷。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_23895 = "为一名盟友施加持续治疗。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27618 = "引导暴风雪，对目标区域内的玩家造成冰霜伤害。离开受影响的区域。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_27673 = "Lefty对目标造成可能致命的伤口。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_5384 = "Malgen短暂假死，随后放置冰霜陷阱并恢复战斗。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_malgen = "Malgen带着宠物Gnashjaw参战。"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_11314 = "火焰新星图腾"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_12557 = "冰锥术"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13323 = "变形术"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13809 = "冰霜陷阱"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_13878 = "灼烧"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_15786 = "地缚图腾"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17138 = "快速治疗"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17273 = "炎爆术"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17547 = "致死打击"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_18399 = "烈焰风暴"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_19134 = "破胆怒吼"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20697 = "真言术：盾"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20735 = "多重射击"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_20902 = "瞄准射击"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_21401 = "冰霜震击"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_22911 = "冲锋"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_23895 = "恢复"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27618 = "暴风雪"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_27673 = "五粗指爆心术"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_5384 = "假死"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_korv = "科尔夫"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_lefty = "左撇子"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_malgen = "玛尔根·长矛"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_snokh = "斯诺克·黑棘"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_theldren = "塞尔德林"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_vajashni = "瓦亚什尼"
+    IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_volida = "沃莉达"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_12493 = "诅咒目标，降低其造成的物理伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13323 = "将一名玩家变成绵羊，使其无法攻击或施法。受到伤害会解除效果。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13747 = "降低移动速度和近战攻击速度。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_13787 = "提高Anub'shiah的护甲、暗影抗性和生命恢复速度。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_14331 = "使目标流血，持续造成物理伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15245 = "投射数道暗影箭，对附近的玩家造成暗影伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15254 = "向一名玩家发射魔法箭，造成奥术伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15453 = "对附近的玩家造成奥术伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15470 = "诅咒玩家，降低其施法速度。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15471 = "定身一名玩家，降低其近战攻击速度，并使其无法施法。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15472 = "向一名玩家发射魔法箭，造成暗影伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15474 = "用蛛网缠住附近的玩家，使其无法移动。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15475 = "使附近玩家中毒，立即造成自然伤害，并持续造成伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15589 = "对附近的玩家造成物理伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_15708 = "对目标造成物理伤害，并降低其受到的治疗效果。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_21049 = "Gorosh的生命值降至约50%时，攻击速度提高。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_3609 = "使一名玩家中毒并昏迷。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_6524 = "引发震动，使附近的玩家昏迷。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_7121 = "为Eviscerator施加护盾，使其短暂免疫法术。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_EFFECT_8269 = "Grizzle的生命值降至约50%时，攻击速度和造成的物理伤害提高。"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_12493 = "虚弱诅咒"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13323 = "变形术"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13747 = "减速术"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_13787 = "魔甲术"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_14331 = "恶毒撕裂"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15245 = "暗影箭雨"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15254 = "奥术箭"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15453 = "魔爆术"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15470 = "语言诅咒"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15471 = "结网"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15472 = "暗影箭"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15474 = "蛛网爆炸"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15475 = "灾祸之毒"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15589 = "旋风斩"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_15708 = "致死打击"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_21049 = "嗜血术"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_3609 = "麻痹毒药"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_6524 = "大地震颤"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_7121 = "反魔法护盾"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_8269 = "激怒"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_anubshiah = "阿努希尔"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_eviscerator = "剜眼者"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_gorosh = "修行者高罗什"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_grizzle = "格里兹尔"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_hedrum = "爬行者赫杜姆"
+    IJ_DB_DUNGEON_BRD_BOSS_9031_ABILITY_NAME_okthor = "破坏者奥科索尔"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_12544 = "提高Seeth'rel的护甲，并使近战攻击他的敌人受到冰冷效果。"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_15582 = "Dope'rel从背后攻击时造成物理伤害。"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_EFFECT_22766 = "多普雷尔在战斗前进入潜行，潜行期间移动速度降低。"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_12544 = "霜甲术"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_15582 = "背刺"
+    IJ_DB_DUNGEON_BRD_BOSS_9040_ABILITY_NAME_22766 = "潜行"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_10101 = "对目标造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_12057 = "对目标造成物理伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_EFFECT_9839 = "施加持续治疗。"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_10101 = "击飞"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_12057 = "打击"
+    IJ_DB_DUNGEON_CG_BOSS_92107_ABILITY_NAME_9839 = "回春术"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_11922 = "使一名玩家无法移动，并持续造成自然伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_6780 = "向一名玩家发射魔法箭，造成自然伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_EFFECT_8941 = "立即治疗一名盟友，并继续为其恢复生命。"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_11922 = "纠缠根须"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_6780 = "愤怒"
+    IJ_DB_DUNGEON_CG_BOSS_92109_ABILITY_NAME_8941 = "愈合"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12468 = "对范围内的玩家造成火焰伤害，并留下持续灼烧其中玩家的火焰。"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_12471 = "向一名玩家发射魔法箭，造成暗影伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_EFFECT_15579 = "对目标及附近的玩家造成物理伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12468 = "烈焰风暴"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_12471 = "暗影箭"
+    IJ_DB_DUNGEON_CG_BOSS_92110_ABILITY_NAME_15579 = "顺劈斩"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_15667 = "对目标造成物理伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_EFFECT_7357 = "使一名玩家中毒，持续造成自然伤害，并降低其移动和近战攻击速度。"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_15667 = "邪恶攻击"
+    IJ_DB_DUNGEON_CG_BOSS_92111_ABILITY_NAME_7357 = "毒性刺伤"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_20654 = "两名守护者都可以定身附近的玩家，并持续造成自然伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_EFFECT_6780 = "向一名玩家发射魔法箭，造成自然伤害。"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_20654 = "纠缠根须"
+    IJ_DB_DUNGEON_CG_BOSS_92128_ABILITY_NAME_6780 = "愤怒"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22128 = "萨特形态下，奥兹恩可以用荆棘保护自己，对近战攻击者造成自然伤害。"
+    IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_22128 = "荆棘"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_EFFECT_22419 = "对附近的玩家造成冰霜伤害，将其击退并缴械。"
+    IJ_DB_DUNGEON_DME_BOSS_13280_ABILITY_NAME_22419 = "激流"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_EFFECT_22907 = "发射一枪，造成物理伤害。"
+    IJ_DB_DUNGEON_DME_BOSS_16097_ABILITY_NAME_22907 = "射击"
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_EFFECT_22835 = "生命值较低时，克里格的移动速度提高，并可能重置仇恨。坦克应准备重新拉住他。"
+    IJ_DB_DUNGEON_DMN_BOSS_14322_ABILITY_NAME_22835 = "醉酒狂怒"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_13737 = "造成物理伤害，并使目标受到的治疗效果降低50%，持续5秒。"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_15284 = "对目标及附近的玩家造成物理伤害。"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_EFFECT_callreavers = "生命值低于50%时，克罗卡斯会召来两名戈多克掠夺者。坦克应在它们出现时立即接怪。"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_11450 = "戈多克掠夺者"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_13737 = "致死打击"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_15284 = "顺劈斩"
+    IJ_DB_DUNGEON_DMN_BOSS_14325_ABILITY_NAME_callreavers = "召唤掠夺者"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52042 = "暂时控制一名玩家，并降低其近战攻击速度。"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52044 = "生命值降至50%时，祖鲁希德会短暂昏迷，随后施加衰弱灵魂并强化自己。"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52045 = "在枯萎灵魂之后，降低附近玩家的力量并缩小其体型。"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_EFFECT_52046 = "Zuluhed的体型变大，攻击速度提高，但移动速度降低。"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52042 = "灵魂支配"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52044 = "枯萎灵魂"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52045 = "衰弱灵魂"
+    IJ_DB_DUNGEON_DMR_BOSS_62037_ABILITY_NAME_52046 = "强化灵魂"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15038 = "召唤一个图腾，反复攻击附近的一名玩家，造成火焰伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_15786 = "召唤一个图腾，周期性地减速附近的玩家。"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_6041 = "向一名玩家发射魔法箭，造成自然伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_8264 = "召唤熔岩喷涌图腾，对附近的玩家造成火焰伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_EFFECT_930 = "造成自然伤害，并跳向附近其他玩家。"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15038 = "灼热图腾"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_15786 = "地缚图腾"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_6041 = "闪电箭"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_8264 = "熔岩喷射图腾"
+    IJ_DB_DUNGEON_DMR_BOSS_62038_ABILITY_NAME_930 = "闪电链"
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_EFFECT_8715 = "生命值降至50%时，高尔法会恐惧附近玩家并重置仇恨。坦克应准备重新拉住他。"
+    IJ_DB_DUNGEON_DMR_BOSS_62057_ABILITY_NAME_8715 = "恐怖嚎叫"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_13884 = "使一名玩家中毒，持续造成自然伤害，并降低其力量和敏捷。"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_EFFECT_22595 = "对落点附近的玩家造成自然伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_13884 = "凋零毒药"
+    IJ_DB_DUNGEON_DMR_BOSS_62066_ABILITY_NAME_22595 = "剧毒震击"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_3815 = "使区域内的玩家中毒，持续造成自然伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_EFFECT_5416 = "刺伤一名玩家，立即并持续造成自然伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_3815 = "毒云"
+    IJ_DB_DUNGEON_DMR_BOSS_62067_ABILITY_NAME_5416 = "毒刺"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_12734 = "对附近的玩家造成物理伤害并使其昏迷。"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_3574 = "提高Slagfist Destroyer的护甲，并降低其移动速度。"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_EFFECT_6864 = "提高Slagfist Destroyer造成的物理伤害，并降低其移动速度。"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_12734 = "大地粉碎"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_3574 = "岩石之肤"
+    IJ_DB_DUNGEON_DMR_BOSS_62068_ABILITY_NAME_6864 = "岩石之力"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_11711 = "诅咒一名玩家，持续造成暗影伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_17311 = "引导法术，对一名玩家造成暗影伤害并降低其移动速度。"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_EFFECT_22884 = "恐惧附近的玩家，使其逃跑。"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_11711 = "痛苦诅咒"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_17311 = "精神鞭笞"
+    IJ_DB_DUNGEON_DMR_BOSS_62069_ABILITY_NAME_22884 = "心灵尖啸"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_13444 = "降低目标的护甲。该效果可以叠加。"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_15588 = "对附近的玩家造成自然伤害，并降低其移动和近战攻击速度。"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_EFFECT_16095 = "使目标流血，持续造成物理伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_13444 = "破甲"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_15588 = "雷霆一击"
+    IJ_DB_DUNGEON_DMR_BOSS_62070_ABILITY_NAME_16095 = "恶毒撕裂"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_10452 = "造成火焰伤害，并提高目标受到的火焰伤害。"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_18958 = "造成火焰伤害并降低目标的火焰抗性。"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_EFFECT_6725 = "对范围内的玩家造成火焰伤害，并留下持续灼烧其中玩家的火焰。"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_10452 = "烈焰打击"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_18958 = "烈焰鞭笞"
+    IJ_DB_DUNGEON_DMR_BOSS_62071_ABILITY_NAME_6725 = "烈焰之刺"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_12882 = "拍打双翼，击退前方锥形范围内的玩家。"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_16396 = "向前方锥形范围喷吐火焰。"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_52249 = "龙喉附魔师保护希利斯塔兹期间，他受到的伤害大幅降低。先击败附魔师，再攻击他。"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_EFFECT_8401 = "投出一个火球，立即造成火焰伤害，并持续灼烧目标。"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_12882 = "拍翼"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_16396 = "烈焰吐息"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_52249 = "附魔烈焰"
+    IJ_DB_DUNGEON_DMR_BOSS_62072_ABILITY_NAME_8401 = "火球术"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_11671 = "Celia施加一个持续造成暗影伤害的减益效果。"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_13021 = "Celia和Mortimer都能对附近的玩家造成火焰伤害，并降低其移动速度。"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_20924 = "Mortimer奉献脚下的土地，对留在附近的玩家持续造成神圣伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2495 = "Mortimer击打目标，造成神圣伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_25309 = "Celia灼烧一名玩家，立即并持续造成火焰伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_EFFECT_2767 = "Celia施加一个持续造成暗影伤害的减益效果。"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_11671 = "腐蚀术"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_13021 = "冲击波"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_20924 = "奉献"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2495 = "神圣打击"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_25309 = "献祭"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_2767 = "暗言术：痛"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_celia = "塞莉娅"
+    IJ_DB_DUNGEON_GC_BOSS_61263_ABILITY_NAME_mortimer = "莫蒂默"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_11711 = "诅咒一名玩家，持续造成暗影伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_17620 = "持续吸取一名玩家的生命，为Genn恢复生命。"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_21551 = "造成物理伤害，并降低目标受到的治疗效果。"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_EFFECT_22678 = "恐惧一名玩家，使其逃跑。"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_11711 = "痛苦诅咒"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_17620 = "吸取生命"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_21551 = "致死打击"
+    IJ_DB_DUNGEON_GC_BOSS_61418_ABILITY_NAME_22678 = "恐惧术"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_13608 = "投掷一张网，对目标造成物理伤害并使其无法移动。"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_2643 = "向多名玩家射击，造成物理伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_EFFECT_8413 = "对一名玩家造成火焰伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_13608 = "钩网"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_2643 = "多重射击"
+    IJ_DB_DUNGEON_GC_BOSS_61419_ABILITY_NAME_8413 = "火焰冲击"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_11660 = "向一名玩家发射魔法箭，造成暗影伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_EFFECT_5484 = "恐惧附近的玩家，使其逃跑。"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_11660 = "暗影箭"
+    IJ_DB_DUNGEON_GC_BOSS_61420_ABILITY_NAME_5484 = "恐惧嚎叫"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_10945 = "对一名玩家造成暗影伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_13019 = "对附近的玩家造成火焰伤害，并降低其移动速度。"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_6060 = "对一名敌人造成神圣伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_EFFECT_8402 = "投出一个火球，立即造成火焰伤害，并持续灼烧目标。"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_10945 = "心灵震爆"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_13019 = "冲击波"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_6060 = "惩击"
+    IJ_DB_DUNGEON_GC_BOSS_61421_ABILITY_NAME_8402 = "火球术"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_11574 = "使目标流血，持续造成物理伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_12540 = "对目标造成伤害并使其短暂瘫痪。目标再次受到伤害时，效果会解除。"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_15583 = "使目标流血，持续造成物理伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_EFFECT_5277 = "大幅提高Dustivan的躲闪几率。"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_11574 = "撕裂"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_12540 = "凿击"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_15583 = "割裂"
+    IJ_DB_DUNGEON_GC_BOSS_61422_ABILITY_NAME_5277 = "闪避"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_11605 = "对目标造成物理伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_17142 = "对一名玩家造成火焰伤害，并持续灼烧该玩家。"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_EFFECT_8380 = "降低目标的护甲。该效果可以叠加。"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_11605 = "猛击"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_17142 = "神圣之火"
+    IJ_DB_DUNGEON_GC_BOSS_61423_ABILITY_NAME_8380 = "破甲攻击"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_14266 = "对目标造成物理伤害。"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_EFFECT_6016 = "降低目标的护甲。"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_14266 = "猛禽一击"
+    IJ_DB_DUNGEON_GC_BOSS_61605_ABILITY_NAME_6016 = "刺穿护甲"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_21971 = "向一名玩家投掷毒药，立即并持续造成自然伤害。"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_EFFECT_24099 = "向附近的玩家投掷毒药，立即并持续造成自然伤害。"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_21971 = "毒箭"
+    IJ_DB_DUNGEON_HQ_BOSS_60829_ABILITY_NAME_24099 = "毒箭之雨"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_12096 = "恐惧一名玩家，使其逃跑。"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_17715 = "引导暗影法术，周期性伤害并减速范围内的玩家。"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18099 = "对附近的玩家造成冰霜伤害，将其击退并减速。"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18763 = "将一名玩家冻在原地，使其昏迷并持续受到冰霜伤害。"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_12096 = "恐惧术"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_17715 = "吞噬之影"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18099 = "冰冷新星"
+    IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18763 = "冰冻"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_25052 = "向一名玩家喷吐酸液，造成自然伤害。"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_26103 = "横扫附近的玩家，造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_25052 = "酸液喷吐"
+    IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_26103 = "横扫"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_15708 = "造成物理伤害，并降低目标受到的治疗效果。"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_16867 = "诅咒附近的玩家，降低其命中几率。"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_26048 = "对目标造成暗影伤害。"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_15708 = "致死打击"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_16867 = "女妖诅咒"
+    IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_26048 = "心灵震爆"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_10101 = "对目标造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_15579 = "对目标及附近的玩家造成物理伤害。"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_16727 = "践踏地面，对附近的玩家造成物理伤害并使其昏迷。"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_10101 = "击飞"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_15579 = "顺劈斩"
+    IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_16727 = "战争践踏"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_15232 = "向一名玩家发射魔法箭，造成暗影伤害。"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_16431 = "用骨甲保护Alarus，吸收伤害。"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_17738 = "诅咒一名玩家，将其变为四处游荡的老鼠，周期性伤害附近的盟友。变形期间，该玩家无法攻击或施法。"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_15232 = "暗影箭"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_16431 = "白骨护甲"
+    IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_17738 = "瘟疫鼠诅咒"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_12252 = "用蛛网定身前方锥形范围内的玩家。"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_19469 = "使一名玩家中毒，暂时控制该玩家，并持续造成自然伤害。"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_3609 = "使一名玩家中毒并昏迷。"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_12252 = "蛛网喷射"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_19469 = "心灵毒药"
+    IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609 = "麻痹毒药"
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867 = "诅咒附近的玩家，降低其命中几率。"
+    IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867 = "女妖诅咒"
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_EFFECT_3393 = "抽取目标的生命值，为达加尔恢复生命值。"
+    IJ_DB_DUNGEON_SWR_BOSS_62547_ABILITY_NAME_3393 = "吞食血肉"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_10101 = "对目标造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11433 = "制造一片持续造成暗影伤害的区域。离开受影响的区域。"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_EFFECT_11660 = "向一名玩家发射魔法箭，造成暗影伤害。"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_10101 = "击飞"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11433 = "死亡凋零"
+    IJ_DB_DUNGEON_SWR_BOSS_62548_ABILITY_NAME_11660 = "暗影箭"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_13704 = "恐惧附近的玩家，使其逃跑。"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_22574 = "对目标造成暗影伤害。"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_47386 = "引导法术，对一名玩家造成暗影伤害并降低其移动速度。"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_EFFECT_7713 = "诅咒附近的玩家，降低其属性。"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_13704 = "心灵尖啸"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_22574 = "黑暗打击"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_47386 = "精神鞭笞"
+    IJ_DB_DUNGEON_SWR_BOSS_62549_ABILITY_NAME_7713 = "亡者哀嚎"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_11990 = "引导火焰之雨，对目标区域内的玩家造成伤害。离开受影响的区域。"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_17631 = "对附近的玩家造成暗影伤害，将其击退并燃烧其法力。"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_EFFECT_18270 = "感染一名玩家，立即并持续造成自然伤害。"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_11990 = "火焰之雨"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_17631 = "灵魂哀嚎"
+    IJ_DB_DUNGEON_SWR_BOSS_62550_ABILITY_NAME_18270 = "黑暗瘟疫"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_16497 = "投掷炸弹，对目标区域内的玩家造成伤害并使其昏迷。"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_20299 = "对施法者前方锥形范围内的玩家造成自然伤害。"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_EFFECT_52422 = "用带有闪电的近战攻击击中目标。"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_16497 = "昏迷炸弹"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_20299 = "叉状闪电"
+    IJ_DB_DUNGEON_SWR_BOSS_62551_ABILITY_NAME_52422 = "闪电打击"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_10159 = "对前方锥形范围内的玩家造成冰霜伤害，并使其减速。"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_30093 = "引导暴风雪，对目标区域内的玩家持续造成冰霜伤害。离开受影响的区域。"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_44100 = "生命值降至50%时，西奥多鲁斯会召唤一个元素生物参战。"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_EFFECT_8406 = "造成冰霜伤害并降低目标的移动速度。"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_10159 = "冰锥术"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_30093 = "暴风雪"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_44100 = "召唤元素"
+    IJ_DB_DUNGEON_SWR_BOSS_62552_ABILITY_NAME_8406 = "寒冰箭"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_11829 = "对范围内的玩家造成火焰伤害，并留下持续灼烧其中玩家的火焰。"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_15859 = "暂时控制一名玩家，并降低其近战攻击速度。"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_EFFECT_27641 = "恐惧受影响的玩家，使其逃跑。"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_11829 = "烈焰风暴"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_15859 = "控制心智"
+    IJ_DB_DUNGEON_SWR_BOSS_62652_ABILITY_NAME_27641 = "恐惧术"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44041 = "对近战范围内的一名玩家造成物理伤害并将其击退。"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44042 = "在原始之召期间，Eldermaw持续恢复生命，并提高护甲和法术抗性。"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_EFFECT_44043 = "生命值降至50%时，原初古颚会召唤鳄鱼参战并开始恢复生命值。坦克应在鳄鱼出现时立即接怪。"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44041 = "尾击"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44042 = "原始再生"
+    IJ_DB_DUNGEON_SWR_BOSS_62661_ABILITY_NAME_44043 = "原始召唤"
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_EFFECT_44050 = "使附近的玩家感染疾病，持续受到自然伤害。"
+    IJ_DB_DUNGEON_SWR_BOSS_62664_ABILITY_NAME_44050 = "腐朽霉菌"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_21070 = "制造一片毒云，对留在其中的玩家持续造成自然伤害。"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_EFFECT_6907 = "使一名玩家染病，降低其移动速度及近战攻击速度。"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_21070 = "毒云"
+    IJ_DB_DUNGEON_SWR_BOSS_62670_ABILITY_NAME_6907 = "染疫软泥"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_11712 = "Ighal'for诅咒一名玩家，持续造成暗影伤害。"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_6789 = "Ighal'for造成暗影伤害，使一名玩家短暂恐惧，并治疗自己。"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8423 = "Ighal'for对范围内的玩家造成火焰伤害，并留下持续灼烧其中玩家的火焰。"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_EFFECT_8734 = "生命值低于25%时，伊加尔弗变为不可攻击并在祭坛引导法术。处理成波出现的虚空小鬼，直到梅尔戈希德参战，伊加尔弗重新变得可以攻击。"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_11712 = "痛苦诅咒"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_6789 = "死亡缠绕"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8423 = "烈焰风暴"
+    IJ_DB_DUNGEON_SWR_BOSS_62673_ABILITY_NAME_8734 = "黑暗深渊引导"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603 = "对附近的玩家造成暗影伤害。"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111 = "使目标中毒，降低其护甲并持续造成自然伤害。"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24840 = "爆炸触发时，若昏迷仍然存在，被蛛网缠住的玩家会爆炸并死亡，留下造成伤害的毒云，同时生成四只蛛魔幼体。离开毒云并拉住幼体。"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053 = "使附近玩家中毒，立即造成自然伤害，并持续造成伤害。"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_28407 = "监工死亡时会释放暗影箭雨，对附近的玩家造成暗影伤害。"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_29484 = "用蛛网缠住并昏迷范围内最远的玩家。爆炸触发时，若蛛网仍然存在，该玩家会死亡。"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603 = "暗影震击"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111 = "腐蚀之毒"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24840 = "毒云"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053 = "喷吐毒液"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407 = "暗影箭雨"
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484 = "蛛网喷射"
 end

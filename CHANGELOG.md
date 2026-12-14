@@ -2,6 +2,55 @@
 
 All changes to this project will be documented in this file.
 
+## [Unreleased]
+
+## [1.4.12] - 2026-12-10
+
+### Added
+
+- Added `Devouring Plague` and `Lightning Cloud` to the echoes in `Black Morass`
+- Added `Guardian’s Ire` for `Echo of Medivh` and `Moam`’s Stone Form and Mana Fiends
+- Added boss abilities for `Crescent Grove`, `Dragonmaw Retreat`, `Gilneas City`, `Hateforge Quarry`, `Karazhan Crypts`, and `Stormwrought Ruins`
+- Added encounter abilities in `Blackfathom Deeps`, `Blackrock Depths`, and `Dire Maul`, and for `Nerubian Overseer`
+- Added Level One Lunatic loot in `The Deadmines`, `Frostmane Hollow`, and `Shadowfang Keep`, and the `Middle Piece of an Ancient Idol` to `Gahz'ranka`'s loot
+
+### Changed
+
+- Clarified Chronar's Enrage threshold and Volkan's teleport, Bloodlust, and Bladestorm
+- Identified the source of each loot item in `Ring of Law`
+- Corrected drop chances for six items in `The Deadmines`, `Ragefire Chasm`, `Wailing Caverns`, `Molten Core`, `Onyxia's Lair`, and `Emerald Sanctum`
+- Clarified how `Blood Tap` stacks build up during the `Kel'Thuzad` encounter
+- Clarified the adds summoned by `Incindis` and `Widow’s Embrace` for `Faerlina`
+- Replaced generated encounter portraits with renders of the original client models
+
+## [1.4.11] - 2026-12-07
+
+### Added
+
+- Added encounter abilities for `Azuregos`, `Lord Kazzak`, and the `Dragons of Nightmare`
+- Added summoning guidance for world bosses
+- Added missing world boss loot and corrected drop chances for `Concavius` and `Dark Reaver of Karazhan`
+- Added boss abilities and missing loot for `Timbermaw Hold`
+- Added boss abilities and encounter guidance for `Tower of Karazhan`
+- Added the egg hatching mechanic to `Incindis` in `Molten Core`
+- Added boss abilities and encounter guidance for `Naxxramas`
+- Added boss abilities and encounter guidance for `Temple of Ahn'Qiraj`
+- Added boss abilities and encounter guidance for `Ruins of Ahn'Qiraj`
+- Added the second step and reward for `Seal of Ascension`
+- Added boss abilities and encounter guidance for `Emerald Sanctum`, including Hard Mode and debuffs to avoid dispelling
+
+### Changed
+
+- Expanded encounter lore and renamed `Kodiak & Rotgrowl` in `Timbermaw Hold`
+
+### Fixed
+
+- Added `Echoes of War` as a prerequisite for `The Fate of Ramaladni` and `The Only Song I Know...`
+- Corrected the reputation rewards for `The Fall of Ossirian`
+- Removed the incorrect quest prerequisite from `Seal of Ascension`
+- Fixed the starting item for `A Binding Contract` and explained how to obtain it from Lokhtos Darkbargainer
+- Fixed the starting item for `Cold is the Night`
+
 ## [1.4.10] - 2026-11-30
 
 ### Added

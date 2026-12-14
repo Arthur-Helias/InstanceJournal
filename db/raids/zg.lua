@@ -749,7 +749,8 @@ ZG.Bosses = {
             [2] = {IJDB.I[19945], DropChance = 25}, 
             [3] = {IJDB.I[19946], DropChance = 25}, 
             [4] = {IJDB.I[19947], DropChance = 25}, 
-            [5] = {IJDB.I[22739], DropChance = 15}
+            [5] = {IJDB.I[22739], DropChance = 15},
+            [6] = {IJDB.I[56084], DropChance = 30}
         }
     },
     [7] = {

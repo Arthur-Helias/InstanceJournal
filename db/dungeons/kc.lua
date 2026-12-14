@@ -30,7 +30,7 @@ KC.Entrances = {
     }
 }
 KC.Bosses = {
-    [1] = { -- NOTE: Missing abilities
+    [1] = {
         Id = "91920",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "marrowspike" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "marrowspike" .. IMPF,
@@ -39,6 +39,26 @@ KC.Bosses = {
         MapCoordinateX = 89.2,
         MapCoordinateY = 77.8,
         MapIsBelow = true,
+        Abilities = {
+            [1] = {
+                Id = "10101",
+                Icon = "INV_Gauntlets_05",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_10101,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_10101
+            },
+            [2] = {
+                Id = "15579",
+                Icon = "Ability_Warrior_Cleave",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_15579,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_15579
+            },
+            [3] = {
+                Id = "16727",
+                Icon = "Ability_BullRush",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_NAME_16727,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91920_ABILITY_EFFECT_16727
+            }
+        },
         Loot = {
             [1] = {IJDB.I[83441], DropChance = 18},
             [2] = {IJDB.I[83442], DropChance = 18},
@@ -50,7 +70,7 @@ KC.Bosses = {
             [8] = {IJDB.I[70226], DropChance = 2}
         }
     },
-    [2] = { -- NOTE: Missing abilities
+    [2] = {
         Id = "91929",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "hivaxxis" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "hivaxxis" .. IMPF,
@@ -58,6 +78,28 @@ KC.Bosses = {
         Story = IJ_DB_DUNGEON_KC_BOSS_STORY_91929,
         MapCoordinateX = 81.8,
         MapCoordinateY = 86.8,
+        Abilities = {
+            [1] = {
+                Id = "3609",
+                Icon = "Ability_PoisonSting",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_3609,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_3609,
+                Flags = {IMAF.Poison}
+            },
+            [2] = {
+                Id = "12252",
+                Icon = "Ability_Ensnare",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_12252,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_12252
+            },
+            [3] = {
+                Id = "19469",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_NAME_19469,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91929_ABILITY_EFFECT_19469,
+                Flags = {IMAF.Poison, IMAF.Important}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[83447], DropChance = 18},
             [2] = {IJDB.I[83448], DropChance = 18},
@@ -69,7 +111,7 @@ KC.Bosses = {
             [8] = {IJDB.I[70226], DropChance = 2}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = {
         Id = "91917",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "corpsemuncher" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "corpsemuncher" .. IMPF,
@@ -77,6 +119,20 @@ KC.Bosses = {
         Story = IJ_DB_DUNGEON_KC_BOSS_STORY_91917,
         MapCoordinateX = 21.0,
         MapCoordinateY = 78.1,
+        Abilities = {
+            [1] = {
+                Id = "25052",
+                Icon = "Spell_Nature_Acid_01",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_25052,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_25052
+            },
+            [2] = {
+                Id = "26103",
+                Icon = "Spell_Nature_Thorns",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_NAME_26103,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91917_ABILITY_EFFECT_26103
+            }
+        },
         Loot = {
             [1] = {IJDB.I[70057], DropChance = 15},
             [2] = {IJDB.I[83459], DropChance = 15},
@@ -89,7 +145,7 @@ KC.Bosses = {
             [9] = {IJDB.I[70226], DropChance = 2}
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [4] = {
         Id = "92935",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "gort" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "gort" .. IMPF,
@@ -97,6 +153,15 @@ KC.Bosses = {
         Story = IJ_DB_DUNGEON_KC_BOSS_STORY_92935,
         MapCoordinateX = 55.6,
         MapCoordinateY = 78.4,
+        Abilities = {
+            [1] = {
+                Id = "16867",
+                Icon = "Spell_Nature_Drowsy",
+                Name = IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_NAME_16867,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_92935_ABILITY_EFFECT_16867,
+                Flags = {IMAF.Curse}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[60792], DropChance = 17},
             [2] = {IJDB.I[60793], DropChance = 17},
@@ -108,7 +173,7 @@ KC.Bosses = {
             [8] = {IJDB.I[70226], DropChance = 2}
         }
     },
-    [5] = { -- NOTE: Missing abilities
+    [5] = {
         Id = "91916",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "enkhraz" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "enkhraz" .. IMPF,
@@ -116,6 +181,35 @@ KC.Bosses = {
         Story = IJ_DB_DUNGEON_KC_BOSS_STORY_91916,
         MapCoordinateX = 90.0,
         MapCoordinateY = 72.1,
+        Abilities = {
+            [1] = {
+                Id = "12096",
+                Icon = "Spell_Shadow_Possession",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_12096,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_12096,
+                Flags = {IMAF.Magic}
+            },
+            [2] = {
+                Id = "17715",
+                Icon = "Spell_Shadow_Haunting",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_17715,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_17715
+            },
+            [3] = {
+                Id = "18099",
+                Icon = "Spell_Frost_FrostNova",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18099,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18099,
+                Flags = {IMAF.Magic}
+            },
+            [4] = {
+                Id = "18763",
+                Icon = "Spell_Frost_Glacier",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_NAME_18763,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91916_ABILITY_EFFECT_18763,
+                Flags = {IMAF.Magic}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[83453], DropChance = 18},
             [2] = {IJDB.I[83454], DropChance = 18},
@@ -128,7 +222,7 @@ KC.Bosses = {
             [9] = {IJDB.I[70226], DropChance = 2}
         }
     },
-    [6] = { -- NOTE: Missing abilities
+    [6] = {
         Id = "91919",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "andreon" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "andreon" .. IMPF,
@@ -136,6 +230,27 @@ KC.Bosses = {
         Story = IJ_DB_DUNGEON_KC_BOSS_STORY_91919,
         MapCoordinateX = 46.5,
         MapCoordinateY = 36.1,
+        Abilities = {
+            [1] = {
+                Id = "15708",
+                Icon = "Ability_Warrior_SavageBlow",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_15708,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_15708
+            },
+            [2] = {
+                Id = "16867",
+                Icon = "Spell_Nature_Drowsy",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_16867,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_16867,
+                Flags = {IMAF.Curse}
+            },
+            [3] = {
+                Id = "26048",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_NAME_26048,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91919_ABILITY_EFFECT_26048
+            }
+        },
         Loot = {
             [1] = {IJDB.I[50188], DropChance = 17},
             [2] = {IJDB.I[50189], DropChance = 17},
@@ -147,7 +262,7 @@ KC.Bosses = {
             [8] = {IJDB.I[70226], DropChance = 2}
         }
     },
-    [7] = { -- NOTE: Missing abilities
+    [7] = {
         Id = "91928",
         Portrait = IMP .. IMPD .. instanceMediaAcronym .. "alarus" .. IMPP,
         Frame = IMP .. IMPD .. instanceMediaAcronym .. "alarus" .. IMPF,
@@ -155,6 +270,27 @@ KC.Bosses = {
         Story = IJ_DB_DUNGEON_KC_BOSS_STORY_91928,
         MapCoordinateX = 85.4,
         MapCoordinateY = 43.9,
+        Abilities = {
+            [1] = {
+                Id = "15232",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_15232,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_15232
+            },
+            [2] = {
+                Id = "16431",
+                Icon = "Spell_Shadow_UnholyStrength",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_16431,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_16431
+            },
+            [3] = {
+                Id = "17738",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_NAME_17738,
+                Effect = IJ_DB_DUNGEON_KC_BOSS_91928_ABILITY_EFFECT_17738,
+                Flags = {IMAF.Curse, IMAF.Important}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[51217], DropChance = 100},
             [2] = {IJDB.I[83465], DropChance = 25},

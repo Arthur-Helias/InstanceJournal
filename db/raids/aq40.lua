@@ -54,7 +54,7 @@ AQ40.Links = {
     }
 }
 AQ40.Bosses = {
-    [1] = { -- NOTE: Missing abilities
+    [1] = {
         Id = "15263",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "skeram" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "skeram" .. IMPF,
@@ -63,6 +63,40 @@ AQ40.Bosses = {
         MapCoordinateX = 46.0,
         MapCoordinateY = 51.7,
         MapId = IZI.AQ402,
+        Abilities = {
+            [1] = {
+                Id = "747",
+                Icon = "Spell_Magic_LesserInvisibilty",
+                Name = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_747,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_747,
+                Flags = {IMAF.Important}
+            },
+            [2] = {
+                Id = "785",
+                Icon = "Spell_Shadow_Charm",
+                Name = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_785,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_785,
+                Flags = {IMAF.Important}
+            },
+            [3] = {
+                Id = "4801",
+                Icon = "Spell_Arcane_Blink",
+                Name = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_4801,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_4801
+            },
+            [4] = {
+                Id = "26192",
+                Icon = "Spell_Nature_WispSplode",
+                Name = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26192,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26192
+            },
+            [5] = {
+                Id = "26194",
+                Icon = "Spell_Nature_EarthShock",
+                Name = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_NAME_26194,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15263_ABILITY_EFFECT_26194
+            }
+        },
         Loot = {
             [1] = {IJDB.I[22222], DropChance = 15},
             [2] = {IJDB.I[20727], DropChance = 1},
@@ -89,7 +123,7 @@ AQ40.Bosses = {
             [23] = {IJDB.I[21237], DropChance = 4}
         }
     },
-    [2] = { -- NOTE: Missing abilities
+    [2] = {
         Id = "15544",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "trio" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "trio" .. IMPF,
@@ -98,6 +132,103 @@ AQ40.Bosses = {
         MapCoordinateX = 28.5,
         MapCoordinateY = 49.6,
         MapId = IZI.AQ401,
+        Abilities = {
+            [1] = {
+                Id = "lordkri",
+                Icon = "INV_Misc_MonsterClaw_03",
+                Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_lordkri,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_lordkri,
+                SubAbilities = {
+                    [1] = {
+                        Id = "25812",
+                        Icon = "Spell_Nature_CorrosiveBreath",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25812,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25812,
+                        Flags = {IMAF.Poison}
+                    },
+                    [2] = {
+                        Id = "19983",
+                        Icon = "Ability_Warrior_Cleave",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19983,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19983,
+                        Flags = {IMAF.Tank}
+                    },
+                    [3] = {
+                        Id = "3391",
+                        Icon = "Ability_Warrior_PunishingBlow",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_3391,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_3391
+                    },
+                    [4] = {
+                        Id = "25786",
+                        Icon = "Spell_Nature_AbolishMagic",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25786,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25786,
+                        Flags = {IMAF.Important}
+                    }
+                }
+            },
+            [2] = {
+                Id = "princessyauj",
+                Icon = "INV_Misc_MonsterHead_03",
+                Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_princessyauj,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_princessyauj,
+                SubAbilities = {
+                    [1] = {
+                        Id = "19408",
+                        Icon = "Spell_Shadow_DeathScream",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19408,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19408
+                    },
+                    [2] = {
+                        Id = "24213",
+                        Icon = "Ability_Druid_Ravage",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_24213,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_24213
+                    },
+                    [3] = {
+                        Id = "25807",
+                        Icon = "Spell_Holy_Heal",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25807,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25807,
+                        Flags = {IMAF.Heal, IMAF.Interruptible}
+                    }
+                }
+            },
+            [3] = {
+                Id = "vem",
+                Icon = "INV_Misc_MonsterClaw_03",
+                Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_vem,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_vem,
+                SubAbilities = {
+                    [1] = {
+                        Id = "26561",
+                        Icon = "Ability_Warrior_Charge",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_26561,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_26561
+                    },
+                    [2] = {
+                        Id = "18813",
+                        Icon = "Ability_Kick",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_18813,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_18813
+                    },
+                    [3] = {
+                        Id = "19128",
+                        Icon = "Ability_GolemThunderClap",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_19128,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_19128
+                    },
+                    [4] = {
+                        Id = "25790",
+                        Icon = "Spell_Shadow_UnholyFrenzy",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_NAME_25790,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15544_ABILITY_EFFECT_25790,
+                        Flags = {IMAF.Enrage}
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[21688], DropChance = 25, Note = IJ_NOTES_VEM},
             [2] = {IJDB.I[21689], DropChance = 25, Note = IJ_NOTES_VEM},
@@ -129,7 +260,7 @@ AQ40.Bosses = {
             [28] = {IJDB.I[21697], DropChance = 17}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = {
         Id = "15516",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "sartura" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "sartura" .. IMPF,
@@ -138,6 +269,49 @@ AQ40.Bosses = {
         MapCoordinateX = 44.6,
         MapCoordinateY = 33.6,
         MapId = IZI.AQ401,
+        Abilities = {
+            [1] = {
+                Id = "26084",
+                Icon = "Ability_Whirlwind",
+                Name = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26084,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26084,
+                Flags = {IMAF.Important}
+            },
+            [2] = {
+                Id = "25174",
+                Icon = "Ability_Warrior_Sunder",
+                Name = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_25174,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_25174,
+                Flags = {IMAF.Tank}
+            },
+            [3] = {
+                Id = "8269",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_8269,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_8269,
+                Flags = {IMAF.Enrage}
+            },
+            [4] = {
+                Id = "royalguards",
+                Icon = "INV_Misc_MonsterClaw_03",
+                Name = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_royalguards,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_royalguards,
+                SubAbilities = {
+                    [1] = {
+                        Id = "26686",
+                        Icon = "Ability_Whirlwind",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_26686,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_26686
+                    },
+                    [2] = {
+                        Id = "19813",
+                        Icon = "Ability_Kick",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_NAME_19813,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15516_ABILITY_EFFECT_19813
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[20727], DropChance = 1},
             [2] = {IJDB.I[20728], DropChance = 1},
@@ -163,7 +337,7 @@ AQ40.Bosses = {
             [22] = {IJDB.I[21678], DropChance = 18}
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [4] = {
         Id = "15510",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "fankriss" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "fankriss" .. IMPF,
@@ -172,6 +346,37 @@ AQ40.Bosses = {
         MapCoordinateX = 62.2,
         MapCoordinateY = 22.6,
         MapId = IZI.AQ401,
+        Abilities = {
+            [1] = {
+                Id = "25646",
+                Icon = "Ability_CriticalStrike",
+                Name = IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_25646,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_25646,
+                Flags = {IMAF.Tank}
+            },
+            [2] = {
+                Id = "720",
+                Icon = "Spell_Nature_Web",
+                Name = IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_720,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_720
+            },
+            [3] = {
+                Id = "spawnoffankriss",
+                Icon = "INV_Misc_MonsterClaw_03",
+                Name = IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_spawnoffankriss,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_spawnoffankriss,
+                Flags = {IMAF.DPS, IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "26662",
+                        Icon = "Spell_Shadow_UnholyFrenzy",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_NAME_26662,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15510_ABILITY_EFFECT_26662,
+                        Flags = {IMAF.Enrage, IMAF.Deadly}
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[20727], DropChance = 1},
             [2] = {IJDB.I[20728], DropChance = 1},
@@ -197,7 +402,7 @@ AQ40.Bosses = {
             [22] = {IJDB.I[22402], DropChance = 15}
         }
     },
-    [5] = { -- NOTE: Missing abilities
+    [5] = {
         Id = "15299",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "viscidus" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "viscidus" .. IMPF,
@@ -206,6 +411,43 @@ AQ40.Bosses = {
         MapCoordinateX = 72.2,
         MapCoordinateY = 17.9,
         MapId = IZI.AQ401,
+        Abilities = {
+            [1] = {
+                Id = "25991",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25991,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25991,
+                Flags = {IMAF.Poison}
+            },
+            [2] = {
+                Id = "25993",
+                Icon = "Spell_Nature_Acid_01",
+                Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25993,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25993
+            },
+            [3] = {
+                Id = "25989",
+                Icon = "Spell_Nature_AbolishMagic",
+                Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25989,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25989
+            },
+            [4] = {
+                Id = "25937",
+                Icon = "Spell_Frost_FreezingBreath",
+                Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25937,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25937,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "25938",
+                        Icon = "Spell_Frost_FreezingBreath",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25938,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25938,
+                        Flags = {IMAF.DPS, IMAF.Important}
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[20928], DropChance = 100},
             [2] = {IJDB.I[20932], DropChance = 100},
@@ -227,7 +469,7 @@ AQ40.Bosses = {
             [18] = {IJDB.I[22399], DropChance = 14}
         }
     },
-    [6] = { -- NOTE: Missing abilities
+    [6] = {
         Id = "15509",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "huhuran" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "huhuran" .. IMPF,
@@ -236,6 +478,50 @@ AQ40.Bosses = {
         MapCoordinateX = 43.5,
         MapCoordinateY = 50.1,
         MapId = IZI.AQ401,
+        Abilities = {
+            [1] = {
+                Id = "26050",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26050,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26050,
+                Flags = {IMAF.Tank, IMAF.Poison}
+            },
+            [2] = {
+                Id = "26051",
+                Icon = "Ability_Druid_ChallangingRoar",
+                Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26051,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26051,
+                Flags = {IMAF.Enrage, IMAF.Important}
+            },
+            [3] = {
+                Id = "26053",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26053,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26053,
+                Flags = {IMAF.Poison}
+            },
+            [4] = {
+                Id = "26180",
+                Icon = "INV_Spear_02",
+                Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26180,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26180,
+                Flags = {IMAF.Poison}
+            },
+            [5] = {
+                Id = "26052",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26052,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26052,
+                Flags = {IMAF.Poison}
+            },
+            [6] = {
+                Id = "26068",
+                Icon = "Ability_Druid_ChallangingRoar",
+                Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26068,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26068,
+                Flags = {IMAF.Enrage, IMAF.Important}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[20928], DropChance = 100},
             [2] = {IJDB.I[20932], DropChance = 100},
@@ -256,7 +542,7 @@ AQ40.Bosses = {
             [17] = {IJDB.I[21621], DropChance = 17}
         }
     },
-    [7] = { -- NOTE: Missing abilities
+    [7] = {
         Id = "15276",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "twins" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "twins" .. IMPF,
@@ -265,6 +551,99 @@ AQ40.Bosses = {
         MapCoordinateX = 60.7,
         MapCoordinateY = 69.9,
         MapId = IZI.AQ401,
+        Abilities = {
+            [1] = {
+                Id = "800",
+                Icon = "Spell_Arcane_Blink",
+                Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
+                Id = "7393",
+                Icon = "Spell_Nature_HealingWaveGreater",
+                Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_7393,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_7393,
+                Flags = {IMAF.Heal, IMAF.Important}
+            },
+            [3] = {
+                Id = "veknilash",
+                Icon = "INV_Sword_59",
+                Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veknilash,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veknilash,
+                Flags = {IMAF.Tank},
+                SubAbilities = {
+                    [1] = {
+                        Id = "26613",
+                        Icon = "Ability_Warrior_DecisiveStrike",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26613,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26613,
+                        Flags = {IMAF.Tank}
+                    },
+                    [2] = {
+                        Id = "26007",
+                        Icon = "Ability_Kick",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26007,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26007
+                    }
+                }
+            },
+            [4] = {
+                Id = "veklor",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veklor,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_veklor,
+                Flags = {IMAF.Tank},
+                SubAbilities = {
+                    [1] = {
+                        Id = "26006",
+                        Icon = "Spell_Shadow_ShadowBolt",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26006,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26006,
+                        Flags = {IMAF.Tank}
+                    },
+                    [2] = {
+                        Id = "26607",
+                        Icon = "Spell_Frost_IceStorm",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26607,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26607
+                    },
+                    [3] = {
+                        Id = "568",
+                        Icon = "Spell_Nature_WispSplode",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_568,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_568
+                    }
+                }
+            },
+            [5] = {
+                Id = "qirajibugs",
+                Icon = "INV_Misc_MonsterClaw_03",
+                Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_qirajibugs,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_qirajibugs,
+                SubAbilities = {
+                    [1] = {
+                        Id = "26050",
+                        Icon = "Spell_Nature_CorrosiveBreath",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26050,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26050,
+                        Flags = {IMAF.Poison}
+                    },
+                    [2] = {
+                        Id = "6016",
+                        Icon = "Ability_Warrior_Sunder",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_6016,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_6016
+                    },
+                    [3] = {
+                        Id = "26059",
+                        Icon = "Spell_Fire_SelfDestruct",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_26059,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_26059
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[20735], DropChance = 6},
             [2] = {IJDB.I[20930], DropChance = 100},
@@ -287,7 +666,7 @@ AQ40.Bosses = {
             [19] = {IJDB.I[21679], DropChance = 14}
         }
     },
-    [8] = { -- NOTE: Missing abilities
+    [8] = {
         Id = "15517",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "ouro" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "ouro" .. IMPF,
@@ -296,6 +675,64 @@ AQ40.Bosses = {
         MapCoordinateX = 30.4,
         MapCoordinateY = 81.4,
         MapId = IZI.AQ401,
+        Abilities = {
+            [1] = {
+                Id = "26103",
+                Icon = "Ability_Warrior_Cleave",
+                Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26103,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26103,
+                Flags = {IMAF.Tank}
+            },
+            [2] = {
+                Id = "26102",
+                Icon = "Spell_Nature_Cyclone",
+                Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26102,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26102,
+                Flags = {IMAF.Important}
+            },
+            [3] = {
+                Id = "26063",
+                Icon = "Spell_Nature_Earthquake",
+                Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26063,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26063,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "26060",
+                        Icon = "INV_Misc_MonsterClaw_03",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26060,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26060
+                    }
+                }
+            },
+            [4] = {
+                Id = "26617",
+                Icon = "Spell_Nature_Earthquake",
+                Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26617,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26617,
+                SubAbilities = {
+                    [1] = {
+                        Id = "26093",
+                        Icon = "Spell_Nature_Earthquake",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26093,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26093
+                    }
+                }
+            },
+            [5] = {
+                Id = "26616",
+                Icon = "Ability_Throw",
+                Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26616,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26616
+            },
+            [6] = {
+                Id = "26615",
+                Icon = "Ability_Druid_ChallangingRoar",
+                Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26615,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26615,
+                Flags = {IMAF.Enrage, IMAF.Important}
+            }
+        },
         Loot = {
             [1] = {IJDB.I[20927], DropChance = 100},
             [2] = {IJDB.I[20931], DropChance = 100},
@@ -322,7 +759,7 @@ AQ40.Bosses = {
             [23] = {IJDB.I[55555], DropChance = 17}
         }
     },
-    [9] = { -- NOTE: Missing abilities
+    [9] = {
         Id = "15727",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "cthun" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "cthun" .. IMPF,
@@ -331,6 +768,87 @@ AQ40.Bosses = {
         MapCoordinateX = 33.3,
         MapCoordinateY = 49.1,
         MapId = IZI.AQ401,
+        Abilities = {
+            [1] = {
+                Id = "stageone",
+                Icon = "INV_Misc_Eye_01",
+                Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stageone,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stageone,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "26134",
+                        Icon = "Spell_Nature_CallStorm",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26134,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26134,
+                        Flags = {IMAF.Deadly}
+                    },
+                    [2] = {
+                        Id = "26029",
+                        Icon = "Spell_Shadow_ShadowBolt",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26029,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26029,
+                        Flags = {IMAF.Deadly}
+                    },
+                    [3] = {
+                        Id = "26143",
+                        Icon = "Spell_Shadow_SiphonMana",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26143,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26143,
+                        Flags = {IMAF.Interruptible}
+                    },
+                    [4] = {
+                        Id = "26141",
+                        Icon = "Ability_ShockWave",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26141,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26141
+                    }
+                }
+            },
+            [2] = {
+                Id = "stagetwo",
+                Icon = "INV_Misc_Eye_01",
+                Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_stagetwo,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_stagetwo,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "26156",
+                        Icon = "Spell_Nature_StoneClawTotem",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26156,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26156,
+                        Flags = {IMAF.Important}
+                    },
+                    [2] = {
+                        Id = "6524",
+                        Icon = "Spell_Nature_Earthquake",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_6524,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_6524
+                    },
+                    [3] = {
+                        Id = "26332",
+                        Icon = "INV_Misc_Eye_01",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26332,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26332,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "26476",
+                                Icon = "Ability_Creature_Disease_02",
+                                Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26476,
+                                Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26476
+                            }
+                        }
+                    },
+                    [4] = {
+                        Id = "26235",
+                        Icon = "Spell_Shadow_MindSteal",
+                        Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26235,
+                        Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26235,
+                        Flags = {IMAF.DPS, IMAF.Important}
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[20929], DropChance = 100},
             [2] = {IJDB.I[20933], DropChance = 100},

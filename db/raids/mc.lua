@@ -74,6 +74,53 @@ MC.Bosses = {
                         Flags = {IMAF.Tank}
                     }
                 }
+            },
+            [4] = {
+                Id = "incendiceggs",
+                Icon = "INV_Egg_03",
+                Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_incendiceggs,
+                Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_incendiceggs,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "42041",
+                        Icon = "Spell_Fire_SelfDestruct",
+                        Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42041,
+                        Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42041,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "52148",
+                                Icon = "Ability_Hunter_Pet_Raptor",
+                                Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148,
+                                Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148
+                            }
+                        }
+                    },
+                    [2] = {
+                        Id = "42043",
+                        Icon = "Spell_Fire_SelfDestruct",
+                        Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42043,
+                        Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42043,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "52149",
+                                Icon = "Ability_Hunter_Pet_Raptor",
+                                Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52149,
+                                Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52149,
+                                Flags = {IMAF.Tank},
+                                SubAbilities = {
+                                    [1] = {
+                                        Id = "42045",
+                                        Icon = "Spell_Fire_SelfDestruct",
+                                        Name = IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_42045,
+                                        Effect = IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_42045,
+                                        Flags = {IMAF.Tank, IMAF.Important}
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
             }
         },
         Loot = {
@@ -1161,7 +1208,7 @@ MC.Bosses = {
         },
 
         Loot = {
-            [1] = {IJDB.I[17204], DropChance = 6},
+            [1] = {IJDB.I[17204], DropChance = 2},
             [2] = {IJDB.I[19017], DropChance = 100},
             [3] = {IJDB.I[16901], DropChance = 12},
             [4] = {IJDB.I[16909], DropChance = 12},
