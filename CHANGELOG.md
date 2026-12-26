@@ -2,8 +2,6 @@
 
 All changes to this project will be documented in this file.
 
-## [Unreleased]
-
 ## [1.4.12] - 2026-12-10
 
 ### Added
